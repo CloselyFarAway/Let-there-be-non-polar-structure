@@ -23,9 +23,9 @@ wandb/
 /data/*
 !/data/raw/
 !/data/seed_index/
+!/data/bcs_reconstructed/
 
-# Legacy in-place calculation output (current BCS CLI writes here).
-/data/raw/**/bcs/
+# Preserve raw BCS candidate responses; ignore reproducible bulk derivatives.
 /data/raw/**/isodistort/
 /data/raw/**/aligned/
 /data/raw/**/modes/

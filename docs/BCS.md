@@ -15,7 +15,7 @@ Important limitations: only DIRECT minimal supergroups in the standard input cel
 
 ## Output versioning
 
-Per-material bcs/ directories under data/raw are ignored by Git. Keep the downloaded source structures and manifest versioned, and preserve BCS results locally or in a separate research backup. Promote only deliberately reviewed benchmark summaries with their settings, code commit and input identifiers into version control.
+Per-material bcs/ directories under data/raw and the offline reconstruction under data/bcs_reconstructed are versioned. Preserve original responses and reviewed derived geometry separately. Bulk trajectory and training data remain ignored.
 
 ## PSEUDO transformation request normalization (protocol v2)
 
@@ -24,3 +24,14 @@ The minsup output may contain comma-separated basis vectors and symbolic free or
 ## Protocol v3: numeric transformation fields
 
 The live v2 run returned "Transformation matrix not properly defined" for all ten candidate requests. Avoid the abc string parser by leaving trmat_abc empty and supplying x1..z4 as rational strings. BCS defines concise basis expressions as columns of P (https://cryst.ehu.es/cryst/trmatrix.html); serialize rows of (P,p), with free origin parameters set to zero and origin=yes retained. Log submitted_matrix_fields. This is a new request-format hypothesis, pending live verification. Unit fixtures cover non-diagonal matrices and fractional coefficients. A one-candidate smoke test (--max-candidates 1) intentionally reports incomplete if more candidates exist; inspect the individual candidate status instead.
+
+## Offline geometry reconstruction: Ricci 447 (2026-12-06)
+
+The uploaded run contains 447 result.json files at maxdelta=2.0, 385 completed and 62 incomplete; 2,346 candidates in total, including 1,705 over_tolerance, 288 nonpolar_candidate_unverified, 278 requires_review and 75 errors (17 ValueError, 58 SymmetryUndeterminedError). All 75 errors have candidate TXT files. BCS itself notes that cell parameters are not symmetrized and rounded coordinates can cause Wyckoff assignment issues. The reconstruction stage is independent of the live request protocol; do not re-query BCS to repair existing files.
+
+    python -m pip install -r requirements-data.txt
+    python -m data_pipeline.reconstruct_bcs
+
+This command reads raw Ricci maxdelta=2.0/symprec=0.01 results, never calls BCS, never overwrites the original response or result.json, and writes a separate audit and expanded P1 CIFs. It uses Gemmi's reference setting (origin choice 2 where applicable), group averaging of the lattice metric G' = mean(R^T G R), and a bounded Cartesian projection onto the affine site stabilizer (0.01 Å maximum correction). Require exact orbit multiplicities, non-overlapping orbits and equal reduced composition. Record original/corrected cells, principal stretches, source TXT hash and snap magnitudes. Reject composition mismatches; do not repair stoichiometry by deleting atoms. The preliminary distance check is only a near-overlap guard, not a bond-length or stability test. The expanded P1 CIF header is an export convention, not the actual inferred space group. If pymatgen is installed, independently detect symmetry at symprec=0.01 Å. No training eligibility is assigned here.
+
+Executed on all 641 available candidate TXT files using Gemmi/NumPy: 590 geometries reconstructed with matching reduced composition (415 reported nonpolar candidates across 248 polar inputs); 42 composition mismatches and 9 overlapping-orbit failures. Of the original 75 errors, 53 were reconstructed with matching composition, 13 had composition mismatches, and 9 had overlapping orbits. Three corrected cells have principal stretch deviations greater than 10%; flag for review, not automatically admissible. The 1,705 over-tolerance results remain unchanged. Pymatgen/spglib were unavailable in the execution sandbox; independent space-group detection is still pending. These are not verified parent matches, and do not establish reproduction of Ricci's selected reference. MAD, atom correspondence and embedded subgroup relation still need validation. Raw BCS MAD does not include the new metric correction.
