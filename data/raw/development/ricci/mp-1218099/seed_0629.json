@@ -1,0 +1,115 @@
+{
+  "seed_id": "ricci_0629_mp-1218099",
+  "source": "ricci",
+  "source_label": "Ricci 2024(dE < 0)",
+  "excel_row": 629,
+  "partition": "development",
+  "polar_mpid": "mp-1218099",
+  "historical_polar_ids": [
+    "mp-1218099"
+  ],
+  "parent_id": null,
+  "historical_parent_ids": [],
+  "formula": "Ta6TiTl2O18",
+  "reported_space_groups": "C2 (No. 5)",
+  "contributions": [
+    {
+      "id": "66338f09b66c0740a5940a3a",
+      "identifier": "mp-1218099",
+      "structure_ids": [
+        "66338f09b66c0740a5940a37",
+        "66338f09b66c0740a5940a38",
+        "66338f09b66c0740a5940a39"
+      ],
+      "metadata": {
+        "Polar": {
+          "bandgap": {
+            "display": "3.0 eV",
+            "value": 3.0,
+            "error": null,
+            "unit": "eV"
+          },
+          "spacegroup": "C2"
+        },
+        "Nonpolar": {
+          "bandgap": {
+            "display": "3.0 eV",
+            "value": 3.0,
+            "error": null,
+            "unit": "eV"
+          },
+          "spacegroup|pseudo": "C12/m1",
+          "spacegroup": "C2/m"
+        },
+        "Energy|diff": {
+          "display": "-1.0 eV/atom",
+          "value": -1.0,
+          "error": null,
+          "unit": "eV/atom"
+        },
+        "MAD": {
+          "pseudo": {
+            "display": "0.21 Å",
+            "value": 0.21,
+            "error": null,
+            "unit": "Å"
+          },
+          "relax": {
+            "display": "0.21 Å",
+            "value": 0.21,
+            "error": null,
+            "unit": "Å"
+          }
+        },
+        "Theoretical": "Yes",
+        "Information": "Relaxed nonpolar structure has lower/equal energy than/to the polar one",
+        "CL|score": {
+          "display": "0.2",
+          "value": 0.2,
+          "error": null,
+          "unit": ""
+        }
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "role": "polar_mp",
+      "id": "mp-1218099",
+      "provider": "mp",
+      "contribution_id": null,
+      "status": "cached",
+      "path": "development/ricci/mp-1218099/polar.cif",
+      "structure_json": "development/ricci/mp-1218099/polar.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "66338f09b66c0740a5940a37",
+      "provider": "mpcontribs",
+      "contribution_id": "66338f09b66c0740a5940a3a",
+      "status": "cached",
+      "path": "development/ricci/mp-1218099/references/archive_66338f09b66c0740a5940a37.cif",
+      "structure_json": "development/ricci/mp-1218099/references/archive_66338f09b66c0740a5940a37.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "66338f09b66c0740a5940a38",
+      "provider": "mpcontribs",
+      "contribution_id": "66338f09b66c0740a5940a3a",
+      "status": "cached",
+      "path": "development/ricci/mp-1218099/references/archive_66338f09b66c0740a5940a38.cif",
+      "structure_json": "development/ricci/mp-1218099/references/archive_66338f09b66c0740a5940a38.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "66338f09b66c0740a5940a39",
+      "provider": "mpcontribs",
+      "contribution_id": "66338f09b66c0740a5940a3a",
+      "status": "cached",
+      "path": "development/ricci/mp-1218099/references/archive_66338f09b66c0740a5940a39.cif",
+      "structure_json": "development/ricci/mp-1218099/references/archive_66338f09b66c0740a5940a39.json"
+    }
+  ],
+  "pair_status": "unverified",
+  "training_eligible": false
+}

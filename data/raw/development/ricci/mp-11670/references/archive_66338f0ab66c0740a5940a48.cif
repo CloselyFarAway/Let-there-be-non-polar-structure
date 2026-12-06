@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_BaYSi4N7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.70527270
+_cell_length_b   5.70527253
+_cell_length_c   11.77524100
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   115.70407021
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaYSi4N7
+_chemical_formula_sum   'Ba2 Y2 Si8 N14'
+_cell_volume   345.35812043
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.61022500  0.38977500  0.25000000  1
+  Ba  Ba1  1  0.38977500  0.61022500  0.75000000  1
+  Y  Y2  1  0.70566700  0.29433300  0.75000000  1
+  Y  Y3  1  0.29433300  0.70566700  0.25000000  1
+  Si  Si4  1  0.68517600  0.68517600  0.50000000  1
+  Si  Si5  1  0.31642400  0.03244400  0.52019700  1
+  Si  Si6  1  0.03244400  0.31642400  0.47980300  1
+  Si  Si7  1  0.31482400  0.31482400  0.00000000  1
+  Si  Si8  1  0.68357600  0.96755600  0.02019700  1
+  Si  Si9  1  0.96755600  0.68357600  0.97980300  1
+  Si  Si10  1  0.07476300  0.92523700  0.75000000  1
+  Si  Si11  1  0.92523700  0.07476300  0.25000000  1
+  N  N12  1  0.97542200  0.97542200  0.50000000  1
+  N  N13  1  0.02457800  0.02457800  0.00000000  1
+  N  N14  1  0.33575900  0.00302200  0.66796400  1
+  N  N15  1  0.90994500  0.09005500  0.75000000  1
+  N  N16  1  0.99697800  0.66424100  0.83203600  1
+  N  N17  1  0.66424100  0.99697800  0.16796400  1
+  N  N18  1  0.09005500  0.90994500  0.25000000  1
+  N  N19  1  0.00302200  0.33575900  0.33203600  1
+  N  N20  1  0.38355100  0.38355100  0.50000000  1
+  N  N21  1  0.47009300  0.86432100  0.45111100  1
+  N  N22  1  0.86432100  0.47009300  0.54888900  1
+  N  N23  1  0.61644900  0.61644900  0.00000000  1
+  N  N24  1  0.52990700  0.13567900  0.95111100  1
+  N  N25  1  0.13567900  0.52990700  0.04888900  1

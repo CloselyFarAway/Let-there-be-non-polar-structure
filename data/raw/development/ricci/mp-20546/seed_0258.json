@@ -1,0 +1,140 @@
+{
+  "seed_id": "ricci_0258_mp-20546",
+  "source": "ricci",
+  "source_label": "Ricci 2024(tier 1)",
+  "excel_row": 258,
+  "partition": "development",
+  "polar_mpid": "mp-20546",
+  "historical_polar_ids": [
+    "mp-20546"
+  ],
+  "parent_id": null,
+  "historical_parent_ids": [],
+  "formula": "Ba2In2O5",
+  "reported_space_groups": "Ima2 (No. 46)",
+  "contributions": [
+    {
+      "id": "66338ef3b66c0740a59407ee",
+      "identifier": "mp-20546",
+      "structure_ids": [
+        "66338eeab66c0740a59407eb",
+        "66338ef3b66c0740a59407ec",
+        "66338ef3b66c0740a59407ed"
+      ],
+      "metadata": {
+        "Polar": {
+          "bandgap": {
+            "display": "1.1 eV",
+            "value": 1.1,
+            "error": null,
+            "unit": "eV"
+          },
+          "spacegroup": "Ima2"
+        },
+        "Nonpolar": {
+          "bandgap": {
+            "display": "0.6 eV",
+            "value": 0.6,
+            "error": null,
+            "unit": "eV"
+          },
+          "spacegroup|pseudo": "Imma",
+          "spacegroup": "Imma"
+        },
+        "Polarization": {
+          "display": "26.9 µC/cm²",
+          "value": 26.9,
+          "error": null,
+          "unit": "µC/cm²"
+        },
+        "Energy|diff": {
+          "display": "62.0 eV/atom",
+          "value": 62.0,
+          "error": null,
+          "unit": "eV/atom"
+        },
+        "MAD": {
+          "pseudo": {
+            "display": "0.496 Å",
+            "value": 0.496,
+            "error": null,
+            "unit": "Å"
+          },
+          "relax": {
+            "display": "0.512 Å",
+            "value": 0.512,
+            "error": null,
+            "unit": "Å"
+          }
+        },
+        "Theoretical": "No",
+        "Information": "Candidate FE",
+        "CL|score": {
+          "display": "0.47",
+          "value": 0.47,
+          "error": null,
+          "unit": ""
+        },
+        "F|score": {
+          "display": "0.55",
+          "value": 0.55,
+          "error": null,
+          "unit": ""
+        },
+        "LP": "High",
+        "R": {
+          "display": "0.0",
+          "value": 0.0,
+          "error": null,
+          "unit": ""
+        },
+        "S": {
+          "display": "28.0",
+          "value": 28.0,
+          "error": null,
+          "unit": ""
+        }
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "role": "polar_mp",
+      "id": "mp-20546",
+      "provider": "mp",
+      "contribution_id": null,
+      "status": "cached",
+      "path": "development/ricci/mp-20546/polar.cif",
+      "structure_json": "development/ricci/mp-20546/polar.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "66338eeab66c0740a59407eb",
+      "provider": "mpcontribs",
+      "contribution_id": "66338ef3b66c0740a59407ee",
+      "status": "cached",
+      "path": "development/ricci/mp-20546/references/archive_66338eeab66c0740a59407eb.cif",
+      "structure_json": "development/ricci/mp-20546/references/archive_66338eeab66c0740a59407eb.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "66338ef3b66c0740a59407ec",
+      "provider": "mpcontribs",
+      "contribution_id": "66338ef3b66c0740a59407ee",
+      "status": "cached",
+      "path": "development/ricci/mp-20546/references/archive_66338ef3b66c0740a59407ec.cif",
+      "structure_json": "development/ricci/mp-20546/references/archive_66338ef3b66c0740a59407ec.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "66338ef3b66c0740a59407ed",
+      "provider": "mpcontribs",
+      "contribution_id": "66338ef3b66c0740a59407ee",
+      "status": "cached",
+      "path": "development/ricci/mp-20546/references/archive_66338ef3b66c0740a59407ed.cif",
+      "structure_json": "development/ricci/mp-20546/references/archive_66338ef3b66c0740a59407ed.json"
+    }
+  ],
+  "pair_status": "unverified",
+  "training_eligible": false
+}

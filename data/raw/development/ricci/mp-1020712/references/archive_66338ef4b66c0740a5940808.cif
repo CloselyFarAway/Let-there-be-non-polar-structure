@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_ZnSiN2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41319900
+_cell_length_b   6.49602900
+_cell_length_c   4.94477900
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnSiN2
+_chemical_formula_sum   'Zn4 Si4 N8'
+_cell_volume   173.87968075
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.92143700  0.38405700  0.25000000  1
+  Zn  Zn1  1  0.07856300  0.61594300  0.75000000  1
+  Zn  Zn2  1  0.42143700  0.11594300  0.25000000  1
+  Zn  Zn3  1  0.57856300  0.88405700  0.75000000  1
+  Si  Si4  1  0.57262900  0.37247600  0.75000000  1
+  Si  Si5  1  0.42737100  0.62752400  0.25000000  1
+  Si  Si6  1  0.07262900  0.12752400  0.75000000  1
+  Si  Si7  1  0.92737100  0.87247600  0.25000000  1
+  N  N8  1  0.56077900  0.39311400  0.25000000  1
+  N  N9  1  0.43922100  0.60688600  0.75000000  1
+  N  N10  1  0.06077900  0.10688600  0.25000000  1
+  N  N11  1  0.93922100  0.89311400  0.75000000  1
+  N  N12  1  0.60955900  0.84648800  0.25000000  1
+  N  N13  1  0.39044100  0.15351200  0.75000000  1
+  N  N14  1  0.10955900  0.65351200  0.25000000  1
+  N  N15  1  0.89044100  0.34648800  0.75000000  1

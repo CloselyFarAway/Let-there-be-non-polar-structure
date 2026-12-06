@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Li5SiP3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.05521003
+_cell_length_b   7.05521003
+_cell_length_c   8.61638904
+_cell_angle_alpha   72.40031517
+_cell_angle_beta   107.59968483
+_cell_angle_gamma   130.39222640
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5SiP3
+_chemical_formula_sum   'Li10 Si2 P6'
+_cell_volume   307.99948154
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.91451700  0.60262500  0.57895400  1
+  Li  Li1  1  0.39737500  0.08548300  0.07895400  1
+  Li  Li2  1  0.21746800  0.21463000  0.72775300  1
+  Li  Li3  1  0.78537000  0.78253200  0.22775300  1
+  Li  Li4  1  0.56587800  0.91451300  0.92167900  1
+  Li  Li5  1  0.08548700  0.43412200  0.42167900  1
+  Li  Li6  1  0.91207200  0.55894100  0.09160600  1
+  Li  Li7  1  0.44105900  0.08792800  0.59160600  1
+  Li  Li8  1  0.59490600  0.91544600  0.41797400  1
+  Li  Li9  1  0.08455400  0.40509400  0.91797400  1
+  Si  Si10  1  0.32313700  0.32245200  0.30436200  1
+  Si  Si11  1  0.67754800  0.67686300  0.80436200  1
+  P  P12  1  0.96402300  0.96432700  0.96146000  1
+  P  P13  1  0.03567300  0.03597700  0.46146000  1
+  P  P14  1  0.64403000  0.32812700  0.32782700  1
+  P  P15  1  0.67187300  0.35597000  0.82782700  1
+  P  P16  1  0.35470100  0.66782700  0.67437500  1
+  P  P17  1  0.33217300  0.64529900  0.17437500  1

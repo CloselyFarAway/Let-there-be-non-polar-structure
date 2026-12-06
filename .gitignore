@@ -6,8 +6,6 @@ venv/
 .env
 .env.*
 !.env.example
-data/raw/
-data/processed/
 checkpoints/
 outputs/
 lightning_logs/

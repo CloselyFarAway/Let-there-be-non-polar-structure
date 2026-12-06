@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CdCl2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.95237310
+_cell_length_b   5.93154523
+_cell_length_c   4.99535670
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   91.51678787
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdCl2
+_chemical_formula_sum   'Cd2 Cl4'
+_cell_volume   176.30811354
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.00000000  0.84091000  0.00000000  1
+  Cd  Cd1  1  0.50000000  0.34091000  0.00000000  1
+  Cl  Cl2  1  0.24878900  0.57931900  0.27140900  1
+  Cl  Cl3  1  0.74878900  0.07931900  0.27140900  1
+  Cl  Cl4  1  0.75121100  0.57931900  0.72859100  1
+  Cl  Cl5  1  0.25121100  0.07931900  0.72859100  1

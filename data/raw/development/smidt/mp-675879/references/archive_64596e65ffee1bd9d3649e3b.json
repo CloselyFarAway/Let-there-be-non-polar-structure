@@ -1,0 +1,239 @@
+{
+  "@module": "mpcontribs.client",
+  "@class": "Structure",
+  "charge": 0.0,
+  "lattice": {
+    "matrix": [
+      [
+        5.009586,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        7.084624,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        7.084624
+      ]
+    ],
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "a": 5.009586,
+    "b": 7.084624,
+    "c": 7.084624,
+    "alpha": 90.0,
+    "beta": 90.0,
+    "gamma": 90.0,
+    "volume": 251.44062563364406
+  },
+  "properties": {},
+  "sites": [
+    {
+      "species": [
+        {
+          "element": "Ag",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "properties": {},
+      "label": "Ag",
+      "xyz": [
+        0.0,
+        0.0,
+        1.771156
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ag",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.75
+      ],
+      "properties": {},
+      "label": "Ag",
+      "xyz": [
+        0.0,
+        3.542312,
+        5.313468
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ag",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.5
+      ],
+      "properties": {},
+      "label": "Ag",
+      "xyz": [
+        2.504793,
+        5.313468,
+        3.542312
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ag",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.5
+      ],
+      "properties": {},
+      "label": "Ag",
+      "xyz": [
+        2.504793,
+        1.771156,
+        3.542312
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ag",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.0
+      ],
+      "properties": {},
+      "label": "Ag",
+      "xyz": [
+        2.504793,
+        1.771156,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ag",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.0
+      ],
+      "properties": {},
+      "label": "Ag",
+      "xyz": [
+        2.504793,
+        5.313468,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "S",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.75
+      ],
+      "properties": {},
+      "label": "S",
+      "xyz": [
+        2.504793,
+        3.542312,
+        5.313468
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "S",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.25
+      ],
+      "properties": {},
+      "label": "S",
+      "xyz": [
+        2.504793,
+        0.0,
+        1.771156
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "I",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.25
+      ],
+      "properties": {},
+      "label": "I",
+      "xyz": [
+        0.0,
+        3.542312,
+        1.771156
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "I",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "properties": {},
+      "label": "I",
+      "xyz": [
+        0.0,
+        0.0,
+        5.313468
+      ]
+    }
+  ]
+}

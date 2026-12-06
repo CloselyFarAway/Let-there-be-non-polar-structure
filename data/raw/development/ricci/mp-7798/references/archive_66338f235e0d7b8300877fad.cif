@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_MgGeN2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.54796300
+_cell_length_b   6.66393400
+_cell_length_c   5.22291700
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgGeN2
+_chemical_formula_sum   'Mg4 Ge4 N8'
+_cell_volume   193.09781853
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.58488600  0.87664300  0.30786300  1
+  Mg  Mg1  1  0.41511400  0.12335700  0.80786300  1
+  Mg  Mg2  1  0.08488600  0.62335700  0.30786300  1
+  Mg  Mg3  1  0.91511400  0.37664300  0.80786300  1
+  Ge  Ge4  1  0.07335800  0.12575100  0.31513300  1
+  Ge  Ge5  1  0.92664200  0.87424900  0.81513300  1
+  Ge  Ge6  1  0.57335800  0.37424900  0.31513300  1
+  Ge  Ge7  1  0.42664200  0.62575100  0.81513300  1
+  N  N8  1  0.60058900  0.85644000  0.71304000  1
+  N  N9  1  0.39941100  0.14356000  0.21304000  1
+  N  N10  1  0.10058900  0.64356000  0.71304000  1
+  N  N11  1  0.89941100  0.35644000  0.21304000  1
+  N  N12  1  0.56011200  0.39308900  0.67473200  1
+  N  N13  1  0.43988800  0.60691100  0.17473200  1
+  N  N14  1  0.06011200  0.10691100  0.67473200  1
+  N  N15  1  0.93988800  0.89308900  0.17473200  1

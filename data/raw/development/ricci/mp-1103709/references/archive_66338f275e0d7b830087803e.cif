@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Rb2Cd(IBr)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.40597823
+_cell_length_b   7.40597823
+_cell_length_c   12.39555000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   99.29838135
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2Cd(IBr)2
+_chemical_formula_sum   'Rb4 Cd2 I4 Br4'
+_cell_volume   670.94409235
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.00000000  0.00000000  0.50000000  1
+  Rb  Rb1  1  0.00000000  0.00000000  0.00000000  1
+  Rb  Rb2  1  0.69506600  0.30493400  0.75000000  1
+  Rb  Rb3  1  0.30493400  0.69506600  0.25000000  1
+  Cd  Cd4  1  0.19761500  0.80238500  0.75000000  1
+  Cd  Cd5  1  0.80238500  0.19761500  0.25000000  1
+  I  I6  1  0.32007200  0.67992800  0.55592400  1
+  I  I7  1  0.67992800  0.32007200  0.44407600  1
+  I  I8  1  0.67992800  0.32007200  0.05592400  1
+  I  I9  1  0.32007200  0.67992800  0.94407600  1
+  Br  Br10  1  0.22748600  0.17092100  0.75000000  1
+  Br  Br11  1  0.17092100  0.22748600  0.25000000  1
+  Br  Br12  1  0.82907900  0.77251400  0.75000000  1
+  Br  Br13  1  0.77251400  0.82907900  0.25000000  1

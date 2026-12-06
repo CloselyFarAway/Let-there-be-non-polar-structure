@@ -1,0 +1,333 @@
+{
+  "seed_id": "smidt_0193_mp-559949",
+  "source": "smidt",
+  "source_label": "Smidt 2020",
+  "excel_row": 193,
+  "partition": "development",
+  "polar_mpid": "mp-559949",
+  "historical_polar_ids": [
+    "mp-559949"
+  ],
+  "parent_id": "mp-542833",
+  "historical_parent_ids": [
+    "mp-542833"
+  ],
+  "formula": "Zn3(BO3)2",
+  "reported_space_groups": "Cc (No. 9) → C2/c (No. 15)",
+  "contributions": [
+    {
+      "id": "64596e784cfcf2cce17077d4",
+      "identifier": "wfid_1562345069.20163833",
+      "structure_ids": [
+        "64596e744cfcf2cce17077ba",
+        "64596e754cfcf2cce17077bf",
+        "64596e754cfcf2cce17077c3",
+        "64596e764cfcf2cce17077c9",
+        "64596e774cfcf2cce17077ce"
+      ],
+      "metadata": {
+        "bilbao": {
+          "spacegroup": {
+            "nonpolar": {
+              "display": "15.0",
+              "value": 15.0,
+              "error": null,
+              "unit": ""
+            },
+            "polar": {
+              "display": "9.0",
+              "value": 9.0,
+              "error": null,
+              "unit": ""
+            }
+          }
+        },
+        "distortion": {
+          "dav": {
+            "display": "0.0047",
+            "value": 0.0047,
+            "error": null,
+            "unit": ""
+          },
+          "delta": {
+            "display": "0.004",
+            "value": 0.004,
+            "error": null,
+            "unit": ""
+          },
+          "dmax": {
+            "display": "0.0297",
+            "value": 0.0297,
+            "error": null,
+            "unit": "",
+            "before": {
+              "display": "0.0297 Å",
+              "value": 0.0297,
+              "error": null,
+              "unit": "Å"
+            },
+            "after": {
+              "display": "0.0306 Å",
+              "value": 0.0306,
+              "error": null,
+              "unit": "Å"
+            }
+          },
+          "s": {
+            "display": "0.0003",
+            "value": 0.0003,
+            "error": null,
+            "unit": ""
+          }
+        },
+        "nonpolar": {
+          "bandgap": {
+            "display": "2.6968 eV",
+            "value": 2.6968,
+            "error": null,
+            "unit": "eV"
+          },
+          "icsd": {
+            "display": "155,113.0",
+            "value": 155113.0,
+            "error": null,
+            "unit": ""
+          },
+          "mpid": "mp-542833",
+          "spacegroup": {
+            "display": "15.0",
+            "value": 15.0,
+            "error": null,
+            "unit": ""
+          }
+        },
+        "polar": {
+          "bandgap": {
+            "display": "2.7175 eV",
+            "value": 2.7175,
+            "error": null,
+            "unit": "eV"
+          },
+          "icsd": {
+            "display": "26,809.0",
+            "value": 26809.0,
+            "error": null,
+            "unit": ""
+          },
+          "mpid": "mp-559949",
+          "spacegroup": {
+            "display": "9.0",
+            "value": 9.0,
+            "error": null,
+            "unit": ""
+          }
+        },
+        "distance": {
+          "display": "0.0305715",
+          "value": 0.0305715,
+          "error": null,
+          "unit": ""
+        },
+        "energies": {
+          "jumps|max": {
+            "display": "1.62×10⁻⁵ eV/atom",
+            "value": 1.62e-05,
+            "error": null,
+            "unit": "eV/atom"
+          },
+          "smoothness": {
+            "display": "1.06×10⁻⁵ eV/atom",
+            "value": 1.06e-05,
+            "error": null,
+            "unit": "eV/atom"
+          }
+        },
+        "polarization": {
+          "display": "0.0633659",
+          "value": 0.0633659,
+          "error": null,
+          "unit": "",
+          "vector": {
+            "a": {
+              "display": "0.022088 µC/cm²",
+              "value": 0.022088,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "b": {
+              "display": "-1.34888e-12 µC/cm²",
+              "value": -1.34888e-12,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "c": {
+              "display": "0.0647602 µC/cm²",
+              "value": 0.0647602,
+              "error": null,
+              "unit": "µC/cm²"
+            }
+          },
+          "norm": {
+            "display": "0.06 µC/cm²",
+            "value": 0.06,
+            "error": null,
+            "unit": "µC/cm²"
+          },
+          "quanta": {
+            "a": {
+              "display": "38.1893 µC/cm²",
+              "value": 38.1893,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "b": {
+              "display": "7.9099 µC/cm²",
+              "value": 7.9099,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "c": {
+              "display": "13.2012 µC/cm²",
+              "value": 13.2012,
+              "error": null,
+              "unit": "µC/cm²"
+            }
+          }
+        },
+        "id|search": {
+          "display": "47.0",
+          "value": 47.0,
+          "error": null,
+          "unit": ""
+        },
+        "workflow": {
+          "category": "smooth",
+          "id|search": {
+            "display": "47.0",
+            "value": 47.0,
+            "error": null,
+            "unit": ""
+          },
+          "status": "COMPLETED"
+        },
+        "polarizations": {
+          "jumps": {
+            "max": {
+              "display": "0.005 µC/cm²",
+              "value": 0.005,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "index": {
+              "display": "2.0",
+              "value": 2.0,
+              "error": null,
+              "unit": ""
+            }
+          },
+          "smoothness": {
+            "max": {
+              "display": "0.002 µC/cm²",
+              "value": 0.002,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "index": {
+              "display": "2.0",
+              "value": 2.0,
+              "error": null,
+              "unit": ""
+            }
+          }
+        },
+        "energy|diff": {
+          "display": "-5.97e-05 eV/atom",
+          "value": -5.97e-05,
+          "error": null,
+          "unit": "eV/atom"
+        },
+        "bandgap": {
+          "nonpolar": {
+            "display": "2.73 eV",
+            "value": 2.73,
+            "error": null,
+            "unit": "eV"
+          },
+          "polar": {
+            "display": "2.75 eV",
+            "value": 2.75,
+            "error": null,
+            "unit": "eV"
+          }
+        }
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "role": "polar_mp",
+      "id": "mp-559949",
+      "provider": "mp",
+      "contribution_id": null,
+      "status": "cached",
+      "path": "development/smidt/mp-559949/polar.cif",
+      "structure_json": "development/smidt/mp-559949/polar.json"
+    },
+    {
+      "role": "parent_mp_candidate",
+      "id": "mp-542833",
+      "provider": "mp",
+      "contribution_id": null,
+      "status": "cached",
+      "path": "development/smidt/mp-559949/references/mp-542833.cif",
+      "structure_json": "development/smidt/mp-559949/references/mp-542833.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "64596e744cfcf2cce17077ba",
+      "provider": "mpcontribs",
+      "contribution_id": "64596e784cfcf2cce17077d4",
+      "status": "cached",
+      "path": "development/smidt/mp-559949/references/archive_64596e744cfcf2cce17077ba.cif",
+      "structure_json": "development/smidt/mp-559949/references/archive_64596e744cfcf2cce17077ba.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "64596e754cfcf2cce17077bf",
+      "provider": "mpcontribs",
+      "contribution_id": "64596e784cfcf2cce17077d4",
+      "status": "cached",
+      "path": "development/smidt/mp-559949/references/archive_64596e754cfcf2cce17077bf.cif",
+      "structure_json": "development/smidt/mp-559949/references/archive_64596e754cfcf2cce17077bf.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "64596e754cfcf2cce17077c3",
+      "provider": "mpcontribs",
+      "contribution_id": "64596e784cfcf2cce17077d4",
+      "status": "cached",
+      "path": "development/smidt/mp-559949/references/archive_64596e754cfcf2cce17077c3.cif",
+      "structure_json": "development/smidt/mp-559949/references/archive_64596e754cfcf2cce17077c3.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "64596e764cfcf2cce17077c9",
+      "provider": "mpcontribs",
+      "contribution_id": "64596e784cfcf2cce17077d4",
+      "status": "cached",
+      "path": "development/smidt/mp-559949/references/archive_64596e764cfcf2cce17077c9.cif",
+      "structure_json": "development/smidt/mp-559949/references/archive_64596e764cfcf2cce17077c9.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "64596e774cfcf2cce17077ce",
+      "provider": "mpcontribs",
+      "contribution_id": "64596e784cfcf2cce17077d4",
+      "status": "cached",
+      "path": "development/smidt/mp-559949/references/archive_64596e774cfcf2cce17077ce.cif",
+      "structure_json": "development/smidt/mp-559949/references/archive_64596e774cfcf2cce17077ce.json"
+    }
+  ],
+  "pair_status": "unverified",
+  "training_eligible": false
+}

@@ -1,0 +1,256 @@
+{
+  "seed_id": "smidt_0192_mp-673245",
+  "source": "smidt",
+  "source_label": "Smidt 2020",
+  "excel_row": 192,
+  "partition": "development",
+  "polar_mpid": "mp-673245",
+  "historical_polar_ids": [
+    "mp-673245"
+  ],
+  "parent_id": "mp-22895",
+  "historical_parent_ids": [
+    "mp-22895"
+  ],
+  "formula": "CuI",
+  "reported_space_groups": "Pc (No. 7) → F-43m (No. 216)",
+  "contributions": [
+    {
+      "id": "646fd0828c11b061f42b2791",
+      "identifier": "wfid_1562199296.66891517",
+      "structure_ids": [],
+      "metadata": {
+        "bilbao": {
+          "spacegroup": {
+            "nonpolar": {
+              "display": "216.0",
+              "value": 216.0,
+              "error": null,
+              "unit": ""
+            },
+            "polar": {
+              "display": "7.0",
+              "value": 7.0,
+              "error": null,
+              "unit": ""
+            }
+          }
+        },
+        "distortion": {
+          "dmax": {
+            "before": {
+              "display": "0.1261 Å",
+              "value": 0.1261,
+              "error": null,
+              "unit": "Å"
+            },
+            "after": {
+              "display": "0.115 Å",
+              "value": 0.115,
+              "error": null,
+              "unit": "Å"
+            }
+          },
+          "dav": {
+            "display": "0.0765",
+            "value": 0.0765,
+            "error": null,
+            "unit": ""
+          },
+          "delta": {
+            "display": "0.043",
+            "value": 0.043,
+            "error": null,
+            "unit": ""
+          },
+          "s": {
+            "display": "0.0027",
+            "value": 0.0027,
+            "error": null,
+            "unit": ""
+          }
+        },
+        "nonpolar": {
+          "bandgap": {
+            "display": "1.1363 eV",
+            "value": 1.1363,
+            "error": null,
+            "unit": "eV"
+          },
+          "icsd": {
+            "display": "163,427.0",
+            "value": 163427.0,
+            "error": null,
+            "unit": ""
+          },
+          "mpid": "mp-22895",
+          "spacegroup": {
+            "display": "216.0",
+            "value": 216.0,
+            "error": null,
+            "unit": ""
+          }
+        },
+        "polar": {
+          "bandgap": {
+            "display": "1.1452 eV",
+            "value": 1.1452,
+            "error": null,
+            "unit": "eV"
+          },
+          "mpid": "mp-673245",
+          "spacegroup": {
+            "display": "7.0",
+            "value": 7.0,
+            "error": null,
+            "unit": ""
+          }
+        },
+        "workflow": {
+          "category": "smooth",
+          "id|search": {
+            "display": "204.0",
+            "value": 204.0,
+            "error": null,
+            "unit": ""
+          },
+          "status": "COMPLETED"
+        },
+        "energies": {
+          "jumps|max": {
+            "display": "1.6×10⁻⁵ eV/atom",
+            "value": 1.6e-05,
+            "error": null,
+            "unit": "eV/atom"
+          },
+          "smoothness": {
+            "display": "7.45×10⁻⁶ eV/atom",
+            "value": 7.45e-06,
+            "error": null,
+            "unit": "eV/atom"
+          }
+        },
+        "polarization": {
+          "vector": {
+            "a": {
+              "display": "-0.047385 µC/cm²",
+              "value": -0.047385,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "b": {
+              "display": "-0.000506926 µC/cm²",
+              "value": -0.000506926,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "c": {
+              "display": "-0.0449747 µC/cm²",
+              "value": -0.0449747,
+              "error": null,
+              "unit": "µC/cm²"
+            }
+          },
+          "norm": {
+            "display": "0.04 µC/cm²",
+            "value": 0.04,
+            "error": null,
+            "unit": "µC/cm²"
+          },
+          "quanta": {
+            "a": {
+              "display": "31.0007 µC/cm²",
+              "value": 31.0007,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "b": {
+              "display": "61.946 µC/cm²",
+              "value": 61.946,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "c": {
+              "display": "53.7171 µC/cm²",
+              "value": 53.7171,
+              "error": null,
+              "unit": "µC/cm²"
+            }
+          }
+        },
+        "polarizations": {
+          "jumps": {
+            "max": {
+              "display": "0.059 µC/cm²",
+              "value": 0.059,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "index": {
+              "display": "0.0",
+              "value": 0.0,
+              "error": null,
+              "unit": ""
+            }
+          },
+          "smoothness": {
+            "max": {
+              "display": "0.025 µC/cm²",
+              "value": 0.025,
+              "error": null,
+              "unit": "µC/cm²"
+            },
+            "index": {
+              "display": "0.0",
+              "value": 0.0,
+              "error": null,
+              "unit": ""
+            }
+          }
+        },
+        "energy|diff": {
+          "display": "-0.00344 eV/atom",
+          "value": -0.00344,
+          "error": null,
+          "unit": "eV/atom"
+        },
+        "bandgap": {
+          "nonpolar": {
+            "display": "1.15 eV",
+            "value": 1.15,
+            "error": null,
+            "unit": "eV"
+          },
+          "polar": {
+            "display": "1.17 eV",
+            "value": 1.17,
+            "error": null,
+            "unit": "eV"
+          }
+        }
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "role": "polar_mp",
+      "id": "mp-673245",
+      "provider": "mp",
+      "contribution_id": null,
+      "status": "cached",
+      "path": "development/smidt/mp-673245/polar.cif",
+      "structure_json": "development/smidt/mp-673245/polar.json"
+    },
+    {
+      "role": "parent_mp_candidate",
+      "id": "mp-22895",
+      "provider": "mp",
+      "contribution_id": null,
+      "status": "cached",
+      "path": "development/smidt/mp-673245/references/mp-22895.cif",
+      "structure_json": "development/smidt/mp-673245/references/mp-22895.json"
+    }
+  ],
+  "pair_status": "unverified",
+  "training_eligible": false
+}

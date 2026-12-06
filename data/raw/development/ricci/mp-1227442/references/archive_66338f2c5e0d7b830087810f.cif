@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Be2BH3O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.43100000
+_cell_length_b   4.46280000
+_cell_length_c   5.40790000
+_cell_angle_alpha   87.60000000
+_cell_angle_beta   89.47000000
+_cell_angle_gamma   60.25000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Be2BH3O5
+_chemical_formula_sum   'Be2 B1 H3 O5'
+_cell_volume   92.75504367
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Be  Be0  1  0.67090000  0.65880000  0.60270000  1
+  Be  Be1  1  0.32910000  0.34120000  0.39730000  1
+  B  B2  1  0.00000000  0.00000000  0.50000000  1
+  H  H3  1  0.50000000  0.50000000  0.00000000  1
+  H  H4  1  0.25260000  0.30360000  0.02080000  1
+  H  H5  1  0.74740000  0.69640000  0.97920000  1
+  O  O6  1  0.31520000  0.36190000  0.09320000  1
+  O  O7  1  0.84410000  0.84650000  0.50120000  1
+  O  O8  1  0.50000000  0.50000000  0.50000000  1
+  O  O9  1  0.15590000  0.15350000  0.49880000  1
+  O  O10  1  0.68480000  0.63810000  0.90680000  1

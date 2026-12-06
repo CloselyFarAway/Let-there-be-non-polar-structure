@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Cd(GaCl4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.26009136
+_cell_length_b   6.93988500
+_cell_length_c   13.34719200
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   92.97262885
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd(GaCl4)2
+_chemical_formula_sum   'Cd2 Ga4 Cl16'
+_cell_volume   671.58269524
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.41020700  0.75323700  0.21332900  1
+  Cd  Cd1  1  0.41020700  0.24676300  0.71332900  1
+  Ga  Ga2  1  0.55692900  0.93278400  0.45265000  1
+  Ga  Ga3  1  0.55692900  0.06721600  0.95265000  1
+  Ga  Ga4  1  0.97086800  0.56873200  0.25422600  1
+  Ga  Ga5  1  0.97086800  0.43126800  0.75422600  1
+  Cl  Cl6  1  0.94643300  0.41589000  0.39178200  1
+  Cl  Cl7  1  0.94643300  0.58411000  0.89178200  1
+  Cl  Cl8  1  0.07109200  0.87212600  0.26863700  1
+  Cl  Cl9  1  0.07109200  0.12787400  0.76863700  1
+  Cl  Cl10  1  0.81480000  0.94068800  0.53704600  1
+  Cl  Cl11  1  0.81480000  0.05931200  0.03704600  1
+  Cl  Cl12  1  0.33582500  0.91470300  0.03298800  1
+  Cl  Cl13  1  0.33582500  0.08529700  0.53298800  1
+  Cl  Cl14  1  0.46020000  0.63711900  0.40948600  1
+  Cl  Cl15  1  0.46020000  0.36288100  0.90948600  1
+  Cl  Cl16  1  0.70787000  0.56298400  0.15775600  1
+  Cl  Cl17  1  0.70787000  0.43701600  0.65775600  1
+  Cl  Cl18  1  0.19881400  0.44662200  0.16503900  1
+  Cl  Cl19  1  0.19881400  0.55337800  0.66503900  1
+  Cl  Cl20  1  0.56102600  0.93628400  0.79819200  1
+  Cl  Cl21  1  0.56102600  0.06371600  0.29819200  1

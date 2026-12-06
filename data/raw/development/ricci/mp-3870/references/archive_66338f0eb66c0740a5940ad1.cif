@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Sr2Nb2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.81767534
+_cell_length_b   13.81767534
+_cell_length_c   5.82780000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   163.34859927
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2Nb2O7
+_chemical_formula_sum   'Sr4 Nb4 O14'
+_cell_volume   318.83937672
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.29090000  0.70910000  0.25000000  1
+  Sr  Sr1  1  0.70910000  0.29090000  0.75000000  1
+  Sr  Sr2  1  0.44910000  0.55090000  0.75000000  1
+  Sr  Sr3  1  0.55090000  0.44910000  0.25000000  1
+  Nb  Nb4  1  0.83880000  0.16120000  0.75000000  1
+  Nb  Nb5  1  0.16120000  0.83880000  0.25000000  1
+  Nb  Nb6  1  0.05850000  0.94150000  0.75000000  1
+  Nb  Nb7  1  0.94150000  0.05850000  0.25000000  1
+  O  O8  1  0.45160000  0.54840000  0.25000000  1
+  O  O9  1  0.54840000  0.45160000  0.75000000  1
+  O  O10  1  0.89830000  0.10170000  0.99610000  1
+  O  O11  1  0.10170000  0.89830000  0.49610000  1
+  O  O12  1  0.79310000  0.20690000  0.98720000  1
+  O  O13  1  0.20690000  0.79310000  0.48720000  1
+  O  O14  1  0.20690000  0.79310000  0.01280000  1
+  O  O15  1  0.79310000  0.20690000  0.51280000  1
+  O  O16  1  0.00000000  0.00000000  0.50000000  1
+  O  O17  1  0.00000000  0.00000000  0.00000000  1
+  O  O18  1  0.89830000  0.10170000  0.50390000  1
+  O  O19  1  0.10170000  0.89830000  0.00390000  1
+  O  O20  1  0.34950000  0.65050000  0.75000000  1
+  O  O21  1  0.65050000  0.34950000  0.25000000  1

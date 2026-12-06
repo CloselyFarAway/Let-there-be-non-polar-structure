@@ -1,0 +1,140 @@
+{
+  "seed_id": "ricci_0242_mp-980057",
+  "source": "ricci",
+  "source_label": "Ricci 2024(tier 1)",
+  "excel_row": 242,
+  "partition": "development",
+  "polar_mpid": "mp-980057",
+  "historical_polar_ids": [
+    "mp-980057"
+  ],
+  "parent_id": null,
+  "historical_parent_ids": [],
+  "formula": "SrAlGeH",
+  "reported_space_groups": "P3m1 (No. 156)",
+  "contributions": [
+    {
+      "id": "66338f305e0d7b83008781b4",
+      "identifier": "mp-980057",
+      "structure_ids": [
+        "66338f305e0d7b83008781b1",
+        "66338f305e0d7b83008781b2",
+        "66338f305e0d7b83008781b3"
+      ],
+      "metadata": {
+        "Polar": {
+          "bandgap": {
+            "display": "0.7 eV",
+            "value": 0.7,
+            "error": null,
+            "unit": "eV"
+          },
+          "spacegroup": "P3m1"
+        },
+        "Nonpolar": {
+          "bandgap": {
+            "display": "0.05 eV",
+            "value": 0.05,
+            "error": null,
+            "unit": "eV"
+          },
+          "spacegroup|pseudo": "P-6m2",
+          "spacegroup": "P-6m2"
+        },
+        "Polarization": {
+          "display": "40.0 µC/cm²",
+          "value": 40.0,
+          "error": null,
+          "unit": "µC/cm²"
+        },
+        "Energy|diff": {
+          "display": "63.0 eV/atom",
+          "value": 63.0,
+          "error": null,
+          "unit": "eV/atom"
+        },
+        "MAD": {
+          "pseudo": {
+            "display": "0.523 Å",
+            "value": 0.523,
+            "error": null,
+            "unit": "Å"
+          },
+          "relax": {
+            "display": "0.525 Å",
+            "value": 0.525,
+            "error": null,
+            "unit": "Å"
+          }
+        },
+        "Theoretical": "No",
+        "Information": "Candidate FE",
+        "CL|score": {
+          "display": "0.96",
+          "value": 0.96,
+          "error": null,
+          "unit": ""
+        },
+        "F|score": {
+          "display": "0.58",
+          "value": 0.58,
+          "error": null,
+          "unit": ""
+        },
+        "LP": "Medium",
+        "R": {
+          "display": "0.0",
+          "value": 0.0,
+          "error": null,
+          "unit": ""
+        },
+        "S": {
+          "display": "1.0",
+          "value": 1.0,
+          "error": null,
+          "unit": ""
+        }
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "role": "polar_mp",
+      "id": "mp-980057",
+      "provider": "mp",
+      "contribution_id": null,
+      "status": "cached",
+      "path": "development/ricci/mp-980057/polar.cif",
+      "structure_json": "development/ricci/mp-980057/polar.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "66338f305e0d7b83008781b1",
+      "provider": "mpcontribs",
+      "contribution_id": "66338f305e0d7b83008781b4",
+      "status": "cached",
+      "path": "development/ricci/mp-980057/references/archive_66338f305e0d7b83008781b1.cif",
+      "structure_json": "development/ricci/mp-980057/references/archive_66338f305e0d7b83008781b1.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "66338f305e0d7b83008781b2",
+      "provider": "mpcontribs",
+      "contribution_id": "66338f305e0d7b83008781b4",
+      "status": "cached",
+      "path": "development/ricci/mp-980057/references/archive_66338f305e0d7b83008781b2.cif",
+      "structure_json": "development/ricci/mp-980057/references/archive_66338f305e0d7b83008781b2.json"
+    },
+    {
+      "role": "archive_candidate",
+      "id": "66338f305e0d7b83008781b3",
+      "provider": "mpcontribs",
+      "contribution_id": "66338f305e0d7b83008781b4",
+      "status": "cached",
+      "path": "development/ricci/mp-980057/references/archive_66338f305e0d7b83008781b3.cif",
+      "structure_json": "development/ricci/mp-980057/references/archive_66338f305e0d7b83008781b3.json"
+    }
+  ],
+  "pair_status": "unverified",
+  "training_eligible": false
+}

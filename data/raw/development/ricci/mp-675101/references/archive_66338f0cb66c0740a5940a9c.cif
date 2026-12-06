@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Ca5NbN5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.06422966
+_cell_length_b   7.06422966
+_cell_length_c   8.82008311
+_cell_angle_alpha   79.65785177
+_cell_angle_beta   100.34214823
+_cell_angle_gamma   120.37083999
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca5NbN5
+_chemical_formula_sum   'Ca10 Nb2 N10'
+_cell_volume   371.53203438
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.14069000  0.38496800  0.31929200  1
+  Ca  Ca1  1  0.61503200  0.85931000  0.31929200  1
+  Ca  Ca2  1  0.13947600  0.86052400  0.31804600  1
+  Ca  Ca3  1  0.23748500  0.76251500  0.99329200  1
+  Ca  Ca4  1  0.24094200  0.24094200  0.00000000  1
+  Ca  Ca5  1  0.75905800  0.75905800  0.00000000  1
+  Ca  Ca6  1  0.38496800  0.14069000  0.68070800  1
+  Ca  Ca7  1  0.85931000  0.61503200  0.68070800  1
+  Ca  Ca8  1  0.76251500  0.23748500  0.00670800  1
+  Ca  Ca9  1  0.86052400  0.13947600  0.68195400  1
+  Nb  Nb10  1  0.37057300  0.62942700  0.72556600  1
+  Nb  Nb11  1  0.62942700  0.37057300  0.27443400  1
+  N  N12  1  0.08485400  0.46018700  0.82533800  1
+  N  N13  1  0.53981300  0.91514600  0.82533800  1
+  N  N14  1  0.05446700  0.94553300  0.80673100  1
+  N  N15  1  0.32389100  0.67610900  0.49992200  1
+  N  N16  1  0.46614400  0.53385600  0.19096800  1
+  N  N17  1  0.46018700  0.08485400  0.17466200  1
+  N  N18  1  0.91514600  0.53981300  0.17466200  1
+  N  N19  1  0.53385600  0.46614400  0.80903200  1
+  N  N20  1  0.67610900  0.32389100  0.50007800  1
+  N  N21  1  0.94553300  0.05446700  0.19326900  1

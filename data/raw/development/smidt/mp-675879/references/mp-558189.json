@@ -1,0 +1,149 @@
+{
+  "@module": "pymatgen.core.structure",
+  "@class": "Structure",
+  "charge": 0.0,
+  "lattice": {
+    "matrix": [
+      [
+        5.009586,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.009586,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.009586
+      ]
+    ],
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "a": 5.009586,
+    "b": 5.009586,
+    "c": 5.009586,
+    "alpha": 90.0,
+    "beta": 90.0,
+    "gamma": 90.0,
+    "volume": 125.72032925181091
+  },
+  "properties": {},
+  "sites": [
+    {
+      "species": [
+        {
+          "element": "Ag",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "properties": {
+        "magmom": -0.0
+      },
+      "label": "Ag",
+      "xyz": [
+        2.504793,
+        2.504793,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ag",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "properties": {
+        "magmom": -0.0
+      },
+      "label": "Ag",
+      "xyz": [
+        2.504793,
+        0.0,
+        2.504793
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ag",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "properties": {
+        "magmom": -0.0
+      },
+      "label": "Ag",
+      "xyz": [
+        0.0,
+        2.504793,
+        2.504793
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "S",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "properties": {
+        "magmom": -0.0
+      },
+      "label": "S",
+      "xyz": [
+        2.504793,
+        2.504793,
+        2.504793
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "I",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "magmom": -0.0
+      },
+      "label": "I",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

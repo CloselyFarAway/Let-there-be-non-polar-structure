@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ba2In2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.50718484
+_cell_length_b   9.50718484
+_cell_length_c   9.50718484
+_cell_angle_alpha   142.82778778
+_cell_angle_beta   141.68178841
+_cell_angle_gamma   54.45076082
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2In2O5
+_chemical_formula_sum   'Ba4 In4 O10'
+_cell_volume   319.72228522
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.37312700  0.84451400  0.43560800  1
+  Ba  Ba1  1  0.62687300  0.06248200  0.47138700  1
+  Ba  Ba2  1  0.90890600  0.34451400  0.47138700  1
+  Ba  Ba3  1  0.09109400  0.56248200  0.43560800  1
+  In  In4  1  0.68342900  0.67640300  0.85983200  1
+  In  In5  1  0.31657100  0.17640300  0.99297400  1
+  In  In6  1  0.50000000  0.45858000  0.95858000  1
+  In  In7  1  0.00000000  0.95858000  0.95858000  1
+  O  O8  1  0.62033000  0.33188100  0.45221100  1
+  O  O9  1  0.37967000  0.83188100  0.71155000  1
+  O  O10  1  0.30708900  0.34426400  0.92704700  1
+  O  O11  1  0.69291100  0.61995800  0.03717500  1
+  O  O12  1  0.91721700  0.84426400  0.03717500  1
+  O  O13  1  0.08278300  0.11995800  0.92704700  1
+  O  O14  1  0.25344600  0.71250800  0.94955400  1
+  O  O15  1  0.74655400  0.69610800  0.45906100  1
+  O  O16  1  0.26295400  0.21250800  0.45906100  1
+  O  O17  1  0.73704600  0.19610800  0.94955400  1

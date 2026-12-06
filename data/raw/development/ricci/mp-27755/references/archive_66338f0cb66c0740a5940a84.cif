@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_KAlCl4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.34370015
+_cell_length_b   10.68210000
+_cell_length_c   9.54330000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   93.37000171
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KAlCl4
+_chemical_formula_sum   'K4 Al4 Cl16'
+_cell_volume   747.34045896
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.56080000  0.30480000  0.05210000  1
+  K  K1  1  0.43920000  0.80480000  0.94790000  1
+  K  K2  1  0.93920000  0.69520000  0.44790000  1
+  K  K3  1  0.06080000  0.19520000  0.55210000  1
+  Al  Al4  1  0.99230000  0.05240000  0.06640000  1
+  Al  Al5  1  0.00770000  0.55240000  0.93360000  1
+  Al  Al6  1  0.49230000  0.44760000  0.56640000  1
+  Al  Al7  1  0.50770000  0.94760000  0.43360000  1
+  Cl  Cl8  1  0.04840000  0.88360000  0.18380000  1
+  Cl  Cl9  1  0.95160000  0.38360000  0.81620000  1
+  Cl  Cl10  1  0.21130000  0.07880000  0.92680000  1
+  Cl  Cl11  1  0.78870000  0.57880000  0.07320000  1
+  Cl  Cl12  1  0.73470000  0.03800000  0.94440000  1
+  Cl  Cl13  1  0.26530000  0.53800000  0.05560000  1
+  Cl  Cl14  1  0.03070000  0.71360000  0.79910000  1
+  Cl  Cl15  1  0.96930000  0.21360000  0.20090000  1
+  Cl  Cl16  1  0.53070000  0.78640000  0.29910000  1
+  Cl  Cl17  1  0.46930000  0.28640000  0.70090000  1
+  Cl  Cl18  1  0.45160000  0.11640000  0.31620000  1
+  Cl  Cl19  1  0.54840000  0.61640000  0.68380000  1
+  Cl  Cl20  1  0.28870000  0.92120000  0.57320000  1
+  Cl  Cl21  1  0.71130000  0.42120000  0.42680000  1
+  Cl  Cl22  1  0.76530000  0.96200000  0.55560000  1
+  Cl  Cl23  1  0.23470000  0.46200000  0.44440000  1
