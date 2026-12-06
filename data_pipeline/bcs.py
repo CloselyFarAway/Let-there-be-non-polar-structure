@@ -66,6 +66,42 @@ def normalize_transform(transform):
     return " ".join(basis) + " ; " + " ".join(shifts)
 
 
+def matrix_fields(transform):
+    """Convert BCS concise (P,p) notation to numeric 3x4 input fields.
+
+    Each basis expression is a column of P, per BCS trmatrix.html.
+    x1..x4, y1..y4, z1..z4 are the rows of (P,p).
+    """
+    normalized = normalize_transform(transform)
+    basis, origin = normalized.split(";")
+    columns = []
+    for expr in basis.split():
+        terms = re.findall(r"[+-]?[^+-]+", expr)
+        if not terms or "".join(terms) != expr:
+            raise BCSError("Malformed basis expression")
+        col = [Fraction(0)] * 3
+        for term in terms:
+            if term == "0":
+                continue
+            m = re.fullmatch(r"([+-]?)(?:(\d+(?:/\d+|\.\d+)?))?([abc])(?:/(\d+))?", term)
+            if m is None:
+                raise BCSError("Unsupported basis expression: " + term)
+            sign, coefficient, axis, divisor = m.groups()
+            try:
+                value = Fraction(coefficient or "1") / Fraction(divisor or "1")
+            except (ValueError, ZeroDivisionError):
+                raise BCSError("Invalid rational basis coefficient") from None
+            col["abc".index(axis)] += -value if sign == "-" else value
+        columns.append(col)
+    det = sum(columns[0][i] * (columns[1][(i+1)%3]*columns[2][(i+2)%3]
+              - columns[1][(i+2)%3]*columns[2][(i+1)%3]) for i in range(3))
+    if det == 0:
+        raise BCSError("Singular transformation matrix")
+    shifts = origin.split()
+    return {axis + str(j+1): str(columns[j][i]) if j < 3 else shifts[i]
+            for i, axis in enumerate("xyz") for j in range(4)}
+
+
 class BCSClient:
     def __init__(self, key, pause=2.0):
         import requests
@@ -112,7 +148,8 @@ class BCSClient:
             for j in range(4):
                 inputs[axis + str(j+1)] = str(int(i == j))
         if candidate:
-            inputs.update(mysuper2=str(candidate["sg"]), trmat_abc=normalize_transform(candidate["transform"]))
+            inputs.update(mysuper2=str(candidate["sg"]))
+            inputs.update(matrix_fields(candidate["transform"]))
         html = self.call("PSEUDO", inputs)
         if not isinstance(html, str) or not html.strip():
             raise BCSError("Empty or non-HTML PSEUDO result")
@@ -183,7 +220,7 @@ def run_one(client, src, dest, tolerance, symprec, max_candidates):
     from pymatgen.symmetry.analyzer import SpacegroupAnalyzer
     fingerprint = hashlib.sha256(src.read_bytes()).hexdigest()
     config = {"input_sha256": fingerprint, "maxdelta": tolerance, "symprec": symprec,
-              "max_candidates": max_candidates, "search": "direct_minimal_supergroups", "protocol_version": 2}
+              "max_candidates": max_candidates, "search": "direct_minimal_supergroups", "protocol_version": 3}
     status_path = dest / "result.json"
     if status_path.exists():
         saved = json.loads(status_path.read_text(encoding="utf-8"))
@@ -223,6 +260,7 @@ def run_one(client, src, dest, tolerance, symprec, max_candidates):
             name = "candidate_%03d_sg%03d" % (i, candidate["sg"])
             try:
                 entry["submitted_transform"] = normalize_transform(candidate["transform"])
+                entry["submitted_matrix_fields"] = matrix_fields(candidate["transform"])
                 page = client.pseudo(standard["BCS"], tolerance, candidate)
                 (dest / (name + ".html")).write_text(page, encoding="utf-8")
                 ideal = extract_ideal(page)
@@ -233,6 +271,9 @@ def run_one(client, src, dest, tolerance, symprec, max_candidates):
                         from bs4 import BeautifulSoup
                         message = BeautifulSoup(page, "html.parser").get_text(" ", strip=True)
                         entry["response_preview"] = message[:300]
+                        if "transformation matrix not properly defined" in message.lower():
+                            entry["status"] = "error"
+                            entry["error"] = "BCS rejected numeric transformation fields"
                         print(name, entry["status"], entry["response_preview"], flush=True)
                     continue
                 (dest / (name + ".txt")).write_text(ideal, encoding="utf-8")

@@ -1,5 +1,5 @@
 import unittest
-from data_pipeline.bcs import parse_candidates, extract_ideal, BCSError, normalize_transform
+from data_pipeline.bcs import parse_candidates, extract_ideal, BCSError, normalize_transform, matrix_fields, BCSClient
 
 class BCSTests(unittest.TestCase):
     def test_candidates(self):
@@ -34,6 +34,32 @@ class BCSTests(unittest.TestCase):
                 self.assertEqual(normalize_transform(raw), expected)
         with self.assertRaises(BCSError):
             normalize_transform("a,b,c ; 0,foo,0")
+
+    def test_numeric_matrix_fields(self):
+        self.assertEqual(matrix_fields("-2b,a,c ; 1/4,0,t"), {
+            "x1":"0", "x2":"1", "x3":"0", "x4":"1/4",
+            "y1":"-2", "y2":"0", "y3":"0", "y4":"0",
+            "z1":"0", "z2":"0", "z3":"1", "z4":"0"})
+        self.assertEqual(matrix_fields("a,-c,b ; 0,t,1/4"), {
+            "x1":"1", "x2":"0", "x3":"0", "x4":"0",
+            "y1":"0", "y2":"0", "y3":"1", "y4":"0",
+            "z1":"0", "z2":"-1", "z3":"0", "z4":"1/4"})
+        self.assertEqual(matrix_fields("a/2+b/2,-a/2+b/2,c ; 0,0,0")["x2"], "-1/2")
+        with self.assertRaises(BCSError):
+            matrix_fields("a,a,c ; 0,0,0")
+
+    def test_mysuper_payload(self):
+        from unittest.mock import Mock
+        client = BCSClient.__new__(BCSClient)
+        client.call = Mock(return_value="<html>fixture</html>")
+        client.pseudo("example", 2.0, {"sg": 31, "transform": "-2b,a,c ; 1/4,0,t"})
+        tool, payload = client.call.call_args.args
+        self.assertEqual(tool, "PSEUDO")
+        self.assertEqual(payload["what"], "mysuper")
+        self.assertEqual(payload["trmat_abc"], "")
+        self.assertEqual(payload["y1"], "-2")
+        self.assertEqual(payload["x4"], "1/4")
+        self.assertEqual(payload["origin"], "yes")
 
 if __name__ == "__main__":
     unittest.main()
