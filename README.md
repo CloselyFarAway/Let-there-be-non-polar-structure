@@ -14,7 +14,7 @@ This is a research prototype, not a validated ferroelectric discovery model. Non
 - Stage 1 has a CrystalFlow/DiffCSP-inspired CSPNet encoder, separate atomic displacement and bounded lattice strain heads, and optional element-weighted Cartesian noise augmentation. It is endpoint-supervised, not flow matching.
 - Multi-parent preparation, multi-head training with Hungarian assignment, multi-candidate inference, and shared generation validation were added in [b0c97cf](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/commit/b0c97cfa4d6c86045d9dcabbb994ff240a76c445).
 - The previous local preparation runs exposed important data problems (see below). The revised pair-based pipeline has not yet been run on all real seeds or fitted and evaluated after this change.
-- The immediate next task is a read-only symmetry/provenance audit of **all Smidt seeds**, not just previously held cases. Compare current MP endpoints against the corresponding archived contribution structures and investigate old-to-new ID replacements. The official symmetry tolerance is not yet chosen.
+- The read-only symmetry/provenance audit CLI is implemented; the immediate next task is to run it on **all Smidt seeds**, not just previously held cases. Compare current MP endpoints against the corresponding archived contribution structures and investigate old-to-new ID replacements. The official symmetry tolerance is not yet chosen.
 
 ## 1. Scientific scope and workflow
 
@@ -148,6 +148,20 @@ From the repository root, use an environment with both model and data dependenci
 python -m pip install -r requirements.txt -r requirements-data.txt
 python -m unittest discover -s tests -v
 ```
+
+Run the Smidt symmetry inventory first (no network and no raw data writes):
+
+```bash
+python -m data_pipeline.audit_smidt --mpid mp-27181 --out data/generated/audit/smidt_27181
+python -m data_pipeline.audit_smidt --out data/generated/audit/smidt
+```
+
+The output contains a complete JSON record per seed and a CSV of current-endpoint
+symmetry at each tolerance. Archived candidates are compared geometrically to
+both current endpoints using a fixed StructureMatcher screen (primitive-cell
+comparison, no volume rescaling). A match is only a geometric screening result;
+archived roles remain unresolved and reported normalized RMSD is not in Å.
+This audit is implemented but has not yet been executed on real data.
 
 Read [data setup](docs/DATASET.md) for the raw downloader and [BCS baseline](docs/BCS.md) for external service details. Existing raw Smidt data can be prepared offline:
 
