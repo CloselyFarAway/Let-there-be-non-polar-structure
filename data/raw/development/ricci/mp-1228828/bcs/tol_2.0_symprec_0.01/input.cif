@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_AsHPbO4
+_symmetry_space_group_name_H-M   Pc
+_cell_length_a   4.98869000
+_cell_length_b   6.88009700
+_cell_length_c   5.95498497
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   95.47891872
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   7
+_chemical_formula_structural   AsHPbO4
+_chemical_formula_sum   'As2 H2 Pb2 O8'
+_cell_volume   203.45720899
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  2  0.50654900  0.20575600  0.24247700  1.0
+  H  H1  2  0.48094800  0.47525800  0.48849000  1.0
+  Pb  Pb2  2  0.99680400  0.19836000  0.75538600  1.0
+  O  O3  2  0.24766100  0.06921900  0.11233700  1.0
+  O  O4  2  0.36088800  0.35142800  0.44311900  1.0
+  O  O5  2  0.64110100  0.35471800  0.05243000  1.0
+  O  O6  2  0.75004900  0.06764900  0.39376200  1.0

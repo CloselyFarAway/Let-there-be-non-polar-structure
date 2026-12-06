@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_NaH9O5
+_symmetry_space_group_name_H-M   C2
+_cell_length_a   15.14658464
+_cell_length_b   4.03719262
+_cell_length_c   9.27780171
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   116.48885894
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   5
+_chemical_formula_structural   NaH9O5
+_chemical_formula_sum   'Na4 H36 O20'
+_cell_volume   507.77644454
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y, -z'
+  3  'x+1/2, y+1/2, z'
+  4  '-x+1/2, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  4  0.04562755  0.49763219  0.85680182  1.0
+  H  H1  4  0.04150896  0.99959113  0.38848335  1.0
+  H  H2  4  0.07214030  0.99793508  0.66713283  1.0
+  H  H3  4  0.14823097  0.30600041  0.20183551  1.0
+  H  H4  4  0.14836771  0.69249667  0.20147418  1.0
+  H  H5  4  0.19548641  0.80101325  0.60876765  1.0
+  H  H6  4  0.19571534  0.19826896  0.60887886  1.0
+  H  H7  4  0.19725997  0.99927631  0.39947749  1.0
+  H  H8  4  0.23420293  0.50258616  0.82168939  1.0
+  H  H9  4  0.24109326  0.69476829  0.97533035  1.0
+  O  O10  4  0.02241182  0.99888942  0.70847385  1.0
+  O  O11  4  0.10835553  0.49918420  0.14122283  1.0
+  O  O12  4  0.15090479  0.99981830  0.56890502  1.0
+  O  O13  4  0.20954902  0.50224000  0.90285212  1.0
+  O  O14  4  0.22435994  0.99908016  0.32218070  1.0

@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_NaV3(PbO3)4
+_symmetry_space_group_name_H-M   P6_3
+_cell_length_a   10.28833629
+_cell_length_b   10.28833629
+_cell_length_c   7.41286500
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   173
+_chemical_formula_structural   NaV3(PbO3)4
+_chemical_formula_sum   'Na2 V6 Pb8 O24'
+_cell_volume   679.52748147
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x-y, x, z+1/2'
+  3  '-y, x-y, z'
+  4  '-x, -y, z+1/2'
+  5  '-x+y, -x, z'
+  6  'y, -x+y, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  2  0.33333333  0.66666667  0.00910300  1.0
+  V  V1  6  0.01965600  0.39636200  0.75125300  1.0
+  Pb  Pb2  6  0.00511800  0.74706500  0.74935200  1.0
+  Pb  Pb3  2  0.33333333  0.66666667  0.47891900  1.0
+  O  O4  6  0.08291000  0.33921200  0.93520400  1.0
+  O  O5  6  0.08506200  0.34353800  0.56468000  1.0
+  O  O6  6  0.10409600  0.59424300  0.75136300  1.0
+  O  O7  6  0.17591100  0.69260300  0.25208000  1.0

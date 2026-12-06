@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "Cc",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   11.23009100 \n_cell_length_b                   6.45523076 \n_cell_length_c                   7.05343939 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 121.01692296 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Cc' \n_symmetry_Int_Tables_number      9 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    'x,-y,z+1/2'\n3    'x+1/2,y+1/2,z'\n4    'x+1/2,-y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nGa1   Ga 4 a    0.45593  0.09688  0.37094\nGa1   Ga 4 a    0.45593  0.09688  0.37094\nS2     S 4 a    0.16005  0.41143  0.49716\nS3     S 4 a    0.32650  0.08704  0.98814\nS4     S 4 a    0.49939  0.41039  0.51440\n",
+  "SG_number": "9",
+  "BCS": "9\n11.23009100 6.45523076 7.05343939 90.00000000 121.01692296 90.00000000\n5\nGa\t1\t4a\t0.455926\t0.096884\t0.370941\nGa\t1\t4a\t0.455926\t0.096884\t0.370941\nS\t2\t4a\t0.160051\t0.411434\t0.497158\nS\t3\t4a\t0.326504\t0.087039\t0.988142\nS\t4\t4a\t0.499392\t0.410389\t0.514404",
+  "trmat": "a,b,c;0,0,0"
+}

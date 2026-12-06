@@ -1,0 +1,33 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   7.00635875 
+_cell_length_b                   6.03650238 
+_cell_length_c                   5.50106484 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 90.00000000 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Pmn2_1' 
+_symmetry_Int_Tables_number      31 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-x+1/2,-y,z+1/2'
+3    'x+1/2,-y,z+1/2'
+4    '-x,y,z'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Na1   Na 2 a    0.00000  0.15347  0.49041
+Na1   Na 2 a    0.00000  0.15347  0.49041
+As2   As 2 a    0.00000  0.82349  0.00307
+O3     O 4 b    0.20011  0.69082  0.90201
+O4     O 2 a    0.00000  0.09172  0.90660
+O5     O 2 a    0.00000  0.81651  0.31166

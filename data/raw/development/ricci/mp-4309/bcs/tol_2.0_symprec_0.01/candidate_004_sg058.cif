@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_BaGa4S7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.26530000
+_cell_length_b   5.97090000
+_cell_length_c   14.87050000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaGa4S7
+_chemical_formula_sum   'Ba2 Ga8 S14'
+_cell_volume   556.29766892
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.00000000  0.50000000  0.50000000  1
+  Ba  Ba1  1  0.50000000  0.00000000  0.00000000  1
+  Ga  Ga2  1  0.50000000  0.00000000  0.37987900  1
+  Ga  Ga3  1  0.00000000  0.50000000  0.87987900  1
+  Ga  Ga4  1  0.00000000  0.50000000  0.12012100  1
+  Ga  Ga5  1  0.50000000  0.00000000  0.62012100  1
+  Ga  Ga6  1  0.00000000  0.00000000  0.25183100  1
+  Ga  Ga7  1  0.50000000  0.50000000  0.75183100  1
+  Ga  Ga8  1  0.50000000  0.50000000  0.24816900  1
+  Ga  Ga9  1  0.00000000  0.00000000  0.74816900  1
+  S  S10  1  0.00000000  0.00000000  0.38548500  1
+  S  S11  1  0.50000000  0.50000000  0.88548500  1
+  S  S12  1  0.50000000  0.50000000  0.11451500  1
+  S  S13  1  0.00000000  0.00000000  0.61451500  1
+  S  S14  1  0.50000000  0.50000000  0.38315800  1
+  S  S15  1  0.00000000  0.00000000  0.88315800  1
+  S  S16  1  0.00000000  0.00000000  0.11684200  1
+  S  S17  1  0.50000000  0.50000000  0.61684200  1
+  S  S18  1  0.00000000  0.50000000  0.25230800  1
+  S  S19  1  0.50000000  0.00000000  0.75230800  1
+  S  S20  1  0.50000000  0.00000000  0.24769200  1
+  S  S21  1  0.00000000  0.50000000  0.74769200  1
+  S  S22  1  0.50000000  0.00000000  0.50000000  1
+  S  S23  1  0.00000000  0.50000000  0.00000000  1

@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_K3H(SeO4)2
+_symmetry_space_group_name_H-M   Cc
+_cell_length_a   15.32193600
+_cell_length_b   6.02267600
+_cell_length_c   10.37487518
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   103.42374526
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   9
+_chemical_formula_structural   K3H(SeO4)2
+_chemical_formula_sum   'K12 H4 Se8 O32'
+_cell_volume   931.22772860
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z+1/2'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  4  0.00144050  0.24054850  0.75050100  1.0
+  K  K1  4  0.19508550  0.26485550  0.15183600  1.0
+  K  K2  4  0.30381050  0.23559950  0.84789900  1.0
+  H  H3  4  0.00056850  0.02397750  0.00940400  1.0
+  Se  Se4  4  0.11493150  0.23053650  0.46041000  1.0
+  Se  Se5  4  0.38211350  0.26999450  0.53835300  1.0
+  O  O6  4  0.00256100  0.17484100  0.43750200  1.0
+  O  O7  4  0.12957950  0.46434250  0.38225600  1.0
+  O  O8  4  0.15483200  0.25140000  0.62410700  1.0
+  O  O9  4  0.15889500  0.01185600  0.39896500  1.0
+  O  O10  4  0.34216450  0.49059750  0.60159600  1.0
+  O  O11  4  0.34634700  0.24935100  0.37510400  1.0
+  O  O12  4  0.37273600  0.03698300  0.61808400  1.0
+  O  O13  4  0.49823450  0.32265450  0.56438400  1.0

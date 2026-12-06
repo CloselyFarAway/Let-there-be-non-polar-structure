@@ -1,0 +1,7 @@
+{
+  "SG_number": "31",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   11.65117595 \n_cell_length_b                   4.91484483 \n_cell_length_c                   4.67121500 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pmn2_1' \n_symmetry_Int_Tables_number      31 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x+1/2,-y,z+1/2'\n3    'x+1/2,-y,z+1/2'\n4    '-x,y,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nBa1   Ba 2 a    0.00000  0.20459  0.01083\nBe1   Be 4 b    0.24868  0.83164  0.01716\nSi2   Si 4 b    0.12847  0.67508  0.53111\nO3     O 4 b    0.13275  0.73146  0.87017\nO4     O 4 b    0.14005  0.35551  0.46389\nO5     O 4 b    0.22261  0.86682  0.36795\nO6     O 2 a    0.00000  0.77263  0.41900\n",
+  "SG_symbol": "Pmn2_1",
+  "BCS": "31\n11.65117595 4.91484483 4.67121500 90.00000000 90.00000000 90.00000000\n7\nBa\t1\t2a\t0.000000\t0.204587\t0.010834\nBe\t1\t4b\t0.248679\t0.831645\t0.017161\nSi\t2\t4b\t0.128468\t0.675082\t0.531110\nO\t3\t4b\t0.132748\t0.731461\t0.870174\nO\t4\t4b\t0.140054\t0.355507\t0.463889\nO\t5\t4b\t0.222606\t0.866819\t0.367953\nO\t6\t2a\t0.000000\t0.772630\t0.418996"
+}

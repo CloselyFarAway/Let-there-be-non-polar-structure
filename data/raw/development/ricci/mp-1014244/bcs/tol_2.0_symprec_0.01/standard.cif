@@ -1,0 +1,33 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   3.28125528 
+_cell_length_b                   3.28125528 
+_cell_length_c                   5.28227338 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 90.00000000 
+_cell_angle_gamma                120.00000000        
+_symmetry_space_group_name_H-M   'P3m1' 
+_symmetry_Int_Tables_number      156 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-y,x-y,z'
+3    '-x+y,-x,z'
+4    '-y,-x,z'
+5    '-x+y,y,z'
+6    'x,x-y,z'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Zr1   Zr 1 a    0.00000  0.00000  0.00213
+Zn1   Zn 1 c    0.66667  0.33333  0.45003
+N2     N 1 b    0.33333  0.66667  0.26049
+N3     N 1 c    0.66667  0.33333  0.81732

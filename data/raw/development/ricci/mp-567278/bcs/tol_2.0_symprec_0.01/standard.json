@@ -1,0 +1,7 @@
+{
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   7.87845596 \n_cell_length_b                   9.28698711 \n_cell_length_c                   4.81194240 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Imm2' \n_symmetry_Int_Tables_number      44 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z'\n3    'x,-y,z'\n4    '-x,y,z'\n5    'x+1/2,y+1/2,z+1/2'\n6    '-x+1/2,-y+1/2,z+1/2'\n7    'x+1/2,-y+1/2,z+1/2'\n8    '-x+1/2,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nSr1   Sr 2 b    0.00000  0.50000  0.15653\nSi1   Si 8 e    0.20318  0.16049  0.14813\nSi2   Si 4 d    0.00000  0.12722  0.64074\nN3     N 8 e    0.18168  0.19795  0.79406\nN4     N 4 d    0.00000  0.18317  0.29500\nN5     N 4 c    0.20927  0.50000  0.71402\n",
+  "SG_number": "44",
+  "BCS": "44\n7.87845596 9.28698711 4.81194240 90.00000000 90.00000000 90.00000000\n6\nSr\t1\t2b\t0.000000\t0.500000\t0.156526\nSi\t1\t8e\t0.203180\t0.160492\t0.148133\nSi\t2\t4d\t0.000000\t0.127219\t0.640743\nN\t3\t8e\t0.181675\t0.197948\t0.794057\nN\t4\t4d\t0.000000\t0.183168\t0.294997\nN\t5\t4c\t0.209274\t0.500000\t0.714017",
+  "SG_symbol": "Imm2"
+}

@@ -1,0 +1,7 @@
+{
+  "SG_number": "36",
+  "BCS": "36\n5.53137506 7.95221688 6.03623778 90.00000000 90.00000000 90.00000000\n5\nP\t1\t4a\t0.000000\t0.315479\t0.749926\nH\t1\t8b\t0.223794\t0.390211\t0.769622\nF\t2\t4a\t0.000000\t0.123344\t0.695557\nF\t3\t4a\t0.000000\t0.273565\t0.016780\nF\t4\t4a\t0.000000\t0.357870\t0.481494",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   5.53137506 \n_cell_length_b                   7.95221688 \n_cell_length_c                   6.03623778 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Cmc2_1' \n_symmetry_Int_Tables_number      36 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x,-y,z+1/2'\n4    '-x,y,z'\n5    'x+1/2,y+1/2,z'\n6    '-x+1/2,-y+1/2,z+1/2'\n7    'x+1/2,-y+1/2,z+1/2'\n8    '-x+1/2,y+1/2,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nP1     P 4 a    0.00000  0.31548  0.74993\nH1     H 8 b    0.22379  0.39021  0.76962\nF2     F 4 a    0.00000  0.12334  0.69556\nF3     F 4 a    0.00000  0.27357  0.01678\nF4     F 4 a    0.00000  0.35787  0.48149\n",
+  "SG_symbol": "Cmc2_1"
+}

@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   8.58802772 \n_cell_length_b                   9.43130642 \n_cell_length_c                   5.25125472 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Ama2' \n_symmetry_Int_Tables_number      40 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z'\n3    'x+1/2,-y,z'\n4    '-x+1/2,y,z'\n5    'x,y+1/2,z+1/2'\n6    '-x,-y+1/2,z+1/2'\n7    'x+1/2,-y+1/2,z+1/2'\n8    '-x+1/2,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nGa1   Ga 8 c    0.05231  0.32707  0.03746\nPb1   Pb 4 b    0.25000  0.47328  0.50058\nO2     O 8 c    0.06102  0.31709  0.68834\nO3     O 4 a    0.00000  0.00000  0.67603\nO4     O 4 b    0.25000  0.30952  0.18009\n",
+  "trmat": "a,b,c;0,0,0",
+  "SG_symbol": "Ama2",
+  "BCS": "40\n8.58802772 9.43130642 5.25125472 90.00000000 90.00000000 90.00000000\n5\nGa\t1\t8c\t0.052308\t0.327073\t0.037461\nPb\t1\t4b\t0.250000\t0.473275\t0.500581\nO\t2\t8c\t0.061024\t0.317092\t0.688341\nO\t3\t4a\t0.000000\t0.000000\t0.676028\nO\t4\t4b\t0.250000\t0.309517\t0.180086",
+  "SG_number": "40"
+}

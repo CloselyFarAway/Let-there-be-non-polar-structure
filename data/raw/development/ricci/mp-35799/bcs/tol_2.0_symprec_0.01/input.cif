@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Hf2Bi2O7
+_symmetry_space_group_name_H-M   C2
+_cell_length_a   10.78455057
+_cell_length_b   10.73545212
+_cell_length_c   7.63719885
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   134.89531057
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   5
+_chemical_formula_structural   Hf2Bi2O7
+_chemical_formula_sum   'Hf8 Bi8 O28'
+_cell_volume   626.37378763
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y, -z'
+  3  'x+1/2, y+1/2, z'
+  4  '-x+1/2, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  4  0.00081814  0.12262553  0.75056530  1.0
+  Hf  Hf1  4  0.24922701  0.87232700  0.25014414  1.0
+  Bi  Bi2  4  0.04804096  0.61607794  0.30628223  1.0
+  Bi  Bi3  4  0.24638679  0.87691343  0.79520227  1.0
+  O  O4  4  0.18113641  0.26074603  0.89024044  1.0
+  O  O5  4  0.19580122  0.99141029  0.98280920  1.0
+  O  O6  4  0.20889772  0.23553281  0.52705342  1.0
+  O  O7  4  0.21195552  0.00513035  0.40496603  1.0
+  O  O8  2  0.00000000  0.03746320  0.50000000  1.0
+  O  O9  2  0.00000000  0.18606485  0.00000000  1.0
+  O  O10  2  0.00000000  0.46005469  0.50000000  1.0
+  O  O11  2  0.00000000  0.49254912  0.00000000  1.0
+  O  O12  2  0.00000000  0.74325294  0.50000000  1.0
+  O  O13  2  0.00000000  0.81209040  0.00000000  1.0

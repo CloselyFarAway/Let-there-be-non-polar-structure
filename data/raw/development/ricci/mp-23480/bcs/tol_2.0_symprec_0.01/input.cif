@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Bi2WO6
+_symmetry_space_group_name_H-M   Pca2_1
+_cell_length_a   5.46815076
+_cell_length_b   16.57348400
+_cell_length_c   5.47499376
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   29
+_chemical_formula_structural   Bi2WO6
+_chemical_formula_sum   'Bi8 W4 O24'
+_cell_volume   496.17847698
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z+1/2'
+  3  '-x+1/2, y, z+1/2'
+  4  'x+1/2, -y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  4  0.02245232  0.07673227  0.01488243  1.0
+  Bi  Bi1  4  0.02303614  0.57681607  0.52835772  1.0
+  W  W2  4  0.00411835  0.24960895  0.49136620  1.0
+  O  O3  4  0.07393874  0.14156177  0.41446651  1.0
+  O  O4  4  0.07875187  0.64252293  0.92808824  1.0
+  O  O5  4  0.21460135  0.77045777  0.23107683  1.0
+  O  O6  4  0.22603446  0.26969535  0.17402815  1.0
+  O  O7  4  0.23831962  0.49944268  0.24997760  1.0
+  O  O8  4  0.23840207  0.99935088  0.73625633  1.0

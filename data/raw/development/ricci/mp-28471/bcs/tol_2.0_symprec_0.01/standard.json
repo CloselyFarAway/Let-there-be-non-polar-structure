@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   8.04813258 \n_cell_length_b                   6.64129102 \n_cell_length_c                   9.81699727 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pna2_1' \n_symmetry_Int_Tables_number      33 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x+1/2,-y+1/2,z'\n4    '-x+1/2,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nLi1   Li 4 a    0.07924  0.35351  0.19007\nLi1   Li 4 a    0.07924  0.35351  0.19007\nLi2   Li 4 a    0.24844  0.88153  0.38879\nAs3   As 4 a    0.24585  0.90155  0.00045\nS4     S 4 a    0.04318  0.14028  0.99034\nS5     S 4 a    0.16004  0.70837  0.17513\nS6     S 4 a    0.18358  0.71808  0.81384\n",
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "33",
+  "SG_symbol": "Pna2_1",
+  "BCS": "33\n8.04813258 6.64129102 9.81699727 90.00000000 90.00000000 90.00000000\n7\nLi\t1\t4a\t0.079245\t0.353514\t0.190075\nLi\t1\t4a\t0.079245\t0.353514\t0.190075\nLi\t2\t4a\t0.248439\t0.881529\t0.388788\nAs\t3\t4a\t0.245848\t0.901550\t0.000454\nS\t4\t4a\t0.043176\t0.140285\t0.990343\nS\t5\t4a\t0.160041\t0.708372\t0.175130\nS\t6\t4a\t0.183584\t0.718082\t0.813837"
+}

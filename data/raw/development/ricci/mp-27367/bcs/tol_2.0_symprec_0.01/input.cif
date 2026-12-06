@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_SeOF2
+_symmetry_space_group_name_H-M   Pca2_1
+_cell_length_a   5.50715117
+_cell_length_b   7.55280572
+_cell_length_c   6.08236604
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   29
+_chemical_formula_structural   SeOF2
+_chemical_formula_sum   'Se4 O4 F8'
+_cell_volume   252.99262669
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z+1/2'
+  3  '-x+1/2, y, z+1/2'
+  4  'x+1/2, -y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  4  0.03908897  0.81526250  0.25477598  1.0
+  O  O1  4  0.24022535  0.90852993  0.88861995  1.0
+  F  F2  4  0.12400837  0.27482128  0.97767468  1.0
+  F  F3  4  0.16393467  0.60881603  0.19692740  1.0

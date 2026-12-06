@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_BaTi(IO3)6
+_symmetry_space_group_name_H-M   R3
+_cell_length_a   11.55497662
+_cell_length_b   11.55497662
+_cell_length_c   11.34511225
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   146
+_chemical_formula_structural   BaTi(IO3)6
+_chemical_formula_sum   'Ba3 Ti3 I18 O54'
+_cell_volume   1311.83003645
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-y, x-y, z'
+  3  '-x+y, -x, z'
+  4  'x+2/3, y+1/3, z+1/3'
+  5  '-y+2/3, x-y+1/3, z+1/3'
+  6  '-x+y+2/3, -x+1/3, z+1/3'
+  7  'x+1/3, y+2/3, z+2/3'
+  8  '-y+1/3, x-y+2/3, z+2/3'
+  9  '-x+y+1/3, -x+2/3, z+2/3'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  3  0.00000000  0.00000000  0.62115400  1.0
+  Ti  Ti1  3  0.00000000  0.00000000  0.00929700  1.0
+  I  I2  9  0.01754567  0.61426433  0.77532733  1.0
+  I  I3  9  0.07237500  0.35740100  0.55696900  1.0
+  O  O4  9  0.04891367  0.47563633  0.36174733  1.0
+  O  O5  9  0.06070033  0.90409867  0.10446267  1.0
+  O  O6  9  0.06517367  0.52299633  0.12390433  1.0
+  O  O7  9  0.13812167  0.76328233  0.96839933  1.0
+  O  O8  9  0.15205067  0.05744633  0.89219633  1.0
+  O  O9  9  0.19083300  0.79179700  0.21336300  1.0

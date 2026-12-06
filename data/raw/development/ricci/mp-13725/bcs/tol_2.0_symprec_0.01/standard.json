@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   6.05746678 \n_cell_length_b                   5.20197613 \n_cell_length_c                   4.81341133 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pmn2_1' \n_symmetry_Int_Tables_number      31 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x+1/2,-y,z+1/2'\n3    'x+1/2,-y,z+1/2'\n4    '-x,y,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nLi1   Li 2 a    0.00000  0.84213  0.50972\nLi1   Li 2 a    0.00000  0.84213  0.50972\nP2     P 2 a    0.00000  0.17456  0.00098\nO3     O 4 b    0.20870  0.31320  0.10794\nO4     O 2 a    0.00000  0.18018  0.68114\nO5     O 2 a    0.00000  0.89353  0.10306\n",
+  "SG_symbol": "Pmn2_1",
+  "SG_number": "31",
+  "BCS": "31\n6.05746678 5.20197613 4.81341133 90.00000000 90.00000000 90.00000000\n6\nLi\t1\t2a\t0.000000\t0.842135\t0.509716\nLi\t1\t2a\t0.000000\t0.842135\t0.509716\nP\t2\t2a\t0.000000\t0.174563\t0.000984\nO\t3\t4b\t0.208702\t0.313198\t0.107942\nO\t4\t2a\t0.000000\t0.180179\t0.681142\nO\t5\t2a\t0.000000\t0.893529\t0.103061",
+  "trmat": "a,b,c;0,0,0"
+}

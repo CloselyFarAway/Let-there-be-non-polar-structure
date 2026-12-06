@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   5.62497592 \n_cell_length_b                   6.90994710 \n_cell_length_c                   5.43851635 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pna2_1' \n_symmetry_Int_Tables_number      33 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x+1/2,-y+1/2,z'\n4    '-x+1/2,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nCd1   Cd 4 a    0.07916  0.62383  0.99712\nGe1   Ge 4 a    0.06585  0.12543  0.00012\nN2     N 4 a    0.04702  0.09240  0.33991\nN3     N 4 a    0.11461  0.65783  0.41286\n",
+  "SG_symbol": "Pna2_1",
+  "SG_number": "33",
+  "trmat": "a,b,c;0,0,0",
+  "BCS": "33\n5.62497592 6.90994710 5.43851635 90.00000000 90.00000000 90.00000000\n4\nCd\t1\t4a\t0.079155\t0.623834\t0.997118\nGe\t1\t4a\t0.065849\t0.125429\t0.000119\nN\t2\t4a\t0.047015\t0.092401\t0.339906\nN\t3\t4a\t0.114613\t0.657833\t0.412857"
+}

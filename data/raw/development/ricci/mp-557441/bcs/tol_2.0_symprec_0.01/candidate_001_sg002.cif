@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_KAu(IO3)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.90510000
+_cell_length_b   7.41270000
+_cell_length_c   8.24550000
+_cell_angle_alpha   104.96000000
+_cell_angle_beta   93.78000000
+_cell_angle_gamma   112.44000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KAu(IO3)4
+_chemical_formula_sum   'K1 Au1 I4 O12'
+_cell_volume   316.77807360
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.50000000  0.50000000  0.00000000  1
+  Au  Au1  1  0.50000000  0.50000000  0.50000000  1
+  I  I2  1  0.19077000  0.80672600  0.32545300  1
+  I  I3  1  0.80923000  0.19327400  0.67454700  1
+  I  I4  1  0.15131300  0.85062400  0.83944600  1
+  I  I5  1  0.84868700  0.14937600  0.16055400  1
+  O  O6  1  0.43448100  0.86147200  0.11594000  1
+  O  O7  1  0.56551900  0.13852800  0.88406000  1
+  O  O8  1  0.41674300  0.30157600  0.26352900  1
+  O  O9  1  0.58325700  0.69842400  0.73647100  1
+  O  O10  1  0.36025500  0.26616300  0.60048700  1
+  O  O11  1  0.63974500  0.73383700  0.39951300  1
+  O  O12  1  0.19292600  0.83752800  0.58743200  1
+  O  O13  1  0.80707400  0.16247200  0.41256800  1
+  O  O14  1  0.06795600  0.13295300  0.90561200  1
+  O  O15  1  0.93204400  0.86704700  0.09438800  1
+  O  O16  1  0.05294300  0.55608200  0.22898900  1
+  O  O17  1  0.94705700  0.44391800  0.77101100  1

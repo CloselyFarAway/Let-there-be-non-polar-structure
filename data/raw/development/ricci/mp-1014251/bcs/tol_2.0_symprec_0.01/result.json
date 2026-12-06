@@ -1,0 +1,50 @@
+{
+  "config": {
+    "input_sha256": "8afeab9861c0a0f237e41b52d8ba34b96304929272afc1cb1f745e2b353bc5ae",
+    "maxdelta": 2.0,
+    "symprec": 0.01,
+    "max_candidates": 30,
+    "search": "direct_minimal_supergroups",
+    "protocol_version": 3
+  },
+  "status": "completed",
+  "candidates": [
+    {
+      "case": "19",
+      "symbol": "P -6 m 2",
+      "sg": 187,
+      "index": "2",
+      "ik": "1",
+      "transform": "a,b,c ; 0,0,t",
+      "lattice_valid": true,
+      "wyckoff_valid": true,
+      "checked": true,
+      "status": "nonpolar_candidate_unverified",
+      "submitted_transform": "a b c ; 0 0 0",
+      "submitted_matrix_fields": {
+        "x1": "1",
+        "x2": "0",
+        "x3": "0",
+        "x4": "0",
+        "y1": "0",
+        "y2": "1",
+        "y3": "0",
+        "y4": "0",
+        "z1": "0",
+        "z2": "0",
+        "z3": "1",
+        "z4": "0"
+      },
+      "reported_sg": 187,
+      "measured_sg": 187,
+      "point_group": "-6m2",
+      "same_reduced_composition": true,
+      "structure": "candidate_001_sg187.cif"
+    }
+  ],
+  "training_eligible": false,
+  "input_sg": 156,
+  "input_point_group": "3m",
+  "low_symmetry_fixed_cell_only": false,
+  "truncated": false
+}

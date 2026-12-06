@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "P1",
+  "trmat": "a,b,c;0,0,0",
+  "BCS": "1\n4.60237981 4.62512571 6.12781033 91.77500167 91.23393186 119.24676784\n8\nRb\t1\t1a\t0.991823\t0.999534\t0.990215\nBe\t1\t1a\t0.297406\t0.690255\t0.397064\nBe\t2\t1a\t0.624426\t0.352077\t0.581418\nF\t3\t1a\t0.324397\t0.034207\t0.466081\nF\t4\t1a\t0.345967\t0.668300\t0.157352\nF\t5\t1a\t0.560164\t0.652087\t0.542736\nF\t6\t1a\t0.656202\t0.316218\t0.821404\nF\t7\t1a\t0.941617\t0.414320\t0.456729",
+  "SG_number": "1",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   4.60237981 \n_cell_length_b                   4.62512571 \n_cell_length_c                   6.12781033 \n_cell_angle_alpha                91.77500167 \n_cell_angle_beta                 91.23393186 \n_cell_angle_gamma                119.24676784        \n_symmetry_space_group_name_H-M   'P1' \n_symmetry_Int_Tables_number      1 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nRb1   Rb 1 a    0.99182  0.99953  0.99021\nBe1   Be 1 a    0.29741  0.69025  0.39706\nBe2   Be 1 a    0.62443  0.35208  0.58142\nF3     F 1 a    0.32440  0.03421  0.46608\nF4     F 1 a    0.34597  0.66830  0.15735\nF5     F 1 a    0.56016  0.65209  0.54274\nF6     F 1 a    0.65620  0.31622  0.82140\nF7     F 1 a    0.94162  0.41432  0.45673\n"
+}

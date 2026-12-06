@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_TePCl9
+_symmetry_space_group_name_H-M   Ima2
+_cell_length_a   16.91699749
+_cell_length_b   12.46494678
+_cell_length_c   12.26371777
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   46
+_chemical_formula_structural   TePCl9
+_chemical_formula_sum   'Te8 P8 Cl72'
+_cell_volume   2586.04370892
+_cell_formula_units_Z   8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z'
+  3  '-x+1/2, y, z'
+  4  'x+1/2, -y, z'
+  5  'x+1/2, y+1/2, z+1/2'
+  6  '-x+1/2, -y+1/2, z+1/2'
+  7  '-x, y+1/2, z+1/2'
+  8  'x, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  4  0.25000000  0.09992240  0.50389763  1.0
+  Te  Te1  4  0.25000000  0.52616861  0.42630111  1.0
+  P  P2  8  0.01363777  0.72661803  0.71226820  1.0
+  Cl  Cl3  8  0.04712699  0.13628918  0.11384369  1.0
+  Cl  Cl4  8  0.05688129  0.18181425  0.79445982  1.0
+  Cl  Cl5  8  0.07318204  0.63436819  0.81112432  1.0
+  Cl  Cl6  8  0.08691687  0.68542366  0.12946065  1.0
+  Cl  Cl7  8  0.10031930  0.09131168  0.49960041  1.0
+  Cl  Cl8  8  0.10067387  0.53454486  0.42801335  1.0
+  Cl  Cl9  4  0.25000000  0.07903800  0.73535403  1.0
+  Cl  Cl10  4  0.25000000  0.11733790  0.31163419  1.0
+  Cl  Cl11  4  0.25000000  0.17884577  0.02655343  1.0
+  Cl  Cl12  4  0.25000000  0.59356146  0.99216646  1.0
+  Cl  Cl13  4  0.25000000  0.61539887  0.60309576  1.0
+  Cl  Cl14  4  0.25000000  0.69070913  0.32657848  1.0

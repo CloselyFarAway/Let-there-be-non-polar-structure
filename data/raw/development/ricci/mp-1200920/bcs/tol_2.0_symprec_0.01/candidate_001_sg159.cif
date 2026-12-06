@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_CaC3(NO)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.64790000
+_cell_length_b   6.64790000
+_cell_length_c   4.01510000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaC3(NO)3
+_chemical_formula_sum   'Ca2 C6 N6 O6'
+_cell_volume   153.67242832
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.66666600  0.33333300  0.67566000  1
+  Ca  Ca1  1  0.33333400  0.66666700  0.17566000  1
+  C  C2  1  0.20666000  0.17722600  0.26878300  1
+  C  C3  1  0.82277400  0.02943400  0.26878300  1
+  C  C4  1  0.79334000  0.97056600  0.76878300  1
+  C  C5  1  0.02943400  0.82277400  0.76878300  1
+  C  C6  1  0.17722600  0.20666000  0.76878300  1
+  C  C7  1  0.97056600  0.79334000  0.26878300  1
+  N  N8  1  0.96961900  0.18359100  0.76743600  1
+  N  N9  1  0.81640900  0.78602800  0.76743600  1
+  N  N10  1  0.03038100  0.21397200  0.26743600  1
+  N  N11  1  0.78602800  0.81640900  0.26743600  1
+  N  N12  1  0.18359100  0.96961900  0.26743600  1
+  N  N13  1  0.21397200  0.03038100  0.76743600  1
+  O  O14  1  0.40850700  0.35255400  0.27328900  1
+  O  O15  1  0.64744600  0.05595300  0.27328900  1
+  O  O16  1  0.59149300  0.94404700  0.77328900  1
+  O  O17  1  0.05595300  0.64744600  0.77328900  1
+  O  O18  1  0.35255400  0.40850700  0.77328900  1
+  O  O19  1  0.94404700  0.59149300  0.27328900  1

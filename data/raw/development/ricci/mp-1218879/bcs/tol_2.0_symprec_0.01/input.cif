@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Sr2Al2SiO7
+_symmetry_space_group_name_H-M   P2_1
+_cell_length_a   5.32788100
+_cell_length_b   7.91256700
+_cell_length_c   7.92719814
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.06525934
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   4
+_chemical_formula_structural   Sr2Al2SiO7
+_chemical_formula_sum   'Sr4 Al4 Si2 O14'
+_cell_volume   334.18838266
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  2  0.48689000  0.84005400  0.07834300  1.0
+  Sr  Sr1  2  0.49024100  0.16470300  0.40215200  1.0
+  Al  Al2  2  0.00005500  0.49986700  0.25004000  1.0
+  Al  Al3  2  0.03377900  0.64211400  0.89224500  1.0
+  Si  Si4  2  0.03998400  0.35842200  0.60801600  1.0
+  O  O5  2  0.16223000  0.49266400  0.74547700  1.0
+  O  O6  2  0.17134300  0.17388900  0.65845300  1.0
+  O  O7  2  0.17432300  0.41375600  0.42608900  1.0
+  O  O8  2  0.18507700  0.58272300  0.08503700  1.0
+  O  O9  2  0.18814200  0.83255000  0.82671800  1.0
+  O  O10  2  0.26338300  0.85810300  0.39558500  1.0
+  O  O11  2  0.29060300  0.14115300  0.11274700  1.0

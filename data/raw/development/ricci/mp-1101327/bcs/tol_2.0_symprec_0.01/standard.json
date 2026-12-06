@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "Pmc2_1",
+  "BCS": "26\n4.00750200 5.82405200 5.82408200 90.00000000 90.00000000 90.00000000\n5\nSr\t1\t2b\t0.500000\t0.235159\t0.018821\nTa\t1\t2a\t0.000000\t0.267045\t0.517270\nN\t2\t2a\t0.000000\t0.488399\t0.758657\nO\t3\t2a\t0.000000\t0.017259\t0.216788\nO\t4\t2b\t0.500000\t0.230472\t0.488505",
+  "SG_number": "26",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   4.00750200 \n_cell_length_b                   5.82405200 \n_cell_length_c                   5.82408200 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pmc2_1' \n_symmetry_Int_Tables_number      26 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x,-y,z+1/2'\n4    '-x,y,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nSr1   Sr 2 b    0.50000  0.23516  0.01882\nTa1   Ta 2 a    0.00000  0.26704  0.51727\nN2     N 2 a    0.00000  0.48840  0.75866\nO3     O 2 a    0.00000  0.01726  0.21679\nO4     O 2 b    0.50000  0.23047  0.48851\n",
+  "trmat": "a,b,c;0,0,0"
+}

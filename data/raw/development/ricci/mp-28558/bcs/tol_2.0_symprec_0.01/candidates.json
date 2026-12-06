@@ -1,0 +1,222 @@
+[
+  {
+    "case": "1",
+    "symbol": "P c a 2 1",
+    "sg": 29,
+    "index": "2",
+    "ik": "2",
+    "transform": "a,2b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "2",
+    "symbol": "P m n 2 1",
+    "sg": 31,
+    "index": "2",
+    "ik": "2",
+    "transform": "-2b,a,c ; 1/4,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "3",
+    "symbol": "P b a 2",
+    "sg": 32,
+    "index": "2",
+    "ik": "2",
+    "transform": "a,b,2c ; 0,0,2t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "4",
+    "symbol": "P n a 2 1",
+    "sg": 33,
+    "index": "3",
+    "ik": "3",
+    "transform": "3a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "5",
+    "symbol": "P n a 2 1",
+    "sg": 33,
+    "index": "3",
+    "ik": "3",
+    "transform": "a,3b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "6",
+    "symbol": "P n a 2 1",
+    "sg": 33,
+    "index": "3",
+    "ik": "3",
+    "transform": "a,b,3c ; 0,0,3t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "7",
+    "symbol": "P n a 2 1",
+    "sg": 33,
+    "index": "5",
+    "ik": "5",
+    "transform": "5a,b,c ; 0,0,t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "8",
+    "symbol": "P n a 2 1",
+    "sg": 33,
+    "index": "5",
+    "ik": "5",
+    "transform": "a,5b,c ; 0,0,t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "9",
+    "symbol": "P n a 2 1",
+    "sg": 33,
+    "index": "5",
+    "ik": "5",
+    "transform": "a,b,5c ; 0,0,5t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "10",
+    "symbol": "P n a 2 1",
+    "sg": 33,
+    "index": "7",
+    "ik": "7",
+    "transform": "7a,b,c ; 0,0,t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "11",
+    "symbol": "P n a 2 1",
+    "sg": 33,
+    "index": "7",
+    "ik": "7",
+    "transform": "a,7b,c ; 0,0,t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "12",
+    "symbol": "P n a 2 1",
+    "sg": 33,
+    "index": "7",
+    "ik": "7",
+    "transform": "a,b,7c ; 0,0,7t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "13",
+    "symbol": "C m c 2 1",
+    "sg": 36,
+    "index": "2",
+    "ik": "2",
+    "transform": "-b,a,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "14",
+    "symbol": "A m a 2",
+    "sg": 40,
+    "index": "2",
+    "ik": "2",
+    "transform": "a,b,c ; 0,1/4,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "15",
+    "symbol": "A e a 2",
+    "sg": 41,
+    "index": "2",
+    "ik": "2",
+    "transform": "-b,a,c ; 0,1/4,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "16",
+    "symbol": "I m a 2",
+    "sg": 46,
+    "index": "2",
+    "ik": "2",
+    "transform": "a,b,c ; 1/4,1/4,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "17",
+    "symbol": "P n n a",
+    "sg": 52,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,-c,b ; 1/4,t,1/4",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "18",
+    "symbol": "P c c n",
+    "sg": 56,
+    "index": "2",
+    "ik": "1",
+    "transform": "c,a,b ; 0,t,1/4",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "19",
+    "symbol": "P b c n",
+    "sg": 60,
+    "index": "2",
+    "ik": "1",
+    "transform": "c,b,-a ; -t,1/4,0",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "20",
+    "symbol": "P n m a",
+    "sg": 62,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,-c,b ; 0,t,0",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  }
+]

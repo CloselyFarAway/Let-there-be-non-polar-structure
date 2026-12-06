@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ta2SnO6
+_symmetry_space_group_name_H-M   Cc
+_cell_length_a   17.43268000
+_cell_length_b   4.92316000
+_cell_length_c   5.62191553
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   91.43270799
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   9
+_chemical_formula_structural   Ta2SnO6
+_chemical_formula_sum   'Ta8 Sn4 O24'
+_cell_volume   482.34372569
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z+1/2'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  4  0.16962200  0.24425900  0.66326800  1.0
+  Ta  Ta1  4  0.32910200  0.25567500  0.33477400  1.0
+  Sn  Sn2  4  0.49890450  0.26967850  0.73667700  1.0
+  O  O3  4  0.07313550  0.08386150  0.59441500  1.0
+  O  O4  4  0.14411150  0.45794150  0.92920100  1.0
+  O  O5  4  0.21886050  0.06056350  0.35266400  1.0
+  O  O6  4  0.28108150  0.44085850  0.64643800  1.0
+  O  O7  4  0.35611900  0.03556100  0.07525900  1.0
+  O  O8  4  0.42673700  0.41765200  0.39957900  1.0
