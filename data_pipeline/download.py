@@ -26,6 +26,9 @@ def store_structure(prefix, fetch, export_poscar=False):
         return "cached"
     prefix.parent.mkdir(parents=True, exist_ok=True)
     s = fetch()
+    if s is None:
+        # MP returns nothing for IDs that were removed or merged into another material.
+        raise LookupError("No structure returned for this ID")
     if not s.is_ordered:
         raise ValueError("Disordered occupancy requires separate handling")
     s.to(filename=str(cif), fmt="cif")
