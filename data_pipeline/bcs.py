@@ -25,6 +25,47 @@ class BCSError(RuntimeError):
     pass
 
 
+def normalize_transform(transform):
+    """Set free origin parameters to zero; keep fixed rational shifts.
+
+    PSEUDO mysuper accepts an abc transformation in space-separated form.
+    The origin=yes search then optimizes the free polar origin.
+    """
+    parts = transform.strip().replace("−", "-").split(";")
+    if len(parts) != 2:
+        raise BCSError("Unexpected transformation syntax")
+
+    def components(part):
+        if "," in part:
+            return [re.sub(r"\s+", "", x) for x in part.split(",")]
+        return part.split()
+
+    basis, origin = map(components, parts)
+    if len(basis) != 3 or len(origin) != 3:
+        raise BCSError("Expected three basis vectors and three origin components")
+    if any(not re.fullmatch(r"[abc0-9+./-]+", x) for x in basis):
+        raise BCSError("Unexpected basis transformation expression")
+    shifts = []
+    for expr in origin:
+        if not re.fullmatch(r"[rst0-9+./-]+", expr):
+            raise BCSError("Unexpected origin expression")
+        terms = re.findall(r"[+-]?[^+-]+", expr)
+        if not terms or "".join(terms) != expr:
+            raise BCSError("Malformed origin expression")
+        value = Fraction(0)
+        for term in terms:
+            # A term such as -t, 2t or 1/2r vanishes at zero;
+            # do not replace the letter alone (2t would become 20).
+            if re.fullmatch(r"[+-]?(?:\d+(?:/\d+|\.\d+)?)?[rst]", term):
+                continue
+            try:
+                value += Fraction(term)
+            except (ValueError, ZeroDivisionError):
+                raise BCSError("Unsupported origin expression") from None
+        shifts.append(str(value))
+    return " ".join(basis) + " ; " + " ".join(shifts)
+
+
 class BCSClient:
     def __init__(self, key, pause=2.0):
         import requests
@@ -71,7 +112,7 @@ class BCSClient:
             for j in range(4):
                 inputs[axis + str(j+1)] = str(int(i == j))
         if candidate:
-            inputs.update(mysuper2=str(candidate["sg"]), trmat_abc=candidate["transform"])
+            inputs.update(mysuper2=str(candidate["sg"]), trmat_abc=normalize_transform(candidate["transform"]))
         html = self.call("PSEUDO", inputs)
         if not isinstance(html, str) or not html.strip():
             raise BCSError("Empty or non-HTML PSEUDO result")
@@ -142,7 +183,7 @@ def run_one(client, src, dest, tolerance, symprec, max_candidates):
     from pymatgen.symmetry.analyzer import SpacegroupAnalyzer
     fingerprint = hashlib.sha256(src.read_bytes()).hexdigest()
     config = {"input_sha256": fingerprint, "maxdelta": tolerance, "symprec": symprec,
-              "max_candidates": max_candidates, "search": "direct_minimal_supergroups"}
+              "max_candidates": max_candidates, "search": "direct_minimal_supergroups", "protocol_version": 2}
     status_path = dest / "result.json"
     if status_path.exists():
         saved = json.loads(status_path.read_text(encoding="utf-8"))
@@ -181,12 +222,18 @@ def run_one(client, src, dest, tolerance, symprec, max_candidates):
             result["candidates"].append(entry)
             name = "candidate_%03d_sg%03d" % (i, candidate["sg"])
             try:
+                entry["submitted_transform"] = normalize_transform(candidate["transform"])
                 page = client.pseudo(standard["BCS"], tolerance, candidate)
                 (dest / (name + ".html")).write_text(page, encoding="utf-8")
                 ideal = extract_ideal(page)
                 if ideal is None:
                     entry["status"] = ("over_tolerance" if ">tol" in page.replace("&gt;", ">")
                                        else "no_ideal_structure_unclassified")
+                    if entry["status"] == "no_ideal_structure_unclassified":
+                        from bs4 import BeautifulSoup
+                        message = BeautifulSoup(page, "html.parser").get_text(" ", strip=True)
+                        entry["response_preview"] = message[:300]
+                        print(name, entry["status"], entry["response_preview"], flush=True)
                     continue
                 (dest / (name + ".txt")).write_text(ideal, encoding="utf-8")
                 sg, parent = structure_from_bcs(ideal)

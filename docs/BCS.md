@@ -16,3 +16,7 @@ Important limitations: only DIRECT minimal supergroups in the standard input cel
 ## Output versioning
 
 Per-material bcs/ directories under data/raw are ignored by Git. Keep the downloaded source structures and manifest versioned, and preserve BCS results locally or in a separate research backup. Promote only deliberately reviewed benchmark summaries with their settings, code commit and input identifiers into version control.
+
+## PSEUDO transformation request normalization (protocol v2)
+
+The minsup output may contain comma-separated basis vectors and symbolic free origin parameters (r, s, t). Normalize to the space-separated abc form expected by the GSAS-II API wrapper, retaining fixed rational origin shifts and setting entire free-parameter terms to zero with origin=yes. Keep the original and submitted transformation in result.json. The first observed live run for mp-1029932 returned short candidate responses, not valid idealized structures; the normalization is a source-supported fix hypothesis, not yet live-validated. Unclassified candidate responses now print and store a short text preview. No changes to the displacement tolerance or the reference data.
