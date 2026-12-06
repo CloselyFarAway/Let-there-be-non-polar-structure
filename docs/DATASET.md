@@ -14,12 +14,12 @@ Current MP IDs are for retrieving current structures. Historical aliases are for
     python -m data_pipeline.download --excel "path/to/workbook.xlsx" --metadata-dir "path/to/jsons" --source ricci --limit 3 --include-contribs
     python -m data_pipeline.download --excel "path/to/workbook.xlsx" --source zhang --limit 3
 
-MP key is read from MP_API_KEY or a hidden terminal prompt. MPCONTRIBS_API_KEY optionally overrides it for the contributed data service. No keys are written to files. Do not paste credentials into GitHub or chat. Dry-run needs no key. Remove --limit after verifying a small run; cached structures are reused. Exit code 2 means one or more downloads failed; per-row record.json gives status and exception class. JSON structure is the authoritative site ordering; POSCAR export may group species; no alignment is inferred from output order.
+MP key is read from MP_API_KEY or a hidden terminal prompt. MPCONTRIBS_API_KEY optionally overrides it for the contributed data service. No keys are written to files. Do not paste credentials into GitHub or chat. Dry-run needs no key. Remove --limit after verifying a small run; cached structures within each source/material folder are reused. Exit code 2 means one or more downloads failed; per-row seed_XXXX.json gives status and exception class. JSON structure is the authoritative site ordering; POSCAR export may group species; no alignment is inferred from output order.
 
 ## Next steps (not implemented)
 
 1. Review contribution labels, compositions, reported vs measured space groups, reference roles, and cell transformations. Align original polar and parent coordinates, including atomic mapping and unwrapping. Validate nonpolar point group and actual subgroup embedding. Keep original PSEUDO and relaxed references separate.
-2. BCS PSEUDO baseline: use identical input and a declared tolerance sweep; retain failed searches. Automated GSAS-II access requires BCS API key registration: https://advancedphotonsource.github.io/GSAS-II-tutorials/RegisterBilbao/RegisterBilbao.html . No live BCS requests in this version.
+2. BCS PSEUDO baseline: initial direct-minimal-supergroup client implemented; see [BCS.md](BCS.md). Live API validation and extended searches remain pending.
 3. ISODISTORT Method 4: decompose validated endpoints, save irrep, order parameter, amplitude, strain and normalization; generate symmetry-adapted interpolation for augmentation, not a physical MEP. Do not expose target modes to Stage 1 inference.
 4. Zhang-inspired external geometric check: identify symmetry operations of a reduced framework, apply them to the full structure to generate switched candidates; retain operations and atom mapping, compare geometric midpoints with predicted parent. Do not restrict to mirrors without source verification. No NEB equivalence or stability claim; midpoint may be polar or have no suitable parent. The published approach is not reproduced by this downloader.
 5. Audit distortions and strain, group split development data before augmentation. Keep Zhang excluded from model fitting and tuning.
@@ -32,3 +32,18 @@ Zhang and Zhu https://doi.org/10.1039/D5TA01199J
 MP API https://docs.materialsproject.org/downloading-data/using-the-api/getting-started
 MPContribs https://docs.materialsproject.org/services/mpcontribs
 BCS PSEUDO https://www.cryst.ehu.es/cryst/pseudosymmetry.html
+
+## Simplified raw layout (v2)
+
+Use a fresh data/raw directory (or rename old raw to a backup). No migration or deletion is performed by the downloader.
+
+    data/raw/manifest.json
+    data/raw/development/smidt/mp-661/polar.cif
+    data/raw/development/smidt/mp-661/polar.json
+    data/raw/development/smidt/mp-661/seed_0002.json
+    data/raw/development/smidt/mp-661/references/mp-13178.cif
+    data/raw/development/smidt/mp-661/references/archive_<structure_id>.cif
+    data/raw/development/ricci/mp-.../polar.cif
+    data/raw/external_test/zhang/mp-.../polar.cif
+
+The corresponding .json files preserve original structures. Optional --poscar adds .vasp files. No random-ID subdirectories. Each seed record identifies archived structures and contribution IDs without assigning unknown reference roles. Duplicate polar IDs within a source share a folder; separate row records retain multiple parents. Different sources remain independent. BCS results are saved under each material's bcs directory. The seed index input stays outside raw.

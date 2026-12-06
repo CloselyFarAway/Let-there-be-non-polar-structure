@@ -13,51 +13,65 @@ def write_json(path, obj):
     tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
     tmp.replace(path)
 
-def store_structure(directory, fetch, provenance):
-    # structure.json is the completion marker; preserve the original site order.
-    if all((directory / p).exists() for p in ("structure.json", "structure.cif", "POSCAR", "provenance.json")):
+def store_structure(prefix, fetch, export_poscar=False):
+    """A flat filename prefix; JSON is the authoritative original structure."""
+    from pymatgen.core import Structure
+    cif = prefix.with_suffix(".cif")
+    raw = prefix.with_suffix(".json")
+    poscar = prefix.with_suffix(".vasp")
+    if raw.exists() and cif.exists():
+        if export_poscar and not poscar.exists():
+            Structure.from_dict(json.loads(raw.read_text(encoding="utf-8"))).to(
+                filename=str(poscar), fmt="poscar")
         return "cached"
-    directory.mkdir(parents=True, exist_ok=True)
+    prefix.parent.mkdir(parents=True, exist_ok=True)
     s = fetch()
     if not s.is_ordered:
         raise ValueError("Disordered occupancy requires separate handling")
-    s.to(filename=str(directory / "structure.cif"), fmt="cif")
-    s.to(filename=str(directory / "POSCAR"), fmt="poscar")
-    write_json(directory / "provenance.json", provenance)
-    write_json(directory / "structure.json", s.as_dict())
+    s.to(filename=str(cif), fmt="cif")
+    if export_poscar:
+        s.to(filename=str(poscar), fmt="poscar")
+    write_json(raw, s.as_dict())
     return "downloaded"
 
-def download(rows, root, mp, contrib=None):
+
+def material_dir(root, row):
+    return root / row["partition"] / row["source"] / row["polar_mpid"]
+
+
+def download(rows, root, mp, contrib=None, export_poscar=False):
     counts = Counter()
     for row in rows:
-        seed = root / row["partition"] / row["seed_id"]
-        jobs = [("polar_mp", row["polar_mpid"], "mp")]
+        seed = material_dir(root, row)
+        jobs = [("polar_mp", row["polar_mpid"], "mp", seed / "polar", None)]
         if (row["parent_id"] or "").startswith("mp-"):
-            jobs.append(("parent_mp_candidate", row["parent_id"], "mp"))
+            ident = row["parent_id"]
+            jobs.append(("parent_mp_candidate", ident, "mp", seed / "references" / ident, None))
         if row["partition"] == "development" and contrib is not None:
             for c in row["contributions"]:
                 for sid in c["structure_ids"]:
-                    jobs.append((f"contrib/{c['id']}/{sid}", sid, "mpcontribs"))
+                    jobs.append(("archive_candidate", sid, "mpcontribs",
+                                 seed / "references" / ("archive_" + sid), c["id"]))
         results = []
-        for role, ident, origin in jobs:
+        for role, ident, origin, prefix, cid in jobs:
+            record = {"role": role, "id": ident, "provider": origin,
+                      "contribution_id": cid}
             try:
                 if origin == "mp":
                     fetch = lambda: mp.get_structure_by_material_id(ident, conventional_unit_cell=False)
                 else:
                     fetch = lambda: contrib.get_structure(ident)
-                # Cache by provider/id globally, avoid duplicate API calls for repeated pairs.
-                status = store_structure(root / "structures" / origin / ident, fetch,
-                                         {"provider": origin, "id": ident})
-                results.append({"role": role, "id": ident, "provider": origin, "status": status,
-                                "path": f"structures/{origin}/{ident}"})
+                status = store_structure(prefix, fetch, export_poscar)
+                record.update(status=status, path=prefix.with_suffix(".cif").relative_to(root).as_posix(),
+                              structure_json=prefix.with_suffix(".json").relative_to(root).as_posix())
             except Exception as exc:
-                # Do not log exception strings which may contain credentials.
                 status = "error"
-                results.append({"role": role, "id": ident, "provider": origin, "status": status,
-                                "error_type": type(exc).__name__})
+                record.update(status=status, error_type=type(exc).__name__)
+            results.append(record)
             counts[status] += 1
-        write_json(seed / "record.json", {**row, "downloads": results,
-                   "pair_status": "unverified", "training_eligible": False})
+        write_json(seed / ("seed_%04d.json" % row["excel_row"]),
+                   {**row, "downloads": results, "pair_status": "unverified",
+                    "training_eligible": False})
         print(row["seed_id"], ", ".join(r["status"] for r in results), flush=True)
     return counts
 
@@ -69,6 +83,7 @@ def main():
     p.add_argument("--source", choices=["all","smidt","ricci","zhang"], default="all")
     p.add_argument("--limit", type=int, help="Maximum selected rows, after filtering")
     p.add_argument("--include-contribs", action="store_true", help="Retrieve archived candidate structures, not just MP")
+    p.add_argument("--poscar", action="store_true", help="Also export VASP files; CIF and structure JSON are default")
     p.add_argument("--dry-run", action="store_true", help="Write manifest only, no API calls or key")
     args = p.parse_args()
     if args.limit is not None and args.limit <= 0:
@@ -95,7 +110,7 @@ def main():
         from mpcontribs.client import Client
         contrib = Client(apikey=os.getenv("MPCONTRIBS_API_KEY") or key)
     with MPRester(key) as mp:
-        counts = download(selected, args.out, mp, contrib)
+        counts = download(selected, args.out, mp, contrib, args.poscar)
     print("Results:", dict(counts))
     if counts["error"]:
         raise SystemExit(2)
