@@ -29,11 +29,7 @@ class IndexTests(unittest.TestCase):
             self.assertEqual(rows[2]["partition"], "external_test")
             self.assertEqual(rows[2]["contributions"], [])
 
-<<<<<<< HEAD
-    def test_merged_parent_id_keeps_archive_match(self):
-=======
     def test_parent_aliases_and_row_specific_records(self):
->>>>>>> f48297c613a5ceb851371b25b28642533bf7cf3e
         try:
             from openpyxl import Workbook
         except ImportError:
@@ -45,7 +41,44 @@ class IndexTests(unittest.TestCase):
             s = w.active
             s.title = "Ferroelectric Database"
             s.append(["Source","MP ID(nonpolar mpid)","Formula","Space Group (polar → nonpolar)"])
-<<<<<<< HEAD
+            s.append(["Smidt 2020","mp-1 (mp-2)","AB","P1"])
+            s.append(["Smidt 2020","mp-3 (mp-4)","AB","P1"])
+            s.append(["Smidt 2020","mp-3 (mp-4)","AB","P1"])
+            n = w.create_sheet("Notes")
+            n.append(["Smidt 2020: mp-11 -> mp-1 (AB): polar ID updated to current MP ID (matched by nonpolar ID)."])
+            n.append(["Smidt 2020: mvc-22 -> mp-2 (AB): nonpolar mvc ID mapped to current MP ID."])
+            n.append(["Smidt 2020 row 3: mp-44 -> mp-4 (AB): nonpolar ID merged in current MP."])
+            w.save(path / "test.xlsx")
+            records = [
+                ("a", "mp-11", "mvc-22"),
+                ("b", "mp-3", "mp-44"),
+                ("c", "mp-3", "mp-4"),
+            ]
+            (path / "meta.json").write_text(json.dumps([
+                {"id": cid, "project": "ferroelectrics",
+                 "data": {"polar": {"mpid": p}, "nonpolar": {"mpid": q}}}
+                for cid, p, q in records]))
+            rows = read_index(path / "test.xlsx", path)
+            self.assertEqual(rows[0]["historical_polar_ids"], ["mp-1", "mp-11"])
+            self.assertEqual(rows[0]["historical_parent_ids"], ["mp-2", "mvc-22"])
+            self.assertEqual(rows[0]["parent_id"], "mp-2")
+            self.assertEqual(rows[1]["historical_parent_ids"], ["mp-44"])
+            self.assertEqual(rows[2]["historical_parent_ids"], ["mp-4"])
+            self.assertEqual([[c["id"] for c in r["contributions"]] for r in rows],
+                             [["a"], ["b"], ["c"]])
+
+    def test_merged_parent_id_keeps_archive_match(self):
+        try:
+            from openpyxl import Workbook
+        except ImportError:
+            self.skipTest("Install requirements-data.txt")
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d)
+            w = Workbook()
+            s = w.active
+            s.title = "Ferroelectric Database"
+            s.append(["Source","MP ID(nonpolar mpid)","Formula","Space Group (polar → nonpolar)"])
             # Two old parents merged into mp-5 in current MP; rows were merged into one.
             s.append(["Smidt 2020","mp-1 (mp-5)","AB","P1"])
             n = w.create_sheet("Notes")
@@ -85,7 +118,9 @@ class IndexTests(unittest.TestCase):
             (path / "meta.json").write_text(json.dumps(meta))
             rows = read_index(path / "test.xlsx", path)
             self.assertEqual([c["id"] for c in rows[0]["contributions"]], ["c0"])
-            self.assertEqual(rows[0]["historical_parent_ids"], ["mp-5", "mp-50"])
+            # A row-specific note names the archived ID for that row only.
+            self.assertEqual(rows[0]["historical_parent_ids"], ["mp-50"])
+            self.assertEqual(rows[0]["parent_id"], "mp-5")
             self.assertEqual([c["id"] for c in rows[1]["contributions"]], ["c1"])
             self.assertEqual(rows[1]["historical_parent_ids"], ["mp-5"])
 
@@ -101,33 +136,6 @@ class StoreTests(unittest.TestCase):
             with self.assertRaises(LookupError):
                 store_structure(prefix, lambda: None)
             self.assertFalse(prefix.with_suffix(".json").exists())
-=======
-            s.append(["Smidt 2020","mp-1 (mp-2)","AB","P1"])
-            s.append(["Smidt 2020","mp-3 (mp-4)","AB","P1"])
-            s.append(["Smidt 2020","mp-3 (mp-4)","AB","P1"])
-            n = w.create_sheet("Notes")
-            n.append(["Smidt 2020: mp-11 -> mp-1 (AB): polar ID updated to current MP ID (matched by nonpolar ID)."])
-            n.append(["Smidt 2020: mvc-22 -> mp-2 (AB): nonpolar mvc ID mapped to current MP ID."])
-            n.append(["Smidt 2020 row 3: mp-44 -> mp-4 (AB): nonpolar ID merged in current MP."])
-            w.save(path / "test.xlsx")
-            records = [
-                ("a", "mp-11", "mvc-22"),
-                ("b", "mp-3", "mp-44"),
-                ("c", "mp-3", "mp-4"),
-            ]
-            (path / "meta.json").write_text(json.dumps([
-                {"id": cid, "project": "ferroelectrics",
-                 "data": {"polar": {"mpid": p}, "nonpolar": {"mpid": q}}}
-                for cid, p, q in records]))
-            rows = read_index(path / "test.xlsx", path)
-            self.assertEqual(rows[0]["historical_polar_ids"], ["mp-1", "mp-11"])
-            self.assertEqual(rows[0]["historical_parent_ids"], ["mp-2", "mvc-22"])
-            self.assertEqual(rows[0]["parent_id"], "mp-2")
-            self.assertEqual(rows[1]["historical_parent_ids"], ["mp-44"])
-            self.assertEqual(rows[2]["historical_parent_ids"], ["mp-4"])
-            self.assertEqual([[c["id"] for c in r["contributions"]] for r in rows],
-                             [["a"], ["b"], ["c"]])
->>>>>>> f48297c613a5ceb851371b25b28642533bf7cf3e
 
 if __name__ == "__main__":
     unittest.main()
