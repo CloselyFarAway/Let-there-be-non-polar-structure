@@ -12,3 +12,7 @@ PowerShell:
 BCS_API_KEY is optional environment variable; otherwise key is entered via hidden prompt. Never share the key. Sequential requests with at least 1 s delay, default 2 s; stop on 401/403/429. Confirm service usage conditions before a large batch. Default is one material and at most 30 candidate queries. 0 limit explicitly selects all. A completed result is cached for the input hash and settings. Incomplete searches should be reviewed; no automatic retries for individual network requests.
 
 Important limitations: only DIRECT minimal supergroups in the standard input cell; no pseudolattice branch for low-symmetry cells, higher-index search, recursive supergroup search, or final candidate ranking. A completed query is not proof that all possible nonpolar parents were explored. No automatic training labels. The live BCS response parser must be checked against actual server output before scaling. A malformed/unclassified response is not a physical failure. The HTML table and idealized coordinate schema are based on upstream GSAS-II; fixtures test parsing, not the remote service.
+
+## Output versioning
+
+Per-material bcs/ directories under data/raw are ignored by Git. Keep the downloaded source structures and manifest versioned, and preserve BCS results locally or in a separate research backup. Promote only deliberately reviewed benchmark summaries with their settings, code commit and input identifiers into version control.
