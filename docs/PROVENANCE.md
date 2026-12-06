@@ -22,5 +22,8 @@ This ledger distinguishes inherited methods, research ideas proposed in this pro
 - Stage 1 predicts centered fractional displacement and bounded relative symmetric log strain. Cholesky whitening and Frobenius norm cap implement the deformation limit; this is a standard mathematical construction adapted to the project, not a claim of invention.
 - Coordinate loss uses the target lattice metric (angstrom squared), plus weighted strain error. No space-group label supplied to the network.
 - Single-cell dense prototype, hidden=128, layers=4, frequencies=16 (positive harmonics), strain limit=0.10, noise scale=0.25, floor=0.01 angstrom, power=1, lattice weight=1. These are starting values, not optimized parameters.
-- Seed sources: Smidt et al. 2020 (https://doi.org/10.1038/s41597-020-0407-9) and Ricci et al. MPContribs ferroelectrics_ext. Record exact data version and structure provenance when downloading; data not included here.
+- Seed sources: Smidt et al. 2020 (https://doi.org/10.1038/s41597-020-0407-9) and Ricci et al. MPContribs ferroelectrics_ext. Record exact data version and structure provenance when downloading; raw Smidt and Ricci seed structures and manifest are tracked in the repository; reviewed endpoint equivalence is still pending.
 - Future paper must distinguish these adaptations from evidence of novelty, and cite all data and upstream methods. Validate against BCS tolerance sweeps and held-out structure families.
+
+## Multi-parent extension (2026-12-06)
+The shared-backbone multi-head output and Hungarian assignment are project implementation choices for finite sets of reference parents; neither is a claim of methodological novelty. No latent sampling, GAN or flow matching is implemented. Shared symmetry/geometry success is provisional. See the [roadmap](../README.md) for the historical prepare audit, source roles, and validation gates.

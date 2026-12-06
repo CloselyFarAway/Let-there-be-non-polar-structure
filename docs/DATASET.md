@@ -16,7 +16,7 @@ Current MP IDs are for retrieving current structures. Historical aliases for pol
 
 MP key is read from MP_API_KEY or a hidden terminal prompt. MPCONTRIBS_API_KEY optionally overrides it for the contributed data service. No keys are written to files. Do not paste credentials into GitHub or chat. Dry-run needs no key. Remove --limit after verifying a small run; cached structures within each source/material folder are reused. Exit code 2 means one or more downloads failed; per-row seed_XXXX.json gives status and exception class. JSON structure is the authoritative site ordering; POSCAR export may group species; no alignment is inferred from output order.
 
-## Next steps (not implemented)
+## Next steps (research validation pending)
 
 1. Review contribution labels, compositions, reported vs measured space groups, reference roles, and cell transformations. Align original polar and parent coordinates, including atomic mapping and unwrapping. Validate nonpolar point group and actual subgroup embedding. Keep original PSEUDO and relaxed references separate.
 2. BCS PSEUDO baseline: initial direct-minimal-supergroup client implemented; see [BCS.md](BCS.md). Live API validation and extended searches remain pending.
@@ -51,3 +51,6 @@ The corresponding .json files preserve original structures. Optional --poscar ad
 ## Version-control policy
 
 Keep the literature-source data (Smidt, Ricci and Zhang), original MP/MPContribs structure files, manifest and per-seed provenance in Git. Keep implementation code, documentation, test fixtures, and small reviewed experimental configurations versioned. Preserve raw BCS reports/candidates and offline reconstruction audit and CIFs in Git. Store bulk trajectories, noisy frames, model predictions, training caches and checkpoints locally under data/generated. Other new top-level data directories are ignored by default. Keep reviewed mapping and mode analysis records separately for reproducibility. Ignoring a path does not remove files already tracked; no source files are deleted by this policy. Preserve sufficient reproducibility metadata and deliberate final benchmark artifacts separately; review upstream redistribution terms before making the repository public.
+
+## Current status and immediate gate (2026-12-06)
+The Git tree contains 203 Smidt and 447 Ricci raw seed records; the 164 Zhang rows are reserved but raw Zhang seed files were not found in the tree. The workbook and original metadata exports were not found in the tree; preserve their versions separately. The Stage 1 prepare CLI now retains multiple parent IDs, with pair-level and polar-ID audit counts. It still uses current MP endpoints. Formula/SG-based ID replacements and unchanged IDs both require original-versus-current structural verification before transferring archived polarization or energy labels. Inspect the [research roadmap](../README.md) for the current data-audit gate and historical counts.
