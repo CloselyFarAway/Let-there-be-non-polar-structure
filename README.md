@@ -34,3 +34,35 @@ Stage 2 symmetry refinement and the future nonlinear trajectory project are not 
 ## Dataset acquisition
 
 See [Dataset setup](docs/DATASET.md) for the curated workbook, MP/MPContribs downloader, API key setup, and Zhang external test separation. Install `requirements-data.txt` separately.
+
+
+## Stage 1: multiple parent candidates and generation validation
+
+Preparation retains each distinct (polar MP ID, parent MP ID) as a pair.
+Audit counts are pair-based, with separate polar-ID counts. Regenerate pairs
+before training. The multi-head model shares a CSPNet encoder and trains
+distinct displacement and strain heads using Hungarian matching to all aligned
+reference parents of each input. No new physical trajectories or labels are inferred.
+
+```bash
+python -m pip install -r requirements.txt -r requirements-data.txt
+python -m data_pipeline.prepare_stage1 --symprec 0.01
+python -m models.stage1.train --out outputs/stage1/smidt_multi
+python -m models.stage1.predict --checkpoint outputs/stage1/smidt_multi/best.pt --cif polar.cif --out generated.cif
+```
+
+Use the same strain limit as your previous prepare run when comparing audits.
+Training defaults to at least four heads and enough heads for the largest
+parent group. Old single-head checkpoints can still be read; new multi-head
+weights require retraining. Inference writes numbered CIFs and a JSON report.
+Training exports all candidate CIFs and per-reference RMSD; the existing
+RMSD metrics are best-per-reference, not one-to-one coverage.
+
+The provisional success criterion requires a polar input, nonpolar output
+(crystallographic point group), conserved composition and atom count, finite
+geometry and no periodic interatomic separation below 0.5 Angstrom. This is
+not proof of a group-subgroup path, unique candidates, stability or switching.
+Candidate counts include duplicates. Symprec is saved with the checkpoint
+and can be overridden for sensitivity tests; 0.01 Angstrom and 5 degrees are
+provisional until benchmarking. Cell standardization and old/current MP
+structure equivalence audits remain separate tasks.

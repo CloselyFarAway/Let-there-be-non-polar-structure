@@ -8,17 +8,15 @@ from pathlib import Path
 import numpy as np
 from pymatgen.core import Structure
 from pymatgen.analysis.structure_matcher import StructureMatcher
-from pymatgen.symmetry.analyzer import SpacegroupAnalyzer
-
-POLAR = {'1','2','m','mm2','4','4mm','3','3m','6','6mm'}
+from models.stage1.validation import POLAR, DEFAULT_SYMPREC, symmetry_info
 
 
 def symmetry(s, tol):
-    a = SpacegroupAnalyzer(s, symprec=tol)
-    return a.get_space_group_number(), a.get_point_group_symbol()
+    info = symmetry_info(s, tol)
+    return info['space_group'], info['point_group']
 
 
-def align(polar, parent, symprec=0.01, strain_limit=0.10, max_atoms=100):
+def align(polar, parent, symprec=DEFAULT_SYMPREC, strain_limit=0.10, max_atoms=100):
     if not polar.is_ordered or not parent.is_ordered:
         raise ValueError('disordered_structure')
     if polar.composition.reduced_composition != parent.composition.reduced_composition:
@@ -81,32 +79,40 @@ def prepare(root, out, symprec, strain_limit, max_atoms):
     records, pairs = [], []
     for mpid, rows in sorted(by_id.items()):
         ids = sorted({r['parent_id'] for r in rows if r.get('parent_id')})
-        entry = dict(mpid=mpid,parent_ids=ids,seed_ids=[r['seed_id'] for r in rows])
-        try:
-            if len(ids)!=1:
-                raise ValueError('ambiguous_parent' if ids else 'missing_parent')
-            row = next(r for r in rows if r.get('parent_id')==ids[0])
-            paths = {}
-            for role in ['polar_mp','parent_mp_candidate']:
-                d = next((d for d in row['downloads'] if d['role']==role and
-                          d['id']==(mpid if role=='polar_mp' else ids[0]) and d.get('structure_json')),None)
-                if d is None:
-                    raise ValueError('missing_'+role)
-                paths[role] = d['structure_json']
-            structures = [Structure.from_dict(json.loads((root/paths[r]).read_text(encoding='utf-8')))
-                          for r in ['polar_mp','parent_mp_candidate']]
-            pair = align(*structures,symprec=symprec,strain_limit=strain_limit,max_atoms=max_atoms)
-            pair.update(mpid=mpid,parent_id=ids[0],seed_ids=entry['seed_ids'],source_paths=paths)
-            pairs.append(pair)
-            entry.update(status='ready',formula=pair['formula'],rms_displacement=pair['rms_displacement'],
-                         max_displacement=pair['max_displacement'],strain_norm=pair['strain_norm'])
-        except Exception as exc:
-            entry.update(status='held',reason=f'{type(exc).__name__}: {exc}')
-        records.append(entry)
-        print(mpid,entry['status'],entry.get('reason',''),flush=True)
+        for parent_id in ids or [None]:
+            candidates = [r for r in rows if r.get('parent_id') == parent_id]
+            pair_id = f'{mpid}__{parent_id or "missing"}'
+            entry = dict(mpid=mpid, parent_id=parent_id, pair_id=pair_id,
+                         seed_ids=[r['seed_id'] for r in candidates])
+            try:
+                if parent_id is None:
+                    raise ValueError('missing_parent')
+                paths = {}
+                for role, mid, source_rows in [('polar_mp', mpid, rows),
+                                               ('parent_mp_candidate', parent_id, candidates)]:
+                    d = next((d for row in source_rows for d in row['downloads']
+                              if d['role']==role and d['id']==mid and d.get('structure_json')),None)
+                    if d is None:
+                        raise ValueError('missing_'+role)
+                    paths[role] = d['structure_json']
+                structures = [Structure.from_dict(json.loads((root/paths[r]).read_text(encoding='utf-8')))
+                              for r in ['polar_mp','parent_mp_candidate']]
+                pair = align(*structures,symprec=symprec,strain_limit=strain_limit,max_atoms=max_atoms)
+                pair.update(mpid=mpid,parent_id=parent_id,pair_id=pair_id,
+                            seed_ids=entry['seed_ids'],source_paths=paths)
+                pairs.append(pair)
+                entry.update(status='ready',formula=pair['formula'],rms_displacement=pair['rms_displacement'],
+                             max_displacement=pair['max_displacement'],strain_norm=pair['strain_norm'])
+            except Exception as exc:
+                entry.update(status='held',reason=f'{type(exc).__name__}: {exc}')
+            records.append(entry)
+            print(pair_id,entry['status'],entry.get('reason',''),flush=True)
     out.mkdir(parents=True,exist_ok=True)
     (out/'pairs.json').write_text(json.dumps({'source':'smidt','symprec':symprec,'strain_limit':strain_limit,'pairs':pairs},indent=2),encoding='utf-8')
-    summary={'n_polar_ids':len(by_id),'ready':len(pairs),'held':len(by_id)-len(pairs),
+    ready_ids = {p['mpid'] for p in pairs}
+    summary={'n_polar_ids':len(by_id),'n_pairs':len(records),'ready':len(pairs),
+             'held':len(records)-len(pairs),'ready_polar_ids':len(ready_ids),
+             'held_polar_ids':len(by_id)-len(ready_ids),
              'reasons':dict(Counter(r['reason'].split(':')[0]+': '+r['reason'].split(':')[1].strip() for r in records if r['status']=='held')),
              'records':records}
     (out/'prepare_audit.json').write_text(json.dumps(summary,indent=2),encoding='utf-8')
@@ -118,7 +124,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--root',type=Path,default=Path('data/raw'))
     p.add_argument('--out',type=Path,default=Path('data/generated/stage1/smidt'))
-    p.add_argument('--symprec',type=float,default=0.01)
+    p.add_argument('--symprec',type=float,default=DEFAULT_SYMPREC)
     p.add_argument('--strain-limit',type=float,default=0.10)
     p.add_argument('--max-atoms',type=int,default=100)
     a=p.parse_args()
