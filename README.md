@@ -30,3 +30,7 @@ loss.backward()
 This snippet assumes externally supplied tensors; the tests provide a standalone synthetic example. No real data or trained weights are included. Read [architecture](docs/ARCHITECTURE.md) and [method provenance](docs/PROVENANCE.md) before training. Upstream MIT notices: [license](licenses/CrystalFlow-DiffCSP-MIT.txt).
 
 Stage 2 symmetry refinement and the future nonlinear trajectory project are not implemented.
+
+## Dataset acquisition
+
+See [Dataset setup](docs/DATASET.md) for the curated workbook, MP/MPContribs downloader, API key setup, and Zhang external test separation. Install `requirements-data.txt` separately.
