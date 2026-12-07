@@ -125,3 +125,12 @@ recheck and source name retrieval/cache with explicit exact-name dictionary.
 No inferred ObjectId order is promoted to verified source evidence. Original
 polarization bands and default five per band unchanged. Synthetic regression
 tests added; real role labels and revised benchmark run remain unverified.
+
+## 2026-12-07 — exact Ricci source labels verified
+
+User's source_name_audit.json reports 537 named components, 179 each of
+polar structure, nonpolar structure and unrelaxed nonpolar structure,
+zero missing names and zero query errors. Adopt these exact names as the
+Ricci default role dictionary, keep explicit overrides and unknown-label
+holds. Record mapping in provenance; expose resolved roles and held reasons
+in the console. Real alignment and benchmark completion remain pending.

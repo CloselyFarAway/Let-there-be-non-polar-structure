@@ -1,6 +1,6 @@
 import unittest
 import numpy as np
-from data_pipeline.prepare_ricci_benchmark import orient_metric, source_named_review
+from data_pipeline.prepare_ricci_benchmark import orient_metric, source_named_review, DEFAULT_NAME_MAP
 
 
 class RicciRoleTests(unittest.TestCase):
@@ -25,3 +25,12 @@ class RicciRoleTests(unittest.TestCase):
         self.assertEqual(r['pseudo_structure_id'],'b')
         self.assertIsNone(source_named_review(raw,names,{}))
         self.assertIsNone(source_named_review(raw,dict(names,c='parent_dft'),mapping))
+
+    def test_verified_ricci_labels(self):
+        raw=dict(id='c',structures=[dict(id='p'),dict(id='u'),dict(id='r')])
+        names={'p':'polar structure','u':'unrelaxed nonpolar structure','r':'nonpolar structure'}
+        r=source_named_review(raw,names,DEFAULT_NAME_MAP)
+        self.assertEqual(r['polar_structure_id'],'p')
+        self.assertEqual(r['relaxed_nonpolar_structure_id'],'r')
+        self.assertEqual(r['pseudo_structure_id'],'u')
+        self.assertIsNone(source_named_review(raw,dict(names,r='unknown'),DEFAULT_NAME_MAP))

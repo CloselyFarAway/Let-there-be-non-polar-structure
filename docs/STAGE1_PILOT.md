@@ -179,3 +179,21 @@ physical correspondence. Smidt trajectory alignment policy is unchanged.
 Record correction flags and determinant values in pair records. Keep the
 original low/medium/high bands and default five per band until reviewed;
 --per-bin 4 is an explicit alternative before fitting if necessary.
+
+## Verified Ricci labels: automatic default
+
+The researcher-supplied source_name_audit.json contains all 537 names for
+179 eligible contributions (179 of each of three exact labels, no missing
+names or API errors). The default mapping now uses `polar structure` ->
+polar, `nonpolar structure` -> relaxed, and `unrelaxed nonpolar structure`
+-> pseudo. No external role dictionary is required for these exact labels.
+The previously fetched data/source_archives/ricci_structure_names.json
+cache is reused without API calls. Run:
+
+    python -m data_pipeline.prepare_ricci_benchmark --overlap data/generated/audit/source_overlap/overlap_audit.json --out data/generated/stage1/ricci_benchmark
+
+Use a fresh output directory. Unknown/duplicate labels remain held.
+The console distinguishes roles_resolved, ready, ready_counts, selected
+counts and held_reasons. A complete name audit is not proof of successful
+alignment or a complete benchmark. The original polarization bins and
+five-per-bin requirement remain unchanged.

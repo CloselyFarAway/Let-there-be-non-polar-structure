@@ -16,6 +16,10 @@ from .audit_source_overlap import canonical_formula, spacegroup_number, load_jso
 from models.stage1.validation import symmetry_info
 
 BINS=('low','medium','high')
+# Exact source labels verified in the 179-record Ricci name audit.
+DEFAULT_NAME_MAP = {'polar structure':'polar',
+                    'nonpolar structure':'relaxed',
+                    'unrelaxed nonpolar structure':'pseudo'}
 
 
 def band(p):
@@ -158,7 +162,7 @@ def main():
     p.add_argument('--roles',type=Path,help='Reviewed source role mapping list')
     p.add_argument('--download-missing',action='store_true')
     p.add_argument('--fetch-role-names',action='store_true',help='Fetch component name metadata, not coordinates')
-    p.add_argument('--name-map',type=Path,help='JSON object mapping exact original names to polar/relaxed/pseudo')
+    p.add_argument('--name-map',type=Path,help='Override the verified default Ricci component name map')
     p.add_argument('--names-cache',type=Path,default=Path('data/source_archives/ricci_structure_names.json'))
     p.add_argument('--per-bin',type=int,default=5)
     p.add_argument('--seed',type=int,default=42)
@@ -185,6 +189,7 @@ def main():
             raise ValueError('conflicting cached structure: '+sid)
         cache[sid]=path
     inventory=[]; template=[]; ready=[]; held=[]
+    n_roles_resolved=0
     reviews={}
     if a.roles:
         for r in json.loads(a.roles.read_text(encoding='utf-8')):
@@ -195,7 +200,7 @@ def main():
             reviews[r['contribution_id']]=r
     client=None
     names=json.loads(a.names_cache.read_text(encoding='utf-8')) if a.names_cache.exists() else {}
-    name_map=json.loads(a.name_map.read_text(encoding='utf-8')) if a.name_map else {}
+    name_map=json.loads(a.name_map.read_text(encoding='utf-8')) if a.name_map else DEFAULT_NAME_MAP.copy()
     if not isinstance(names,dict) or not isinstance(name_map,dict) or any(v not in ('polar','relaxed','pseudo') for v in name_map.values()):
         p.error('invalid names cache or role name map')
     name_errors=[]
@@ -243,6 +248,7 @@ def main():
                              relaxed_nonpolar_structure_id=None,pseudo_structure_id=None,role_evidence=''))
         review=reviews.get(cid) or named
         if review:
+            n_roles_resolved+=1
             try:
                 ready.append(build_pair(raw,review,cache,a.symprec))
             except Exception as exc:
@@ -272,6 +278,7 @@ def main():
     complete=all(counts[b]==a.per_bin for b in BINS)
     provenance=dict(metadata_sha256=mhash,overlap_sha256=hashlib.sha256(a.overlap.read_bytes()).hexdigest(),
                     roles_sha256=hashlib.sha256(a.roles.read_bytes()).hexdigest() if a.roles else None,
+                    name_map=name_map,
                     name_map_sha256=hashlib.sha256(a.name_map.read_bytes()).hexdigest() if a.name_map else None,
                     source_names_sha256=hashlib.sha256((a.out/'source_name_audit.json').read_bytes()).hexdigest(),
                     seed=a.seed,symprec=a.symprec,per_bin=a.per_bin,
@@ -279,13 +286,16 @@ def main():
     write(a.out/'role_inventory.json',inventory)
     write(a.out/'roles_template.json',template)
     write(a.out/'benchmark_audit.json',dict(provenance=provenance,held=held,
-          n_candidates=len(rows),n_reviewed_ready=len(ready),selected_counts=dict(counts),
+          n_candidates=len(rows),n_roles_resolved=n_roles_resolved,n_reviewed_ready=len(ready),selected_counts=dict(counts),
           ready_counts=dict(Counter(r['polarization_bin'] for r in ready)),
           handedness_corrected_ready=sum(r['mapping_handedness_corrected'] for r in ready),
           held_reasons=dict(Counter(r['reason'] for r in held)),complete=complete))
     if complete:
         write(a.out/'benchmark.json',dict(provenance=provenance,pairs=selected))
-    print(json.dumps(dict(n_candidates=len(rows),ready=len(ready),counts=dict(counts),complete=complete),indent=2))
+    print(json.dumps(dict(n_candidates=len(rows),roles_resolved=n_roles_resolved,
+          ready=len(ready),ready_counts=dict(Counter(r['polarization_bin'] for r in ready)),
+          counts=dict(counts),held_reasons=dict(Counter(r['reason'] for r in held)),
+          complete=complete),indent=2))
 
 
 if __name__=='__main__':
