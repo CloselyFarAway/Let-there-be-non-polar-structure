@@ -8,13 +8,26 @@ This is a research prototype, not a validated ferroelectric discovery model. Non
 
 ## Where we are now
 
-**Active phase: Stage 1, Smidt-only data quality and endpoint reconstruction.** Do not expand the training set or move to GAN training until the reference structures and model representation have been audited.
+**Active phase: Stage 1, trajectory-flow architecture and Smidt data contract.** Build the intended learning backbone before interpreting training or preparation failures. Keep the endpoint model as a comparison baseline; verify Smidt paths against the new contract before real-data fitting or Ricci expansion.
 
 - Raw MP/MPContribs data acquisition, a BCS PSEUDO baseline, and an offline BCS candidate reconstruction pipeline exist.
 - Stage 1 has a CrystalFlow/DiffCSP-inspired CSPNet encoder, separate atomic displacement and bounded lattice strain heads, and optional element-weighted Cartesian noise augmentation. It is endpoint-supervised, not flow matching.
 - Multi-parent preparation, multi-head training with Hungarian assignment, multi-candidate inference, and shared generation validation were added in [b0c97cf](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/commit/b0c97cfa4d6c86045d9dcabbb994ff240a76c445).
 - The previous local preparation runs exposed important data problems (see below). The revised pair-based pipeline has not yet been run on all real seeds or fitted and evaluated after this change.
 - The read-only symmetry/provenance audit CLI is implemented; the immediate next task is to run it on **all Smidt seeds**, not just previously held cases. Compare current MP endpoints against the corresponding archived contribution structures and investigate old-to-new ID replacements. The official symmetry tolerance is not yet chosen.
+
+### Stage 1 architecture update
+
+The primary research model is now a separate trajectory-conditioned flow
+prototype (see [STAGE1_FLOW.md](docs/STAGE1_FLOW.md)), with periodic CSPNet,
+polar-only learned species displacement scales, independent weighted Cartesian
+noise, time-conditioned vector field supervision, no lattice noise, repeated
+ODE sampling and provisional magnitude/strain projection. The existing
+endpoint model and multi-head baseline are retained. Trajectory roles and
+mapping are not inferred by the model. The next data task is producing verified
+archive path records compatible with the documented tensor contract. The
+flow implementation is not a trained model or proof of validity; no physical
+time, NEB or exact symmetry claim. GAN-based collective motion remains Stage 2.
 
 ## 1. Scientific scope and workflow
 
@@ -24,7 +37,7 @@ Literature seed index + original MPContribs records
     +-- Smidt: verify archived and current endpoint identities
     |       |-- symmetry sensitivity / atom mapping / cell standardization
     |       |-- retain every distinct valid parent and source path
-    |       +-- Stage 1 baseline: one polar -> multiple parent candidates
+    |       +-- Stage 1 trajectory flow + endpoint comparison baseline
     |
     +-- Ricci: identify archived parents; BCS PSEUDO as independent check
     |       +-- expand Stage 1 only with independently validated pairs
@@ -46,7 +59,7 @@ The master index is the curated workbook `ferroelectric_814_scatter_O.xlsx` (202
 | Source | Curated rows | Role | Current use |
 | --- | ---: | --- | --- |
 | Smidt et al. (2020) | 203 | Primary development seeds | 177 unique current polar MP IDs, 199 unique current polar–parent pairs before validation. Start here. |
-| Ricci et al. (2023) | 447 | Development expansion | Polar MP IDs selected for polarization/energy-related screening; identify and verify corresponding nonpolar references before fitting. |
+| Ricci et al. (2024) | 447 | Development expansion | Polar MP IDs selected for polarization/energy-related screening; identify and verify corresponding nonpolar references before fitting. |
 | Zhang and Zhu (2025) | 164 | Independent external evaluation | Keep out of training, hyperparameter selection and symmetry tolerance selection. Raw Zhang seed files were not present in the Git tree at review. |
 | BCS PSEUDO | Derived candidates, not extra independent seeds | Baseline / verification | Compare possible parent symmetries and geometries; never treat unverified candidates as ground truth. |
 
@@ -104,7 +117,7 @@ Concrete diagnostic: seed `smidt_0176_mp-27181` (KAuCl4) reports Pc (#7) -> P2_1
 6. Develop a shared geometry-preserving standardization pipeline. Apply the polar reference's transformation consistently to targets and trajectory frames. Test axis permutations, origin shifts, equivalent primitive/conventional/supercell representations, rotations and atom permutations. Do not symmetrize away the polar distortion.
 7. Choose and freeze the official symmetry criterion based on stable agreement with independently verified endpoints and physical distortion preservation, not maximum pass count or model generation success. Check on development data only. Record library versions and numerical tolerances.
 
-## 4. Stage 1 model and current success definition
+## 4. Stage 1 endpoint baseline and common success definition
 
 Stage 1 shares a CSPNet encoder across independent displacement and strain heads. For M aligned reference parents and K >= M candidate heads, Hungarian assignment chooses distinct heads minimizing the endpoint reconstruction cost. Coordinates use centered fractional displacement; loss uses the reference Cartesian metric and relative log-strain error. The default training CLI selects K = max(4, largest parent group). The legacy single-head API and old checkpoints remain readable; multi-head fitting requires new training.
 
@@ -132,7 +145,7 @@ Report candidate success and fraction of inputs with >=1 successful candidate se
 | A. Seed index and raw acquisition | Implemented; review ongoing | Complete source manifests and traceable archive/current identities |
 | B. Smidt data audit | **Current priority** | All 203 records reviewed; known endpoint/trajectory roles; held reasons and equivalence checks recorded |
 | C. Shared symmetry & cell policy | Provisional symmetry code; standardization pending | Frozen development-only tolerance and representation-invariance regression tests |
-| D. Smidt Stage 1 | Multi-head code implemented; new fit pending | Reproducible split, synthetic tests, overfit sanity check, held-out performance and unique valid parent coverage |
+| D. Smidt Stage 1 | Multi-head baseline and trajectory flow prototype implemented; verified path adapter and fitting pending | Reproducible split, synthetic tests, overfit sanity check, held-out performance and unique valid parent coverage |
 | E. Ricci expansion | Raw candidates and BCS baseline available | Verified reference pairs and labels; compare Smidt-only vs expanded fitting without leakage |
 | F. Stage 2 refinement | Planned | Crystallographic refinement improves exact symmetry and parent validity without destroying geometry |
 | G. Conditional GAN / generative extension | Planned, model choice open | Demonstrated diversity and validity beyond the Stage 1 baseline; independent test |
@@ -202,7 +215,7 @@ At each research milestone record the date, commit SHA, workbook version/hash, s
 
 ### Seed data / external comparison
 - Smidt et al. (2020), ferroelectric structure-pair and polarization workflow: https://doi.org/10.1038/s41597-020-0407-9 — first seed dataset, archived structural paths.
-- Ricci et al. (2023), ferroelectrics extension: https://doi.org/10.1038/s41524-023-01193-3 — second seed dataset after parent validation.
+- Ricci et al. (2024), ferroelectrics extension: https://doi.org/10.1038/s41524-023-01193-3 — second seed dataset after parent validation.
 - Zhang and Zhu (2025): https://doi.org/10.1039/D5TA01199J — independent external comparison, not training.
 
 ### Model architecture

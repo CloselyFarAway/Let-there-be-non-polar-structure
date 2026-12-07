@@ -32,13 +32,15 @@ class CSPNet(nn.Module):
         self.layers = nn.ModuleList(CSPLayer(hidden, 6 * frequencies + 9) for _ in range(layers))
         self.norm = nn.LayerNorm(hidden)
 
-    def forward(self, z, frac, lattice):
+    def forward(self, z, frac, lattice, context=None):
         # Row-vector convention: Cartesian = fractional @ lattice.
         diff = (frac[None, :, :] - frac[:, None, :]).remainder(1.0)
         phase = (diff[..., None] * self.frequencies).flatten(-2)
         metric = (lattice @ lattice.T).flatten().expand(len(z), len(z), 9)
         geometry = torch.cat((phase.sin(), phase.cos(), metric), -1)
         h = self.embedding(z)
+        if context is not None:
+            h = h + context
         for layer in self.layers:
             h = layer(h, geometry)
         return self.norm(h)
