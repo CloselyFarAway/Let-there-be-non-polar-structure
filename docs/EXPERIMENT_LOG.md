@@ -113,3 +113,15 @@ and the provisional mapping/symmetry criterion reviewed. Synthetic tests
 added; passing real-data integration is not claimed. Equal epochs imply
 different update counts, and dataset size is confounded with distortion
 range in this first comparison.
+
+## 2026-12-07 — Ricci role inventory and alignment correction
+
+Researcher reports 179 eligible records, 534/537 structures inspected,
+178 complete triples and one missing cached triple. External diagnostic
+reports a matcher handedness mismatch for 91 provisional role pairs;
+reported 171 ready after correction, not independently reproduced here.
+Added Ricci-only metric orientation correction, determinant flags, symmetry
+recheck and source name retrieval/cache with explicit exact-name dictionary.
+No inferred ObjectId order is promoted to verified source evidence. Original
+polarization bands and default five per band unchanged. Synthetic regression
+tests added; real role labels and revised benchmark run remain unverified.

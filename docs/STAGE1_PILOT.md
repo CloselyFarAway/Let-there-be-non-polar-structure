@@ -153,3 +153,29 @@ Code and synthetic tests are committed first. Real source ingestion,
 actual overlap counts, role review, structural matching, end-to-end
 training and generation remain to be run and verified. The code is not
 a claim that all 200 paths or all 15 benchmark pairs are ready.
+
+## Ricci role-name and metric-orientation update
+
+The initial inventory alone does not create a benchmark. To query names without
+redownloading cached coordinates, run with --fetch-role-names and a fresh --out:
+
+    python -m data_pipeline.prepare_ricci_benchmark --overlap data/generated/audit/source_overlap/overlap_audit.json --fetch-role-names --out data/generated/stage1/ricci_names
+
+Inspect source_name_audit.json (name_counts, names, errors, missing_names).
+The full exported metadata contains only structure IDs. The new query uses
+MPContribs component getStructureById with fields id/name; cached names can
+be reused. After verifying the author naming convention, create a JSON object
+mapping each exact source name to one of polar, relaxed, pseudo, and supply
+--name-map PATH with a fresh --out. Unknown or repeated labels remain held;
+manual --roles overrides remain available. No ObjectId ordering is assumed.
+The inventory now records original source order and component names.
+
+The matcher can return a lattice with handedness opposite to the input.
+For Ricci only, re-embed that metric in the polar Cartesian orientation
+before align_frames; preserve fractional coordinates, site order, Gram
+matrix and volume magnitude, and recheck reference symmetry. This may be
+an improper orthogonal transformation: it is not a proof of chirality or
+physical correspondence. Smidt trajectory alignment policy is unchanged.
+Record correction flags and determinant values in pair records. Keep the
+original low/medium/high bands and default five per band until reviewed;
+--per-bin 4 is an explicit alternative before fitting if necessary.

@@ -10,6 +10,7 @@ import json
 import os
 from pathlib import Path
 import random
+import numpy as np
 
 from .audit_source_overlap import canonical_formula, spacegroup_number, load_json
 from models.stage1.validation import symmetry_info
@@ -55,8 +56,43 @@ def inspect_structure(path, symprec):
                 ordered=s.is_ordered,symmetry=symmetry_info(s,symprec))
 
 
+def orient_metric(lattice, polar_lattice):
+    """Represent the same Gram matrix in the polar cell's Cartesian orientation.
+
+    This is a metric convention (possibly an improper orthogonal transform),
+    not proof of chirality equivalence or embedded subgroup correspondence.
+    Fractional coordinates and the matcher-assigned site order are unchanged.
+    """
+    l,p=np.asarray(lattice,dtype=float),np.asarray(polar_lattice,dtype=float)
+    if not np.isfinite(l).all() or not np.isfinite(p).all() or min(abs(np.linalg.det(l)),abs(np.linalg.det(p)))<1e-8:
+        raise ValueError('invalid_lattice_metric')
+    c=np.linalg.cholesky(l@l.T)
+    cp=np.linalg.cholesky(p@p.T)
+    out=c@np.linalg.solve(cp,p)
+    if not np.allclose(out@out.T,l@l.T,rtol=1e-10,atol=1e-10) or np.linalg.det(out)*np.linalg.det(p)<=0:
+        raise ValueError('lattice_metric_orientation_failed')
+    return out
+
+
+def source_named_review(raw, names, name_map):
+    """Use exact author labels only. No ordering or geometric role inference."""
+    ids=[x['id'] for x in raw['structures']]
+    roles={}
+    if len(ids)!=3 or len(set(ids))!=3:
+        return None
+    for sid in ids:
+        name=names.get(sid)
+        role=name_map.get(name) if isinstance(name,str) else None
+        if role not in ('polar','relaxed','pseudo') or role in roles:
+            return None
+        roles[role]=sid
+    return dict(contribution_id=raw['id'],polar_structure_id=roles['polar'],
+                relaxed_nonpolar_structure_id=roles['relaxed'],pseudo_structure_id=roles['pseudo'],
+                role_evidence='Exact MPContribs component names with explicit role dictionary: '+json.dumps({sid:names[sid] for sid in ids},ensure_ascii=False))
+
+
 def build_pair(raw, review, cache, symprec):
-    from pymatgen.core import Structure
+    from pymatgen.core import Structure, Lattice
     from pymatgen.analysis.structure_matcher import StructureMatcher, ElementComparator
     ids={x['id'] for x in raw['structures']}
     p,n=review['polar_structure_id'],review['relaxed_nonpolar_structure_id']
@@ -83,6 +119,18 @@ def build_pair(raw, review, cache, symprec):
     aligned=matcher.get_s2_like_s1(ps,ns,include_ignored_species=False)
     if aligned is None or len(aligned)!=len(ps):
         raise ValueError('common-cell correspondence unresolved')
+    original_det=float(np.linalg.det(aligned.lattice.matrix))
+    polar_det=float(np.linalg.det(ps.lattice.matrix))
+    corrected=original_det*polar_det<0
+    if corrected:
+        lat=orient_metric(aligned.lattice.matrix,ps.lattice.matrix)
+        aligned=Structure(Lattice(lat),aligned.species,aligned.frac_coords,
+                          site_properties=aligned.site_properties)
+        # An improper Cartesian transformation can reverse handedness of a
+        # chiral motif. Do not silently accept a changed space-group number.
+        ai=symmetry_info(aligned,symprec)
+        if ai['space_group']!=ni['space_group'] or ai['polar']:
+            raise ValueError('orientation_changes_reference_symmetry')
     if [s.specie.symbol for s in aligned]!=[s.specie.symbol for s in ps]:
         raise ValueError('aligned site species mismatch')
     from data_pipeline.prepare_trajectories import align_frames
@@ -93,7 +141,11 @@ def build_pair(raw, review, cache, symprec):
                 source_hashes={i:hashlib.sha256(cache[i].read_bytes()).hexdigest() for i in (p,n)},
                 z=z,polar_frac=frac[0].tolist(),polar_lattice=lattice[0].tolist(),
                 reference_frac=frac[1].tolist(),reference_lattice=lattice[1].tolist(),
-                reference_sg=ni['space_group'],max_mapping_step_angstrom=steps[0])
+                reference_sg=ni['space_group'],max_mapping_step_angstrom=steps[0],
+                mapping_lattice_det_before=original_det,
+                mapping_lattice_det_after=float(np.linalg.det(aligned.lattice.matrix)),
+                mapping_handedness_corrected=bool(corrected),
+                pseudo_structure_id=review.get('pseudo_structure_id'))
 
 
 def main():
@@ -105,6 +157,9 @@ def main():
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--roles',type=Path,help='Reviewed source role mapping list')
     p.add_argument('--download-missing',action='store_true')
+    p.add_argument('--fetch-role-names',action='store_true',help='Fetch component name metadata, not coordinates')
+    p.add_argument('--name-map',type=Path,help='JSON object mapping exact original names to polar/relaxed/pseudo')
+    p.add_argument('--names-cache',type=Path,default=Path('data/source_archives/ricci_structure_names.json'))
     p.add_argument('--per-bin',type=int,default=5)
     p.add_argument('--seed',type=int,default=42)
     p.add_argument('--symprec',type=float,default=.01)
@@ -139,38 +194,67 @@ def main():
                 raise ValueError('duplicate reviewed role record')
             reviews[r['contribution_id']]=r
     client=None
+    names=json.loads(a.names_cache.read_text(encoding='utf-8')) if a.names_cache.exists() else {}
+    name_map=json.loads(a.name_map.read_text(encoding='utf-8')) if a.name_map else {}
+    if not isinstance(names,dict) or not isinstance(name_map,dict) or any(v not in ('polar','relaxed','pseudo') for v in name_map.values()):
+        p.error('invalid names cache or role name map')
+    name_errors=[]
+    def get_client():
+        nonlocal client
+        if client is None:
+            from mpcontribs.client import Client
+            key=os.getenv('MPCONTRIBS_API_KEY') or os.getenv('MP_API_KEY') or getpass('MPContribs key: ')
+            client=Client(apikey=key)
+        return client
     for raw in rows:
         cid=raw['id']
         ids=[x['id'] for x in raw['structures']]
         record=dict(contribution_id=cid,mpid=raw['identifier'],formula=raw['formula'],
                     polarization=raw['data']['Polarization']['value'],structures=[])
-        for sid in sorted(set(ids)):
+        record['source_structure_ids']=ids
+        for idx,component in enumerate(raw['structures']):
+            sid=component['id']
+            if isinstance(component.get('name'),str) and component['name']:
+                names[sid]=component['name']
+            if a.fetch_role_names and not names.get(sid):
+                try:
+                    resp=get_client().structures.getStructureById(pk=sid,_fields=['id','name']).result()
+                    if resp.get('id')!=sid or not isinstance(resp.get('name'),str) or not resp['name']:
+                        raise ValueError('missing or mismatched source component name')
+                    names[sid]=resp['name']
+                except Exception as exc:
+                    name_errors.append(dict(structure_id=sid,error=f'{type(exc).__name__}: {exc}'))
+            entry=dict(structure_id=sid,source_index=idx,source_name=names.get(sid))
             try:
                 if sid not in cache and a.download_missing:
-                    if client is None:
-                        from mpcontribs.client import Client
-                        key=os.getenv('MPCONTRIBS_API_KEY') or os.getenv('MP_API_KEY') or getpass('MPContribs key: ')
-                        client=Client(apikey=key)
-                    s=client.get_structure(sid)
+                    s=get_client().get_structure(sid)
                     cache_dir.mkdir(parents=True,exist_ok=True)
                     path=cache_dir/('archive_'+sid+'.json')
                     write(path,s.as_dict())
                     cache[sid]=path
                 if sid not in cache:
                     raise LookupError('not cached; use --download-missing')
-                record['structures'].append(dict(structure_id=sid,**inspect_structure(cache[sid],a.symprec)))
+                record['structures'].append(dict(**entry,**inspect_structure(cache[sid],a.symprec)))
             except Exception as exc:
-                record['structures'].append(dict(structure_id=sid,error=f'{type(exc).__name__}: {exc}'))
+                record['structures'].append(dict(**entry,error=f'{type(exc).__name__}: {exc}'))
         inventory.append(record)
-        template.append(dict(contribution_id=cid,polar_structure_id=None,
-                             relaxed_nonpolar_structure_id=None,role_evidence=''))
-        if cid in reviews:
+        named=source_named_review(raw,names,name_map)
+        template.append(named or dict(contribution_id=cid,polar_structure_id=None,
+                             relaxed_nonpolar_structure_id=None,pseudo_structure_id=None,role_evidence=''))
+        review=reviews.get(cid) or named
+        if review:
             try:
-                ready.append(build_pair(raw,reviews[cid],cache,a.symprec))
+                ready.append(build_pair(raw,review,cache,a.symprec))
             except Exception as exc:
                 held.append(dict(contribution_id=cid,reason=f'{type(exc).__name__}: {exc}'))
         else:
             held.append(dict(contribution_id=cid,reason='source_roles_unreviewed'))
+    if a.fetch_role_names:
+        a.names_cache.parent.mkdir(parents=True,exist_ok=True)
+        write(a.names_cache,names)
+    write(a.out/'source_name_audit.json',dict(names=names,errors=name_errors,
+          name_counts=dict(Counter(names[sid] for r in rows for c in r['structures'] if (sid:=c['id']) in names)),
+          missing_names=sum(c['id'] not in names for r in rows for c in r['structures'])))
     rng=random.Random(a.seed)
     selected=[]; used=set()
     for b in BINS:
@@ -188,12 +272,17 @@ def main():
     complete=all(counts[b]==a.per_bin for b in BINS)
     provenance=dict(metadata_sha256=mhash,overlap_sha256=hashlib.sha256(a.overlap.read_bytes()).hexdigest(),
                     roles_sha256=hashlib.sha256(a.roles.read_bytes()).hexdigest() if a.roles else None,
+                    name_map_sha256=hashlib.sha256(a.name_map.read_bytes()).hexdigest() if a.name_map else None,
+                    source_names_sha256=hashlib.sha256((a.out/'source_name_audit.json').read_bytes()).hexdigest(),
                     seed=a.seed,symprec=a.symprec,per_bin=a.per_bin,
                     scope='development benchmark, not independent final test')
     write(a.out/'role_inventory.json',inventory)
     write(a.out/'roles_template.json',template)
     write(a.out/'benchmark_audit.json',dict(provenance=provenance,held=held,
-          n_candidates=len(rows),n_reviewed_ready=len(ready),selected_counts=dict(counts),complete=complete))
+          n_candidates=len(rows),n_reviewed_ready=len(ready),selected_counts=dict(counts),
+          ready_counts=dict(Counter(r['polarization_bin'] for r in ready)),
+          handedness_corrected_ready=sum(r['mapping_handedness_corrected'] for r in ready),
+          held_reasons=dict(Counter(r['reason'] for r in held)),complete=complete))
     if complete:
         write(a.out/'benchmark.json',dict(provenance=provenance,pairs=selected))
     print(json.dumps(dict(n_candidates=len(rows),ready=len(ready),counts=dict(counts),complete=complete),indent=2))
