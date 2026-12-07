@@ -36,3 +36,6 @@ wandb/
 /data/raw/**/generated/
 /data/raw/**/predictions/
 /data/raw/**/splits/
+
+# Immutable upstream source cache (download locally)
+data/source_archives/

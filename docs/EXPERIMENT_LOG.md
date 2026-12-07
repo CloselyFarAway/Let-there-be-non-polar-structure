@@ -1,0 +1,85 @@
+# Experiment and decision log
+
+Append new experiments instead of rewriting past observations. Record date,
+commit, source hashes, dependency versions, exact commands, splits, numerical
+settings, results, failures, interpretation and next action. Distinguish
+implemented code, synthetic tests, real-data experiments and hypotheses.
+
+## 2026-12-06 — source acquisition and endpoint preparation
+
+### Historical preparation audit (before multi-parent support)
+
+| Metric | Initial run | After strain-cap adjustment |
+| --- | ---: | ---: |
+| Unique polar IDs | 177 | 177 |
+| Ready polar IDs | 123 | 143 |
+| Held polar IDs | 54 | 34 |
+| ambiguous_parent | 19 | 19 |
+| alignment_failed | 6 | 6 |
+| target_strain_exceeds_cap | 20 | 0 |
+| atom_limit | 2 | 2 |
+| endpoint_symmetry | 4 | 4 |
+| incompatible_cell_sizes | 3 | 3 |
+
+These are user-provided local audit results from the previous **polar-ID-based** implementation; exact adjusted strain cap was not recorded here. They are historical, not current results. Removing an exception by relaxing a cap does not validate a label. The new implementation uses pair-level counts and separate polar-ID coverage; compare like with like.
+
+Ambiguous parents were previously rejected by design; they are now evaluated individually. Remaining holds may arise from reference selection, MP database changes, alignment, representation, true symmetry differences or numerical tolerances. No evidence yet that CrystalFlow caused these data failures: its backbone is adapted locally, and preparation directly loads MP structures.
+
+Concrete diagnostic: seed `smidt_0176_mp-27181` (KAuCl4) reports Pc (#7) -> P2_1/c (#14) and links current parent mp-568986. The previous audit saw `7/m -> 7/m`: both endpoints classified as SG #7, point group m, at the chosen tolerance. The historical IDs recorded for this row equal the current IDs, so the discrepancy cannot simply be attributed to an ID replacement. Investigate the downloaded archive structures and tolerance dependence before declaring the reference wrong.
+
+BCS acquisition and reconstruction history: [docs/BCS.md](BCS.md). Previous
+endpoint results describe the old preparation pipeline, not the trajectory
+flow architecture. Do not interpret them as model failures.
+
+## 2026-12-06 — multiple reference parents and shared evaluator
+
+[b0c97cf](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/commit/b0c97cfa4d6c86045d9dcabbb994ff240a76c445):
+pair-based preparation, multi-head reconstruction baseline, Hungarian matching,
+provisional symmetry/geometry evaluation. Real-data revised fit not verified.
+
+## 2026-12-06 — source audit
+
+[7d4c551](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/commit/7d4c551bc95e35e8a9335e0c9cb6c44ba4679631):
+read-only current MP/archive symmetry sweep and geometry screen; unknown
+archive roles explicitly unresolved. No verified full-run result recorded.
+
+## 2026-12-07 — primary model changed from endpoint baseline to flow
+
+[cc7bfbb](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/commit/cc7bfbb3e4e695cf58dea8adf3250c1defa70eef):
+added PolarFlow, learned species RMS/max displacement, weighted Cartesian
+noise, path-time-conditioned vector fields, lattice strain flow, Euler
+sampling, provisional magnitude projection. No endpoint reconstruction loss
+in this primary flow training objective. Keep old endpoint model for comparison.
+Synthetic tests exist; real-data training and full runtime integration are
+not established by the commit alone.
+
+## 2026-12-07 — research direction and original-path source
+
+The researcher clarified that reconstruction is a diagnostic after Stage 1,
+not a fixed Stage 2 objective. One-to-many generation must be preserved.
+After Stage 1, compare evaluator-driven adversarial learning with optional
+set/best-of-K reconstruction; do not preselect its weight. Formal mathematical
+analysis of the integrated architecture is planned after GAN implementation,
+not represented as a completed proof.
+
+Repository inspection found that Smidt seed mp-27181, workflow
+wfid_1562345066.70855532, has five MPContribs archive candidates, while the
+authors' original website record has ten distortion frames and completed
+static/polarization task labels. The authors' notebook can synthesize
+visualization frames for incomplete workflows, so use the original
+workflow_data.json.gz static structures, not visualization JSON as training
+ground truth. Source revision pinned in [SMIDT_TRAJECTORIES.md](SMIDT_TRAJECTORIES.md).
+Adapter implementation added; actual archive ingestion counts and fitting
+results are pending. No change to the neural model in this step.
+
+## Template for next run
+
+- Date / Git commit:
+- Source file SHA256 / upstream revision:
+- Command / environment:
+- Rows / unique polar IDs / distinct source workflows / frames:
+- Held reasons / symmetry sensitivity / mapping diagnostics:
+- Training split / checkpoint:
+- Flow loss / generated structure RMSD / unique valid parent coverage:
+- Interpretation (observed, hypothesis, unresolved):
+- Next action:
