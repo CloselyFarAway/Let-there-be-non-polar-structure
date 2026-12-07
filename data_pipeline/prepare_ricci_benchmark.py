@@ -100,6 +100,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--metadata',type=Path,default=Path('data/source_archives/ricci_mpcontribs_full.json'))
     p.add_argument('--overlap',type=Path,required=True)
+    p.add_argument('--cache',type=Path,default=Path('data/source_archives/ricci_structures'))
     p.add_argument('--raw',type=Path,default=Path('data/raw'))
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--roles',type=Path,help='Reviewed source role mapping list')
@@ -122,11 +123,18 @@ def main():
     rows=sorted(candidates(metadata,audit),key=lambda r:r['id'])
     cache=archive_index(a.raw)
     a.out.mkdir(parents=True,exist_ok=True)
-    cache_dir=a.out/'downloaded'
+    cache_dir=a.cache
+    for path in sorted(cache_dir.glob('archive_*.json')):
+        sid=path.stem.removeprefix('archive_')
+        if sid in cache and path.read_bytes()!=cache[sid].read_bytes():
+            raise ValueError('conflicting cached structure: '+sid)
+        cache[sid]=path
     inventory=[]; template=[]; ready=[]; held=[]
     reviews={}
     if a.roles:
         for r in json.loads(a.roles.read_text(encoding='utf-8')):
+            if not r.get('polar_structure_id') and not r.get('relaxed_nonpolar_structure_id'):
+                continue
             if r['contribution_id'] in reviews:
                 raise ValueError('duplicate reviewed role record')
             reviews[r['contribution_id']]=r
@@ -144,7 +152,7 @@ def main():
                         key=os.getenv('MPCONTRIBS_API_KEY') or os.getenv('MP_API_KEY') or getpass('MPContribs key: ')
                         client=Client(apikey=key)
                     s=client.get_structure(sid)
-                    cache_dir.mkdir(exist_ok=True)
+                    cache_dir.mkdir(parents=True,exist_ok=True)
                     path=cache_dir/('archive_'+sid+'.json')
                     write(path,s.as_dict())
                     cache[sid]=path

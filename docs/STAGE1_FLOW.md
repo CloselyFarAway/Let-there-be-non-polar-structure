@@ -113,3 +113,11 @@ formal symprec, real-data fit and symmetry-aware GAN remain pending.
 
 ## Stage 2 decision and formal analysis
 Do not add an endpoint reconstruction loss to this primary Stage 1 objective yet. Evaluate generated endpoints and reference coverage first; use those observations to decide whether Stage 2 uses reconstruction at all and at what weight. Retain one-to-many generation. Formal mathematical analysis of the complete model is deferred until the GAN design is implemented; the equations above document a provisional implementation, not a completed proof.
+
+## Three-cohort comparison
+
+Use [STAGE1_PILOT.md](STAGE1_PILOT.md) for the fixed-split training options
+and common Ricci endpoint evaluation. The three independently fitted
+checkpoints use identical model and loss settings; the evaluator reports
+reconstruction errors without adding them to the flow loss. Do not tune
+GAN objectives on independent final test data.

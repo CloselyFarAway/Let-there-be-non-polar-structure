@@ -68,3 +68,14 @@ No reconstruction loss added to the primary flow objective in this step.
 Stage 1 generation/reference metrics and the GAN objective will be addressed
 after data ingestion. A source workflow is the sample unit; duplicate source
 workflows are not independently weighted, distinct workflows are retained.
+
+## Updated full-source default
+
+The initial seed-only adapter is now legacy (`--curated-only`). The default
+requires the full Smidt MPContribs metadata and original distortions archive
+in addition to workflow_data, checks immutable source joins and screens
+smooth/completed workflows. Source historical polar IDs are kept as
+training IDs; current ID associations are only used for overlap/split review.
+See [STAGE1_PILOT.md](STAGE1_PILOT.md) for the current complete run order and
+distortion-cohort preparation. The previous commands require the local
+source files when run without --curated-only.

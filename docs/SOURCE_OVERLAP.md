@@ -80,3 +80,9 @@ independent test data after model selection.
 
 The overlap code is implemented first; actual data audit and the complete
 three-cohort training/evaluation pipeline are separate work.
+
+## Implementation update
+
+Full-source cohort preparation and the comparison runner now exist.
+See [STAGE1_PILOT.md](STAGE1_PILOT.md). Actual overlap analysis and source
+role review remain pending.

@@ -96,3 +96,20 @@ reproducible full-source metadata audit with known aliases, reduced
 composition and normalized polar space group. No real audit result is
 claimed in this entry. Structural/prototype review, cohort ingestion,
 fixed-split training and endpoint evaluation remain pending.
+
+## 2026-12-07 — implement complete Stage 1 pilot workflow before real runs
+
+Implemented full original Smidt source joins (workflow ID, distortion CID,
+historical endpoints, smooth/completed category), distortion metrics,
+fixed composition/known-alias split and three training cohort options.
+Added Ricci inventory and explicit reviewed polar/relaxed-parent role
+mapping, common-cell alignment and fixed polarization-stratified benchmark.
+Added three-checkpoint evaluation with fixed sampling budget, centered
+internal RMSD, identity baseline, strain error, symmetry/geometry
+validation and distinct candidate counts. Architecture and training
+objective unchanged. Full end-to-end commands in [STAGE1_PILOT.md](STAGE1_PILOT.md).
+Actual data checks and fitting pending; role evidence must be supplied,
+and the provisional mapping/symmetry criterion reviewed. Synthetic tests
+added; passing real-data integration is not claimed. Equal epochs imply
+different update counts, and dataset size is confounded with distortion
+range in this first comparison.
