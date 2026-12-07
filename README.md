@@ -27,7 +27,7 @@ integrated model are a dedicated task after the GAN architecture is fixed.
 
 [Scientific motivation, hypotheses, paper outline and references](docs/RESEARCH.md)
 
-## 2. Current step — Stage 1: original Smidt path ingestion
+## 2. Current step — Stage 1: overlap audit and original Smidt path ingestion
 
 | Work | State |
 | --- | --- |
@@ -36,14 +36,25 @@ integrated model are a dedicated task after the GAN architecture is fixed.
 | Source path adapter | Implemented against original published workflow schema; real run pending |
 | Original Smidt source ingestion | **Next run**: one workflow smoke test, then all curated seeds |
 | Reference symmetry and current MP equivalence | Review pending; official symprec not set |
-| Stage 1 fitting and generated-endpoint metrics | Pending |
-| Ricci expansion | After Smidt baseline |
+| Smidt–Ricci metadata overlap screen | Implemented; run on full exports before selecting Ricci benchmark |
+| Stage 1 fitting and generated-endpoint metrics | Pending: <0.1 Å, <0.3 Å and all verified smooth paths |
+| Ricci pilot benchmark | Same verified endpoint pairs across all three models, stratified by polarization; expansion later |
 | Stage 2 GAN / evaluator feedback | Pending; objective to be determined from Stage 1 |
 | Integrated mathematical analysis | After Stage 2 design and implementation |
 | MP-wide screening, selected DFT, paper | Planned |
 
-**Next command** (from the repository root; download pinned original archive
-once, no MP API key):
+**Next command**: screen the full Smidt/Ricci metadata exports and historical aliases before choosing evaluation pairs. See [SOURCE_OVERLAP.md](docs/SOURCE_OVERLAP.md).
+
+```bash
+python -m pip install -r requirements-data.txt
+python -m unittest discover -s tests -p test_audit_source_overlap.py -v
+python -m data_pipeline.audit_source_overlap
+```
+
+The original trajectory ingestion command below still uses the curated seed index;
+full-export cohort preparation is the next implementation task.
+
+**Existing trajectory commands** (from the repository root; no MP API key):
 
 ```bash
 python -m pip install -r requirements.txt -r requirements-data.txt
@@ -98,6 +109,7 @@ historical endpoint preparation results, not trajectory-flow performance.
 | [RESEARCH.md](docs/RESEARCH.md) | Scientific rationale, paper plan, literature and open hypotheses |
 | [EXPERIMENT_LOG.md](docs/EXPERIMENT_LOG.md) | Chronological experiment and decision ledger |
 | [DATA_POLICY.md](docs/DATA_POLICY.md) | Data roles, provenance, symmetry and evaluation gates |
+| [SOURCE_OVERLAP.md](docs/SOURCE_OVERLAP.md) | Cross-source leakage audit and three-cohort pilot protocol |
 | [SMIDT_TRAJECTORIES.md](docs/SMIDT_TRAJECTORIES.md) | Current original-path source, adapter, execution and review |
 | [STAGE1_FLOW.md](docs/STAGE1_FLOW.md) | Primary model, provisional equations, tensor contract, commands |
 | [STAGE1_TRAINING.md](docs/STAGE1_TRAINING.md) | Legacy endpoint baseline |

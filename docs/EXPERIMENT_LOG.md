@@ -83,3 +83,16 @@ results are pending. No change to the neural model in this step.
 - Flow loss / generated structure RMSD / unique valid parent coverage:
 - Interpretation (observed, hypothesis, unresolved):
 - Next action:
+
+## 2026-12-07 — distortion cohorts and cross-source overlap gate
+
+Decision: keep the curated workbook as property-oriented provenance; use
+full Smidt source metadata and original verified smooth paths for the
+three Stage 1 cohorts (internal maximum displacement <0.1 Å, <0.3 Å,
+all smooth). Compare the same polarization-stratified Ricci endpoint
+benchmark after leakage screening. Reconstruction is an evaluation metric,
+not a new flow objective. Before examining overlap counts, implement a
+reproducible full-source metadata audit with known aliases, reduced
+composition and normalized polar space group. No real audit result is
+claimed in this entry. Structural/prototype review, cohort ingestion,
+fixed-split training and endpoint evaluation remain pending.

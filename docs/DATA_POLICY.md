@@ -63,3 +63,15 @@ Report candidate success and fraction of inputs with >=1 successful candidate se
 See [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md) for previous results, [DATASET.md](DATASET.md)
 for downloader details and [SMIDT_TRAJECTORIES.md](SMIDT_TRAJECTORIES.md) for the
 current ingestion protocol.
+
+## Updated Stage 1 cohort and leakage policy (2026-12-07)
+
+The workbook remains the property-oriented curated index and historical ID
+ledger, not the limit of the learning population. The full original Smidt
+metadata and verified static paths will define the distortion cohorts.
+Before selecting Ricci pilot evaluation pairs, run the full-source metadata
+screen described in [SOURCE_OVERLAP.md](SOURCE_OVERLAP.md). Hold exact IDs,
+known alias matches, and same-composition candidates separately; same
+composition plus space group is a stronger review signal, not structural
+identity. The provisional pilot uses composition-disjoint evaluation.
+Remaining structure and prototype leakage requires independent review.
