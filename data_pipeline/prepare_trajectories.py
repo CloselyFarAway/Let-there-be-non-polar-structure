@@ -20,16 +20,16 @@ TOLERANCES = (0.0001, 0.001, 0.005, 0.01, 0.02, 0.05, 0.1)
 LABELS = ['_polar_static'] + [f'_interpolation_{i}_static' for i in range(1,9)] + ['_nonpolar_static']
 
 
-def read_archive(path):
+def read_archive(path, blob=BLOB, url=URL):
     """Cache immutable upstream bytes; fail if they differ from the pinned blob."""
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
-        with urllib.request.urlopen(URL, timeout=120) as response:
+        with urllib.request.urlopen(url, timeout=120) as response:
             raw = response.read()
     else:
         raw = path.read_bytes()
     git_hash = hashlib.sha1(f'blob {len(raw)}\0'.encode() + raw).hexdigest()
-    if git_hash != BLOB:
+    if git_hash != blob:
         raise ValueError('Archive differs from the pinned Git blob; do not overwrite it')
     if not path.exists():
         tmp = path.with_suffix(path.suffix + '.tmp')
@@ -145,7 +145,8 @@ def parse_workflow(w, seed):
                 frame_ids=[w['wfid']+label for label in LABELS],
                 times=[i/9 for i in range(10)],z=z,frac=frac.tolist(),lattice=lattice.tolist(),
                 source_polar_id=w['polar_id'],source_parent_id=w['nonpolar_id'],
-                current_parent_id=seed.get('parent_id'),source_revision=UPSTREAM,
+                current_parent_id=seed.get('parent_id') if 'source_metadata' not in seed else None,source_revision=UPSTREAM,
+                source_metadata=seed.get('source_metadata',{}),
                 source_static_task_labels=LABELS)
     return record,diagnostics
 
@@ -206,26 +207,97 @@ def prepare(seeds, original_rows):
     return records,dict(summary=summary,seed_associations=seed_audit,workflow_audit=audit)
 
 
+DISTORTION_BLOB = 'a4707a38f2d2ac7925a4d34343cff5fe315735f8'
+DISTORTION_URL = URL.replace('workflow_data.json.gz','distortions.json.gz')
+
+
+def full_seeds(metadata, workflows, distortions):
+    """Join original records by immutable IDs; never substitute modern structures."""
+    def unique(rows,key):
+        out={}
+        for r in rows:
+            ident=key(r)
+            if not ident or ident in out:
+                raise ValueError('missing or duplicate source identity: '+str(ident))
+            out[ident]=r
+        return out
+    w_by=unique(workflows,lambda r:r.get('wfid'))
+    d_by=unique(distortions,lambda r:'cid_'+r['_id']['$oid'])
+    m_by=unique(metadata,lambda r:r.get('identifier'))
+    seeds=[]; ledger=[]
+    for ident in sorted(set(w_by)|set(m_by)):
+        w=w_by.get(ident); m=m_by.get(ident); errors=[]
+        if w is None or m is None:
+            ledger.append(dict(workflow_id=ident,status='held',reasons=['source_join_missing']))
+            continue
+        data=m.get('data',{})
+        p=data.get('polar',{}).get('mpid')
+        n=data.get('nonpolar',{}).get('mpid')
+        d=d_by.get(w.get('cid'))
+        quality=data.get('workflow',{}).get('category')
+        status=data.get('workflow',{}).get('status')
+        if m.get('project')!='ferroelectrics':
+            errors.append('wrong_project')
+        if not p or not n or (p,n)!=(w.get('polar_id'),w.get('nonpolar_id')):
+            errors.append('metadata_endpoint_id_mismatch')
+        if d is None or (d.get('polar_id'),d.get('nonpolar_id'))!=(p,n):
+            errors.append('original_distortion_link_mismatch')
+        if status!=w.get('workflow_status'):
+            errors.append('workflow_status_mismatch')
+        if quality!='smooth' or status!='COMPLETED':
+            errors.append('outside_initial_smooth_completed_population')
+        ledger.append(dict(workflow_id=ident,contribution_id=m.get('id'),distortion_id=w.get('cid'),
+                           quality=quality,workflow_status=status,status='held' if errors else 'eligible',
+                           reasons=errors))
+        if errors:
+            continue
+        seeds.append(dict(seed_id=m['id'],polar_mpid=p,parent_id=n,formula=m['formula'],
+                          historical_polar_ids=[p],historical_parent_ids=[n],
+                          contributions=[dict(identifier=ident)],
+                          source_metadata=dict(contribution_id=m['id'],distortion_id=w['cid'],
+                              quality=quality,reported_distortion=data.get('distortion'),
+                              original_calculated_max_distance=w.get('calculated_max_distance'),
+                              polarization=w.get('polarization_change_norm'),
+                              energies_per_atom=w.get('energies_per_atom'))))
+    return seeds,ledger
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--metadata',type=Path,default=Path('data/source_archives/smidt_mpcontribs_full.json'))
+    p.add_argument('--distortions',type=Path,default=Path('data/source_archives/distortions.json.gz'))
+    p.add_argument('--curated-only',action='store_true',help='Legacy Excel seed ingestion')
     p.add_argument('--root',type=Path,default=Path('data/raw'))
     p.add_argument('--archive',type=Path,default=Path('data/source_archives/workflow_data.json.gz'))
     p.add_argument('--out',type=Path,default=Path('data/generated/stage1/smidt'))
     p.add_argument('--mpid',help='Single polar ID smoke test')
     a=p.parse_args()
-    seeds=[json.loads(path.read_text(encoding='utf-8')) for path in
-           sorted((a.root/'development'/'smidt').glob('mp-*/seed_*.json'))]
-    seeds=[s for s in seeds if a.mpid is None or s['polar_mpid']==a.mpid]
-    if not seeds:
-        p.error('No matching seed records')
     if a.out.exists() and any(a.out.iterdir()):
         p.error('Output directory is not empty; choose a fresh directory')
     rows,digest=read_archive(a.archive)
+    source_info={}
+    ledger=[]
+    if a.curated_only:
+        seeds=[json.loads(path.read_text(encoding='utf-8')) for path in
+               sorted((a.root/'development'/'smidt').glob('mp-*/seed_*.json'))]
+    else:
+        raw=a.metadata.read_bytes()
+        metadata=json.loads(raw.decode('utf-8-sig'))
+        distortions,ddigest=read_archive(a.distortions,DISTORTION_BLOB,DISTORTION_URL)
+        seeds,ledger=full_seeds(metadata,rows,distortions)
+        source_info=dict(metadata_sha256=hashlib.sha256(raw).hexdigest(),
+                         distortions_sha256=ddigest,distortions_git_blob=DISTORTION_BLOB)
+    seeds=[s for s in seeds if a.mpid is None or s['polar_mpid']==a.mpid]
+    if not seeds:
+        p.error('No matching eligible seed records')
     records,report=prepare(seeds,rows)
+    report['source_population_audit']=ledger
+    report['population_summary']=dict(Counter(x['status'] for x in ledger))
     provenance=dict(upstream_revision=UPSTREAM,archive_sha256=digest,
                     archive_git_blob=BLOB,source_url=URL,
                     versions={n:version(n) for n in ('pymatgen','spglib','numpy','scipy')},
-                    symprec_grid_angstrom=TOLERANCES,angle_tolerance_deg=5.0)
+                    symprec_grid_angstrom=TOLERANCES,angle_tolerance_deg=5.0,
+                    curated_only=a.curated_only,**source_info)
     a.out.mkdir(parents=True,exist_ok=True)
     (a.out/'trajectories.json').write_text(json.dumps(dict(provenance=provenance,
               trajectories=records),indent=2,allow_nan=False),encoding='utf-8')

@@ -5,6 +5,7 @@ See docs/STAGE1_FLOW.md for the data contract.
 """
 import argparse
 import csv
+import hashlib
 import json
 import math
 from pathlib import Path
@@ -63,6 +64,30 @@ def split_paths(paths, seed=42, overfit=0):
     return tuple([x for key in ks for x in groups[key]] for ks in (keys[2*n:],keys[:n],keys[n:2*n]))
 
 
+def cohort_paths(paths, split_file, cohort, path_file):
+    data=json.loads(Path(split_file).read_text(encoding='utf-8'))
+    if hashlib.sha256(Path(path_file).read_bytes()).hexdigest()!=data['provenance']['paths_sha256']:
+        raise ValueError('fixed split does not match trajectory file')
+    chosen=data['cohorts'][cohort]
+    by_id={r['path_id']:(r,t) for r,t in paths}
+    all_sets=[set(data[k]) for k in ('train','validation','test')]
+    if set.union(*all_sets)!=set(by_id) or sum(map(len,all_sets))!=len(by_id):
+        raise ValueError('invalid fixed split partition')
+    if not set(chosen['train'])<=all_sets[0] or set(chosen['validation'])!=all_sets[1] or set(chosen['test'])!=all_sets[2]:
+        raise ValueError('cohort changes held-out split')
+    out=tuple([by_id[i] for i in chosen[k]] for k in ('train','validation','test'))
+    if any(not v for v in out):
+        raise ValueError('empty cohort split')
+    cap=chosen['cutoff_angstrom']
+    if cap is not None:
+        for r,t in out[0]:
+            # Recheck in float64 using the data preparation metric.
+            from data_pipeline.distortion_database import metrics
+            if metrics(r)['endpoint_dmax']>=cap:
+                raise ValueError('out-of-cohort training path: '+r['path_id'])
+    return out
+
+
 def train_epoch(model, paths, settings, rng, generator, optimizer=None):
     model.train(optimizer is not None)
     order = list(paths)
@@ -92,6 +117,8 @@ def main():
     p.add_argument('--paths', type=Path, required=True)
     p.add_argument('--out', type=Path, required=True)
     p.add_argument('--epochs', type=int, default=100)
+    p.add_argument('--split',type=Path,help='Fixed full-population split JSON')
+    p.add_argument('--cohort',choices=['dmax_010','dmax_030','smooth_all'])
     p.add_argument('--overfit', type=int, default=0)
     p.add_argument('--seed', type=int, default=42)
     p.add_argument('--device', default='cpu')
@@ -115,7 +142,9 @@ def main():
     torch.set_num_threads(a.threads)
     torch.manual_seed(a.seed)
     paths=load_paths(a.paths,a.device)
-    train,val,test=split_paths(paths,a.seed,a.overfit)
+    if bool(a.split)!=bool(a.cohort) or (a.split and a.overfit):
+        p.error('--split and --cohort must be supplied together; incompatible with --overfit')
+    train,val,test=(cohort_paths(paths,a.split,a.cohort,a.paths) if a.split else split_paths(paths,a.seed,a.overfit))
     config=dict(hidden=a.hidden,layers=a.layers,frequencies=a.frequencies)
     settings=dict(noise_scale=a.noise_scale,floor=a.floor,lattice_weight=a.lattice_weight,
                   magnitude_weight=a.magnitude_weight)
@@ -126,6 +155,11 @@ def main():
     a.out.mkdir(parents=True,exist_ok=True)
     (a.out/'split.json').write_text(json.dumps({k:[r['path_id'] for r,_ in v]
                               for k,v in [('train',train),('validation',val),('test',test)]},indent=2))
+    provenance=dict(paths_sha256=hashlib.sha256(a.paths.read_bytes()).hexdigest(),
+                    split_sha256=hashlib.sha256(a.split.read_bytes()).hexdigest() if a.split else None,
+                    cohort=a.cohort,seed=a.seed,epochs=a.epochs,lr=a.lr,
+                    train_paths=len(train),validation_paths=len(val),test_paths=len(test))
+    (a.out/'run_config.json').write_text(json.dumps(dict(provenance=provenance,model=config,settings=settings),indent=2))
     best=float('inf')
     def evaluate(rows):
         return train_epoch(model,rows,settings,random.Random(a.seed+1),
@@ -145,7 +179,7 @@ def main():
             if score<best:
                 best=score
                 torch.save(dict(model=model.state_dict(),config=config,settings=settings,
-                                epoch=epoch),a.out/'best.pt')
+                                epoch=epoch,provenance=provenance),a.out/'best.pt')
     saved=torch.load(a.out/'best.pt',map_location=a.device,weights_only=True)
     model.load_state_dict(saved['model'])
     metrics=dict(best_epoch=saved['epoch'], train=evaluate(train), validation=evaluate(val),
