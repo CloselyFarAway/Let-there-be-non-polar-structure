@@ -138,3 +138,22 @@ in the console. Real alignment and benchmark completion remain pending.
 ## 2026-12-08 — Stage 1 pilot and cap 5 ablation
 
 See README and docs/STAGE1_DIRECTION.md for exact aggregate metrics and paired cap ablation. User runs completed all three fits and 900 candidates per cap setting; cap-only relaxation did not improve mean best RMSD. Introduced optional differentiable reconstruction, endpoint strain and masked directional loss; no symmetry constraint by design. Model B V1/V2/V3 controlled comparison is next; no new fit results yet.
+
+
+## 2026-12-08 — Direction-aware objective results and checkpoint design
+
+V1/V2/V3 Model B Ricci pilot complete: 15 inputs x 20 draws per variant,
+mean collective cosine 0.150917/0.191438/0.240369, mean RMSD
+0.344102/0.342615/0.336612 Å, no nonpolar successes. V3 strain error
+worsens relative to V2. V3 best-total epoch 22 differs from the lowest
+8-step validation direction-loss epoch 56; the latter is unsaved and
+generation performance is unknown. Preserve this preliminary result.
+Adopt generation-aware checkpoint selection as the next design: every
+5 epochs, fixed 64-step validation rollouts, raw mean signed cosine,
+prespecified reconstruction/strain/coverage guardrails, common seeds
+and candidate budget across variants. Original K=5 is the low-cost
+option; K=10 proposed for local-server validation. Record multiple
+checkpoints and deterministic ties. Candidate-mode clustering and
+refinement are separate planned experiments, not a replacement for
+fixed-budget validation. See README and STAGE1_DIRECTION.md.
+Documentation only; no code changes or new experiments performed.

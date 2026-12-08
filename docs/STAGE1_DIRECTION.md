@@ -89,5 +89,104 @@ C 242 (3/239). All outputs P1; one C candidate flagged atomic_overlap.
 No evidence yet that all candidate directions are correct. CIF ZIP
 contained 900 files, archive integrity passed; symmetry not independently
 recomputed. Ricci is development-only, not an independent final test.
-No changes to original training dataset or architecture. New objective
-requires actual fitting and generation verification.
+No changes to original training dataset or architecture. The subsequent
+objective ablation is recorded below.
+
+
+## 2026-12-08 — Model B objective ablation results
+
+See README for the complete aggregate table. The V1/V2/V3 Ricci reports
+share benchmark SHA256 27d0d071b13f5fe514cc5e3cd189d1bb73ba7a3d8a5e807aeeaf77f6b4bef405,
+seed 42, 20 candidates, 64 steps, cap 5 and symprec 0.01 Å.
+Mean cosine 0.150917 -> 0.191438 -> 0.240369; best RMSD 0.331083 ->
+0.329873 -> 0.321129 Å. Mean strain error 0.100241 -> 0.094619 ->
+0.108776. No nonpolar successes. V2 and V3 best-total checkpoints are
+epochs 37 and 22; their minimum validation direction loss epochs are
+40 and 56, respectively, from the 8-step training history. These are
+different selection criteria; no inference result is available for
+the unsaved alternative epochs. Directional improvement on Ricci is
+preliminary empirical support, not proof of generalization or physical
+validity. Fifteen inputs (some related chemistries), not 900 independent
+materials; independent evaluation and multiple seeds remain necessary.
+
+## Planned generation-aware checkpoint selection
+
+Separate the training objective from the checkpoint selection metric.
+For epoch e, let d_hat[m,k,e] be the centered unwrapped Cartesian endpoint
+displacement from a frozen model's 64-step inference rollout, and d[m]
+the aligned reference displacement. Define
+
+    S_dir(e) = (1/(M K)) sum_m sum_k cos(d_hat[m,k,e], d[m])
+    e* in argmax_{e in E_feasible} S_dir(e)
+
+M = 22 Smidt validation paths, E = {5,10,...,100} for 100 epochs (also
+include the last epoch when not divisible by the interval). Preserve
+8-step differentiable rollout in V2/V3 training. Evaluation uses no
+gradients, no CIF export, and no parameter update. Fix cap 5, strain limit
+0.30 and solver steps 64. K = 5 is the original low-cost design; propose
+K = 10 for the local-server pilot, fixed before the run. K is independent
+of Euler steps, number of saved checkpoints and training epochs. Evaluate
+all variants using the same K, interval, validation paths and latent
+standard-normal draws (per-path/per-candidate seeds fixed across epochs and
+variants; learned species noise scales can still change the actual noise).
+Keep validation RNG separate from training RNG. Evaluation does not feed
+reference structures into the generator.
+
+Record mean signed cosine, direction coverage, raw mean/best RMSD, strain
+error, per-path scores and candidate diversity. For reference paths with
+negligible true displacement, define a fixed exclusion before evaluating
+any checkpoint and report the eligible M; do not award perfect cosine to
+undefined directions. For a stationary or failed generated candidate,
+use a declared worst-score convention (proposed -1) in selection rather
+than silently dropping it; report failure and coverage separately.
+Apply predeclared reconstruction, strain and finite-generation guardrails
+on Smidt validation, calibrated against the baseline before the new
+selection runs; numerical tolerances are not yet fixed. If none pass,
+report no feasible generation-selected checkpoint instead of relaxing
+thresholds after observing results. Raw fixed-budget score remains the
+primary criterion even if clustering is explored.
+
+Argmax over a finite epoch grid can be set-valued. Multiple local maxima
+or practically indistinguishable scores are plausible even if exact
+floating-point ties are uncommon. Proposed exact tie rule: lower mean
+RMSD, then lower mean strain error, then earlier epoch. Keep a near-optimal
+shortlist and per-path score differences for sensitivity analysis, not
+for choosing on Ricci or test. Estimate uncertainty across validation
+paths (or grouped compositions), not by treating K draws as independent
+materials; confirm the locked selection with fresh latent seeds and
+ultimately independent data. Save best_total.pt (and legacy best.pt),
+best_direction.pt (8-step loss), best_reconstruction.pt,
+best_generation.pt (64-step score) and last.pt, with epoch, score and
+settings. A previous best.pt alone cannot recover an unsaved epoch.
+Re-run V1/V2/V3 with a common generation-selection rule to isolate the
+effect of direction supervision from the effect of checkpoint selection.
+For V1 the auxiliary endpoint metrics can be evaluated without adding
+them to training. At K=10, 22 paths x 10 draws x 64 steps x 20 evaluations
+= 281,600 additional velocity calls per variant (no backpropagation).
+
+## Planned candidate-mode clustering and refinement
+
+Separate candidate convergence from parameter/checkpoint convergence.
+Start with 10 raw candidates per polar input. For aligned Cartesian
+displacements d_i and d_j, compare signed cosine C_ij and
+D_ij = ||d_i-d_j|| / sqrt(N) in Å, together with relative log-strain
+distance ||E_i-E_j||_F. Use only candidates of the same input, site
+correspondence and cell gauge. Near-zero displacement cosines are
+undefined. Thresholds and linkage rule must be fixed using development
+data before comparison; not yet selected. Prefer a cluster medoid as a
+first representative (an existing candidate); test averaging or
+cluster-conditioned residual GAN refinement separately. An average need
+not be physically valid. Recheck geometry and preserve distinct modes,
+including singletons. Cluster size/consensus does not measure parent
+accuracy and must not force all candidates into one mode. No
+reference-dependent clustering/selection at inference.
+
+An optional adaptive sampler can later allocate additional draws to
+uncertain or underexplored clusters and stop when a prespecified stability
+criterion is met, with a fixed maximum budget. Keep this separate from
+the fixed-K raw checkpoint metric to avoid biased comparisons caused by
+different stopping times, merged candidates or repeated representatives.
+Compare raw and refined scores, coverage, number of modes and diversity
+under equal sampling budgets. No candidate clustering, adaptive sampler
+or generation-aware checkpoint code is implemented in this documentation
+update; no symmetry projection added.

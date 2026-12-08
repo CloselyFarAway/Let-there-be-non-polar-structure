@@ -48,14 +48,59 @@ at symprec 0.01 Å; no nonpolar successes. Cap 5 did not improve average
 best RMSD. Model B is the current reconstruction baseline, not a validated
 nonpolar generator. Direction was not recorded in the original runs.
 
-**Next:** [Stage 1.5 runbook](docs/STAGE1_DIRECTION.md). Add differentiable
-endpoint reconstruction, endpoint strain and direction losses to the
-existing trajectory CFM. Keep architecture, split and noise prior fixed.
-No symmetry loss or projection: symmetry restoration is reserved for
-Stage 2 GAN refinement. Evaluate geometry, signed displacement direction,
-magnitude and oracle scaling separately. New loss performance is pending.
-CFM mathematical verification, Stage 2, independent evaluation, MP-wide
-screening and DFT remain future work.
+### Model B objective ablation (completed)
+
+V1: original CFM; V2: endpoint reconstruction and strain (weights 1, 1);
+V3: V2 plus masked direction loss (weight 0.1). Same 59/22/22 paths,
+architecture, seed 42, 100 epochs, and optimizer; V2/V3 train with 8-step
+differentiable rollouts. Ricci generation uses 64 steps, cap 5,
+20 candidates per input and the same benchmark/seed.
+
+| Metric (15 inputs, 300 candidates per variant) | V1 | V2 | V3 |
+| --- | ---: | ---: | ---: |
+| Best-total checkpoint epoch | 47 | 37 | 22 |
+| Mean collective direction cosine | 0.150917 | 0.191438 | 0.240369 |
+| Mean direction angle (deg) | 80.1109 | 77.3603 | 74.4437 |
+| Positive site rate | 61.96% | 64.92% | 70.81% |
+| Mean magnitude ratio | 0.212536 | 0.213617 | 0.332296 |
+| Best-of-20 RMSD (Å) | 0.331083 | 0.329873 | 0.321129 |
+| Mean RMSD (Å) | 0.344102 | 0.342615 | 0.336612 |
+| Best oracle-scaled RMSD (Å) | 0.319001 | 0.315855 | 0.314275 |
+| Mean strain error | 0.100241 | 0.094619 | 0.108776 |
+| Beats identity RMSD | 48.33% | 51.33% | 62.00% |
+| Nonpolar geometry successes | 0/300 | 0/300 | 0/300 |
+
+V3 improves mean direction and internal reconstruction in this single-seed
+development pilot, but strain error worsens and absolute cosine remains low.
+All candidates were reported P1; no cap hits. V3's minimum 8-step validation
+direction loss occurred at epoch 56, unlike its total-loss checkpoint at
+epoch 22. This is a selection mismatch hypothesis, not evidence that the
+epoch-56 checkpoint generates better structures (it was not saved).
+
+### Next — generation-aware checkpoint selection (design, not yet implemented)
+
+Keep the loss, architecture, split, optimizer and cap fixed. Every 5 epochs
+(and at the last epoch), evaluate a frozen model on the 22 Smidt validation
+paths with 64-step no-gradient rollouts and a fixed set of standard-normal
+latent draws. The earlier K=5 proposal is retained as a low-cost option;
+K=10 is the proposed local-server pilot, fixed across epochs and variants.
+Select the epoch maximizing mean signed collective direction cosine over
+all raw draws, subject to prespecified reconstruction/strain and generation
+coverage guardrails. Save total-loss, direction-loss, reconstruction-loss,
+generation-selected and final checkpoints separately. Do not select on
+Ricci or Smidt test. Exact ties need deterministic handling; near-optimal
+epochs can be retained as diagnostics, not retrospectively chosen by test
+performance.
+
+Candidate clustering/refinement is a separate planned experiment: group
+similar aligned displacement and strain states within one input, retain
+distinct modes, and compare representatives against raw candidates.
+Agreement among generated candidates is not evidence of correctness.
+No symmetry loss or projection in Stage 1; Stage 2 GAN will study residual
+correction and symmetry restoration. See [Stage 1.5 runbook](docs/STAGE1_DIRECTION.md)
+for the selection formula, tie handling, limitations and planned validation.
+CFM mathematical verification, independent evaluation, MP-wide screening and
+DFT remain future work.
 
 ## 3. Seed database
 
@@ -91,6 +136,7 @@ historical endpoint preparation results, not trajectory-flow performance.
 | [SMIDT_TRAJECTORIES.md](docs/SMIDT_TRAJECTORIES.md) | Current original-path source, adapter, execution and review |
 | [STAGE1_FLOW.md](docs/STAGE1_FLOW.md) | Primary model, provisional equations, tensor contract, commands |
 | [STAGE1_PILOT.md](docs/STAGE1_PILOT.md) | Full-source ingestion, fixed cohorts, reviewed benchmark and comparison commands |
+| [STAGE1_DIRECTION.md](docs/STAGE1_DIRECTION.md) | Direction-aware objective, ablation results and planned generation-aware selection |
 | [STAGE1_TRAINING.md](docs/STAGE1_TRAINING.md) | Legacy endpoint baseline |
 | [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Endpoint architecture and shared backbone |
 | [PROVENANCE.md](docs/PROVENANCE.md) | Literature/code attribution |
