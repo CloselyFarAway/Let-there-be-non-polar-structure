@@ -111,7 +111,9 @@ class PolarFlow(nn.Module):
         return center(self.coord_velocity(h)), symmetric(self.strain_velocity(h.mean(dim=0)))
 
     def loss(self, path, t, noise_scale=0.25, floor=0.01, lattice_weight=1.0,
-             magnitude_weight=1.0, generator=None):
+             magnitude_weight=1.0, generator=None, reconstruction_weight=0.,
+             endpoint_strain_weight=0., direction_weight=0., rollout_steps=8,
+             rollout_cap_factor=5., rollout_strain_limit=.30):
         h = self.polar_context(path.z, path.polar, path.lattice)
         rms, maximum = self.scales(h, path.z)
         # Same learned, polar-only prior in training and inference.
@@ -129,7 +131,38 @@ class PolarFlow(nn.Module):
                                   + (maximum[path.z == a] - path.max_target[path.z == a]).square()).mean()
                                  for a in unique]).mean()
         total = coordinate + lattice_weight*strain + magnitude_weight*magnitude
-        return total, dict(coordinate=coordinate, strain=strain, magnitude=magnitude)
+        parts = dict(coordinate=coordinate, strain=strain, magnitude=magnitude)
+        if reconstruction_weight or endpoint_strain_weight or direction_weight:
+            pred = rollout(self, path.z, path.polar, path.lattice,
+                           steps=rollout_steps, noise_scale=noise_scale, floor=floor,
+                           cap_factor=rollout_cap_factor, strain_limit=rollout_strain_limit,
+                           polar_h=h, initial_noise=xi, detach_caps=True)
+            d = center(pred['offset']) @ path.lattice
+            target = path.offsets[-1] @ path.lattice
+            rec = (d-target).square().sum(-1).mean()
+            end_strain = (pred['strain']-path.strains[-1]).square().sum()
+            direction = directional_loss(d, target)
+            total = (total + reconstruction_weight*rec
+                     + endpoint_strain_weight*end_strain + direction_weight*direction)
+            parts.update(reconstruction=rec, endpoint_strain=end_strain, direction=direction)
+        return total, parts
+
+
+def directional_loss(pred, target, floor=.01):
+    """Collective + magnitude-weighted site direction; no symmetry constraint.
+
+    Mask near-zero reference motion only. Zero predicted motion is penalized
+    with a finite gradient via the prediction norm floor.
+    """
+    target_norm = target.norm(dim=-1)
+    active = target_norm >= floor
+    if not bool(active.any()):
+        return pred.sum()*0.
+    p, q = pred[active], target[active]
+    w = target_norm[active]
+    atom_cos = (p*q).sum(-1) / (p.norm(dim=-1).clamp_min(floor)*w)
+    collective_cos = (p*q).sum() / (p.norm().clamp_min(floor*math.sqrt(len(p)))*q.norm())
+    return .5*(1.-collective_cos.clamp(-1.,1.)) + .5*((1.-atom_cos.clamp(-1.,1.))*w).sum()/w.sum()
 
 
 def bound_offset(offset, lattice, caps):
@@ -143,10 +176,10 @@ def bound_offset(offset, lattice, caps):
     return offset / ratio, bool(ratio > 1)
 
 
-@torch.no_grad()
-def sample(model, z, polar, lattice, steps=64, noise_scale=0.25, floor=0.01,
-           cap_factor=1.5, strain_limit=0.30, generator=None, save_path=False):
-    """Euler integration with optional cumulative internal-displacement bound.
+def rollout(model, z, polar, lattice, steps=64, noise_scale=0.25, floor=0.01,
+            cap_factor=1.5, strain_limit=0.30, generator=None, save_path=False,
+            polar_h=None, initial_noise=None, detach_caps=False):
+    """Differentiable Euler integration shared by training and inference.
 
     cap_factor=0 disables the magnitude projection for an ablation. Positive
     strain_limit is a provisional relative log-strain bound. No lattice noise.
@@ -155,10 +188,13 @@ def sample(model, z, polar, lattice, steps=64, noise_scale=0.25, floor=0.01,
         raise ValueError('invalid steps/cap factor')
     if not math.isfinite(strain_limit) or not 0 < strain_limit < 1:
         raise ValueError('strain_limit must be between 0 and 1')
-    h = model.polar_context(z, polar, lattice)
+    h = model.polar_context(z, polar, lattice) if polar_h is None else polar_h
     rms, maximum = model.scales(h, z)
     caps = (maximum + floor) * cap_factor
-    x = noise_draw(z, lattice, rms, noise_scale, floor, generator)
+    if detach_caps:
+        caps = caps.detach()
+    x = (noise_draw(z, lattice, rms.detach(), noise_scale, floor, generator)
+         if initial_noise is None else initial_noise)
     e = lattice.new_zeros(3, 3)
     hits = 0
     strain_hits = 0
@@ -186,3 +222,11 @@ def sample(model, z, polar, lattice, steps=64, noise_scale=0.25, floor=0.01,
     return dict(frac=(polar+x).remainder(1), lattice=deform(lattice,e),
                 offset=x, strain=e, rms=rms, maximum=maximum, caps=caps,
                 cap_hits=hits, strain_cap_hits=strain_hits, frames=frames)
+
+
+@torch.no_grad()
+def sample(model, z, polar, lattice, steps=64, noise_scale=.25, floor=.01,
+           cap_factor=1.5, strain_limit=.30, generator=None, save_path=False):
+    """Inference wrapper; old checkpoints and sampling defaults unchanged."""
+    return rollout(model, z, polar, lattice, steps, noise_scale, floor,
+                   cap_factor, strain_limit, generator, save_path)

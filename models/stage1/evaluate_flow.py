@@ -28,6 +28,45 @@ def internal_error(offset, target, lattice):
     return float(error.square().sum(-1).mean().sqrt())
 
 
+DIRECTION_FIELDS=('direction_cosine','direction_angle_deg','magnitude_ratio',
+                  'positive_site_rate','oracle_scale','oracle_scaled_rmsd_angstrom',
+                  'predicted_displacement_rms_angstrom','active_site_count')
+
+
+def direction_metrics(offset, target, lattice, z=None, floor=.01):
+    """Reference-only diagnostics on unwrapped, fixed-site Cartesian vectors.
+
+    Collective cosine uses all sites. Site rate masks reference motions < floor
+    (Å), counts stationary predictions as not positive. Undefined values are
+    None rather than perfect direction. Oracle scaling is not a prediction.
+    """
+    p=center(offset)@lattice
+    q=center(target)@lattice
+    n=len(p)
+    pn,qn=float(p.norm()),float(q.norm())
+    dot=float((p*q).sum())
+    active=q.norm(dim=-1)>=floor
+    count=int(active.sum())
+    cos=max(-1.,min(1.,dot/(pn*qn))) if min(pn,qn)>=1e-8 else None
+    alpha=max(0.,dot/(pn*pn)) if pn>=1e-8 else 0.
+    out=dict(direction_cosine=cos,direction_angle_deg=math.degrees(math.acos(cos)) if cos is not None else None,
+             magnitude_ratio=pn/qn if qn>=1e-8 else None,
+             positive_site_rate=float(((p*q).sum(-1)[active]>0).float().mean()) if count else None,
+             oracle_scale=alpha,oracle_scaled_rmsd_angstrom=float((alpha*p-q).square().sum(-1).mean().sqrt()),
+             predicted_displacement_rms_angstrom=pn/math.sqrt(n),active_site_count=count)
+    if z is not None:
+        out['species_direction']={}
+        for a in z.unique():
+            mask=(z==a)&active
+            if bool(mask.any()):
+                pp,qq=p[mask],q[mask]
+                den=float(pp.norm()*qq.norm())
+                c=max(-1.,min(1.,float((pp*qq).sum())/den)) if den>=1e-12 else None
+                out['species_direction'][str(int(a))]=dict(direction_cosine=c,
+                    positive_site_rate=float(((pp*qq).sum(-1)>0).float().mean()),active_site_count=int(mask.sum()))
+    return out
+
+
 def scores(rows):
     """Failed generations remain in the attempted denominator."""
     ok=[r for r in rows if r.get('rmsd_angstrom') is not None]
@@ -35,7 +74,7 @@ def scores(rows):
     mean=lambda xs:sum(xs)/len(xs) if xs else None
     best=min((r['rmsd_angstrom'] for r in ok),default=None)
     identity=rows[0]['identity_rmsd_angstrom']
-    return dict(attempts=len(rows),finite_candidates=len(ok),
+    result=dict(attempts=len(rows),finite_candidates=len(ok),
                 failed_candidates=len(rows)-len(ok),best_rmsd_angstrom=best,
                 mean_rmsd_angstrom=mean([r['rmsd_angstrom'] for r in ok]),
                 best_valid_rmsd_angstrom=min((r['rmsd_angstrom'] for r in valid),default=None),
@@ -47,6 +86,16 @@ def scores(rows):
                 reference_structure_match_rate=sum(r.get('reference_structure_match',False) for r in rows)/len(rows),
                 unique_valid_candidates=sum(r.get('unique_valid',False) for r in rows),
                 any_valid=bool(valid))
+    for k in DIRECTION_FIELDS:
+        vals=[r[k] for r in ok if r.get(k) is not None]
+        result['mean_'+k]=mean(vals)
+        result[k+'_n_candidates']=len(vals)
+    best_row=min(ok,key=lambda r:r['rmsd_angstrom']) if ok else {}
+    result['best_rmsd_direction_cosine']=best_row.get('direction_cosine')
+    result['best_direction_cosine']=max((r['direction_cosine'] for r in ok if r.get('direction_cosine') is not None),default=None)
+    result['best_oracle_scaled_rmsd_angstrom']=min((r['oracle_scaled_rmsd_angstrom'] for r in ok if r.get('oracle_scaled_rmsd_angstrom') is not None),default=None)
+    result['identity_improvement_rate']=sum(r['rmsd_angstrom']<identity for r in ok)/len(rows)
+    return result
 
 
 def aggregate(rows):
@@ -63,7 +112,9 @@ def aggregate(rows):
     for k in ('best_rmsd_angstrom','mean_rmsd_angstrom','best_valid_rmsd_angstrom',
               'identity_rmsd_angstrom','relative_best_rmsd','mean_strain_error',
               'nonpolar_success_rate','reference_sg_match_rate','reference_structure_match_rate',
-              'unique_valid_candidates'):
+              'unique_valid_candidates','best_rmsd_direction_cosine','best_direction_cosine',
+              'best_oracle_scaled_rmsd_angstrom','identity_improvement_rate',
+              *('mean_'+k for k in DIRECTION_FIELDS)):
         values=[p[k] for p in per_pair if p[k] is not None]
         result[k]=sum(values)/len(values) if values else None
         result[k+'_n_pairs']=len(values)
@@ -121,6 +172,9 @@ def evaluate_pair(model, saved, pair, cohort, args, out):
             # Record a finite score even if the later crystallographic checks fail.
             r.update(rmsd_angstrom=rms,strain_error=strain,cap_hits=pred['cap_hits'],
                      strain_cap_hits=pred['strain_cap_hits'])
+            r.update(direction_metrics(pred['offset'],reference_offset,lattice,z))
+            r['offset_frac_unwrapped']=pred['offset'].cpu().tolist()
+            r['relative_log_strain']=pred['strain'].cpu().tolist()
             structure=Structure(pred['lattice'].cpu().numpy(),z.cpu().tolist(),pred['frac'].cpu().numpy())
             path=out/f'candidate_{i+1:03d}.cif'
             structure.to(filename=str(path),fmt='cif')
@@ -146,7 +200,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--benchmark',type=Path,required=True)
     for name in COHORTS:
-        p.add_argument('--'+name.replace('_','-'),type=Path,required=True)
+        p.add_argument('--'+name.replace('_','-'),type=Path)
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--candidates',type=int,default=20)
     p.add_argument('--steps',type=int,default=64)
@@ -175,11 +229,14 @@ def main():
         raise ValueError('generation and benchmark endpoint symprec must agree')
     if not math.isfinite(a.min_distance) or a.min_distance<=0:
         p.error('invalid min distance')
-    saved={name:torch.load(getattr(a,name),map_location=a.device,weights_only=True) for name in COHORTS}
+    selected=[name for name in COHORTS if getattr(a,name) is not None]
+    if not selected:
+        p.error('provide at least one cohort checkpoint')
+    saved={name:torch.load(getattr(a,name),map_location=a.device,weights_only=True) for name in selected}
     validate_checkpoints(saved)
     a.out.mkdir(parents=True,exist_ok=True)
     rows=[]
-    for name in COHORTS:
+    for name in selected:
         ck=saved[name]
         model=PolarFlow(**ck['config']).to(a.device).eval()
         model.load_state_dict(ck['model'])
@@ -188,13 +245,15 @@ def main():
             rows.extend(result)
             print(name,pair['mpid'],scores(result),flush=True)
     summary={}
-    for name in COHORTS:
+    for name in selected:
         subset=[r for r in rows if r['cohort']==name]
         summary[name]={'all':aggregate(subset)}
         for b in ('low','medium','high'):
             summary[name][b]=aggregate([r for r in subset if r['polarization_bin']==b])
     report=dict(provenance=dict(benchmark_sha256=sha(a.benchmark),
-                    checkpoints={name:sha(getattr(a,name)) for name in COHORTS},
+                    checkpoints={name:sha(getattr(a,name)) for name in selected},
+                    training_settings={name:saved[name]['settings'] for name in selected},
+                    direction_definition='fixed-site unwrapped Cartesian; site target floor 0.01 Å; oracle is reference-only',
                     seed=a.seed,candidates=a.candidates,steps=a.steps,symprec=a.symprec,
                     min_distance=a.min_distance,cap_factor=a.cap_factor,strain_limit=a.strain_limit,
                     rmsd_definition='centered fixed-site internal displacement in polar lattice; strain separate',
@@ -204,7 +263,7 @@ def main():
     (a.out/'comparison.json').write_text(json.dumps(report,indent=2,allow_nan=False),encoding='utf-8')
     fields=['cohort','pair_id','mpid','formula','polarization','polarization_bin','candidate',
             'rmsd_angstrom','identity_rmsd_angstrom','strain_error','nonpolar_geometry_valid',
-            'reference_sg_match','reference_structure_match','unique_valid','cap_hits','strain_cap_hits','cif','error']
+            'reference_sg_match','reference_structure_match','unique_valid','cap_hits','strain_cap_hits','cif','error',*DIRECTION_FIELDS]
     with (a.out/'candidates.csv').open('w',newline='',encoding='utf-8-sig') as f:
         w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore')
         w.writeheader();w.writerows(rows)
@@ -212,7 +271,7 @@ def main():
     with (a.out/'pairs.csv').open('w',newline='',encoding='utf-8-sig') as f:
         w=csv.DictWriter(f,fieldnames=fields)
         w.writeheader()
-        for name in COHORTS:
+        for name in selected:
             for pair in pairs:
                 rs=[r for r in rows if r['cohort']==name and r['pair_id']==pair['pair_id']]
                 w.writerow(dict(**{k:rs[0][k] for k in fields[:6]},**scores(rs)))

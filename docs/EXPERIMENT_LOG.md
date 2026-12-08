@@ -134,3 +134,7 @@ zero missing names and zero query errors. Adopt these exact names as the
 Ricci default role dictionary, keep explicit overrides and unknown-label
 holds. Record mapping in provenance; expose resolved roles and held reasons
 in the console. Real alignment and benchmark completion remain pending.
+
+## 2026-12-08 — Stage 1 pilot and cap 5 ablation
+
+See README and docs/STAGE1_DIRECTION.md for exact aggregate metrics and paired cap ablation. User runs completed all three fits and 900 candidates per cap setting; cap-only relaxation did not improve mean best RMSD. Introduced optional differentiable reconstruction, endpoint strain and masked directional loss; no symmetry constraint by design. Model B V1/V2/V3 controlled comparison is next; no new fit results yet.

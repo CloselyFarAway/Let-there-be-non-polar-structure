@@ -108,7 +108,7 @@ def train_epoch(model, paths, settings, rng, generator, optimizer=None):
                 optimizer.step()
             totals['loss'] += float(loss.detach())
             for k,v in parts.items():
-                totals[k] += float(v.detach())
+                totals[k] = totals.get(k,0.) + float(v.detach())
     return {k:v/len(order) for k,v in totals.items()} if order else {}
 
 
@@ -131,7 +131,17 @@ def main():
     p.add_argument('--floor', type=float, default=.01)
     p.add_argument('--lattice-weight', type=float, default=1.)
     p.add_argument('--magnitude-weight', type=float, default=1.)
+    p.add_argument('--reconstruction-weight',type=float,default=0.)
+    p.add_argument('--endpoint-strain-weight',type=float,default=0.)
+    p.add_argument('--direction-weight',type=float,default=0.)
+    p.add_argument('--rollout-steps',type=int,default=8)
+    p.add_argument('--rollout-cap-factor',type=float,default=5.)
+    p.add_argument('--rollout-strain-limit',type=float,default=.30)
     a=p.parse_args()
+    if a.rollout_steps<1 or not 0<a.rollout_strain_limit<1 or any(
+            not math.isfinite(v) or v<0 for v in (a.reconstruction_weight,
+            a.endpoint_strain_weight,a.direction_weight,a.rollout_cap_factor)):
+        p.error('invalid endpoint objective settings')
     if min(a.epochs,a.threads,a.hidden,a.layers,a.frequencies)<1 or a.overfit<0:
         p.error('invalid count')
     if any(not math.isfinite(v) or v<0 for v in
@@ -148,6 +158,12 @@ def main():
     config=dict(hidden=a.hidden,layers=a.layers,frequencies=a.frequencies)
     settings=dict(noise_scale=a.noise_scale,floor=a.floor,lattice_weight=a.lattice_weight,
                   magnitude_weight=a.magnitude_weight)
+    augmented=bool(a.reconstruction_weight or a.endpoint_strain_weight or a.direction_weight)
+    if augmented:
+        settings.update(reconstruction_weight=a.reconstruction_weight,
+                        endpoint_strain_weight=a.endpoint_strain_weight,
+                        direction_weight=a.direction_weight,rollout_steps=a.rollout_steps,
+                        rollout_cap_factor=a.rollout_cap_factor,rollout_strain_limit=a.rollout_strain_limit)
     model=PolarFlow(**config).to(a.device)
     optimizer=torch.optim.AdamW(model.parameters(),lr=a.lr)
     rng=random.Random(a.seed)
@@ -166,6 +182,8 @@ def main():
                            torch.Generator(device=a.device).manual_seed(a.seed+1))
     with (a.out/'history.csv').open('w',newline='') as f:
         keys=['loss','coordinate','strain','magnitude']
+        if augmented:
+            keys+=['reconstruction','endpoint_strain','direction']
         writer=csv.DictWriter(f,fieldnames=['epoch']+[s+'_'+k for s in ('train','val') for k in keys])
         writer.writeheader()
         for epoch in range(1,a.epochs+1):
@@ -183,7 +201,7 @@ def main():
     saved=torch.load(a.out/'best.pt',map_location=a.device,weights_only=True)
     model.load_state_dict(saved['model'])
     metrics=dict(best_epoch=saved['epoch'], train=evaluate(train), validation=evaluate(val),
-                 test=evaluate(test), note='vector-field loss, not generation success')
+                 test=evaluate(test), note='training objective, not generation success; augmented totals differ from baseline' if augmented else 'vector-field loss, not generation success')
     (a.out/'metrics.json').write_text(json.dumps(metrics,indent=2))
 
 

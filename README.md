@@ -1,6 +1,6 @@
 # Let there be non-polar structure
 
-**Research project | current status: 2026-12-07**
+**Research project | current status: 2026-12-08**
 
 Discover plausible nonpolar reference structures from known polar crystals
 using scientifically informed stochastic generation and low-cost
@@ -27,28 +27,35 @@ integrated model are a dedicated task after the GAN architecture is fixed.
 
 [Scientific motivation, hypotheses, paper outline and references](docs/RESEARCH.md)
 
-## 2. Current step — Stage 1: three-cohort pilot
+## 2. Current step — Stage 1.5: Direction-aware Flow Matching
 
-| Work | State |
-| --- | --- |
-| Original endpoint baseline | Retained for comparison |
-| CSPNet trajectory flow / species-weighted noise / magnitude-aware sampling | Prototype implemented |
-| Full Smidt original source adapter | Implemented; real execution pending |
-| Cross-source metadata overlap | Implemented; actual audit pending |
-| Distortion database and fixed split | Implemented; actual audit pending |
-| 0.1 Å / 0.3 Å / all-smooth cohort training | Implemented; fitting pending |
-| Ricci candidate inventory and reviewed endpoint mapping | Implemented; actual source role review pending |
-| Common three-model generation/reconstruction evaluation | Implemented; real integration test pending |
-| Stage 2 GAN / evaluator feedback | Objective to be determined from Stage 1 |
-| Integrated mathematical analysis | After Stage 2 implementation |
-| MP-wide screening, DFT, paper | Planned |
+Stage 1 pilot executed: 200 verified Smidt smooth static paths (2,000 frames),
+fixed training cohorts A/B/C = 15/59/156 paths, shared validation/test = 22/22.
+Ricci: 179 source roles resolved, 172 aligned pairs ready, 15 selected
+(5 per polarization band). Seven held pairs remain excluded.
 
-**Next:** follow [STAGE1_PILOT.md](docs/STAGE1_PILOT.md) from synthetic tests
-through data audits, fixed splits, verified Ricci roles, three independent
-fits and common generation. Do not interpret an implemented CLI as a
-completed scientific experiment. Preserve the same training objective and
-sampling budget, record all held data and failures. The provisional
-symmetry criterion and source alignment still require review.
+| Metric (Ricci development, 15 x 20 per model) | A | B | C |
+| --- | ---: | ---: | ---: |
+| Smidt validation loss | 0.364099 | 0.324800 | 0.164703 |
+| Smidt test loss | 0.513121 | 0.467996 | 0.530501 |
+| Best RMSD, cap 1.5 (Å) | 0.345461 | 0.331083 | 0.384872 |
+| Best RMSD, cap 5 (Å) | 0.346060 | 0.331083 | 0.415969 |
+| Mean RMSD, cap 5 (Å) | 0.352404 | 0.344102 | 0.520702 |
+| Cap-hit candidates, 1.5 -> 5 | 141 -> 0 | 13 -> 0 | 242 -> 40 |
+
+Identity RMSD = 0.353834 Å. All 900 candidates in each run reported P1
+at symprec 0.01 Å; no nonpolar successes. Cap 5 did not improve average
+best RMSD. Model B is the current reconstruction baseline, not a validated
+nonpolar generator. Direction was not recorded in the original runs.
+
+**Next:** [Stage 1.5 runbook](docs/STAGE1_DIRECTION.md). Add differentiable
+endpoint reconstruction, endpoint strain and direction losses to the
+existing trajectory CFM. Keep architecture, split and noise prior fixed.
+No symmetry loss or projection: symmetry restoration is reserved for
+Stage 2 GAN refinement. Evaluate geometry, signed displacement direction,
+magnitude and oracle scaling separately. New loss performance is pending.
+CFM mathematical verification, Stage 2, independent evaluation, MP-wide
+screening and DFT remain future work.
 
 ## 3. Seed database
 

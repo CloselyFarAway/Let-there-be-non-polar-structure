@@ -60,6 +60,7 @@ def main():
                                      generated_max_angstrom=float(disp[mask].max()))
         r=dict(candidate=i,output=str(path),species=species,cap_hits=pred['cap_hits'],
                strain_cap_hits=pred['strain_cap_hits'],strain_norm=float(pred['strain'].norm()),
+               offset_frac_unwrapped=pred['offset'].cpu().tolist(),relative_log_strain=pred['strain'].cpu().tolist(),
                validation=validate_generation(s,Structure.from_file(str(path)),a.symprec,a.min_distance))
         if a.save_path:
             trajectory=a.out/f'candidate_{i:03d}_path.json'
@@ -67,7 +68,9 @@ def main():
                 lattice=x['lattice'].cpu().tolist()) for j,x in enumerate(pred['frames'])]))
             r['generated_path']=str(trajectory)
         records.append(r)
-    result=dict(input=str(a.cif),seed=a.seed,steps=a.steps,cap_factor=a.cap_factor,
+    result=dict(input=str(a.cif),checkpoint=str(a.checkpoint),training_settings=saved['settings'],
+                atomic_numbers=z.cpu().tolist(),polar_frac=f.cpu().tolist(),polar_lattice=l.cpu().tolist(),
+                seed=a.seed,steps=a.steps,cap_factor=a.cap_factor,
                 strain_limit=a.strain_limit,symprec=a.symprec,n_candidates=len(records),
                 successful_candidates=sum(r['validation']['success'] for r in records),
                 candidates=records)
