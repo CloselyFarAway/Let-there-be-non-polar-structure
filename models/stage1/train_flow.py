@@ -14,6 +14,7 @@ import random
 import torch
 
 from .flow import PolarFlow, Trajectory
+from .generation_selection import evaluate_generation, guardrails, feasible, selection_key
 
 
 def load_paths(path, device='cpu'):
@@ -137,7 +138,25 @@ def main():
     p.add_argument('--rollout-steps',type=int,default=8)
     p.add_argument('--rollout-cap-factor',type=float,default=5.)
     p.add_argument('--rollout-strain-limit',type=float,default=.30)
+    p.add_argument('--generation-every',type=int,default=0,help='0 disables generation-aware checkpoint selection')
+    p.add_argument('--generation-baseline',type=Path,help='Existing fixed-split baseline checkpoint for validation guardrails')
+    p.add_argument('--generation-candidates',type=int,default=10)
+    p.add_argument('--generation-steps',type=int,default=64)
+    p.add_argument('--generation-seed',type=int,default=42)
+    p.add_argument('--generation-cap-factor',type=float,default=5.)
+    p.add_argument('--generation-strain-limit',type=float,default=.30)
+    p.add_argument('--generation-rmsd-factor',type=float,default=1.1)
+    p.add_argument('--generation-strain-factor',type=float,default=1.1)
     a=p.parse_args()
+    if a.generation_every<0 or min(a.generation_candidates,a.generation_steps)<1 or not (
+            math.isfinite(a.generation_cap_factor) and a.generation_cap_factor>=0
+            and 0<a.generation_strain_limit<1
+            and all(math.isfinite(v) and v>=1 for v in (a.generation_rmsd_factor,a.generation_strain_factor))):
+        p.error('invalid generation selection settings')
+    if a.generation_every and (not a.generation_baseline or not a.split or not a.cohort or a.overfit):
+        p.error('generation selection requires --generation-baseline and a fixed split/cohort')
+    if a.generation_baseline and not a.generation_every:
+        p.error('--generation-baseline requires --generation-every')
     if a.rollout_steps<1 or not 0<a.rollout_strain_limit<1 or any(
             not math.isfinite(v) or v<0 for v in (a.reconstruction_weight,
             a.endpoint_strain_weight,a.direction_weight,a.rollout_cap_factor)):
@@ -147,7 +166,7 @@ def main():
     if any(not math.isfinite(v) or v<0 for v in
            (a.noise_scale,a.floor,a.lattice_weight,a.magnitude_weight)) or not math.isfinite(a.lr) or a.lr<=0:
         p.error('invalid training settings')
-    if (a.out/'history.csv').exists():
+    if a.out.exists() and any(a.out.iterdir()):
         p.error('output already exists')
     torch.set_num_threads(a.threads)
     torch.manual_seed(a.seed)
@@ -164,6 +183,32 @@ def main():
                         endpoint_strain_weight=a.endpoint_strain_weight,
                         direction_weight=a.direction_weight,rollout_steps=a.rollout_steps,
                         rollout_cap_factor=a.rollout_cap_factor,rollout_strain_limit=a.rollout_strain_limit)
+    selection_config=None
+    baseline_report=None
+    limits=None
+    if a.generation_every:
+        ck=torch.load(a.generation_baseline,map_location=a.device,weights_only=True)
+        bp=ck.get('provenance',{})
+        if (bp.get('paths_sha256')!=hashlib.sha256(a.paths.read_bytes()).hexdigest()
+            or bp.get('split_sha256')!=hashlib.sha256(a.split.read_bytes()).hexdigest()
+            or bp.get('cohort')!=a.cohort or ck['config']!=config
+            or any(ck['settings'].get(k)!=settings[k] for k in ('noise_scale','floor'))):
+            p.error('generation baseline must match cohort, data, split, architecture and noise settings')
+        generation_kwargs=dict(candidates=a.generation_candidates,steps=a.generation_steps,
+                               seed=a.generation_seed,cap_factor=a.generation_cap_factor,
+                               strain_limit=a.generation_strain_limit,reference_floor=.01,prediction_floor=1e-8)
+        # Constructing the baseline model must not change training initialization.
+        with torch.random.fork_rng(devices=[]):
+            baseline=PolarFlow(**ck['config']).to(a.device)
+        baseline.load_state_dict(ck['model'])
+        baseline_report=evaluate_generation(baseline,val,ck['settings'],**generation_kwargs)
+        limits=guardrails(baseline_report['summary'],a.generation_rmsd_factor,a.generation_strain_factor)
+        selection_config=dict(**generation_kwargs,every=a.generation_every,
+                              baseline_sha256=hashlib.sha256(a.generation_baseline.read_bytes()).hexdigest(),
+                              baseline_epoch=ck['epoch'],rmsd_factor=a.generation_rmsd_factor,
+                              strain_factor=a.generation_strain_factor,guardrails=limits)
+        del baseline,ck
+        print('generation baseline',baseline_report['summary'],'guardrails',limits,flush=True)
     model=PolarFlow(**config).to(a.device)
     optimizer=torch.optim.AdamW(model.parameters(),lr=a.lr)
     rng=random.Random(a.seed)
@@ -175,14 +220,34 @@ def main():
                     split_sha256=hashlib.sha256(a.split.read_bytes()).hexdigest() if a.split else None,
                     cohort=a.cohort,seed=a.seed,epochs=a.epochs,lr=a.lr,
                     train_paths=len(train),validation_paths=len(val),test_paths=len(test))
-    (a.out/'run_config.json').write_text(json.dumps(dict(provenance=provenance,model=config,settings=settings),indent=2))
+    (a.out/'run_config.json').write_text(json.dumps(dict(provenance=provenance,model=config,settings=settings,
+                                                        generation_selection=selection_config),indent=2))
     best=float('inf')
+    best_aux={}
+    best_generation=None
+    best_unconstrained=None
+    generation_history=[]
     def evaluate(rows):
-        return train_epoch(model,rows,settings,random.Random(a.seed+1),
+        eval_settings=dict(settings)
+        if selection_config:
+            # V1 gets the same auxiliary diagnostics without changing its objective.
+            eval_settings.update(endpoint_diagnostics=True,rollout_steps=a.rollout_steps,
+                                 rollout_cap_factor=a.rollout_cap_factor,rollout_strain_limit=a.rollout_strain_limit)
+        return train_epoch(model,rows,eval_settings,random.Random(a.seed+1),
                            torch.Generator(device=a.device).manual_seed(a.seed+1))
+    def save_checkpoint(filename, epoch, criterion, score, generation=None):
+        record=dict(model=model.state_dict(),config=config,settings=settings,
+                    epoch=epoch,provenance=provenance,
+                    selection=dict(criterion=criterion,score=score,protocol=selection_config))
+        if generation is not None:
+            record['generation_validation']=generation
+        torch.save(record,a.out/filename)
+    if selection_config:
+        (a.out/'generation_baseline.json').write_text(json.dumps(baseline_report,indent=2,allow_nan=False))
+        (a.out/'generation_checkpoints').mkdir()
     with (a.out/'history.csv').open('w',newline='') as f:
         keys=['loss','coordinate','strain','magnitude']
-        if augmented:
+        if augmented or selection_config:
             keys+=['reconstruction','endpoint_strain','direction']
         writer=csv.DictWriter(f,fieldnames=['epoch']+[s+'_'+k for s in ('train','val') for k in keys])
         writer.writeheader()
@@ -196,12 +261,47 @@ def main():
             score=(va or tr)['loss']
             if score<best:
                 best=score
-                torch.save(dict(model=model.state_dict(),config=config,settings=settings,
-                                epoch=epoch,provenance=provenance),a.out/'best.pt')
+                save_checkpoint('best.pt',epoch,'total',score)
+                save_checkpoint('best_total.pt',epoch,'total',score)
+            for key in ('direction','reconstruction'):
+                if key in va and va[key]<best_aux.get(key,float('inf')):
+                    best_aux[key]=va[key]
+                    save_checkpoint('best_'+key+'.pt',epoch,key,va[key])
+            if selection_config and (epoch%a.generation_every==0 or epoch==a.epochs):
+                report=evaluate_generation(model,val,settings,**generation_kwargs)
+                s=report['summary']
+                allowed=feasible(s,limits)
+                record=dict(epoch=epoch,feasible=allowed,**report)
+                with (a.out/'generation_history.jsonl').open('a',encoding='utf-8') as g:
+                    g.write(json.dumps(record,allow_nan=False)+'\n')
+                generation_history.append(dict(epoch=epoch,feasible=allowed,**s))
+                key=selection_key(s,epoch)
+                save_checkpoint(f'generation_checkpoints/epoch_{epoch:04d}.pt',epoch,'generation_snapshot',
+                                s['direction_score'],record)
+                if best_unconstrained is None or key>best_unconstrained[0]:
+                    best_unconstrained=(key,epoch)
+                    save_checkpoint('best_generation_unconstrained.pt',epoch,'generation_unconstrained',
+                                    s['direction_score'],record)
+                if allowed and (best_generation is None or key>best_generation[0]):
+                    best_generation=(key,epoch)
+                    save_checkpoint('best_generation.pt',epoch,'generation_feasible',s['direction_score'],record)
+                print('generation validation',epoch,s,'feasible',allowed,flush=True)
+    save_checkpoint('last.pt',a.epochs,'last',None)
+    if selection_config:
+        result=dict(protocol=selection_config,baseline=baseline_report['summary'],
+                    selected_epoch=best_generation[1] if best_generation else None,
+                    unconstrained_epoch=best_unconstrained[1] if best_unconstrained else None,
+                    status='selected' if best_generation else 'no_feasible_checkpoint',
+                    evaluations=generation_history)
+        (a.out/'generation_selection.json').write_text(json.dumps(result,indent=2,allow_nan=False))
+        print('generation selection',result['status'],result['selected_epoch'],flush=True)
     saved=torch.load(a.out/'best.pt',map_location=a.device,weights_only=True)
     model.load_state_dict(saved['model'])
     metrics=dict(best_epoch=saved['epoch'], train=evaluate(train), validation=evaluate(val),
                  test=evaluate(test), note='training objective, not generation success; augmented totals differ from baseline' if augmented else 'vector-field loss, not generation success')
+    if selection_config:
+        metrics['generation_selected_epoch']=best_generation[1] if best_generation else None
+        metrics['note']+='; train/validation/test objective metrics refer to best.pt (total), not best_generation.pt'
     (a.out/'metrics.json').write_text(json.dumps(metrics,indent=2))
 
 

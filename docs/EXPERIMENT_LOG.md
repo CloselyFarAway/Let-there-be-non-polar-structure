@@ -157,3 +157,7 @@ checkpoints and deterministic ties. Candidate-mode clustering and
 refinement are separate planned experiments, not a replacement for
 fixed-budget validation. See README and STAGE1_DIRECTION.md.
 Documentation only; no code changes or new experiments performed.
+
+## 2026-12-08 — Generation-aware checkpoint implementation
+
+Opt-in validation-only rollout selection, K=10, 64 Euler steps, cap 5, every 5 epochs. Same-cohort baseline calibration sets provisional RMSD and strain limits at 1.10 times baseline, requires full finite coverage. Save all evaluated epoch snapshots, total/auxiliary criteria, constrained and unconstrained direction maxima and final checkpoint. No feasible checkpoint is explicitly reported. Training objective, architecture and split unchanged; no symmetry loss or clustering. New regression tests added; local real-data runs pending. See STAGE1_DIRECTION.md.

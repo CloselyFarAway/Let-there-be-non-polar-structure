@@ -113,7 +113,7 @@ class PolarFlow(nn.Module):
     def loss(self, path, t, noise_scale=0.25, floor=0.01, lattice_weight=1.0,
              magnitude_weight=1.0, generator=None, reconstruction_weight=0.,
              endpoint_strain_weight=0., direction_weight=0., rollout_steps=8,
-             rollout_cap_factor=5., rollout_strain_limit=.30):
+             rollout_cap_factor=5., rollout_strain_limit=.30, endpoint_diagnostics=False):
         h = self.polar_context(path.z, path.polar, path.lattice)
         rms, maximum = self.scales(h, path.z)
         # Same learned, polar-only prior in training and inference.
@@ -132,7 +132,7 @@ class PolarFlow(nn.Module):
                                  for a in unique]).mean()
         total = coordinate + lattice_weight*strain + magnitude_weight*magnitude
         parts = dict(coordinate=coordinate, strain=strain, magnitude=magnitude)
-        if reconstruction_weight or endpoint_strain_weight or direction_weight:
+        if reconstruction_weight or endpoint_strain_weight or direction_weight or endpoint_diagnostics:
             pred = rollout(self, path.z, path.polar, path.lattice,
                            steps=rollout_steps, noise_scale=noise_scale, floor=floor,
                            cap_factor=rollout_cap_factor, strain_limit=rollout_strain_limit,

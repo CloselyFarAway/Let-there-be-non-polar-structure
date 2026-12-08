@@ -253,6 +253,8 @@ def main():
     report=dict(provenance=dict(benchmark_sha256=sha(a.benchmark),
                     checkpoints={name:sha(getattr(a,name)) for name in selected},
                     training_settings={name:saved[name]['settings'] for name in selected},
+                    checkpoint_epochs={name:saved[name]['epoch'] for name in selected},
+                    checkpoint_selection={name:saved[name].get('selection') for name in selected},
                     direction_definition='fixed-site unwrapped Cartesian; site target floor 0.01 Å; oracle is reference-only',
                     seed=a.seed,candidates=a.candidates,steps=a.steps,symprec=a.symprec,
                     min_distance=a.min_distance,cap_factor=a.cap_factor,strain_limit=a.strain_limit,

@@ -77,7 +77,7 @@ direction loss occurred at epoch 56, unlike its total-loss checkpoint at
 epoch 22. This is a selection mismatch hypothesis, not evidence that the
 epoch-56 checkpoint generates better structures (it was not saved).
 
-### Next — generation-aware checkpoint selection (design, not yet implemented)
+### Next — generation-aware checkpoint selection (implemented, runs pending)
 
 Keep the loss, architecture, split, optimizer and cap fixed. Every 5 epochs
 (and at the last epoch), evaluate a frozen model on the 22 Smidt validation
@@ -86,8 +86,12 @@ latent draws. The earlier K=5 proposal is retained as a low-cost option;
 K=10 is the proposed local-server pilot, fixed across epochs and variants.
 Select the epoch maximizing mean signed collective direction cosine over
 all raw draws, subject to prespecified reconstruction/strain and generation
-coverage guardrails. Save total-loss, direction-loss, reconstruction-loss,
-generation-selected and final checkpoints separately. Do not select on
+coverage guardrails. The opt-in implementation calibrates both limits on an
+existing same-cohort baseline using the same validation budget (provisional
+1.10 factors, full finite coverage). Save total-loss, direction-loss,
+reconstruction-loss, constrained and unconstrained generation-selected,
+every evaluated epoch, and final checkpoints separately. No feasible result
+means no best_generation.pt; do not silently relax guardrails. Do not select on
 Ricci or Smidt test. Exact ties need deterministic handling; near-optimal
 epochs can be retained as diagnostics, not retrospectively chosen by test
 performance.
