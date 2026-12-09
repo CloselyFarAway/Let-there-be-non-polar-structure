@@ -166,8 +166,9 @@ X_t=((1-t)xi+t U_*,t E_*), u=(U_*-xi,E_*).
 Compare q_U and q_E against endpoint-linear states first; Smidt archived
 fractional paths can already be linear, while log-strain may differ.
 A per-pair straight line does not establish an OT coupling. For future
-schedule ablation propose (1-t)^2; derive both state and velocity label
-together. Do not use sqrt(1-t) as a default (singular terminal derivative).
+schedule ablation retain linear as baseline. Positive terminal noise
+is the first alternative; quadratic is not presumed an improvement.
+Derive both state and velocity label together. See section 5.1.
 
 Implemented V1:
 L_U=mean_i ||(v_U-u_U)_i L_p||^2; L_E=||v_E-u_E||_F^2;
@@ -183,6 +184,42 @@ Training endpoint rollout: same xi, 8 Euler steps, cap 5, strain limit
 0.30. These are legacy pilot objectives, not dimensionally calibrated
 optima. The masked endpoint direction loss is not an instantaneous
 velocity loss or the full-site GS score.
+
+### 5.1 Schedule, contraction and terminal noise
+
+For a fixed known single-target coordinate path q_U and sigma(t)>0,
+the conditional oracle on the centered coordinate chart is
+
+~~~math
+v_U^*(U,t)=\dot q_U(t)+\frac{\dot\sigma(t)}{\sigma(t)}(U-q_U(t)).
+~~~
+
+For sigma=(1-t)^k, the Jacobian is -k/(1-t) I, so its norm diverges;
+k=2 increases its norm versus k=1 and strengthens contraction.
+Among power laws k>=1, linear has the smallest instantaneous norm,
+not necessarily the best learned-field performance or every possible
+schedule's optimum. Keep quadratic only as a secondary control.
+For fixed q and zero-mean xi, expected path action equals A_g[q]
+plus E||xi||_(g_U)^2 times integral dot_sigma^2 dt. Linear minimizes
+that term among schedules with the same start/end scale; factors
+are 1 for 1-t and 4/3 for (1-t)^2.
+
+Propose epsilon=sigma_min, sigma_e(t)=1-(1-epsilon)t,
+0<=epsilon<1. Coordinate label becomes qdot_U-(1-epsilon)xi.
+The terminal coordinate is U_*+epsilon xi; covariance is epsilon^2
+times centered prior covariance. Maximum oracle Jacobian norm for
+epsilon>0 is (1-epsilon)/epsilon. For Cartesian prior scales s_i,
+expected squared internal RMSD around the clean target is
+3 epsilon^2 (1-1/N) sum_i s_i^2/N.
+This is local spread around one parent, not evidence of multiple
+parent modes or nonpolar symmetry. E remains noiseless.
+Test epsilon=0 first, then a small positive value (proposed 0.05;
+calibrate with a predeclared displacement budget); no schedule value
+is selected yet. Keep legacy checkpoints at epsilon=0. An epsilon
+change needs matched path/velocity retraining, not only inference.
+First isolate in V1 (velocity plus existing magnitude head); V2/V3
+clean endpoint penalties may conflict with the noisy target law.
+No terminal noise implementation in this update.
 
 ## 6. Velocity field error — exact identities and open decomposition
 
@@ -273,32 +310,158 @@ quantitative decomposition remains open. A model can perfectly fit
 a poorly chosen path. Teacher-forced low error does not guarantee
 accurate on-policy rollouts.
 
-## 7. Path-level error propagation and endpoint residual
+## 7. Path-level error propagation and endpoint attribution
 
-For matched initial states, unprojected continuous learned flow
-and reference path X_ref(t), delta=Xhat-X_ref satisfies
+### 7.1 One-sided Lipschitz contraction (adopted)
 
-~~~math
-\dot\delta=[v(\widehat X,t)-v(X_{\rm ref},t)]
-+[v(X_{\rm ref},t)-\dot X_{\rm ref}].
-~~~
-
-The first term is off-path feedback, second local velocity defect.
-Under a Lipschitz bound K in g, Gronwall gives
+For reference q(t)=X_ref(t) (including the fixed noise draw) and learned
+unprojected flow Xhat, delta=Xhat-q and r(t)=v_theta(q,t)-qdot:
 
 ~~~math
-\|\delta(t)\|_g\le e^{Kt}\|\delta(0)\|_g+
-\int_0^t e^{K(t-s)}\|v(X_{\rm ref}(s),s)-\dot X_{\rm ref}(s)\|_gds.
+\dot\delta=v_\theta(\widehat X,t)-v_\theta(q,t)+r(t).
 ~~~
 
-Conditional bound only; no global K proven, no projection jumps or
-terminal singularity covered. Measure time-aligned path MSE integral
-and endpoint error against noisy reference (same initial xi), and
-separately clean archive path. Record coordinate/strain, direction,
-speed, action, length, projection corrections and near contacts.
-Numerical discrepancy uses a converged same-field same-initial-state
-solver reference, not the known target endpoint. A higher-order solver
-does not fix a biased field.
+In the fixed inner-product metric, assume for the relevant domain
+and almost all times
+
+~~~math
+\langle v_\theta(x,t)-v_\theta(y,t),x-y\rangle_g
+\le \mu_\theta(t)\|x-y\|_g^2.
+~~~
+
+By differentiating the squared norm (Dini derivative at zero) and
+integrating the scalar differential inequality,
+
+~~~math
+\|\delta(t)\|_g\le G_\theta(t,0)\|\delta(0)\|_g+
+\int_0^t G_\theta(t,s)\|r(s)\|_g\,ds,\quad
+G_\theta(t,s)=\exp\left(\int_s^t\mu_\theta(a)da\right).
+~~~
+
+Assume an integrable upper bound on each interval considered.
+Ordinary Lipschitz K is a conservative special upper bound, not
+a proof of expansion. For metric matrix M on the chosen chart,
+logarithmic norm of J is largest eigenvalue of sym(M^(1/2) J M^(-1/2)).
+No global learned-field bound is proven. Pairwise diagnostic
+mu_ij=<v_i-v_j,X_i-X_j>_g/||X_i-X_j||_g^2 at noncoincident states
+is observed contraction/expansion only; no global upper bound.
+Measure actual pair distance and pre/post projection correction too.
+
+For the single-target coordinate oracle in section 5.1, mu*=dot_sigma/sigma
+and delta_U(t)=sigma(t)/sigma(s) delta_U(s). Linear yields (1-t)/(1-s).
+All initial coordinate draws contract to one target for epsilon=0.
+Do not transfer this rate to the full coordinate-strain learned field
+or multi-parent marginal. With oracle as comparison field, the exact
+forced coordinate equation uses r_on=v_theta,U(Xhat,t)-v_U^*(Uhat,t),
+not teacher-forced r above. The kernel then attenuates earlier defects.
+For bounded ||r_on||<=B and sigma=1-t, the bound for the forcing is
+-B(1-t)log(1-t), tending to zero; relatively larger late sensitivity
+does NOT imply a nonzero endpoint error. All ideal oracle singular
+claims apply for t<1 with limits, not a finite regular terminal field.
+Projection and numerical errors are separate discrete effects.
+
+### 7.2 Linearized endpoint sensitivity and exact continuous identity
+
+For smooth v_theta, along q let J(t)=D_X v_theta(q(t),t) and
+state transition Phi(t,s) solve d_t Phi=J(t)Phi, Phi(s,s)=I.
+Taylor expansion gives delta_dot=J delta+r+O(||delta||_g^2) for
+locally bounded second derivatives. Thus for a matched start,
+
+~~~math
+\delta(T)\approx\int_0^T\Phi(T,s)r(s)\,ds.
+~~~
+
+The vector r_parallel=(a-||u||_g)n, r_perp=b from section 6.2 can
+be propagated separately in this linear approximation. Their norms
+do not add in quadrature at the endpoint; transport rotates/mixes
+components and different times can cancel. Keep initial mismatch term
+Phi(T,0)delta(0) if not matched, and quantify approximation residual.
+Do not assume a regular terminal Jacobian for the ideal zero-noise oracle.
+
+More generally, let H(T,s,x) be the exact learned ODE's endpoint flow
+from state x at s. Under differentiability/existence over the relevant
+interval, d_s H=-D_x H v_theta. The chain rule applied to H(T,s,q(s))
+gives the Alekseev–Gröbner (nonlinear variation-of-constants) identity:
+
+~~~math
+H(T,0,q(0))-q(T)=
+\int_0^T D_x H(T,s,q(s))[v_\theta(q(s),s)-\dot q(s)]\,ds.
+~~~
+
+Unlike the first-order Phi along q, D_x H follows the learned trajectory
+from each restart q(s). This is exact for a smooth unprojected field
+and absolutely continuous q; piecewise knots handled almost everywhere.
+The reference tangent is not a field label for arbitrary off-path states.
+This established theory motivates, but is not needed to prove, the
+discrete identity below. No derivative through hard projections assumed.
+
+### 7.3 Discrete reference restart attribution (adopted diagnostic)
+
+Freeze checkpoint, condition c, actual initial noise, solver, time grid
+and projection policy. Let F_j map a state at t_j to t_(j+1), including
+the actual deterministic step/projections. H_j=F_(S-1) o ... o F_j,
+H_S=identity. Evaluate A_j=H_j(q_j), where q_j is the known noisy
+conditional reference in the aligned chart, not an independently
+sampled reference. Reference restart must resume at absolute t_j,
+never re-noise, reset strain, reset time or recompute a target-based
+prior. Use the same maps on all suffixes, including failure policy.
+Do not project the restart state specially unless explicitly included
+in F_j and reported. The initial projection belongs to a separate
+initial-state contribution. If q_0 differs from actual starting
+state x_0, include A_init=H_0(x_0)-H_0(q_0).
+
+~~~math
+C_j=A_j-A_{j+1}
+=H_{j+1}(F_j(q_j))-H_{j+1}(q_{j+1}),
+\qquad
+\widehat X_S-q_S=A_{\rm init}+\sum_{j=0}^{S-1} C_j.
+~~~
+
+Proof: H_j=H_(j+1) o F_j. All adjacent A terms cancel, leaving
+H_0(q_0)-q_S, and adding initial mismatch gives actual endpoint.
+No linearity, differentiability or small-error assumption for this
+finite algebraic identity. Valid only when all required restarts/maps
+are defined in the same vector chart. It is a discrete analogue of
+transported local defects (Lady Windermere's fan), not a novel theorem.
+The local defect F_j(q_j)-q_(j+1) includes model, discretization,
+reference/path and projection differences. Not a unique causal
+attribution or a pure velocity error decomposition.
+
+Use a coarse restart grid first (8 windows on 64 steps, boundaries
+0,8,...,64). Define C_[a,b]=A_a-A_b, exactly telescoping over the
+chosen partition. Baseline 64 plus suffix lengths 56+48+40+32+24+16+8
+=288 field calls per draw for Euler, excluding auxiliary diagnostics;
+full 64-step restart grid costs 2080 calls per draw. Reuse endpoints.
+Record vector contributions in U,E and metric norms, raw Å and strain,
+closure residual, coverage, and signed endpoint projections
+p_j=<C_j,delta_S>_g/||delta_S||_g^2 (include initial term; undefined
+for zero endpoint norm). Signed shares can be negative or >1.
+No interpretation of sum ||C_j||^2 as total error; cross terms matter.
+Report noisy-reference vs clean target separately if epsilon>0:
+q_S-X_* = (epsilon xi,0) adds a distinct terminal-spread residual.
+
+For nonlinear directional attribution, local discrete defect d_j
+may be split into selected parallel/perpendicular or species components
+only with a declared reference direction (e.g., time-window reference
+secant, distinct from instantaneous u). Propagate each using a
+directional finite difference/JVP of H at q_(j+1), validate linear
+reconstruction against C_j. Optional ordered finite interventions
+give an exact partition for the chosen order but interactions make
+the split order-dependent; do not equate it to instantaneous error.
+Start with restart vector contributions before expensive derivatives.
+A same-field refined solver reference diagnoses integration error;
+Smidt noisy archive reference diagnoses combined structural error.
+These comparisons answer different questions.
+
+Use independent controls: compare signed contributions vs unsigned
+local defect magnitudes, unpropagated signed sums, time-shuffled
+contributions/perturbations and matched-norm perturbations; test
+whether inferred timing predicts independent interventions or
+improvements on held-out development groups. Telescoping closure by
+itself proves only algebra, not a predictive mechanism or better
+generator. Reproduce initial endpoints with legacy maps, report
+failed suffixes rather than fabricate zero contributions. No reference
+restart during deployed generation; these labels use known targets.
 
 For random Dhat at fixed c and single known target D*, fixed metric:
 
@@ -349,6 +512,11 @@ Proposed modules (names provisional):
   covariance helpers; no changes to existing loss.
 - velocity_diagnostics.py: target projection decomposition, signed
   cosine/speed, zero handling, closure, per-species/time-bin summaries.
+- contraction.py: observed pairwise one-sided Lipschitz quotient,
+  oracle contraction/covariance tests and projection-aware distances.
+- path_attribution.py: absolute-time deterministic suffix rollout,
+  reference restarts, vector telescoping and closure/initial mismatch,
+  optional directional finite differences later.
 - audit_flow.py: read existing trajectory/split/checkpoint artifacts;
   fixed latent bank, teacher-forced and on-policy audit, save unwrapped
   U,E and timestamps, raw predictions/targets, metric components,
@@ -375,6 +543,10 @@ float64 closure/round trip tolerance provisional 1e-10 relative and
 1e-12 absolute where well-conditioned, record condition numbers.
 Check exact legacy sampling regression for fixed seed/settings and
 no change in model parameters/RNG in diagnostic evaluation.
+Test contraction oracle for linear and positive terminal noise; bounded
+forcing limit; telescoping on nonlinear maps, unequal starts, projection
+and grouped windows; exact continuous identity on analytical fields.
+Test vector closure and separate failure reporting, not just scalar norms.
 No real-data performance claim before these tests.
 
 ### Gate B — existing-checkpoint numerical audit (no retraining)
@@ -397,7 +569,12 @@ numerical tolerance proposal, not physical acceptance. If not converged,
 increase resolution or use a controlled adaptive reference solver.
 Use common evaluation times including archive knots for path comparison,
 do not silently discard failed samples. Report macro per-path statistics,
-individual difficult cases and time bins. No model selection on Ricci.
+individual difficult cases and time bins. Add 8-window reference
+restart attribution on fixed Euler64 and matched draws, then refine
+selected windows using development data only. Compare actual contraction,
+teacher-forced defect, signed endpoint contribution, solver-only vs
+archive-reference attribution. Keep initial clipping separate.
+No model selection on Ricci.
 
 ### Gate C — first controlled refit (only after A/B)
 
@@ -412,7 +589,7 @@ individual difficult cases and time bins. No model selection on Ricci.
    species-dependent noise, and separately zero-noise control. Keep a
    fixed common scale estimator for isolating covariance effect; test
    joint learned prior later if justified.
-4. Only then test smooth noise schedule and gamma/ell calibration,
+4. Only then test positive terminal noise (V1 first) and gamma/ell calibration,
    one variable at a time. Record normalized component/gradient
    contributions; don't infer optimal weights from units alone.
 5. Re-evaluate V2/V3 endpoint supervision and any proposed instantaneous
@@ -468,4 +645,56 @@ convergence tolerances, module names, control order and seed choices.
 Open: deeper quantitative attribution of velocity field error, metric
 calibration, prior/path/solver choice, representation proof, objective
 weights and architecture, clustering/branching and GAN specification.
+Adopt one-sided Lipschitz analysis, discrete reference restart attribution
+and continuous sensitivity as diagnostics; positive terminal noise is
+a proposed refit, not an adopted default. Generic identities are established
+mathematics. Study flow-history-conditioned residual refinement only after
+A/B/C: reference-dependent attribution may supervise a predictor but must
+not be an inference input. Test reference-free velocity variation,
+contraction, action and disagreement features against an endpoint-only
+supervised residual baseline; out-of-fold CFM outputs for refinement
+training where feasible. GAN remains open.
 Existing checkpoints unchanged; no tests or new fits run in this commit.
+
+## Literature and attribution of error analysis (2026-12-09)
+
+The earlier project derivations were made from the state/flow equations,
+not copied from a specific paper. Subsequent literature review identifies
+established mathematical antecedents. Do not claim the generic
+variational equation or telescoping identity as a new theorem.
+
+- Hairer, Nørsett & Wanner (1993), *Solving Ordinary Differential
+  Equations I: Nonstiff Problems*, 2nd ed.,
+  [doi:10.1007/978-3-540-78862-1](https://doi.org/10.1007/978-3-540-78862-1).
+  Classical ODE perturbation/error transport; section I.14, Theorem 14.5
+  (Alekseev–Gröbner nonlinear variation-of-constants formula).
+- [Advanced Numerical Analysis, EPFL lecture notes, 2015](https://www.epfl.ch/labs/anchp/wp-content/uploads/2018/05/AdvancedNA2015.pdf),
+  chapter 2, Fig. 2.1 and Remark 2.17 / Definition 2.18:
+  Lady Windermere's fan and logarithmic norm for damped error transport.
+- [Optimal Parameters for Numerical Solvers of PDEs (2023)](https://doi.org/10.1007/s10915-023-02324-0),
+  Lemma 1: nonlinear perturbation formula.
+- Songheng Yin (2026), [Spatial Transport of Integration Error in
+  Generative ODEs](https://arxiv.org/abs/2607.16361), preprint, sections 6,
+  Appendix A.2/B.2: signed truncation residuals propagated through
+  linearized learned dynamics and perturbation tests. Closely related,
+  but its reference is a fine solve of the SAME model from the same
+  noise, not a known material target/archived conditional path.
+- Xia et al. (2024), [Towards More Accurate Diffusion Model Acceleration
+  with A Timestep Tuner](https://openaccess.thecvf.com/content/CVPR2024/html/Xia_Towards_More_Accurate_Diffusion_Model_Acceleration_with_A_Timestep_Tuner_CVPR_2024_paper.html):
+  sampling-distribution drift from accumulated discretization error.
+- [Flow Matching for Generative Modeling](https://arxiv.org/abs/2210.02747),
+  Lipman et al. (2023): conditional Gaussian path with positive terminal
+  scale. The project uses an adapted centered species-dependent prior,
+  not the original isotropic full-dimensional setup.
+
+The proposed material-specific application is reference-path-based
+diagnosis of coordinate/strain error transport, species-resolved
+longitudinal/transverse contributions and downstream reference-free
+residual refinement. No claim of first use or established novelty:
+a targeted search identified the above related work, not an exhaustive
+systematic review. The generic identity is elementary and exact;
+scientific contribution requires empirical evidence beyond closure.
+The EPFL notes were inspected as extracted text; page-image retrieval
+failed, as did direct retrieval of the original FM PDF. Yin's online
+text and the nonlinear perturbation lemma were inspected.
+

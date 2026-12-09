@@ -78,6 +78,44 @@ velocity error taxonomy and quantitative attribution remain open.
 See the specification for prior covariance, exact CFM risk decomposition,
 lattice gauge, path error propagation, and verification protocol.
 
+### Error transport and attribution — literature-grounded extension
+
+Adopt the one-sided Lipschitz/logarithmic norm bound rather than relying
+only on a nonnegative Lipschitz constant. Single-target coordinate
+oracle: mu=dot_sigma/sigma, pair distance scales by sigma(t)/sigma(s).
+This explains ideal zero-terminal-noise collapse, not learned-field or
+multi-parent contraction. Linear remains baseline; positive terminal
+noise is a proposed controlled V1 refit, with explicit accuracy/spread
+trade-off. Do not change existing checkpoints.
+
+Use classical variational sensitivity / Alekseev–Gröbner and Lady
+Windermere's fan as mathematical foundations. For deterministic step
+maps F_j, suffix H_j and noisy archive reference q_j,
+
+~~~math
+C_j=H_j(q_j)-H_{j+1}(q_{j+1}),\quad
+\widehat X_S-q_S=A_{\rm init}+\sum_j C_j.
+~~~
+
+A_init accounts for any mismatch at the actual starting state. Exact
+vector telescoping, not additive squared error or a unique causal
+partition. Analyze 8 windows first, fixed checkpoints/noise/grid,
+record contraction, projection corrections and signed contributions.
+Known reference states are for diagnostic evaluation only, never
+deployment inputs. Compare same-field numerical reference with
+archived material path to distinguish different error sources.
+
+Literature: [Hairer et al. (1993)](https://doi.org/10.1007/978-3-540-78862-1),
+[EPFL numerical analysis notes](https://www.epfl.ch/labs/anchp/wp-content/uploads/2018/05/AdvancedNA2015.pdf)
+(Fig. 2.1, logarithmic norm), [Yin (2026) preprint](https://arxiv.org/abs/2607.16361)
+on signed spatial integration-error transport in generative ODEs.
+The generic mathematical identities have precedents; our proposed
+application is aligned crystal deformation and error-informed
+refinement, not a claim of a novel general theorem. See
+[specification sections 5–7 and literature notes](docs/STAGE1_SPECIFICATION.md).
+Exact identities still need code tests; learned-field behavior,
+scientific added value and GAN benefit remain empirical questions.
+
 ### Historical Stage 1 and Stage 1.5 pilot results
 
 Stage 1 pilot executed: 200 verified Smidt smooth static paths (2,000 frames),

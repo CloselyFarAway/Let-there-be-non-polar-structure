@@ -178,3 +178,15 @@ with existing checkpoints; then controlled refits; branching/clustering
 and GAN deferred. Ricci 15 is reused development data; independent set
 can be built later. See STAGE1_SPECIFICATION.md for proposed implementation,
 assumptions and gates. Documentation-only; no tests or fitting performed.
+
+## 2026-12-09 — Literature review and error-transport specification
+
+Classical variational/Gröbner–Alekseev and Lady Windermere fan precedents
+identified; Yin (2026) generative ODE integration-error preprint is closely
+related but uses same-field numerical reference. Adopt one-sided
+Lipschitz/log norm, linear baseline, positive terminal-noise controlled
+V1 proposal, reference restart telescoping (including initial mismatch),
+and signed temporal attribution with nonlinear/causal limits. Add
+contraction and path attribution tests to Gates A/B; reference-dependent
+labels cannot be inference inputs. No novelty claim for generic identity.
+README and specification updated; no model code or fitting changed.
