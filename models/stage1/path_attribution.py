@@ -1,4 +1,5 @@
 """Deterministic nonlinear suffix attribution and optional tangent probes."""
+import torch
 from .deformation_metric import add,sub,scale
 from .velocity_diagnostics import split_defect
 from .flow import center
@@ -100,7 +101,16 @@ def attribute(step,reference,actual_initial,actual_endpoint,boundaries,metric,z,
                 closure=metric.norm(sub(total,delta)),windows=rows,
                 unpropagated=describe(metric,unprop,z),
                 unpropagated_plus_initial_error=metric.norm(sub(add(unprop,initial),delta)))
+    def comparison(x):
+        y=add(x,initial)
+        n=metric.norm(delta)
+        m=metric.norm(y)
+        return dict(cosine=metric.inner(y,delta)/(m*n) if min(m,n)>1e-8 else None,
+                    relative_error=metric.norm(sub(y,delta))/n if n>1e-8 else None,
+                    norm_ratio=m/n if n>1e-8 else None)
+    result['unpropagated_comparison']=comparison(unprop)
     if tangent_eps is not None:
+        result['tangent_comparison']=comparison(tangent_total)
         result['tangent_sum']=describe(metric,tangent_total,z)
         result['tangent_plus_initial_error']=metric.norm(sub(add(tangent_total,initial),delta))
     return result

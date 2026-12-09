@@ -503,7 +503,7 @@ The 1.10 guardrails are researcher choices, not physics. Preserve this
 policy for initial comparisons and report other measures without
 post-hoc selecting on Ricci. No feasible checkpoint is a valid outcome.
 
-## 9. Next code work — ordered gates (not implemented)
+## 9. Ordered verification gates — core implementation added
 
 ### Gate A — non-mutating mathematics/diagnostics before fitting
 
@@ -698,3 +698,15 @@ The EPFL notes were inspected as extracted text; page-image retrieval
 failed, as did direct retrieval of the original FM PDF. Yin's online
 text and the nonlinear perturbation lemma were inspected.
 
+
+## Implementation status (2026-12-09)
+
+Core diagnostics, shared solver maps, nonlinear suffix attribution,
+optional finite-difference window/secant and centered species-source
+transport, validation audit CLI, and positive terminal-noise/linear path/
+uniform-prior V1 refit options added. See [STAGE1_AUDIT.md](STAGE1_AUDIT.md).
+Original gates remain scientific acceptance criteria, not completed claims.
+No action regularization, full Jacobian proof, fixed-prior estimator,
+branching, clustering or GAN. Uniform option matches instantaneous noise
+power but still uses jointly learned scales; frozen-scale control pending.
+Tests added; real-data runs pending.

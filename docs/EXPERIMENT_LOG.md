@@ -190,3 +190,12 @@ and signed temporal attribution with nonlinear/causal limits. Add
 contraction and path attribution tests to Gates A/B; reference-dependent
 labels cannot be inference inputs. No novelty claim for generic identity.
 README and specification updated; no model code or fitting changed.
+
+## 2026-12-09 — Core mathematical diagnostic implementation
+
+Shared absolute-time Euler/Heun/RK4 map, deformation metric/action,
+velocity projection, observed contraction, reference restart and optional
+window secant/source finite difference transport, validation audit CLI,
+controlled sigma_min/path/prior options. Legacy defaults retained; no GAN
+or new objective regularizer. Synthetic tests added, actual Smidt audit
+and new fitting pending. See STAGE1_AUDIT.md.

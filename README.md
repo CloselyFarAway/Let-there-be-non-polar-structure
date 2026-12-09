@@ -44,7 +44,7 @@ frozen exploratory baselines.
 | Stage 1 trajectory CFM / cap study | Pilot complete |
 | Stage 1.5 direction loss / generation-aware selection | Pilot complete |
 | Deformation-space mathematical specification | Current |
-| Oracle, representation, velocity diagnostics and solver audit | Next; implementation pending |
+| Oracle, representation, velocity diagnostics and solver audit | Core implementation added; tests and real-data audit pending |
 | Controlled prior/path/metric refits | After audits |
 | Candidate convergence / optional branching | Deferred |
 | Stage 2 residual refinement / GAN | Design open |
@@ -220,11 +220,12 @@ physical pathways or efficacy of branching. Checkpoint snapshots are
 not trajectory branch points. All results are single-seed development
 experiments. Keep V1/V2/V3 and GS checkpoints unchanged.
 
-### Immediate next work (no training yet)
+### Immediate next work — run the implemented mathematical audit
 
-Implement optional deformation metric, instantaneous longitudinal/
-transverse diagnostics, analytical oracle/representation tests and
-matched-initial-state solver convergence audit on existing checkpoints.
+Core optional deformation metric, instantaneous longitudinal/transverse
+analysis, contraction, nonlinear restart and matched-initial-state solver
+comparisons are implemented. Run synthetic tests, then audit existing
+checkpoints; no real-data validation performed in this commit.
 Preserve legacy defaults and compare raw displacement/strain components.
 After these gates, controlled refits: deterministic regression comparator,
 archive vs endpoint-linear path if genuinely different, matched-power
@@ -281,3 +282,10 @@ derived paths and audits: `data/generated/`; checkpoints and metrics:
 `outputs/`. Never commit keys or large downloaded archives. Keep the pinned
 source revision and hash. A nonpolar point group is a screening criterion,
 not proof of ferroelectric switching, a valid parent embedding, or stability.
+
+## Mathematical audit execution
+
+See [STAGE1_AUDIT.md](docs/STAGE1_AUDIT.md) for test commands, smoke run,
+fixed-checkpoint six-model audit, optional numerical and directional
+transport diagnostics, and controlled sigma_min/path/prior refits.
+No Stage 2 code yet. Existing checkpoints remain compatible.
