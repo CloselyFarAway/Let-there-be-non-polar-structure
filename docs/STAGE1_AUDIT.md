@@ -93,3 +93,19 @@ ell/gamma are diagnostics; legacy lattice_weight remains training knob.
 Further calibration, fixed prior, regression comparator, full basis
 network audit and independently controlled transport interventions
 remain next work; no learned field/novelty claim.
+
+### Optional instantaneous error transport
+
+Use --solver euler --windows 64 --steps 64 --tangent-eps 0.05
+--instantaneous-transport only on a small predeclared pilot first.
+At each step, the local defect is split into h times the instantaneous
+parallel/perpendicular velocity residual, reference quadrature residual,
+and post-Euler projection correction. This local vector partition is
+exact up to arithmetic; suffix central differences are only first-order
+transport, with measured closure against the full response. Unlike the
+8-window secant probe, this uses the actual conditional velocity tangent.
+For a zero target direction the whole velocity residual is separate.
+This option is intentionally not default (many thousands of calls/draw).
+Numerical-reference attribution continues to use window secants.
+summary.json also contains macro_time and macro_windows (path means,
+finite-only), while raw draw coverage and per-path results remain visible.

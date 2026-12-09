@@ -110,6 +110,19 @@ class SpecificationTests(unittest.TestCase):
         self.assertAlmostEqual(sum(shares)+r['initial_signed_share'],1.,places=10)
         self.assertIn('tangent_sources',r['windows'][0])
 
+    def test_instantaneous_euler_partition(self):
+        refs,targets=zip(*(conditional_state(self.path,i/4,self.xi) for i in range(5)))
+        def field(x,e,t):
+            return center(x.square()),e*.1
+        step=lambda x,i:flow_step(field,x,i,4,self.l,None,None)
+        actual=integrate(step,refs[0],0,4)['endpoint']
+        r=attribute(step,refs,refs[0],actual,list(range(5)),self.metric,self.z,.05,
+                    instantaneous=[(field(*refs[i],i/4),targets[i]) for i in range(4)])
+        self.assertLess(r['closure'],1e-12)
+        for w in r['windows']:
+            self.assertLess(w['instantaneous_local_closure'],1e-12)
+            self.assertIn('instantaneous_euler_transport',w)
+
     def test_legacy_euler_exact(self):
         model=self.model;p=self.path
         h=model.polar_context(p.z,p.polar,p.lattice)

@@ -30,7 +30,7 @@ def describe(metric,state,z):
 
 
 def attribute(step,reference,actual_initial,actual_endpoint,boundaries,metric,z,
-              tangent_eps=None,source_transport=False):
+              tangent_eps=None,source_transport=False,instantaneous=None):
     """Exact vector closure using the very same absolute-time step maps.
 
     With tangent_eps, central differences of the suffix map transport the
@@ -39,6 +39,8 @@ def attribute(step,reference,actual_initial,actual_endpoint,boundaries,metric,z,
     masks (gauge compensation changes other sites).
     """
     S=len(reference)-1
+    if instantaneous is not None and (tangent_eps is None or len(boundaries)!=S+1 or len(instantaneous)!=S):
+        raise ValueError('instantaneous transport requires every Euler step and tangent epsilon')
     if boundaries[0]!=0 or boundaries[-1]!=S or any(b<=a for a,b in zip(boundaries,boundaries[1:])):
         raise ValueError('invalid restart partition')
     suffix={S:reference[S]}
@@ -81,6 +83,31 @@ def attribute(step,reference,actual_initial,actual_endpoint,boundaries,metric,z,
                 row['tangent_secant_parallel']=describe(metric,par,z)
                 row['tangent_secant_perpendicular']=describe(metric,perp,z)
                 row['tangent_split_closure']=metric.norm(sub(add(par,perp),response_all))
+            if instantaneous is not None:
+                # Exactly split the local Euler defect: h*(v-u), the
+                # conditional path quadrature residual, and post-step projection.
+                v,u=instantaneous[a]
+                pre=add(reference[a],scale(v,1/S))
+                tangent_defect=scale(sub(v,u),1/S)
+                quad=sub(add(reference[a],scale(u,1/S)),reference[b])
+                projection=sub(integrate(step,reference[a],a,b)['endpoint'],pre)
+                parts=split_defect(metric,tangent_defect,u)
+                vectors={'path_quadrature':quad,'projection':projection}
+                if parts is None:
+                    vectors['undefined_direction_velocity']=tangent_defect
+                else:
+                    vectors.update(velocity_parallel=parts[0],velocity_perpendicular=parts[1])
+                local_sum=scale(local,0.)
+                propagated_sum=scale(local,0.)
+                transported={}
+                for key,d in vectors.items():
+                    local_sum=add(local_sum,d)
+                    out=response(reference[b],d,b)
+                    propagated_sum=add(propagated_sum,out)
+                    transported[key]=dict(injected=describe(metric,d,z),propagated=describe(metric,out,z))
+                row['instantaneous_euler_transport']=transported
+                row['instantaneous_local_closure']=metric.norm(sub(local_sum,local))
+                row['instantaneous_tangent_closure']=metric.norm(sub(propagated_sum,response_all))
             if source_transport:
                 sources={}
                 source_sum=scale(local,0.)

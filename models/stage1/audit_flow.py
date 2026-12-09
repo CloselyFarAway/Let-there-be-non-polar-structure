@@ -97,6 +97,8 @@ def audit_path(model,path,meta,settings,args,draw_file,contraction_file):
         return v
     step=make_step(field,path,caps,strain_limit,args.steps,args.solver)
     records=[]
+    time_records=[]
+    window_records=[]
     contraction_draws=[]
     for k in range(args.candidates):
         seed=draw_seed(args.seed,meta['path_id'],k)
@@ -137,7 +139,8 @@ def audit_path(model,path,meta,settings,args,draw_file,contraction_file):
                           conditional_error=path_error(metric,states,refs),
                           terminal_spread=metric.raw(sub(refs[-1],clean[-1])),
                           structural_attribution=attribute(step,refs,initial,states[-1],
-                              boundaries,metric,path.z,args.tangent_eps,args.source_transport))
+                              boundaries,metric,path.z,args.tangent_eps,args.source_transport,
+                              list(zip(teacher,targets[:-1])) if getattr(args,'instantaneous_transport',False) else None))
             # Core finite result counts separately from optional numerical diagnostics.
             record['finite']=True
             contraction_draws.append((k+1,states,velocities))
@@ -187,6 +190,9 @@ def audit_path(model,path,meta,settings,args,draw_file,contraction_file):
             record['solver_sweep']=sweep
         append(draw_file,record)
         records.append(summary_draw(record))
+        if record['finite']:
+            time_records.append(record['time_diagnostics'])
+            window_records.append(record['structural_attribution']['windows'])
     contraction=pairwise_contraction(metric,contraction_draws)
     for row in contraction:
         append(contraction_file,dict(path_id=meta['path_id'],t=times[row['step']],**row))
@@ -200,9 +206,22 @@ def audit_path(model,path,meta,settings,args,draw_file,contraction_file):
                    negative_mu_rate=average([float(r[c]['mu']<0) for r in group if r[c]['mu'] is not None]))
             for c in ('joint','coordinate','strain')}))
     ok=[r for r in records if r is not None]
+    time_summary=[]
+    for j,t in enumerate(times[:-1]):
+        group=[r[j] for r in time_records]
+        time_summary.append(dict(t=t,finite=len(group),**{mode:{c:{key:average([r[mode][c][key] for r in group]) for key in ('error2','longitudinal2','transverse2','cosine','speed_ratio','projection_ratio','negative_projection','closure')} for c in ('joint','coordinate','strain')} for mode in ('teacher','on_policy')}))
+    window_summary=[]
+    for j,(lo,hi) in enumerate(zip(boundaries,boundaries[1:])):
+        group=[r[j] for r in window_records]
+        window_summary.append(dict(start_step=lo,end_step=hi,finite=len(group),
+            mean_contribution_norm=average([r['contribution']['norm'] for r in group]),
+            mean_local_defect_norm=average([r['local_defect']['norm'] for r in group]),
+            mean_signed_share=average([r['signed_share'] for r in group]),
+            mean_tangent_relative_error=average([r.get('tangent_relative_error') for r in group])))
     result=dict(path_id=meta['path_id'],mpid=meta['mpid'],formula=meta['formula'],
                 atoms=len(path.z),attempts=args.candidates,finite=len(ok),
-                archive_vs_linear=archive_vs_linear,contraction=by_time,
+                archive_vs_linear=archive_vs_linear,contraction=by_time,time_summary=time_summary,
+                window_summary=window_summary,
                 mean={key:average([r[key] for r in ok]) for key in ok[0]} if ok else {},
                 numerical_attempts=len(ok) if args.numerical_refinement else 0,
                 numerical_converged=sum(r['numerical_converged'] is True for r in ok))
@@ -233,6 +252,7 @@ def main():
     p.add_argument('--solver-sweep',action='store_true')
     p.add_argument('--tangent-eps',type=float,help='optional central-difference scale, e.g. 0.05')
     p.add_argument('--source-transport',action='store_true',help='extra species/strain source probes; requires tangent-eps')
+    p.add_argument('--instantaneous-transport',action='store_true',help='expensive Euler-step velocity transport; requires windows=steps, tangent-eps')
     p.add_argument('--limit-paths',type=int,default=0,help='positive value marks a smoke run; first validation paths only')
     a=p.parse_args()
     if not 1<=a.windows<=a.steps or min(a.candidates,a.threads)<1 or a.limit_paths<0 or a.numerical_refinement not in (0,) and a.numerical_refinement<2:
@@ -242,6 +262,8 @@ def main():
         or (a.tangent_eps is not None and not 0<a.tangent_eps<=1)
         or (a.source_transport and a.tangent_eps is None)):
         p.error('invalid metric/solver/transport settings')
+    if a.instantaneous_transport and (a.solver!='euler' or a.windows!=a.steps or a.tangent_eps is None):
+        p.error('instantaneous transport requires Euler, --windows equal to --steps and --tangent-eps')
     if a.out.exists() and any(a.out.iterdir()):
         p.error('output directory is not empty')
     torch.set_num_threads(a.threads)
@@ -274,7 +296,15 @@ def main():
             results.append(r)
             print(meta['path_id'],r['finite'],r['attempts'],r['mean'],flush=True)
     keys=sorted({k for r in results for k in r['mean']})
-    summary=dict(protocol=protocol,paths=results,attempts=sum(r['attempts'] for r in results),
+    macro_time=[]
+    for j,t in enumerate(protocol['times'][:-1]):
+        rows=[r['time_summary'][j] for r in results]
+        macro_time.append(dict(t=t,**{mode:{c:{key:average([r[mode][c][key] for r in rows]) for key in ('error2','longitudinal2','transverse2','cosine','speed_ratio','projection_ratio','negative_projection','closure')} for c in ('joint','coordinate','strain')} for mode in ('teacher','on_policy')}))
+    macro_windows=[]
+    for j,(lo,hi) in enumerate(zip(protocol['attribution_boundaries'],protocol['attribution_boundaries'][1:])):
+        rows=[r['window_summary'][j] for r in results]
+        macro_windows.append(dict(start_step=lo,end_step=hi,**{key:average([r[key] for r in rows]) for key in ('mean_contribution_norm','mean_local_defect_norm','mean_signed_share','mean_tangent_relative_error')}))
+    summary=dict(protocol=protocol,paths=results,macro_time=macro_time,macro_windows=macro_windows,attempts=sum(r['attempts'] for r in results),
                  finite=sum(r['finite'] for r in results),numerical_attempts=sum(r['numerical_attempts'] for r in results),
                  numerical_converged=sum(r['numerical_converged'] for r in results),
                  macro={k:average([r['mean'].get(k) for r in results]) for k in keys})
