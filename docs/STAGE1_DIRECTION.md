@@ -237,7 +237,7 @@ best_generation.pt (only if feasible), last.pt. metrics.json continues
 to describe the legacy total-loss checkpoint; do not mistake these
 metrics for generation-selected results. Retain all sampled epochs for
 validation-only sensitivity analysis. No use of Ricci or Smidt test
-for checkpoint selection. The actual runs and regression tests are pending.
+for checkpoint selection. The GS runs and Ricci generation are complete (README); independent regression test execution is not established here.
 
 If generation_selection.json reports selected, evaluate locked checkpoints
 with the existing evaluate_flow command, e.g.:
@@ -246,3 +246,14 @@ with the existing evaluate_flow command, e.g.:
 
 Repeat for V1/V2, using their corresponding directories. Report both
 constrained and unconstrained diagnostics, but do not select using Ricci.
+
+## 2026-12-09 — GS result and specification decision
+
+V1/V2/V3 selected epochs 70/65/100, Ricci mean cosine
+0.21454/0.33346/0.32104, mean RMSD 0.34092/0.32438/0.32668 Å.
+V2 epoch 40 unconstrained maximum exceeded the strain guardrail; epoch 65
+was feasible selection. No nonpolar success. First-ten mutual cosine
+0.82548/0.85536/0.91033; centroid beat no oracle best-of-10 candidate.
+Retain all models and results; no Ricci-based checkpoint selection.
+Next: standalone mathematical specification and numerical audit, not
+candidate clustering/branching or GAN. See [STAGE1_SPECIFICATION.md](STAGE1_SPECIFICATION.md).

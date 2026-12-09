@@ -1,6 +1,6 @@
 # Let there be non-polar structure
 
-**Research project | current status: 2026-12-08**
+**Research project | current status: 2026-12-09 — mathematical specification before Stage 2**
 
 Discover plausible nonpolar reference structures from known polar crystals
 using scientifically informed stochastic generation and low-cost
@@ -22,12 +22,63 @@ model does not yet establish physical validity or discovery performance.
 **Do not fix Stage 2 reconstruction loss in advance.** Measure Stage 1
 reconstruction and nonpolar validity independently, then decide whether
 the GAN uses no, weak, or stronger set/best-of-K reconstruction. Retain
-one-to-many generation. Mathematical formulation and proofs of the
-integrated model are a dedicated task after the GAN architecture is fixed.
+one-to-many generation. Mathematical specification and verification of the standalone CFM now
+precede Stage 2 design. The integrated model will receive a separate
+specification. Retain the CrystalFlow/DiffCSP-inspired architecture as a
+starting point, not as a proof of the adapted flow's properties.
 
 [Scientific motivation, hypotheses, paper outline and references](docs/RESEARCH.md)
 
-## 2. Current step — Stage 1.5: Direction-aware Flow Matching
+## 2. Current step — Stage 1 / 1.5 mathematical specification (pre-Stage 2)
+
+**Current priority:** establish the mathematical basis of the conditional
+deformation flow; verify the unbranched generator before further fitting,
+candidate convergence, branching or GAN design. The previous models are
+frozen exploratory baselines.
+
+[Current mathematical specification and next experiment gates](docs/STAGE1_SPECIFICATION.md)
+
+| Work | Status |
+| --- | --- |
+| Seed paths, cohorts, development benchmark | Pilot complete |
+| Stage 1 trajectory CFM / cap study | Pilot complete |
+| Stage 1.5 direction loss / generation-aware selection | Pilot complete |
+| Deformation-space mathematical specification | Current |
+| Oracle, representation, velocity diagnostics and solver audit | Next; implementation pending |
+| Controlled prior/path/metric refits | After audits |
+| Candidate convergence / optional branching | Deferred |
+| Stage 2 residual refinement / GAN | Design open |
+| Independent final evaluation, MP screening, DFT | Later |
+
+### Adopted mathematical foundation
+
+For X=(U,E), centered unwrapped fractional displacement and symmetric
+relative log-strain in the polar reference cell, adopt
+
+~~~math
+\|\delta X\|_g^2=\frac{\|\delta U L_p\|_F^2}{N\ell^2}+\gamma\|\delta E\|_F^2,
+\qquad \mathcal A_g[X]=\int_0^1\|\dot X_t\|_g^2dt.
+~~~
+
+Keep species-dependent noise covariance separate from the metric cost.
+Adopt instantaneous velocity decomposition for nonzero u_t:
+
+~~~math
+n_t=u_t/\|u_t\|_g,\quad a_t=\langle v_\theta,n_t\rangle_g,\quad
+b_t=v_\theta-a_tn_t,\quad
+\|v_\theta-u_t\|_g^2=(a_t-\|u_t\|_g)^2+\|b_t\|_g^2.
+~~~
+
+Measure longitudinal error (including sign reversal), transverse error,
+signed cosine, speed and coverage over flow time, separately for
+teacher-forced and generated trajectories. This is an exact diagnostic,
+not a new loss. The metric/action definitions are adopted; ell and gamma
+are not calibrated, and no action regularizer is adopted yet. The deeper
+velocity error taxonomy and quantitative attribution remain open.
+See the specification for prior covariance, exact CFM risk decomposition,
+lattice gauge, path error propagation, and verification protocol.
+
+### Historical Stage 1 and Stage 1.5 pilot results
 
 Stage 1 pilot executed: 200 verified Smidt smooth static paths (2,000 frames),
 fixed training cohorts A/B/C = 15/59/156 paths, shared validation/test = 22/22.
@@ -77,7 +128,7 @@ direction loss occurred at epoch 56, unlike its total-loss checkpoint at
 epoch 22. This is a selection mismatch hypothesis, not evidence that the
 epoch-56 checkpoint generates better structures (it was not saved).
 
-### Next — generation-aware checkpoint selection (implemented, runs pending)
+### Generation-aware checkpoint selection (completed pilot)
 
 Keep the loss, architecture, split, optimizer and cap fixed. Every 5 epochs
 (and at the last epoch), evaluate a frozen model on the 22 Smidt validation
@@ -103,8 +154,48 @@ Agreement among generated candidates is not evidence of correctness.
 No symmetry loss or projection in Stage 1; Stage 2 GAN will study residual
 correction and symmetry restoration. See [Stage 1.5 runbook](docs/STAGE1_DIRECTION.md)
 for the selection formula, tie handling, limitations and planned validation.
-CFM mathematical verification, independent evaluation, MP-wide screening and
-DFT remain future work.
+### Generation-aware selection — results and interpretation
+
+Same training objectives, fixed 22-path Smidt validation, K=10, 64 Euler
+steps, every 5 epochs. Ricci generation K=20, 64 steps, cap 5.
+Original best-total epochs 47/37/22 reproduced in training histories;
+tensor-level identity not checked.
+
+| Metric | V1-GS | V2-GS | V3-GS |
+| --- | ---: | ---: | ---: |
+| Selected epoch | 70 | 65 | 100 |
+| Smidt validation direction score | 0.29458 | 0.30279 | 0.32638 |
+| Ricci mean direction cosine | 0.21454 | 0.33346 | 0.32104 |
+| Ricci mean RMSD (Å) | 0.34092 | 0.32438 | 0.32668 |
+| Ricci best-of-20 RMSD (Å) | 0.33020 | 0.31409 | 0.31732 |
+| Ricci positive site rate | 69.02% | 72.80% | 73.94% |
+| Nonpolar successes | 0/300 | 0/300 | 0/300 |
+| First 10 draws: mutual cosine | 0.82548 | 0.85536 | 0.91033 |
+| First 10 draws: pairwise RMSD (Å) | 0.04178 | 0.03965 | 0.03407 |
+
+V2-GS leads collective cosine and RMSD; V3-GS leads site direction and
+mutual consistency. Four V3-GS SrGaSiH candidates reported Cm (polar),
+the other 896 P1; no independent symmetry recalculation. First-ten
+centroid analysis reduced mean RMSD slightly but beat no best-of-10
+candidate on 15 inputs. No evidence yet of valid nonpolar generation,
+physical pathways or efficacy of branching. Checkpoint snapshots are
+not trajectory branch points. All results are single-seed development
+experiments. Keep V1/V2/V3 and GS checkpoints unchanged.
+
+### Immediate next work (no training yet)
+
+Implement optional deformation metric, instantaneous longitudinal/
+transverse diagnostics, analytical oracle/representation tests and
+matched-initial-state solver convergence audit on existing checkpoints.
+Preserve legacy defaults and compare raw displacement/strain components.
+After these gates, controlled refits: deterministic regression comparator,
+archive vs endpoint-linear path if genuinely different, matched-power
+uniform vs species-dependent prior, then noise schedule/metric/weights
+and objective ablations. Do not add branching or GAN yet.
+Ricci 15 is reused development data, not independent final test.
+New external data can be prepared later; no need to delay these audits.
+See [STAGE1_SPECIFICATION.md](docs/STAGE1_SPECIFICATION.md) for test
+definitions, provisional tolerances and code plan.
 
 ## 3. Seed database
 
@@ -140,7 +231,8 @@ historical endpoint preparation results, not trajectory-flow performance.
 | [SMIDT_TRAJECTORIES.md](docs/SMIDT_TRAJECTORIES.md) | Current original-path source, adapter, execution and review |
 | [STAGE1_FLOW.md](docs/STAGE1_FLOW.md) | Primary model, provisional equations, tensor contract, commands |
 | [STAGE1_PILOT.md](docs/STAGE1_PILOT.md) | Full-source ingestion, fixed cohorts, reviewed benchmark and comparison commands |
-| [STAGE1_DIRECTION.md](docs/STAGE1_DIRECTION.md) | Direction-aware objective, ablation results and planned generation-aware selection |
+| [STAGE1_SPECIFICATION.md](docs/STAGE1_SPECIFICATION.md) | **Current mathematical specification, verification gates and next code plan** |
+| [STAGE1_DIRECTION.md](docs/STAGE1_DIRECTION.md) | Direction-aware objective, ablation results and generation-aware selection |
 | [STAGE1_TRAINING.md](docs/STAGE1_TRAINING.md) | Legacy endpoint baseline |
 | [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Endpoint architecture and shared backbone |
 | [PROVENANCE.md](docs/PROVENANCE.md) | Literature/code attribution |

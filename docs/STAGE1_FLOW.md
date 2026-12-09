@@ -1,8 +1,9 @@
 # Stage 1 research model: trajectory-conditioned polar-to-parent flow
 
-Status: initial implementation, not yet executed on real Smidt paths. Keep the
-existing multi-head endpoint reconstruction as a separate baseline. Do not
-claim that increasing prepare pass rate validates a learning architecture.
+Status: historical Stage 1 implementation and tensor contract. Real Smidt
+and Ricci pilots completed; V2/V3 and generation-aware selection extend this
+model. Current [mathematical specification](STAGE1_SPECIFICATION.md)
+supersedes historical research sequencing. Preserve existing baselines.
 
 ## Method
 
@@ -112,7 +113,10 @@ structure reconstruction and lattice/magnitude errors. Cell standardization,
 formal symprec, real-data fit and symmetry-aware GAN remain pending.
 
 ## Stage 2 decision and formal analysis
-Do not add an endpoint reconstruction loss to this primary Stage 1 objective yet. Evaluate generated endpoints and reference coverage first; use those observations to decide whether Stage 2 uses reconstruction at all and at what weight. Retain one-to-many generation. Formal mathematical analysis of the complete model is deferred until the GAN design is implemented; the equations above document a provisional implementation, not a completed proof.
+V1 remains the original baseline; V2/V3 already test endpoint and direction
+supervision. Verify the standalone CFM mathematically before Stage 2 design,
+not after. See [STAGE1_SPECIFICATION.md](STAGE1_SPECIFICATION.md). The
+equations above document the original implementation, not a completed proof.
 
 ## Three-cohort comparison
 

@@ -43,8 +43,10 @@ species-weighted noise, time-dependent conditional vector field learning,
 and magnitude-aware sampling to generate multiple candidates for one polar
 input. Retain the endpoint regression model as an experimental baseline.
 
-The current primary model uses velocity, strain and magnitude losses, not
-an explicit endpoint reconstruction loss. Measure endpoint reconstruction
+V1 uses velocity, strain and magnitude losses; V2 adds endpoint
+reconstruction and strain, V3 adds masked endpoint directional loss.
+Generation-aware selection has completed a pilot. All remain frozen
+baselines (README). Measure endpoint reconstruction
 on generated candidates after training: best-of-K Cartesian RMSD, lattice
 error, reference coverage, element-wise movement, nonpolar success, embedded
 parent validity, diversity and duplicates. A reference mismatch alone does
@@ -62,18 +64,22 @@ explicitly (e.g. accepted/rejected labels, differentiable surrogate, or other
 well-defined optimization). GAN alone cannot guarantee exact symmetry.
 Measure the added benefit against Stage 1 and conventional baselines.
 
-## Mathematical analysis — deferred until integrated GAN architecture
+## Mathematical analysis — current pre-Stage 2 specification
 
-After Stage 1 and Stage 2 are implemented and the actual objective and
-sampling procedure are fixed, formulate the complete model mathematically.
-Document probability paths and vector-field targets, species weighting,
-translation gauge, periodic coordinate treatment, lattice metric,
-permutation/rotation properties, unit-cell representation, magnitude
-constraints, multi-parent sampling and the evaluator-to-generator feedback
-mechanism. Prove only properties supported by the equations and assumptions;
-test numerical and physical claims empirically. A proof of invariance is not
-a proof of physical validity, diversity, or performance. Record unresolved
-assumptions now so later mathematical analysis is faithful to the actual code.
+The previous decision to defer mathematical analysis until after GAN design
+is superseded. First establish the standalone conditional deformation CFM.
+Adopt a fixed-reference deformation metric and action, species-dependent
+exploration covariance distinct from transport cost, and exact instantaneous
+longitudinal/transverse velocity-error decomposition. Diagnose conditional
+variance, representation, approximation, statistical and optimization
+errors separately. The deeper quantitative decomposition is open.
+See [STAGE1_SPECIFICATION.md](STAGE1_SPECIFICATION.md) for definitions,
+conditional proofs and staged numerical/data-driven tests.
+Only after standalone verification, investigate candidate convergence
+and branching, then compare supervised residual correction with GAN.
+The integrated model receives a separate later mathematical specification.
+A proof of invariance does not establish nonpolar parent validity,
+physical stability or switching.
 
 ## Final application and paper structure
 

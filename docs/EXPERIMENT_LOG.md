@@ -161,3 +161,20 @@ Documentation only; no code changes or new experiments performed.
 ## 2026-12-08 — Generation-aware checkpoint implementation
 
 Opt-in validation-only rollout selection, K=10, 64 Euler steps, cap 5, every 5 epochs. Same-cohort baseline calibration sets provisional RMSD and strain limits at 1.10 times baseline, requires full finite coverage. Save all evaluated epoch snapshots, total/auxiliary criteria, constrained and unconstrained direction maxima and final checkpoint. No feasible checkpoint is explicitly reported. Training objective, architecture and split unchanged; no symmetry loss or clustering. New regression tests added; local real-data runs pending. See STAGE1_DIRECTION.md.
+
+## 2026-12-09 — GS pilot complete; pre-Stage 2 mathematical specification
+
+GS selections V1/V2/V3 epochs 70/65/100; Ricci direction means
+0.21454/0.33346/0.32104, mean internal RMSD 0.34092/0.32438/0.32668 Å.
+No nonpolar successes. Four V3-GS candidates reported Cm, rest P1.
+Mutual consistency exceeds target accuracy; averaging does not beat the
+best raw candidate. These are development findings, not branching tests.
+Research decision: supersede deferral of mathematics until after GAN.
+Adopt fixed-reference deformation metric/action, species-dependent prior
+covariance distinct from metric, exact longitudinal/transverse velocity
+error decomposition as a required diagnostic. Deeper velocity error
+attribution remains open. First numerical and representation audits
+with existing checkpoints; then controlled refits; branching/clustering
+and GAN deferred. Ricci 15 is reused development data; independent set
+can be built later. See STAGE1_SPECIFICATION.md for proposed implementation,
+assumptions and gates. Documentation-only; no tests or fitting performed.
