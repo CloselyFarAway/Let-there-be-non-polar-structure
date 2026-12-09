@@ -1,4 +1,4 @@
-"""Validation-only audit of fixed conditional crystal flows.
+"""Development-partition audit of fixed conditional crystal flows.
 
 Reference-dependent diagnostics are not deployable prediction features.
 Writes streaming draw and contraction JSONL, plus macro path summaries.
@@ -104,7 +104,9 @@ def audit_path(model,path,meta,settings,args,draw_file,contraction_file):
     for k in range(args.candidates):
         seed=draw_seed(args.seed,meta['path_id'],k)
         record=dict(path_id=meta['path_id'],mpid=meta['mpid'],formula=meta['formula'],
-                    candidate=k+1,seed=seed,generated=False,finite=False)
+                    candidate=k+1,seed=seed,generated=False,finite=False,
+                    predicted_rms_scale=rms.cpu().tolist(),predicted_maximum_scale=maximum.cpu().tolist(),
+                    displacement_caps=caps.cpu().tolist() if caps is not None else None)
         try:
             xi=noise_draw(path.z,path.lattice,rms,settings['noise_scale'],
                           settings['floor'],torch.Generator(device=path.lattice.device).manual_seed(seed),prior_kind)
@@ -235,6 +237,28 @@ def audit_path(model,path,meta,settings,args,draw_file,contraction_file):
     return result
 
 
+def select_audit_paths(train, validation, partition='validation', path_ids=None, limit=0):
+    """Select within the fixed cohort partition; never expose test data."""
+    if partition not in ('train','validation') or limit<0:
+        raise ValueError('invalid development partition or limit')
+    paths=train if partition=='train' else validation
+    if path_ids and limit:
+        raise ValueError('path IDs and prefix limit are mutually exclusive')
+    if path_ids:
+        if len(set(path_ids))!=len(path_ids):
+            raise ValueError('duplicate path ID')
+        index={meta['path_id']:(meta,path) for meta,path in paths}
+        missing=[i for i in path_ids if i not in index]
+        if missing:
+            raise ValueError('path ID not in selected cohort partition: '+', '.join(missing))
+        paths=[index[i] for i in path_ids]
+    elif limit:
+        paths=paths[:limit]
+    if not paths:
+        raise ValueError('empty audit selection')
+    return paths
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in ('paths','split','checkpoint','out'):
@@ -260,7 +284,9 @@ def main():
     p.add_argument('--tangent-eps',type=float,help='optional central-difference scale, e.g. 0.05')
     p.add_argument('--source-transport',action='store_true',help='extra species/strain source probes; requires tangent-eps')
     p.add_argument('--instantaneous-transport',action='store_true',help='expensive Euler-step velocity transport; requires windows=steps, tangent-eps')
-    p.add_argument('--limit-paths',type=int,default=0,help='positive value marks a smoke run; first validation paths only')
+    p.add_argument('--partition',choices=['train','validation'],default='validation')
+    p.add_argument('--path-id',action='append',help='exact path ID in selected cohort partition; repeat for a fixed panel')
+    p.add_argument('--limit-paths',type=int,default=0,help='positive value marks a smoke run; prefix of selected partition')
     a=p.parse_args()
     if not 1<=a.windows<=a.steps or min(a.candidates,a.threads)<1 or a.limit_paths<0 or a.numerical_refinement not in (0,) and a.numerical_refinement<2:
         p.error('invalid audit budget')
@@ -280,9 +306,11 @@ def main():
         provenance.get('split_sha256')!=digest(a.split) or provenance.get('cohort')!=a.cohort):
         p.error('checkpoint and fixed split/data/cohort do not match')
     paths=load_paths(a.paths,a.device)
-    _,val,_=cohort_paths(paths,a.split,a.cohort,a.paths)
-    if a.limit_paths:
-        val=val[:a.limit_paths]
+    train,val,_=cohort_paths(paths,a.split,a.cohort,a.paths)
+    try:
+        selected=select_audit_paths(train,val,a.partition,a.path_id,a.limit_paths)
+    except ValueError as exc:
+        p.error(str(exc))
     with torch.random.fork_rng(devices=[]):
         model=PolarFlow(**ck['config']).to(a.device).eval()
     model.load_state_dict(ck['model'])
@@ -291,14 +319,16 @@ def main():
                   checkpoint_sha256=digest(a.checkpoint),paths_sha256=digest(a.paths),split_sha256=digest(a.split),
                   epoch=ck['epoch'],settings=ck['settings'],checkpoint_selection=ck.get('selection'),
                   model_config=ck['config'],torch_version=str(torch.__version__),
-                  partition='validation',smoke=bool(a.limit_paths),
+                  partition=a.partition,smoke=bool(a.limit_paths),
+                  selected_path_ids=[meta['path_id'] for meta,_ in selected],
+                  subset=bool(a.limit_paths or a.path_id),
                   times=[i/a.steps for i in range(a.steps+1)],
                   attribution_boundaries=[i*a.steps//a.windows for i in range(a.windows+1)],
                   notes='reference-only diagnostics; tangent probes approximate; observed contraction not global bound; finite coverage not nonpolar validity')
     (a.out/'protocol.json').write_text(json.dumps(protocol,indent=2,allow_nan=False),encoding='utf-8')
     results=[]
     with (a.out/'draws.jsonl').open('w',encoding='utf-8') as f,(a.out/'contraction.jsonl').open('w',encoding='utf-8') as g:
-        for meta,path in val:
+        for meta,path in selected:
             r=audit_path(model,path,meta,ck['settings'],a,f,g)
             results.append(r)
             print(meta['path_id'],r['finite'],r['attempts'],r['mean'],flush=True)

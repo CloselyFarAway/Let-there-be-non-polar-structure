@@ -217,3 +217,13 @@ Record terminal bounded-defect feedback as open, not a proof of terminal
 dominance. Existing CFM baseline, split, checkpoints, objectives and
 mathematical specification unchanged. See STAGE1_FAILURE_ANALYSIS.md.
 Documentation only; no new tests, fitting or audit performed.
+
+## 2026-12-09 — Local server campaign
+
+Researcher reports four concurrent 24-core jobs with further queued jobs.
+Expand C to saved five-epoch snapshots and plan full D, second latent
+bank and projected/unprojected E population controls. Add explicit
+train/validation and repeatable path-ID audit selectors, protocol path
+membership and prior scale/cap records; no model or data changes.
+Server manifest is scheduler-independent; no jobs submitted here.
+Tests added, not yet executed on the server. See STAGE1_SERVER_CAMPAIGN.md.

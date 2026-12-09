@@ -56,7 +56,7 @@ not yet evidence of physically correct deformation or distinct parent modes.
 | Mathematical audit smoke and projected/unprojected instantaneous pilot | Completed on one H2O validation path, two draws; not representative |
 | A — six-checkpoint validation audit | Current; full results pending |
 | B — chemical/structural diversity; C — checkpoint evolution | Planned |
-| D — train vs validation; E — numerical/projection/terminal controls | Planned; some diagnostic CLI extensions required |
+| D — train vs validation; E — numerical/projection/terminal controls | Planned; partition/path selectors implemented; matched-state controls pending |
 | Integrated root-cause analysis and specification review | Before controlled refitting |
 | Controlled prior/path/metric refits | After audits |
 | Candidate convergence / optional branching | Deferred |
@@ -238,9 +238,9 @@ experiments. Keep V1/V2/V3 and GS checkpoints unchanged.
 | Experiment | Design | Question | Status |
 | --- | --- | --- | --- |
 | A. Population audit | 22 validation paths x 10 draws x 6 frozen checkpoints; Euler64, 8 windows | Are the observed errors systematic across materials and objectives? | In progress; existing CLI |
-| B. Chemical/structural diversity | 6–8 representative paths, common checkpoints and draws; 64-step instantaneous transport | Which chemistry, distortion, and strain regimes exhibit different failure modes? | Planned; explicit path-ID selection needed |
+| B. Chemical/structural diversity | 6–8 representative paths, common checkpoints and draws; 64-step instantaneous transport | Which chemistry, distortion, and strain regimes exhibit different failure modes? | Planned; explicit path-ID selection implemented |
 | C. Checkpoint evolution | V1/V2/V3 at epochs 5, 20, 40, 60, 80, 100 plus selected checkpoints | When does velocity fidelity and state sensitivity improve or deteriorate during training? | Planned; saved snapshots, existing CLI |
-| D. Train vs validation | Same checkpoint, comparable distortion/chemistry strata, full partition statistics | Is the error already present in fitting, or mainly generalization/off-path drift? | Planned; train partition option needed |
+| D. Train vs validation | Same checkpoint, comparable distortion/chemistry strata, full partition statistics | Is the error already present in fitting, or mainly generalization/off-path drift? | Planned; train partition option implemented |
 | E. Controls | Matched-state solvers, projected/unprojected, finite-difference scales, terminal windows | How much of the measured error is due to numerical maps, constraints or field sensitivity? | Single-path pilot done; broader study pending |
 | Integrated analysis | Evidence ledger, competing hypotheses, negative results, review assumptions | Which component should actually change? | After A–E |
 | Controlled refits | Direct regression baseline, path/prior/schedule/metric/weight or architecture changes one at a time | Does a justified intervention improve held-out development behavior? | Deferred |
@@ -308,6 +308,7 @@ historical endpoint preparation results, not trajectory-flow performance.
 | [STAGE1_SPECIFICATION.md](docs/STAGE1_SPECIFICATION.md) | Mathematical baseline, derivations and verification gates |
 | [STAGE1_FAILURE_ANALYSIS.md](docs/STAGE1_FAILURE_ANALYSIS.md) | **Active root-cause research roadmap, A–E experiments and decisions** |
 | [STAGE1_AUDIT.md](docs/STAGE1_AUDIT.md) | Mathematical audit execution and output contract |
+| [STAGE1_SERVER_CAMPAIGN.md](docs/STAGE1_SERVER_CAMPAIGN.md) | Four-job server campaign, command manifest, full epoch sweep and controls |
 | [STAGE1_DIRECTION.md](docs/STAGE1_DIRECTION.md) | Direction-aware objective, ablation results and generation-aware selection |
 | [STAGE1_TRAINING.md](docs/STAGE1_TRAINING.md) | Legacy endpoint baseline |
 | [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Endpoint architecture and shared backbone |
@@ -330,3 +331,9 @@ Independent synthetic mathematical checks and the reported single-path
 real-data smoke/instantaneous pilots are complete. Full regression-test
 status and six-checkpoint population results are not established here.
 The A–E roadmap precedes any new fitting.
+
+Server execution: [STAGE1_SERVER_CAMPAIGN.md](docs/STAGE1_SERVER_CAMPAIGN.md)
+uses up to four 24-core allocations and expands the saved-epoch audit.
+Explicit development partition and path-ID selectors are implemented;
+no new fitting or architecture change. Benchmark CPU threads before
+queueing; actual scheduler submission is external.

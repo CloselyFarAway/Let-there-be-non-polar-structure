@@ -165,9 +165,9 @@ element-specific causality. Contrast response norms with signed endpoint
 projections and exact nonlinear vector contributions. Preserve all
 failed probes. Compare finite-difference scale convergence under E.
 
-Implementation prerequisite: explicit path-ID selection (and saved
-selection manifest) in audit_flow.py. Current --limit-paths just selects
-a prefix and must not be used as a chemical selection mechanism.
+Explicit repeatable --path-id selection and selected IDs in protocol.json
+are now implemented (see STAGE1_SERVER_CAMPAIGN.md). --limit-paths just
+selects a prefix and must not be used as a chemical selection mechanism.
 No need to edit the dataset or split.
 
 ### C — checkpoint evolution (after A; can run alongside B)
@@ -214,8 +214,8 @@ A small-set overfit / known-field synthetic fit and gradient diagnostics
 are later controlled tests if the frozen audit warrants them; they
 are not part of this no-refit stage.
 
-Implementation prerequisites: train partition option, explicit path-ID
-selection for matched subset controls, and matched-state comparisons.
+Train partition and explicit path-ID selection are implemented.
+Matched-state comparisons still require diagnostic support.
 Record path membership and never leak validation targets into training.
 
 ### E — numerical, projection and terminal-window controls
@@ -315,3 +315,13 @@ intervention controls are planning choices, not measured optima.
 No repository code or model weights changed by this documentation update.
 No new test or audit run was performed. Preserve the frozen experimental
 artifacts on the local server.
+
+## Server capacity update
+
+Four concurrent 24-core jobs and queued submissions are available.
+[STAGE1_SERVER_CAMPAIGN.md](STAGE1_SERVER_CAMPAIGN.md) expands C to
+all saved 5-epoch snapshots, keeps full D and an independent latent
+bank, and plans population-level E controls before fine attribution.
+The original A–E evidence gates and no-refit rule remain in force.
+The new partition/path selection CLI is diagnostic only. No scheduler
+assumption, no new training, no change to the model or split.

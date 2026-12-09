@@ -147,3 +147,11 @@ and selected independent interventions require diagnostic extensions.
 Do not use --limit-paths as a chemistry selector or change the split to
 run training diagnostics. The commands under controlled refits are
 retained for later use, not the immediate next step.
+
+## Server execution update
+
+See [STAGE1_SERVER_CAMPAIGN.md](STAGE1_SERVER_CAMPAIGN.md). The CLI now
+supports --partition train or validation and repeatable --path-id within
+that fixed cohort partition; protocol records the exact selected IDs.
+No test partition. --limit-paths is incompatible with explicit IDs.
+Previous notes that these selectors are pending are superseded.

@@ -11,7 +11,7 @@ from models.stage1.deformation_metric import DeformationMetric,centered_covarian
 from models.stage1.velocity_diagnostics import vector_metrics
 from models.stage1.contraction import quotient
 from models.stage1.path_attribution import attribute,integrate
-from models.stage1.audit_flow import audit_path
+from models.stage1.audit_flow import audit_path,select_audit_paths
 
 
 class SpecificationTests(unittest.TestCase):
@@ -159,6 +159,18 @@ class SpecificationTests(unittest.TestCase):
             w=self.model(p.z,p.polar,self.l@r,self.xi,self.zero,.3)
             torch.testing.assert_close(v[0],w[0],atol=1e-10,rtol=1e-8)
             torch.testing.assert_close(v[1],w[1],atol=1e-10,rtol=1e-8)
+
+    def test_audit_partition_selection(self):
+        train=[({'path_id':'a'},1),({'path_id':'b'},2)]
+        val=[({'path_id':'c'},3),({'path_id':'d'},4)]
+        self.assertEqual(select_audit_paths(train,val),val)
+        self.assertEqual(select_audit_paths(train,val,'train'),train)
+        self.assertEqual(select_audit_paths(train,val,'validation',['d','c']),val[::-1])
+        self.assertEqual(select_audit_paths(train,val,'train',limit=1),train[:1])
+        for part,ids,limit in [('test',None,0),('validation',['a'],0),
+                               ('train',['a','a'],0),('train',['a'],1)]:
+            with self.assertRaises(ValueError):
+                select_audit_paths(train,val,part,ids,limit)
 
     def test_audit_smoke_and_no_parameter_update(self):
         args=SimpleNamespace(ell=1.,gamma=1.,cap_factor=5.,unprojected=False,
