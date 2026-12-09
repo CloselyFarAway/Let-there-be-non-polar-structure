@@ -1,6 +1,6 @@
 # Let there be non-polar structure
 
-**Research project | current status: 2026-12-09 — mathematical specification before Stage 2**
+**Research project | current status: 2026-12-09 — Stage 1/1.5 velocity-field failure analysis before Stage 2**
 
 Discover plausible nonpolar reference structures from known polar crystals
 using scientifically informed stochastic generation and low-cost
@@ -29,12 +29,21 @@ starting point, not as a proof of the adapted flow's properties.
 
 [Scientific motivation, hypotheses, paper outline and references](docs/RESEARCH.md)
 
-## 2. Current step — Stage 1 / 1.5 mathematical specification (pre-Stage 2)
+## 2. Current step — Stage 1 / 1.5 velocity-field failure analysis (pre-Stage 2)
 
-**Current priority:** establish the mathematical basis of the conditional
-deformation flow; verify the unbranched generator before further fitting,
-candidate convergence, branching or GAN design. The previous models are
-frozen exploratory baselines.
+**Current priority:** identify why the learned velocity field departs from
+the specified conditional crystal deformation flow, and determine which
+errors survive to the generated endpoint. Freeze the existing architecture,
+data, objectives and checkpoints during diagnosis. Do not redesign the
+model in response to an isolated failed material or promising diagnostic.
+
+The original objective remains accurate and diverse nonpolar parent
+discovery. The CFM mathematics is the reference for investigation, not
+a guarantee that the network learns the desired field. Repeatable behavior
+under stochastic exploration is useful evidence of a systematic pattern,
+not yet evidence of physically correct deformation or distinct parent modes.
+
+[Active research roadmap: experiments A–E, root-cause hypotheses and decision gates](docs/STAGE1_FAILURE_ANALYSIS.md)
 
 [Current mathematical specification and next experiment gates](docs/STAGE1_SPECIFICATION.md)
 
@@ -43,8 +52,12 @@ frozen exploratory baselines.
 | Seed paths, cohorts, development benchmark | Pilot complete |
 | Stage 1 trajectory CFM / cap study | Pilot complete |
 | Stage 1.5 direction loss / generation-aware selection | Pilot complete |
-| Deformation-space mathematical specification | Current |
-| Oracle, representation, velocity diagnostics and solver audit | Core implementation added; tests and real-data audit pending |
+| Deformation-space mathematical specification | Adopted baseline; further feedback logged, not yet adopted |
+| Mathematical audit smoke and projected/unprojected instantaneous pilot | Completed on one H2O validation path, two draws; not representative |
+| A — six-checkpoint validation audit | Current; full results pending |
+| B — chemical/structural diversity; C — checkpoint evolution | Planned |
+| D — train vs validation; E — numerical/projection/terminal controls | Planned; some diagnostic CLI extensions required |
+| Integrated root-cause analysis and specification review | Before controlled refitting |
 | Controlled prior/path/metric refits | After audits |
 | Candidate convergence / optional branching | Deferred |
 | Stage 2 residual refinement / GAN | Design open |
@@ -220,21 +233,43 @@ physical pathways or efficacy of branching. Checkpoint snapshots are
 not trajectory branch points. All results are single-seed development
 experiments. Keep V1/V2/V3 and GS checkpoints unchanged.
 
-### Immediate next work — run the implemented mathematical audit
+### Active roadmap — find the cause of velocity-field deviation
 
-Core optional deformation metric, instantaneous longitudinal/transverse
-analysis, contraction, nonlinear restart and matched-initial-state solver
-comparisons are implemented. Run synthetic tests, then audit existing
-checkpoints; no real-data validation performed in this commit.
-Preserve legacy defaults and compare raw displacement/strain components.
-After these gates, controlled refits: deterministic regression comparator,
-archive vs endpoint-linear path if genuinely different, matched-power
-uniform vs species-dependent prior, then noise schedule/metric/weights
-and objective ablations. Do not add branching or GAN yet.
-Ricci 15 is reused development data, not independent final test.
-New external data can be prepared later; no need to delay these audits.
-See [STAGE1_SPECIFICATION.md](docs/STAGE1_SPECIFICATION.md) for test
-definitions, provisional tolerances and code plan.
+| Experiment | Design | Question | Status |
+| --- | --- | --- | --- |
+| A. Population audit | 22 validation paths x 10 draws x 6 frozen checkpoints; Euler64, 8 windows | Are the observed errors systematic across materials and objectives? | In progress; existing CLI |
+| B. Chemical/structural diversity | 6–8 representative paths, common checkpoints and draws; 64-step instantaneous transport | Which chemistry, distortion, and strain regimes exhibit different failure modes? | Planned; explicit path-ID selection needed |
+| C. Checkpoint evolution | V1/V2/V3 at epochs 5, 20, 40, 60, 80, 100 plus selected checkpoints | When does velocity fidelity and state sensitivity improve or deteriorate during training? | Planned; saved snapshots, existing CLI |
+| D. Train vs validation | Same checkpoint, comparable distortion/chemistry strata, full partition statistics | Is the error already present in fitting, or mainly generalization/off-path drift? | Planned; train partition option needed |
+| E. Controls | Matched-state solvers, projected/unprojected, finite-difference scales, terminal windows | How much of the measured error is due to numerical maps, constraints or field sensitivity? | Single-path pilot done; broader study pending |
+| Integrated analysis | Evidence ledger, competing hypotheses, negative results, review assumptions | Which component should actually change? | After A–E |
+| Controlled refits | Direct regression baseline, path/prior/schedule/metric/weight or architecture changes one at a time | Does a justified intervention improve held-out development behavior? | Deferred |
+
+Three diagnostic dimensions: velocity magnitude, signed direction, and
+state sensitivity. The network learns its state sensitivity
+(D_X v_theta); the prescribed path defines an oracle sensitivity on its
+support. We do not set the learned Jacobian or assume contraction is
+desirable for every multi-parent distribution. Observed pair quotients
+are directional measurements, not global Lipschitz bounds.
+
+H2O (mp-557082, 36 atoms) was selected only because the smoke command
+used the first validation path. The projected/unprojected pilot reported
+about 0.43713 Å endpoint RMSD and 26.2% candidate-pair distance growth
+for two draws from V2-GS epoch 65. Removing the caps changed residual
+attribution substantially but not the base reconstruction. The
+unprojected transported relative reconstruction error was about 0.45%
+versus 7.81% without transport. These are previous pilot observations,
+not proof of improved generated structures, model-wide behavior, or
+causal source attribution. The terminal-window hypothesis remains open;
+the last eighth was not exceptional in this particular unprojected case.
+
+Use the [failure-analysis roadmap](docs/STAGE1_FAILURE_ANALYSIS.md) as
+the active protocol and [audit runbook](docs/STAGE1_AUDIT.md) for existing
+commands. The mathematical specification remains the baseline for all
+comparisons. No new loss, prior, architecture or Stage 2 design is adopted
+by this roadmap. Do not select on Ricci or the previously inspected test
+set. A new independent set is required for final evaluation but need not
+delay development diagnostics.
 
 ## 3. Seed database
 
@@ -270,7 +305,9 @@ historical endpoint preparation results, not trajectory-flow performance.
 | [SMIDT_TRAJECTORIES.md](docs/SMIDT_TRAJECTORIES.md) | Current original-path source, adapter, execution and review |
 | [STAGE1_FLOW.md](docs/STAGE1_FLOW.md) | Primary model, provisional equations, tensor contract, commands |
 | [STAGE1_PILOT.md](docs/STAGE1_PILOT.md) | Full-source ingestion, fixed cohorts, reviewed benchmark and comparison commands |
-| [STAGE1_SPECIFICATION.md](docs/STAGE1_SPECIFICATION.md) | **Current mathematical specification, verification gates and next code plan** |
+| [STAGE1_SPECIFICATION.md](docs/STAGE1_SPECIFICATION.md) | Mathematical baseline, derivations and verification gates |
+| [STAGE1_FAILURE_ANALYSIS.md](docs/STAGE1_FAILURE_ANALYSIS.md) | **Active root-cause research roadmap, A–E experiments and decisions** |
+| [STAGE1_AUDIT.md](docs/STAGE1_AUDIT.md) | Mathematical audit execution and output contract |
 | [STAGE1_DIRECTION.md](docs/STAGE1_DIRECTION.md) | Direction-aware objective, ablation results and generation-aware selection |
 | [STAGE1_TRAINING.md](docs/STAGE1_TRAINING.md) | Legacy endpoint baseline |
 | [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Endpoint architecture and shared backbone |
@@ -289,5 +326,7 @@ See [STAGE1_AUDIT.md](docs/STAGE1_AUDIT.md) for test commands, smoke run,
 fixed-checkpoint six-model audit, optional numerical and directional
 transport diagnostics, and controlled sigma_min/path/prior refits.
 No Stage 2 code yet. Existing checkpoint format/defaults are retained.
-Independent synthetic mathematical checks passed; full repository
-regression tests and real-data runs remain pending (see audit runbook).
+Independent synthetic mathematical checks and the reported single-path
+real-data smoke/instantaneous pilots are complete. Full regression-test
+status and six-checkpoint population results are not established here.
+The A–E roadmap precedes any new fitting.

@@ -201,3 +201,19 @@ or new objective regularizer. Synthetic tests added, actual Smidt audit
 and new fitting pending. See STAGE1_AUDIT.md.
 
 Independent float64 algebra/solver checks passed (details in STAGE1_AUDIT.md); repository test suite not run because direct checkout unavailable. Separate base generation and diagnostic coverage. No new Smidt or Ricci fit.
+
+## 2026-12-09 — Freeze baselines; velocity-field root-cause roadmap
+
+Reported H2O smoke and projected/unprojected fine audits completed. H2O
+was the first validation path, not a representative chemistry selection.
+Velocity magnitude/direction mismatch and positive pairwise coordinate
+quotients persist with caps removed; tangent reconstruction improves in
+that case, not the actual endpoint. Do not infer model-wide causation.
+Adopt A population, B chemical/structural case panel, C saved-epoch
+trajectory evolution, D train/validation common-support analysis, and
+E solver/projection/terminal controls before refitting. Learned state
+sensitivity is not prescribed; distinguish oracle from network.
+Record terminal bounded-defect feedback as open, not a proof of terminal
+dominance. Existing CFM baseline, split, checkpoints, objectives and
+mathematical specification unchanged. See STAGE1_FAILURE_ANALYSIS.md.
+Documentation only; no new tests, fitting or audit performed.

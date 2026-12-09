@@ -134,3 +134,16 @@ suffix steps + 64 local window steps + 128 teacher/on-policy velocity calls
 119,680 calls per checkpoint, 718,080 for six. Optional fine-solver sweep,
 source and instantaneous transport cost substantially more; use a small
 predeclared pilot before full runs.
+
+## Active experiment sequence (2026-12-09)
+
+The single-path smoke and projected/unprojected instantaneous pilots have
+been reported complete; full regression-test status and A results remain
+unverified here. Follow [STAGE1_FAILURE_ANALYSIS.md](STAGE1_FAILURE_ANALYSIS.md)
+for A–E before controlled refits. A and compatible saved-epoch C audits
+use existing commands. B requires explicit path selection; D requires
+train partition support; matched actual initial states across checkpoints
+and selected independent interventions require diagnostic extensions.
+Do not use --limit-paths as a chemistry selector or change the split to
+run training diagnostics. The commands under controlled refits are
+retained for later use, not the immediate next step.
