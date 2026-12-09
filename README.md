@@ -288,4 +288,6 @@ not proof of ferroelectric switching, a valid parent embedding, or stability.
 See [STAGE1_AUDIT.md](docs/STAGE1_AUDIT.md) for test commands, smoke run,
 fixed-checkpoint six-model audit, optional numerical and directional
 transport diagnostics, and controlled sigma_min/path/prior refits.
-No Stage 2 code yet. Existing checkpoints remain compatible.
+No Stage 2 code yet. Existing checkpoint format/defaults are retained.
+Independent synthetic mathematical checks passed; full repository
+regression tests and real-data runs remain pending (see audit runbook).

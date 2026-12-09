@@ -199,3 +199,5 @@ window secant/source finite difference transport, validation audit CLI,
 controlled sigma_min/path/prior options. Legacy defaults retained; no GAN
 or new objective regularizer. Synthetic tests added, actual Smidt audit
 and new fitting pending. See STAGE1_AUDIT.md.
+
+Independent float64 algebra/solver checks passed (details in STAGE1_AUDIT.md); repository test suite not run because direct checkout unavailable. Separate base generation and diagnostic coverage. No new Smidt or Ricci fit.

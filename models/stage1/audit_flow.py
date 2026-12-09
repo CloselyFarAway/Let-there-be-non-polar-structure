@@ -97,24 +97,30 @@ def audit_path(model,path,meta,settings,args,draw_file,contraction_file):
         return v
     step=make_step(field,path,caps,strain_limit,args.steps,args.solver)
     records=[]
+    generated_count=0
     time_records=[]
     window_records=[]
     contraction_draws=[]
     for k in range(args.candidates):
         seed=draw_seed(args.seed,meta['path_id'],k)
         record=dict(path_id=meta['path_id'],mpid=meta['mpid'],formula=meta['formula'],
-                    candidate=k+1,seed=seed,finite=False)
+                    candidate=k+1,seed=seed,generated=False,finite=False)
         try:
             xi=noise_draw(path.z,path.lattice,rms,settings['noise_scale'],
                           settings['floor'],torch.Generator(device=path.lattice.device).manual_seed(seed),prior_kind)
             refs,targets=zip(*(conditional_state(path,t,xi,sigma_min,path_kind) for t in times))
-            initial=refs[0]
+            # Source depends only on polar geometry and the sampled prior.
+            initial=(xi,torch.zeros_like(path.lattice))
             initial_hit=False
             if caps is not None:
                 u,initial_hit=bound_offset(initial[0],path.lattice,caps)
                 initial=(u,initial[1])
             result=integrate(step,initial,0,args.steps,True)
             states=result['states']
+            record.update(generated=True,initial_noise=xi.cpu().tolist(),
+                          actual_initial=state_json(initial),endpoint=state_json(states[-1]),
+                          clean_endpoint_error=metric.raw(sub(states[-1],clean[-1])),
+                          cap_hits=result['cap_hits']+int(initial_hit),strain_cap_hits=result['strain_hits'])
             velocities=[field(*s,t) for s,t in zip(states[:-1],times[:-1])]
             teacher=[field(*s,t) for s,t in zip(refs[:-1],times[:-1])]
             rows=[]
@@ -189,6 +195,7 @@ def audit_path(model,path,meta,settings,args,draw_file,contraction_file):
                     sweep.append(row)
             record['solver_sweep']=sweep
         append(draw_file,record)
+        generated_count+=int(record['generated'])
         records.append(summary_draw(record))
         if record['finite']:
             time_records.append(record['time_diagnostics'])
@@ -219,7 +226,7 @@ def audit_path(model,path,meta,settings,args,draw_file,contraction_file):
             mean_signed_share=average([r['signed_share'] for r in group]),
             mean_tangent_relative_error=average([r.get('tangent_relative_error') for r in group])))
     result=dict(path_id=meta['path_id'],mpid=meta['mpid'],formula=meta['formula'],
-                atoms=len(path.z),attempts=args.candidates,finite=len(ok),
+                atoms=len(path.z),attempts=args.candidates,generated=generated_count,finite=len(ok),
                 archive_vs_linear=archive_vs_linear,contraction=by_time,time_summary=time_summary,
                 window_summary=window_summary,
                 mean={key:average([r[key] for r in ok]) for key in ok[0]} if ok else {},
@@ -305,11 +312,11 @@ def main():
         rows=[r['window_summary'][j] for r in results]
         macro_windows.append(dict(start_step=lo,end_step=hi,**{key:average([r[key] for r in rows]) for key in ('mean_contribution_norm','mean_local_defect_norm','mean_signed_share','mean_tangent_relative_error')}))
     summary=dict(protocol=protocol,paths=results,macro_time=macro_time,macro_windows=macro_windows,attempts=sum(r['attempts'] for r in results),
-                 finite=sum(r['finite'] for r in results),numerical_attempts=sum(r['numerical_attempts'] for r in results),
+                 generated=sum(r['generated'] for r in results),finite=sum(r['finite'] for r in results),numerical_attempts=sum(r['numerical_attempts'] for r in results),
                  numerical_converged=sum(r['numerical_converged'] for r in results),
                  macro={k:average([r['mean'].get(k) for r in results]) for k in keys})
     (a.out/'summary.json').write_text(json.dumps(summary,indent=2,allow_nan=False),encoding='utf-8')
-    print('audit complete',summary['finite'],summary['attempts'],summary['macro'],flush=True)
+    print('audit complete; generation/audit/attempts',summary['generated'],summary['finite'],summary['attempts'],summary['macro'],flush=True)
 
 
 if __name__=='__main__':

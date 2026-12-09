@@ -109,3 +109,28 @@ This option is intentionally not default (many thousands of calls/draw).
 Numerical-reference attribution continues to use window secants.
 summary.json also contains macro_time and macro_windows (path means,
 finite-only), while raw draw coverage and per-path results remain visible.
+
+## Validation status at implementation
+
+Independent local float64 synthetic calculations of the same equations and
+shared-step arithmetic (not execution of the repository test suite) gave:
+centered covariance rank 6 for N=3 and trace 0.72; projection decomposition
+closure 1.04e-17; linear oracle endpoint metric error 7.06e-18 at epsilon=0
+and 1.86e-17 at epsilon=.05; observed initial mu -1 and -.95; smooth
+8-step Euler/Heun/RK4 error 3.20e-2 / 1.35e-3 / 1.05e-6; nonlinear
+projected restart closure 4.73e-18, signed shares sum 1.0000000000000002;
+instantaneous Euler local partition max closure 2.07e-17. These validate
+algebra/illustrative numerical behavior, not learned-model performance.
+Direct checkout in the execution environment failed (GitHub DNS not
+available), so repository unit tests and the real Smidt audit are not
+reported as run. Execute local regression tests before further fitting.
+
+Coverage: generated counts finite completed base rollouts; finite counts
+completed core structural diagnostics including suffix attribution. Thus
+failure of a reference restart is not mislabeled as generation failure.
+Default cost per draw without optional probes: 64 baseline steps + 288
+suffix steps + 64 local window steps + 128 teacher/on-policy velocity calls
+= 544 field calls (excluding polar context/scale head). For 22 x 10 draws,
+119,680 calls per checkpoint, 718,080 for six. Optional fine-solver sweep,
+source and instantaneous transport cost substantially more; use a small
+predeclared pilot before full runs.
