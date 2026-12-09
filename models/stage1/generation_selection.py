@@ -45,7 +45,8 @@ def evaluate_generation(model, paths, settings, *, candidates=10, steps=64,
             try:
                 pred=sample(model,path.z,path.polar,path.lattice,steps=steps,
                             noise_scale=settings['noise_scale'],floor=settings['floor'],
-                            cap_factor=cap_factor,strain_limit=strain_limit,generator=gen)
+                            cap_factor=cap_factor,strain_limit=strain_limit,generator=gen,
+                            prior_kind=settings.get('prior_kind','species'))
                 p=center(pred['offset'])@path.lattice
                 pn=float(p.norm())
                 rms=float((p-q).square().sum(-1).mean().sqrt())

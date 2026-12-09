@@ -24,11 +24,15 @@ def species_mean(values, z):
                         for i in range(len(elements))])[inverse]
 
 
-def noise_draw(z, lattice, rms, noise_scale=0.25, floor=0.01, generator=None):
+def noise_draw(z, lattice, rms, noise_scale=0.25, floor=0.01, generator=None, prior_kind='species'):
     """Independent Cartesian draws before removing the translation gauge."""
     if not math.isfinite(noise_scale) or noise_scale < 0 or floor < 0:
         raise ValueError('invalid noise scale or floor')
     sigma = noise_scale * (rms + floor)
+    if prior_kind == 'uniform':
+        sigma = sigma.square().mean().sqrt().expand_as(sigma)
+    elif prior_kind != 'species':
+        raise ValueError('unknown prior kind')
     cart = torch.randn((len(z), 3), dtype=lattice.dtype, device=lattice.device,
                        generator=generator) * sigma[:, None]
     return center(torch.linalg.solve(lattice.T, cart.T).T)
@@ -78,6 +82,26 @@ class Trajectory:
         return self.offsets[i] + a*dx, self.strains[i] + a*de, dx/dt, de/dt
 
 
+def conditional_state(path, t, xi, sigma_min=0., path_kind='archive'):
+    """Exact state and tangent in the fixed centered deformation chart."""
+    if not math.isfinite(sigma_min) or not 0 <= sigma_min < 1:
+        raise ValueError('sigma_min must be in [0,1)')
+    t = torch.as_tensor(t, dtype=path.lattice.dtype, device=path.lattice.device)
+    if t.ndim != 0 or not torch.isfinite(t) or not 0 <= t <= 1:
+        raise ValueError('invalid flow time')
+    if path_kind == 'archive':
+        x,e,dx,de = path.at(t)
+    elif path_kind == 'linear':
+        dx,de = path.offsets[-1],path.strains[-1]
+        x,e = t*dx,t*de
+    else:
+        raise ValueError('unknown path kind')
+    # Preserve legacy arithmetic exactly at sigma_min=0.
+    sigma = 1-t if sigma_min == 0 else 1-(1-sigma_min)*t
+    u = dx-xi if sigma_min == 0 else dx-(1-sigma_min)*xi
+    return (x+sigma*xi,e),(u,de)
+
+
 class PolarFlow(nn.Module):
     """Shared periodic CSPNet conditioned on original polar geometry and time."""
 
@@ -113,17 +137,19 @@ class PolarFlow(nn.Module):
     def loss(self, path, t, noise_scale=0.25, floor=0.01, lattice_weight=1.0,
              magnitude_weight=1.0, generator=None, reconstruction_weight=0.,
              endpoint_strain_weight=0., direction_weight=0., rollout_steps=8,
-             rollout_cap_factor=5., rollout_strain_limit=.30, endpoint_diagnostics=False):
+             rollout_cap_factor=5., rollout_strain_limit=.30, endpoint_diagnostics=False,
+             sigma_min=0., path_kind='archive', prior_kind='species'):
         h = self.polar_context(path.z, path.polar, path.lattice)
         rms, maximum = self.scales(h, path.z)
         # Same learned, polar-only prior in training and inference.
         # Stop gradients through noise; supervise scale prediction explicitly.
-        xi = noise_draw(path.z, path.lattice, rms.detach(), noise_scale, floor, generator)
-        x, e, dx, de = path.at(t)
-        t = torch.as_tensor(t, device=x.device, dtype=x.dtype)
-        noisy_x = x + (1-t)*xi
+        if sigma_min and (reconstruction_weight or endpoint_strain_weight or direction_weight):
+            raise ValueError('positive terminal noise is restricted to V1 objective in this pilot')
+        xi = noise_draw(path.z, path.lattice, rms.detach(), noise_scale, floor, generator, prior_kind)
+        (noisy_x,e),(dx,de) = conditional_state(path,t,xi,sigma_min,path_kind)
+        t = torch.as_tensor(t, device=noisy_x.device, dtype=noisy_x.dtype)
         vx, ve = self(path.z, path.polar, path.lattice, noisy_x, e, t, h)
-        coordinate = ((vx - (dx-xi)) @ path.lattice).square().sum(-1).mean()
+        coordinate = ((vx - dx) @ path.lattice).square().sum(-1).mean()
         strain = (ve - de).square().sum()
         # Equal weight per element, even for nonstoichiometric multiplicities.
         unique = path.z.unique()
@@ -176,9 +202,49 @@ def bound_offset(offset, lattice, caps):
     return offset / ratio, bool(ratio > 1)
 
 
+def flow_step(field, state, i, steps, lattice, caps=None, strain_limit=.30, solver='euler'):
+    """One deterministic absolute-time map; projection only after a full step.
+
+    Euler division/centering/projection order matches the original rollout.
+    Higher-order stages are not projected; projected methods are different
+    discrete algorithms, not formal convergence orders of a smooth ODE.
+    Returns (post_state, pre_projection_state, coord_hit, strain_hit).
+    """
+    x,e = state
+    t = i/steps
+    a,b = field(x,e,t)
+    if solver == 'euler':
+        raw = x+a/steps,e+b/steps
+    elif solver == 'heun':
+        c,d = field(x+a/steps,e+b/steps,(i+1)/steps)
+        raw = x+(a+c)/(2*steps),e+(b+d)/(2*steps)
+    elif solver == 'rk4':
+        c,d = field(x+a/(2*steps),e+b/(2*steps),(i+.5)/steps)
+        f,g = field(x+c/(2*steps),e+d/(2*steps),(i+.5)/steps)
+        j,k = field(x+f/steps,e+g/steps,(i+1)/steps)
+        raw = x+(a+2*c+2*f+j)/(6*steps),e+(b+2*d+2*g+k)/(6*steps)
+    else:
+        raise ValueError('unknown solver')
+    if not all(bool(torch.isfinite(v).all()) for v in raw):
+        raise FloatingPointError('nonfinite pre-projection flow state')
+    x,e = center(raw[0]),raw[1]
+    hit = False
+    if caps is not None:
+        x,hit = bound_offset(x,lattice,caps)
+    sh = False
+    if strain_limit is not None:
+        ratio = (e.norm()/math.log1p(strain_limit)).clamp_min(1)
+        sh = bool(ratio > 1)
+        e = e/ratio
+    if not torch.isfinite(x).all() or not torch.isfinite(e).all():
+        raise FloatingPointError('nonfinite flow state')
+    return (x,e),raw,hit,sh
+
+
 def rollout(model, z, polar, lattice, steps=64, noise_scale=0.25, floor=0.01,
             cap_factor=1.5, strain_limit=0.30, generator=None, save_path=False,
-            polar_h=None, initial_noise=None, detach_caps=False):
+            polar_h=None, initial_noise=None, detach_caps=False, prior_kind='species',
+            solver='euler'):
     """Differentiable Euler integration shared by training and inference.
 
     cap_factor=0 disables the magnitude projection for an ablation. Positive
@@ -186,14 +252,14 @@ def rollout(model, z, polar, lattice, steps=64, noise_scale=0.25, floor=0.01,
     """
     if steps < 1 or not math.isfinite(cap_factor) or cap_factor < 0:
         raise ValueError('invalid steps/cap factor')
-    if not math.isfinite(strain_limit) or not 0 < strain_limit < 1:
-        raise ValueError('strain_limit must be between 0 and 1')
+    if strain_limit is not None and (not math.isfinite(strain_limit) or not 0 < strain_limit < 1):
+        raise ValueError('strain_limit must be between 0 and 1 or None')
     h = model.polar_context(z, polar, lattice) if polar_h is None else polar_h
     rms, maximum = model.scales(h, z)
     caps = (maximum + floor) * cap_factor
     if detach_caps:
         caps = caps.detach()
-    x = (noise_draw(z, lattice, rms.detach(), noise_scale, floor, generator)
+    x = (noise_draw(z, lattice, rms.detach(), noise_scale, floor, generator, prior_kind)
          if initial_noise is None else initial_noise)
     e = lattice.new_zeros(3, 3)
     hits = 0
@@ -206,18 +272,13 @@ def rollout(model, z, polar, lattice, steps=64, noise_scale=0.25, floor=0.01,
         if save_path:
             frames.append(dict(frac=(polar+x).clone(), lattice=deform(lattice,e)))
     record()
+    def field(u,s,t):
+        return model(z,polar,lattice,u,s,t,h)
     for i in range(steps):
-        vx, ve = model(z, polar, lattice, x, e, i/steps, h)
-        x = center(x + vx/steps)
-        e = e + ve/steps
-        if cap_factor:
-            x, hit = bound_offset(x, lattice, caps)
-            hits += int(hit)
-        ratio = (e.norm() / math.log1p(strain_limit)).clamp_min(1)
-        strain_hits += int(ratio > 1)
-        e = e/ratio
-        if not torch.isfinite(x).all() or not torch.isfinite(e).all():
-            raise FloatingPointError('nonfinite flow state')
+        (x,e),_,hit,sh = flow_step(field,(x,e),i,steps,lattice,
+                                   caps if cap_factor else None,strain_limit,solver)
+        hits += int(hit)
+        strain_hits += int(sh)
         record()
     return dict(frac=(polar+x).remainder(1), lattice=deform(lattice,e),
                 offset=x, strain=e, rms=rms, maximum=maximum, caps=caps,
@@ -226,7 +287,8 @@ def rollout(model, z, polar, lattice, steps=64, noise_scale=0.25, floor=0.01,
 
 @torch.no_grad()
 def sample(model, z, polar, lattice, steps=64, noise_scale=.25, floor=.01,
-           cap_factor=1.5, strain_limit=.30, generator=None, save_path=False):
+           cap_factor=1.5, strain_limit=.30, generator=None, save_path=False,
+           prior_kind='species', solver='euler'):
     """Inference wrapper; old checkpoints and sampling defaults unchanged."""
     return rollout(model, z, polar, lattice, steps, noise_scale, floor,
-                   cap_factor, strain_limit, generator, save_path)
+                   cap_factor, strain_limit, generator, save_path, prior_kind=prior_kind, solver=solver)

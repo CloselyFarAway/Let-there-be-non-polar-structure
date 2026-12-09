@@ -45,7 +45,8 @@ def main():
     for i in range(1,a.candidates+1):
         pred=sample(model,z,f,l,steps=a.steps,noise_scale=saved['settings']['noise_scale'],
                     floor=saved['settings']['floor'],cap_factor=a.cap_factor,
-                    strain_limit=a.strain_limit,generator=generator,save_path=a.save_path)
+                    strain_limit=a.strain_limit,generator=generator,save_path=a.save_path,
+                    prior_kind=saved['settings'].get('prior_kind','species'))
         path=a.out/f'candidate_{i:03d}.cif'
         out=Structure(pred['lattice'].cpu().numpy(),s.species,pred['frac'].cpu().numpy())
         out.to(filename=str(path),fmt='cif')

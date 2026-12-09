@@ -164,7 +164,8 @@ def evaluate_pair(model, saved, pair, cohort, args, out):
         try:
             pred=sample(model,z,polar,lattice,steps=args.steps,
                         noise_scale=saved['settings']['noise_scale'],floor=saved['settings']['floor'],
-                        cap_factor=args.cap_factor,strain_limit=args.strain_limit,generator=generator)
+                        cap_factor=args.cap_factor,strain_limit=args.strain_limit,generator=generator,
+                        prior_kind=saved['settings'].get('prior_kind','species'))
             rms=internal_error(pred['offset'],reference_offset,lattice)
             strain=float((pred['strain']-reference_strain).norm())
             if not math.isfinite(rms) or not math.isfinite(strain):

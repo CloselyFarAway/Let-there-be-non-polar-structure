@@ -130,6 +130,9 @@ def main():
     p.add_argument('--frequencies', type=int, default=16)
     p.add_argument('--noise-scale', type=float, default=.25)
     p.add_argument('--floor', type=float, default=.01)
+    p.add_argument('--sigma-min',type=float,default=0.)
+    p.add_argument('--path-kind',choices=['archive','linear'],default='archive')
+    p.add_argument('--prior-kind',choices=['species','uniform'],default='species')
     p.add_argument('--lattice-weight', type=float, default=1.)
     p.add_argument('--magnitude-weight', type=float, default=1.)
     p.add_argument('--reconstruction-weight',type=float,default=0.)
@@ -148,6 +151,10 @@ def main():
     p.add_argument('--generation-rmsd-factor',type=float,default=1.1)
     p.add_argument('--generation-strain-factor',type=float,default=1.1)
     a=p.parse_args()
+    if not math.isfinite(a.sigma_min) or not 0<=a.sigma_min<1:
+        p.error('--sigma-min must be in [0,1)')
+    if a.sigma_min and (a.reconstruction_weight or a.endpoint_strain_weight or a.direction_weight):
+        p.error('positive terminal noise is a V1-only controlled experiment')
     if a.generation_every<0 or min(a.generation_candidates,a.generation_steps)<1 or not (
             math.isfinite(a.generation_cap_factor) and a.generation_cap_factor>=0
             and 0<a.generation_strain_limit<1
@@ -177,6 +184,12 @@ def main():
     config=dict(hidden=a.hidden,layers=a.layers,frequencies=a.frequencies)
     settings=dict(noise_scale=a.noise_scale,floor=a.floor,lattice_weight=a.lattice_weight,
                   magnitude_weight=a.magnitude_weight)
+    if a.sigma_min:
+        settings['sigma_min']=a.sigma_min
+    if a.path_kind!='archive':
+        settings['path_kind']=a.path_kind
+    if a.prior_kind!='species':
+        settings['prior_kind']=a.prior_kind
     augmented=bool(a.reconstruction_weight or a.endpoint_strain_weight or a.direction_weight)
     if augmented:
         settings.update(reconstruction_weight=a.reconstruction_weight,
