@@ -1,0 +1,8 @@
+=== outputs/stage1/server_audit/logs/failed_first_try/campaign.o1599.1
+missing checkpoint: outputs/stage1/before_audit/dmax_030_v1_gs/best_total.pt
+=== outputs/stage1/server_audit/logs/failed_first_try/campaign.o1599.10
+missing checkpoint: outputs/stage1/before_audit/dmax_030_v1_gs/generation_checkpoints/epoch_0020.pt
+=== outputs/stage1/server_audit/logs/failed_first_try/campaign.o1599.5
+missing checkpoint: outputs/stage1/before_audit/dmax_030_v3_gs/best_total.pt
+=== outputs/stage1/server_audit/logs/failed_first_try/campaign.o1599.6
+missing checkpoint: outputs/stage1/before_audit/dmax_030_v3_gs/best_generation.pt

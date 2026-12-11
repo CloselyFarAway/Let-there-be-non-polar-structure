@@ -1,0 +1,116 @@
+[
+ {
+  "projected": "E_projected_v1_total",
+  "unprojected": "E_unprojected_v1_total",
+  "draws": 220,
+  "max_endpoint_rmsd_diff": 7.422356131120017e-08,
+  "max_endpoint_strain_diff": 3.927184220737079e-09,
+  "projected_draws_with_reference_cap_hits": 0,
+  "unprojected_draws_with_reference_cap_hits": 0,
+  "projected_numerical_rmsd_max": 0.0005580858177839996,
+  "unprojected_numerical_rmsd_max": 0.0005580938495538284,
+  "unpropagated_relative_error_macro": {
+   "projected": 0.2786975903598176,
+   "unprojected": 0.15672258207829687
+  },
+  "attribution_closure_macro": {
+   "projected": 1.2014719660187541e-08,
+   "unprojected": 1.1966836718080476e-08
+  }
+ },
+ {
+  "projected": "E_projected_v1_generation",
+  "unprojected": "E_unprojected_v1_generation",
+  "draws": 220,
+  "max_endpoint_rmsd_diff": 7.745736476033661e-08,
+  "max_endpoint_strain_diff": 3.822253821273801e-09,
+  "projected_draws_with_reference_cap_hits": 0,
+  "unprojected_draws_with_reference_cap_hits": 0,
+  "projected_numerical_rmsd_max": 0.0007734273987808626,
+  "unprojected_numerical_rmsd_max": 0.0007734810918364763,
+  "unpropagated_relative_error_macro": {
+   "projected": 0.5292635425748548,
+   "unprojected": 0.17662697202447986
+  },
+  "attribution_closure_macro": {
+   "projected": 1.1209688566240305e-08,
+   "unprojected": 1.197559972938463e-08
+  }
+ },
+ {
+  "projected": "E_projected_v2_total",
+  "unprojected": "E_unprojected_v2_total",
+  "draws": 220,
+  "max_endpoint_rmsd_diff": 5.978458511168878e-08,
+  "max_endpoint_strain_diff": 3.818706485176628e-09,
+  "projected_draws_with_reference_cap_hits": 0,
+  "unprojected_draws_with_reference_cap_hits": 0,
+  "projected_numerical_rmsd_max": 0.0008116852748325647,
+  "unprojected_numerical_rmsd_max": 0.0008116897027820268,
+  "unpropagated_relative_error_macro": {
+   "projected": 0.26683630940601555,
+   "unprojected": 0.16292091756494603
+  },
+  "attribution_closure_macro": {
+   "projected": 1.214713661262259e-08,
+   "unprojected": 1.2096771687580309e-08
+  }
+ },
+ {
+  "projected": "E_projected_v2_generation",
+  "unprojected": "E_unprojected_v2_generation",
+  "draws": 220,
+  "max_endpoint_rmsd_diff": 7.118957069544174e-08,
+  "max_endpoint_strain_diff": 7.710031579043602e-09,
+  "projected_draws_with_reference_cap_hits": 0,
+  "unprojected_draws_with_reference_cap_hits": 0,
+  "projected_numerical_rmsd_max": 0.0020691596385737283,
+  "unprojected_numerical_rmsd_max": 0.0020691665997507255,
+  "unpropagated_relative_error_macro": {
+   "projected": 0.6429895716498303,
+   "unprojected": 0.3848959564162407
+  },
+  "attribution_closure_macro": {
+   "projected": 1.1578001328254552e-08,
+   "unprojected": 1.193171653213378e-08
+  }
+ },
+ {
+  "projected": "E_projected_v3_total",
+  "unprojected": "E_unprojected_v3_total",
+  "draws": 220,
+  "max_endpoint_rmsd_diff": 1.4628531969983983e-07,
+  "max_endpoint_strain_diff": 3.9956072116574534e-09,
+  "projected_draws_with_reference_cap_hits": 0,
+  "unprojected_draws_with_reference_cap_hits": 0,
+  "projected_numerical_rmsd_max": 0.0022913617690802205,
+  "unprojected_numerical_rmsd_max": 0.0022913159873063416,
+  "unpropagated_relative_error_macro": {
+   "projected": 0.4390586007278287,
+   "unprojected": 0.3786830226138517
+  },
+  "attribution_closure_macro": {
+   "projected": 1.205251413799663e-08,
+   "unprojected": 1.3121569337765783e-08
+  }
+ },
+ {
+  "projected": "E_projected_v3_generation",
+  "unprojected": "E_unprojected_v3_generation",
+  "draws": 220,
+  "max_endpoint_rmsd_diff": 9.163076087910598e-08,
+  "max_endpoint_strain_diff": 4.168253808740563e-09,
+  "projected_draws_with_reference_cap_hits": 0,
+  "unprojected_draws_with_reference_cap_hits": 0,
+  "projected_numerical_rmsd_max": 0.003339596525227521,
+  "unprojected_numerical_rmsd_max": 0.003339567382100819,
+  "unpropagated_relative_error_macro": {
+   "projected": 0.7410220556309479,
+   "unprojected": 0.6153688718674701
+  },
+  "attribution_closure_macro": {
+   "projected": 1.1906348312199592e-08,
+   "unprojected": 1.2104584481496924e-08
+  }
+ }
+]
