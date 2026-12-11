@@ -1,0 +1,9 @@
+test_average_gradient_one_update (test_trajectory_update.TrajectoryUpdateTests.test_average_gradient_one_update) ... ok
+test_sampling_and_legacy_rng (test_trajectory_update.TrajectoryUpdateTests.test_sampling_and_legacy_rng) ... ok
+test_split_and_distortion_boundaries (test_trajectory_update.TrajectoryUpdateTests.test_split_and_distortion_boundaries) ... ok
+test_target_consistency_at_all_knots (test_trajectory_update.TrajectoryUpdateTests.test_target_consistency_at_all_knots) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.405s
+
+OK
