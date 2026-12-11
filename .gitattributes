@@ -1,0 +1,2 @@
+# Keep audit artifacts byte-exact so SHA256SUMS.txt verifies on every OS
+audit_stage1_verified/** -text

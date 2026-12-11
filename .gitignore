@@ -39,3 +39,8 @@ wandb/
 
 # Immutable upstream source cache (download locally)
 data/source_archives/
+
+# Local transfer archives of server audit outputs (raw data stays on delta/PC)
+/export/
+/server_audit_campaign_*.zip
+/server_audit_campaign_*.z[0-9][0-9]

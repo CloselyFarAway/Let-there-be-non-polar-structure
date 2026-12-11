@@ -1,0 +1,59 @@
+#!/bin/bash
+# Thread benchmark for the server campaign (docs/STAGE1_SERVER_CAMPAIGN.md, "CPU allocation").
+# Runs the SAME smoke audit with 4, 6, 12 and 24 threads one after another inside one
+# 24-core allocation on the same node, each into its own output folder.
+#   qsub thread_bench.pbs                -> outputs/stage1/server_audit/thread_bench/{t04,t06,t12,t24}, bench.tsv
+#   qsub -v BENCH=path thread_bench.pbs  -> .../thread_bench_path: one validation path with the campaign
+#                                           settings (K=10, 64 steps, 8 windows), threads 2/4/6/12/24
+
+#PBS -N thread_bench
+#PBS -q workq
+#PBS -l select=1:ncpus=24:ompthreads=24:mem=32gb
+#PBS -j oe
+
+PROJ="$HOME/AI_TOMS/gnn_try/Let-there-be-non-polar-structure"
+CHECKPOINT=outputs/stage1/before_audit/dmax_030_v2_gs/best_generation.pt
+BENCH="${BENCH:-smoke}"
+case "$BENCH" in
+    smoke) ROOT=outputs/stage1/server_audit/thread_bench; THREADS="4 6 12 24"
+           EXTRA="--limit-paths 1 --candidates 2 --steps 16 --windows 4 --numerical-refinement 2 --tangent-eps 0.05" ;;
+    path)  ROOT=outputs/stage1/server_audit/thread_bench_path; THREADS="2 4 6 12 24"
+           EXTRA="--limit-paths 1 --candidates 10 --steps 64 --windows 8" ;;
+    *) echo "unknown BENCH=$BENCH" >&2; exit 1 ;;
+esac
+
+cd "$PROJ"
+source "$HOME/venvs/ltb/bin/activate"
+[ -e "$CHECKPOINT" ] || { echo "missing checkpoint: $CHECKPOINT" >&2; exit 1; }
+[ -e "$ROOT" ] && { echo "$ROOT exists; move it away before rerunning" >&2; exit 1; }
+mkdir -p "$ROOT"
+
+{
+    echo "host: $(hostname)  job: $PBS_JOBID  date: $(date)"
+    lscpu | grep -E 'Model name|^CPU\(s\)|Socket|NUMA node\(s\)'
+    python - <<'EOF'
+import sys, torch
+print("python", sys.version.split()[0], "torch", torch.__version__)
+print(torch.__config__.show())
+print(torch.__config__.parallel_info())
+EOF
+    sha256sum "$CHECKPOINT"
+} > "$ROOT/environment.txt" 2>&1
+
+printf 'threads\twall_s\tmax_rss_kb\texit\n' > "$ROOT/bench.tsv"
+for T in $THREADS; do
+    OUT="$ROOT/t$(printf '%02d' $T)"
+    export OMP_NUM_THREADS=$T MKL_NUM_THREADS=$T
+    /usr/bin/time -v -o "$OUT.time" python -m models.stage1.audit_flow \
+        --paths data/generated/stage1/smidt_full/trajectories.json \
+        --split data/generated/stage1/cohorts/splits.json \
+        --cohort dmax_030 --checkpoint "$CHECKPOINT" --out "$OUT" \
+        $EXTRA \
+        --device cpu --threads "$T" > "$OUT.log" 2>&1
+    STATUS=$?
+    WALL=$(awk -F': ' '/Elapsed \(wall clock\)/{print $2}' "$OUT.time" | awk -F: '{s=0; for(i=1;i<=NF;i++) s=s*60+$i; print s}')
+    RSS=$(awk -F': ' '/Maximum resident set size/{print $2}' "$OUT.time")
+    printf '%s\t%s\t%s\t%s\n' "$T" "$WALL" "$RSS" "$STATUS" >> "$ROOT/bench.tsv"
+done
+du -sh "$ROOT"/t* >> "$ROOT/environment.txt"
+cat "$ROOT/bench.tsv"

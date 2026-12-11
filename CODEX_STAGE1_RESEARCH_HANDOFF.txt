@@ -1,0 +1,307 @@
+Codex CLI 인수인계 프롬프트
+프로젝트: let there be non-polar structure
+작성일: 2026-12-11
+목적: Stage 1 generation divergence 진단 실험 Step 1·2·3의 독립적 재검증 및 연구 분석
+
+================================================================
+0. 너에게 요청하는 역할 및 가장 중요한 원칙
+================================================================
+
+너는 이 연구의 로컬 분석 담당자다. 현재 ChatGPT 프로젝트의 대화 이력을 공유하지 않으므로 아래 내용으로 연구 맥락을 인수인계한다. 사용자의 PC/연구용 로컬 작업 디렉터리에 존재하는 원본 데이터와 Git repository를 직접 조사하여, 우리가 설계한 실험이 실제로 의도대로 수행되었는지 검증하고 발산 원인에 대한 정량적·수학적 분석을 수행하라.
+
+핵심은 기존 ChatGPT 분석을 재현하는 것이 아니라 독립적으로 검증하는 것이다. 이전 대화의 분석 수치와 가설은 참고용이며 정답이나 검증된 연구 결론이 아니다. 서로 다른 결과가 나오면 로컬 원본과 실행 코드의 근거를 우선하고, 불일치 이유를 기록하라.
+
+- 실제 명령어/코드 실행 결과 없이 파일을 열었다거나 checksum, CRC, 수치 등을 확인했다고 주장하지 마라.
+- 원본의 byte 단위 무결성, 코드 provenance, 통계적 재현성, 과학적 타당성을 서로 구분하라.
+- 파일이 없거나 접근할 수 없으면 그 사실을 명시하라. 추정치로 실측치를 대체하지 마라.
+- 기존 분석 결과에 맞추어 지표, 필터, 제외 조건, 가설을 변경하지 마라.
+- 원본 데이터, checkpoint, Git history, 기존 소스 코드를 임의로 수정/삭제하지 마라. 분석용 산출물은 별도 디렉터리에 생성하라.
+- 이 요청은 분석과 기록에 관한 것이다. 모델 재학습, 서버 job 제출, 외부 전송, Git commit/push 등은 사용자 요청/승인 없이 수행하지 마라.
+- 출처가 불확실한 pickle/checkpoint는 무조건 역직렬화하지 말고 안전한 로딩 방법을 사용하라. 실행 코드나 압축 파일도 신뢰 경계를 확인하라.
+- 연구 결과를 확정하기 전에 무엇을 검증했고 무엇이 미검증인지 보고하라.
+
+================================================================
+1. 연구 배경
+================================================================
+
+연구 목표는 주어진 polar crystal에 대응하는 물리적으로 타당한 nonpolar reference structure를 생성하는 모델을 개발하는 것이다. 일반적인 de novo crystal generation이 아니라, polar 구조와 그에 대응하는 nonpolar 구조의 관계 및 distortion을 학습하는 conditional generation 문제다.
+
+현재 Stage 1에서는 crystal representation, conditional flow matching(CFM), neural vector field, ODE integration을 이용한 구조 생성 모델을 연구하고 있다. 실제 코드가 이 설명과 어떻게 일치하는지는 repository에서 확인하라. 좌표는 periodic fractional coordinate 또는 해당 변환 표현, lattice는 strain/행렬 표현을 활용하는 것으로 논의되어 왔다. 정확한 표현, 단위, norm, gauge, 조건 변수는 코드에서 확정해야 한다.
+
+데이터 관련 기존 연구 맥락:
+- Smidt et al. (2020), An automatically curated first-principles database of ferroelectrics: polar/nonpolar 쌍과 distortion interpolation 자료. 기존 연구에서 선별한 177개 쌍을 초기 학습에 활용하려 했다.
+- Ricci et al. (2024), Candidate ferroelectrics via ab initio high-throughput screening of polar materials: 447개 polarization 계산 완료 후보. 추후 nonpolar reference를 MPContribs/BCS PSEUDO 등을 통해 확보·검증하여 데이터 확장에 활용하려 했다.
+- 이 숫자는 전체 연구 계획의 데이터 규모이며 현재 audit cohort의 train/validation 실제 수와 동일하다고 가정하지 마라. 177개에서 실제 사용된 subset, 제외 이유 및 split은 manifest와 준비 코드에서 확인하라.
+- Smidt의 interpolation structures 또는 generative flow time을 실제 물리적 minimum-energy switching trajectory로 동일시하지 마라. DFT/NEB/phonon 등 별도 검증이 필요하다.
+
+주요 참고문헌(로컬에 존재하면 실제 논문에서 해당 식/가정 확인):
+- Lipman et al., Flow Matching for Generative Modeling
+- Chen & Lipman, Flow Matching on General Geometries
+- Chen et al., Neural Ordinary Differential Equations
+- CrystalFlow: a flow-based generative model for crystalline materials (2025)
+- DiffCSP: Crystal Structure Prediction by Joint Equivariant Diffusion (2023)
+- Hairer, Nørsett, Wanner, Solving Ordinary Differential Equations I
+- Higham, Functions of Matrices
+- Spatial Transport of Integration Error in Generative ODEs (Yin, 2026 preprint)
+- Zhang & Zhu (2025), Utilizing symmetry operations for high-throughput ferroelectric materials discovery
+문헌을 확인할 수 없으면 문헌 검증을 했다고 주장하지 마라.
+
+================================================================
+2. 문제 발생과 현재 실험의 위치
+================================================================
+
+Training loss가 줄어드는데도 generation에서 목표 nonpolar 구조로 가는 displacement 방향과 크기가 맞지 않는 문제가 관측되었다. 기존에는 이를 '발산'이라고 표현했으며, checkpoint 선택과 generation 경로의 분기 가능성까지 논의했다.
+
+과거 checkpoint 논의에서는 22개 validation material × 5개 후보의 생성 displacement와 reference displacement 사이 cosine 평균을 이용해 최적 epoch를 찾는 기준을 검토했다. 개념적으로:
+    S_dir(theta) = (1/(22*5)) * sum_m sum_k cosine(d_hat_mk^(64), d_m)
+    theta* = argmax_{theta_epoch} S_dir(theta_epoch)
+이는 neural network parameter의 학습 시점을 선택하는 개념이다. integration step 수 선택과 구별해야 한다. 실제 구현이 이 수식과 동일한지, zero norm 처리, feasibility mask, 집계 방식 등은 코드로 검증하라. 특히 audit conditional_cosine과 checkpoint criterion을 동일시하지 마라.
+
+v1/v2/v3에 대해서는 loss 구성 및 checkpoint 선택의 효과를 비교했다. 별도로 Model A/B/C의 architecture 비교와 향후 GAN baseline 설계 논의도 있었으나, 이번 campaign의 A/C/D/E 실험군 이름을 독립적인 모델 architecture 명칭과 혼동하면 안 된다. 정확한 variant와 arm의 관계는 repo 기준으로 복원하라.
+
+Stage 1 = 전체 모델 개발 단계.
+Step 1, 2, 3 = Stage 1 내부에서 발산 원인을 분리하기 위한 진단 실험.
+이번 작업에서 먼저 Step 1·2와 Step 3의 실험 설계 및 결과를 대조한다. 기존 architecture를 바로 수정하거나 GAN으로 전환하는 것이 목표가 아니다.
+
+================================================================
+3. 입력 자료 및 이전 데이터 무결성 문제
+================================================================
+
+사용자가 제공할 원본:
+- thread_bench_2026-12-09.zip : Step 1 및 Step 2.
+- server_audit_campaign.z01 ~ server_audit_campaign.z15 및 server_audit_campaign.zip : Step 3.
+  각 z01~z15는 524288000 bytes(500 MiB), 마지막 zip은 별도 파트.
+- 관련 GitHub repository의 로컬 clone, 실제 실험 실행 코드, README 및 연구 문서.
+- 있을 경우 연구 서버 원본 SHA256SUMS.txt, commit hash, checkpoint/data/split, 실제 job stdout/stderr.
+- 참고용: RESEARCH_AUDIT.md, stage1_campaign_macro.csv (이전 ChatGPT의 예비 산출물). 없어도 분석 진행 가능.
+
+이전 ChatGPT 프로젝트에서 7GB 이상의 분할 파일을 두 번 업로드했으나 과거 분할 파일들의 접근 크기가 반복적으로 달라지는 문제가 있었다. 전체 압축 무결성이 보장되지 않았으며 GitHub 소스 코드 대조도 미완료였다. 마지막에 일부 로그 및 summary를 CRC 검증했다고 보고한 분석이 있지만, 그것 역시 독립 재검증이 필요하다.
+
+이번 인수인계 작성 시 직접 조회한 ChatGPT 실행 환경에서도 z01,z02,z13,z14,z15는 500 MiB였지만 z03~z12는 모두 더 작았다. Step 1·2 zip은 ZIP 파일 목록 조회로 69개 항목이 확인되었다. 이 관측은 ChatGPT 쪽 접근 상태에 관한 것으로 사용자 서버/PC 원본의 손상을 의미하지 않는다.
+
+사용자의 로컬 파일을 기준으로 분석하라. ChatGPT에서 받은 손상 가능성이 있는 복사본을 로컬 원본이라고 가정하지 마라. 파일 경로가 명시되지 않았으면 현재 workspace 및 사용자에게 지정받은 분석 폴더만 탐색하라. 관련 repo가 여러 개이거나 원본 위치를 모르면 필요한 경로만 질문하라. 관계없는 개인 파일을 탐색하지 마라.
+
+================================================================
+4. 수행 순서 (이 순서를 지켜라)
+================================================================
+
+Phase 0 — Read-only inventory / data integrity
+
+0-1. 현재 작업 디렉터리, 관련 archive 위치, Git root, 사용 가능한 디스크 공간 및 도구를 확인하라.
+0-2. 파일 크기(bytes) 및 SHA-256을 실제로 계산하라. 원본 서버에서 별도로 계산한 checksum이 있으면 대조하라. 로컬에서 새로 생성한 checksum만 있으면 'local baseline'이라고 명시하고 서버 원본과 동일함이 검증됐다고 쓰지 마라.
+0-3. 분할 ZIP 형식에 맞는 도구(예: 지원되는 7-Zip 버전)를 이용해 전체 파트와 archive CRC/테스트 결과를 확인하라. tool exit code 및 실제 로그를 남겨라. 필요한 경우만 합치거나 압축을 해제하되 디스크 여유를 먼저 확인하라. 단순 cat 또는 확장자 변경으로 정상 복구가 된다고 가정하지 마라. 압축 해제 전 경로 탈출·심볼릭 링크 등도 확인하라.
+0-4. 압축 파일을 읽을 수 있으면 중앙 디렉터리의 항목명, 압축/비압축 크기, CRC, 분할 위치를 inventory로 만들고 실제 추출 결과와 비교하라. 일부만 검사한 경우 전체 검증으로 보고하지 마라.
+0-5. 무결성 문제가 발견되면 해당 자료를 격리하여 원인을 조사하고, 검증된 범위만 사용하라. 없는 데이터에 근거한 분석은 보류하라.
+
+Phase 1 — GitHub/로컬 Git source provenance (통계 해석보다 우선)
+
+1-1. repository의 실제 이름/경로/remote/branch/HEAD, dirty status, relevant commit을 확인하라. 현재 HEAD가 서버에서 실행된 시점의 commit과 같은지는 별도 확인해야 한다.
+1-2. README의 scientific/mathematical 설명, 실험 계획 문서, training/model/loss/sampler/audit 코드, 데이터 준비 및 split 코드, campaign 실행 스크립트를 찾아 읽어라.
+1-3. 이전 대화에서 후보 경로로 언급된 models/stage1/audit_flow.py, campaign.pbs, campaign_manifest.txt, make_manifest.sh 및 실제 metric 구현을 우선 탐색하라. 후보 경로는 확정된 실제 경로가 아니다.
+1-4. 실제 실행 코드 hash/commit, configuration, checkpoint hash, dataset hash, split hash, seed, 명령행 인자, 환경 정보를 protocol/log와 대조하라.
+1-5. Git의 최신 파일이 아닌 실제 사용된 revision을 가능한 한 확인하라. 실행 commit을 확정할 근거가 없다면 미확정으로 기록하라. uncommitted modification 여부도 고려하라.
+1-6. 각 실험 arm에 대해 '설계에서 의도한 검증 질문 / 코드에서 실행한 내용 / 예상 결과 파일 및 횟수 / 실제 결과 / PASS·FAIL·UNKNOWN / 증거 경로와 코드 line'을 표로 작성하라.
+1-7. metric 명칭만 보고 의미를 추론하지 마라. 함수 정의, 단위, norm, normalization, aggregation, mask, 누락·실패 처리, zero-displacement 처리, conditioning, time indexing을 검증하라.
+
+Phase 2 — Step 1·2 결과 복원
+
+기존 예비 기록상 thread_bench와 thread_bench_path는 v2 generation checkpoint epoch 65, cohort dmax_030, seed 42, 단일 validation path를 대상으로 한 smoke test 및 CPU thread benchmark였다.
+
+예비 기록(재검증 필요):
+- Step 1: candidates=2, Euler16, windows=4, refinement=2, tangent epsilon=0.05.
+- Step 2: candidates=10, Euler64, windows=8, refinement=0, tangent probe 미사용.
+- thread 2/4/6/12/24에 대한 Step 2 시간: 21.71/17.01/16.03/18.06/18.99 s.
+- Step 3는 6 threads를 사용한 것으로 보고되었다.
+- 이전 예비 기록의 clean RMSD: Step1 0.437064, Step2 0.436491; conditional cosine: 0.072279, 0.075070.
+이것이 실제 설계와 일치하는지 확인하고, 단일 path와 서로 다른 후보 수의 비교를 population validation 또는 통제된 solver convergence test로 해석하지 마라. 벤치마크 timing, output determinism 및 재현성을 실제 자료로 검토하라.
+
+Phase 3 — Step 3 결과 복원 및 실험 설계 매핑
+
+아래는 이전 ChatGPT 예비 기록이며 로컬 manifest/코드로 다시 확인해야 한다.
+
+Arm / 예상 실험 수 / 기존에 추정된 목적
+A / 6 / v1,v2,v3의 best_total vs best_generation checkpoint 비교
+C / 60 / epoch 5~100 (5 간격) × 3 versions
+D / 6 / training partition에서 두 checkpoint 비교
+E / 12 / solver/refinement, projected/unprojected 및 cap 영향
+seed43 / 6 / sampling seed 민감도
+합계 90 jobs. 이전 보고의 generation/audit 시도 횟수 22,020.
+A/C/E는 validation 22 paths × 10 candidates, D는 train 59 paths × 10 candidates라는 기록이 있음.
+이번 manifest에는 B가 없다고 보고되었지만 이유와 실제 존재 여부는 코드로 확인하라.
+seed43은 모델 재학습 seed가 아니라 sampling seed 변화로 보고되었으므로 실제 조건을 검증하라.
+
+실제 각 run의 protocol.json, summary.json, draws.jsonl, contraction.jsonl, 기타 attribution/transport/solver 자료, stdout/stderr 등을 inventory하고 모든 expected output의 존재 여부 및 완결성을 확인하라.
+- 로그에서 summary macro를 읽는 분석과 draw-level에서 재계산하는 분석을 분리하라.
+- 가능한 모든 실험에서 raw draw 수준으로 macro를 독립 재계산하고 공식 output과 오차 허용 범위 내 대조하라.
+- failed/missing/skipped/NaN/Inf를 집계에서 조용히 제거하지 마라. denominator, feasibility 및 exclusion count를 출력하라.
+- 동일 path에서 반복 생성한 후보 및 여러 checkpoint의 결과를 독립 material로 취급하지 마라.
+
+================================================================
+5. 검증해야 할 수학적·과학적 질문
+================================================================
+
+5-1. Numerical integration error vs learned vector field/reference mismatch
+    z_h(t): 수치 적분 결과
+    z_theta(t): 고정된 학습 벡터장의 정확한 해(실제로는 convergence-checked reference solver로 근사)
+    r(t): 코드에서 정의한 reference trajectory
+    z_h(T)-r(T) = [z_h(T)-z_theta(T)] + [z_theta(T)-r(T)]
+
+같은 initial state, conditioning, checkpoint, noise seed, projection 규칙을 통제하여 solver discrepancy와 structural discrepancy를 비교하라. reference solver의 수렴 여부, h refinement, Euler/Heun/RK 등 실제 지원 solver와 tolerance를 확인하라. projected flow와 unprojected flow가 다른 dynamical system일 수 있음을 고려하라. macro 평균 비율을 실제 오차 기여율로 해석하지 마라. periodic coordinate의 chart/wrap과 strain metric에 따라 단순 벡터 차가 부적절할 수 있다.
+
+5-2. Reference-tracking failure vs dynamical instability
+    dz/dt = v_theta(z,t|c)
+    e = z-r
+    b(t) = v_theta(r,t|c) - dr/dt
+    J(t) = D_z v_theta(r,t|c)
+    de/dt ≈ b(t) + J(t)e
+    e(T) ≈ Phi(T,0)e(0) + integral_0^T Phi(T,s)b(s)ds
+
+이는 공통 국소 chart에서 reference 주변 선형화가 유효할 때의 분석 framework다. 구현에 이 식이 실제로 적용되어 있는지와 별개이며, 선형화 근사 및 metric 가정을 명시하라.
+- teacher-forced 상태에서의 field mismatch와 rollout error를 분리하라.
+- 후보 사이 pairwise distance의 감소/증가와 reference distance의 변화는 별개다.
+- 평균 contraction은 global stability, Lyapunov stability, bifurcation 존재를 증명하지 않는다.
+- tangent probe, JVP, state transition, signed source transport를 실제로 측정했는지 확인하라. 비활성화되었다면 미검증으로 표시하라.
+- 특정 flow-time 구간의 attribution이 크다는 사실만으로 경로 분기점이라고 주장하지 마라.
+
+5-3. Conditional flow matching formulation
+실제 코드에서 probability path, endpoint distribution, target vector field, noise schedule sigma(t), sigma'(t), conditioning c, initial prior, loss를 추출하여 수식과 코드의 일관성을 검증하라.
+예를 들어 chart에서 z_t = mu_t + sigma(t)*epsilon이라 정의했을 경우 샘플 경로 미분은 mu'_t + sigma'(t)*epsilon이다. 실제 구현이 이 path에 해당하는지 먼저 확인하라.
+- 조건부 타깃 벡터장과 marginal vector field 간 관계를 구분하라. MSE 최적화에서 conditional expectation이 나타나는 경우 특정 paired reference를 정확히 재현하지 못하는 현상과 구별해야 한다.
+- endpoint floor, train/inference prior mismatch, noise scale, time sampling, target velocity의 정의를 확인하라.
+- fractional torus의 periodic distance, minimum-image mapping, species/atom matching, translation gauge, lattice/strain의 matrix exponential/log 및 물리적 타당성을 검토하라.
+- coordinate/strain의 loss weighting(lambda_E로 논의했던 항 포함), 차원, 단위, normalization, gradient balance를 확인하라. 실제 lattice_weight와 lambda_E가 동일한 정의인지 가정하지 마라.
+- v2/v3 reconstruction, endpoint strain, rollout, direction 관련 항의 정확한 수식과 gradient 경로, 실제 활성 조건을 확인하라. 기본 CFM objective와 추가 regularization의 역할을 구분하라.
+
+5-4. Checkpoint / generalization / amplitude
+- best_total, best_generation, generation_feasible의 실제 구현과 목적을 복원하라.
+- clean RMSD, conditional cosine, longitudinal2/transverse2, projection ratio를 코드에서 정의하라. signed amplitude bias와 단순 residual norm을 구분하라.
+- delta=v-u에 대해 실제 metric이 Euclidean inner product라면 parallel/perpendicular decomposition을 확인할 수 있다. joint metric이 다르면 그 metric을 사용하라.
+- material별 true/predicted displacement magnitude ratio, signed projection, relative RMSD, absolute RMSD, strain 오차, zero distortion의 영향을 분석하라.
+- train/validation의 구조 family, 조성, atom count, reference distortion magnitude, dmax 및 symmetry 분포 차이를 검토하라. train-val gap만으로 overfitting을 확정하지 마라.
+- 동일 material 및 가능하면 동일 initial seed에 대한 paired comparison, material 단위 bootstrap/uncertainty를 활용하라. 후보 단위 pseudo-replication을 피하라.
+- validation으로 checkpoint를 재선택한 뒤 이를 독립 test 성능이라고 주장하지 마라.
+- 최종 nonpolar symmetry 및 group-subgroup 관계 등 결정학적 검증은 endpoint RMSD만으로 대신할 수 없다.
+
+================================================================
+6. 이전 ChatGPT 예비 결과 — 참고용, 독립 검증 전에는 채택 금지
+================================================================
+
+다음은 불완전한 archive를 바탕으로 이전 ChatGPT가 보고한 결과이다. 재현 여부를 확인하는 비교 기준으로만 사용하고, 원본과 다르면 원본 기준으로 정정하라.
+
+A:
+version checkpoint epoch clean_RMSD conditional_cosine
+v1 total       47  0.262814  0.375389
+v1 generation  70  0.259076  0.441590
+v2 total       37  0.261068  0.329942
+v2 generation  65  0.259538  0.329851
+v3 total       22  0.266420  0.304735
+v3 generation 100  0.260362  0.305868
+
+E: generation checkpoint numerical RMSD (v1/v2/v3) = 0.0002423 / 0.0004013 / 0.0005754 Å.
+D: train clean RMSD = 0.058754 / 0.050489 / 0.046649 Å.
+D: train conditional cosine = 0.681105 / 0.706233 / 0.756819.
+C: 최고 audit cosine epoch = 100 / 90 / 30; 최소 clean RMSD epoch = 90 / 40 / 80.
+longitudinal2/(longitudinal2+transverse2) (macro 평균들의 비) = 97.19% / 94.89% / 92.78%.
+teacher 초기 joint projection ratio = 0.2096 / 0.3558 / 0.4772.
+candidate pairwise mean joint distance, t=0 → t=63/64:
+v1 0.04732→0.04120; v2 0.04921→0.04307; v3 0.06228→0.04652.
+pair distance 증가 path = 8/22, 8/22, 7/22.
+
+예비 config: noise_scale=.25, floor=.01, lattice_weight=1, magnitude_weight=1; v2 adds reconstruction_weight=1, endpoint_strain_weight=1, rollout_steps=8, direction_weight=0; v3 direction_weight=.1.
+
+예비 가설: solver 오차보다는 learned vector field mismatch, amplitude mismatch, generalization 문제가 더 중요할 수 있다. 평균적인 candidate contraction과 reference tracking failure가 공존할 수 있다. 이는 확정된 결론이 아니다. 대립 가설과 반증도 함께 검토하라.
+
+이전 ChatGPT 보고: 전체 90개 log 및 55개 summary를 개별 CRC 검증했고 35개 summary에는 접근하지 못했다고 했다. 이 주장 자체도 이번 분석에서 새로 확인할 대상이며, 이번에 CRC를 독립 실행하지 않고 이전 검증을 인용해 PASS로 표시하면 안 된다.
+
+================================================================
+7. 산출물 및 ChatGPT 프로젝트로의 반환 방식
+================================================================
+
+원본과 별도인 분석 폴더(예: audit_stage1_verified/)에 다음 파일들을 생성하라. 기존 파일을 덮어쓰기 전에는 사용자와 상의하라. 파일 이름은 필요에 따라 조정 가능하되 보고서에 매핑하라.
+
+필수:
+- RESEARCH_AUDIT.md: 한국어 중심, 기술 용어 및 수식 포함. Stage 1 Step 1→2→3의 원인 가설, 원래 실험 설계, source code 검증, 실제 실험 결과, 해석, 한계, 후속 검증을 누적하는 연구 기록. 이전 ChatGPT의 v0.1과 구분되는 독립 audit 버전.
+- INTEGRITY_REPORT.txt 또는 .json: 파일별 bytes, SHA-256, 서버 checksum 대조 결과, archive CRC 시험 명령/버전/exit code, 누락 및 오류. verified/local-only/unknown 등 구분.
+- SOURCE_PROVENANCE.md: repo/branch/HEAD, 서버 실행 commit의 확인 여부, 관련 코드 경로 및 line range, config/checkpoint/data/split/seed, 실행 명령.
+- experiment_matrix.csv: 각 run에 대해 intended protocol / actual protocol / expected outputs / observed outputs / verdict / evidence.
+- metric_definitions.md: 실제 코드에 근거한 각 metric 및 loss 수식, 단위, weighting, mask, 집계 정의.
+- campaign_macro_verified.csv: 가능한 모든 run의 독립 재계산 지표 및 공식 결과 비교. raw 기반 재계산인지 log 추출인지 분리.
+- material_level_metrics.csv (또는 Parquet): material/path/variant/checkpoint/seed별 결과, paired comparison 가능하도록 ID 보존. 후보별 핵심 데이터도 필요하면 별도 export.
+- 재현 가능한 분석 코드와 실행 방법, 의존성/버전, random seed, 필터 및 분석 대상 데이터 hash.
+
+가능하면:
+- epoch sweep, train-val gap, normalized amplitude/relative error, teacher vs rollout, solver convergence, pair contraction, per-material failure case 등에 관한 그래프.
+- PREVIOUS_ANALYSIS_COMPARISON.md: 이전 예비 수치와 새 원본 분석 결과를 항목별 대조하여 일치/불일치/확인 불가, 차이 원인.
+- DISCUSSION.md: 관측 사실, 수학적 귀결, 가설, 아직 검증되지 않은 내용, 후속 실험을 별도로 분류.
+
+이번 작업에서는 7GB 원본을 다시 ChatGPT로 보내지 않는다. 전체 raw data는 로컬에서 보존하고, 위 산출물 중 연구 해석에 필요한 소형 텍스트/CSV/그림 및 분석 스크립트를 검증 가능한 handoff bundle로 묶어라. bundle에도 SHA-256 manifest를 포함하라. 동일한 원본에서 원하는 material/trajectory를 나중에 다시 조회할 수 있도록 분석 코드와 원본 식별자를 남겨라.
+
+================================================================
+8. 첫 응답 및 작업 우선순위
+================================================================
+
+우선 관련 로컬 repository와 원본 압축 파일의 실제 위치를 확인하고 다음 정보를 사용자에게 보고하라.
+1) 접근 가능한 원본 파일 목록, 실제 bytes, 저장 공간
+2) archive 및 checksum 검증 현황
+3) repository 및 실행 revision 확인 상태
+4) Step 1/2/3의 코드 위치와 실험 설계 매핑 가능 여부
+5) 다음 단계에서 수행할 독립 통계 재계산 범위와 현재 blocker
+
+필요한 파일 경로를 이미 알 수 있으면 질문을 반복하지 말고 Phase 0 및 Phase 1부터 실제 수행하라. 검증 실패를 무시하고 통계나 scientific discussion으로 넘어가지 마라. 장시간 작업은 실제 진행 상태와 산출물을 기록하고, 완료되지 않은 작업을 완료됐다고 표현하지 마라.
+
+최종적으로 답해야 할 연구 질문:
+'현재 Stage 1에서 발생하는 nonpolar generation의 reference tracking 실패가 numerical integration 때문인가, 학습된 vector field/conditional path의 불일치 때문인가, checkpoint selection이나 generalization 때문인가, 또는 여러 원인이 결합된 것인가? 각 주장에 어떤 코드와 원본 데이터 증거가 있는가?'
+
+이 질문에 대한 답을 기존 ChatGPT의 분석에 의존하지 말고 로컬 원본과 Git source를 통해 독립적으로 도출하라.
+
+================================================================
+9. 정정 사항 (2026-12-11, 로컬 원본·코드·배포 기록 대조 결과)
+================================================================
+
+위 1~8절의 원문은 수정하지 않았다. 아래 항목이 위 서술보다 우선한다. 근거, 명령, 수치는 audit_stage1_verified/RESEARCH_AUDIT_VERIFIED.md에 있다. 이전 ChatGPT 산출물 RESEARCH_AUDIT.md는 이 PC의 저장소와 작업 폴더에서 찾을 수 없어서, 그 파일에 대한 정정도 RESEARCH_AUDIT_VERIFIED.md에 기록했다.
+
+9-1. Step 1·2는 진단 실험이 아니라 CPU 스레드 벤치마크다.
+  - thread_bench(Step 1)와 thread_bench_path(Step 2)는 다음 조건으로 스레드 수만 바꿔 실행했다. 목적은 campaign 스레드 수 결정이었다.
+    - 대상: 첫 validation 경로 1개 (H2O, wfid_1562345062.31879317)
+    - checkpoint: V2-GS epoch 65
+  - 문서(STAGE1_SERVER_CAMPAIGN.md, CPU allocation)가 요구한 것은 smoke 명령의 시간 비교다. Step 2는 smoke가 약 5초로 너무 짧아서 추가한, A 설정의 경로 1개 실행이다.
+  - 두 실험 모두 population 결과나 solver 수렴 실험으로 해석할 수 없다.
+  - 수치 재현성: 서버 SHA-256 기준으로 스레드 수(4/6/12/24, 2/4/6/12/24)와 무관하게 draws.jsonl과 contraction.jsonl이 바이트 단위로 동일하다. summary.json은 options.out과 options.threads만 다르다.
+
+9-2. E는 cap을 바꾼 실험이 아니다.
+  - cap_factor는 모든 run에서 5로 고정이다.
+  - E_projected
+    - cap 5와 strain .30 투영을 유지한 채 --numerical-refinement 2 --solver-sweep를 실행했다.
+    - 수치 기준은 Heun128 vs Heun256이고, 둘 다 같은 투영을 쓴다. 따라서 Euler64와의 차이는 ODE 절단오차가 아니라 "투영 알고리즘 차이"(projected_algorithm=True)다.
+  - E_unprojected
+    - 같은 옵션에 --unprojected를 더했다. 이때 cap과 strain bound가 둘 다 꺼진다(audit_flow.py:77-78, caps=None, strain_limit=None).
+    - 그러므로 "cap 고정 상태의 projection 비교"가 아니라 "투영 있음/없음 비교"다.
+  - "cap 영향"은 이번 campaign에서 측정하지 않았다.
+
+9-3. B는 누락이 아니라 계획상 아직 실행하지 않은 것이다.
+  - STAGE1_FAILURE_ANALYSIS.md §5 B와 STAGE1_SERVER_CAMPAIGN.md §Order 6에 따르면 B는 A의 결과로 6~8개 경로 panel을 선언한 뒤 --path-id로 실행한다.
+  - panel 선정 규칙은 문서에 "제안/예시" 수준으로만 있고, 고정된 ID 목록은 저장소에 없다.
+
+9-4. C 60개에는 A와 같은 가중치의 checkpoint 3개가 포함되어 있다.
+  - 해당 쌍: V1 epoch 70, V2 epoch 65, V3 epoch 100.
+  - 사용자 결정(2026-12-09)에 따라 재현성 확인용으로 일부러 다시 실행했다.
+  - 결과: A_v{1,2,3}_generation과 C_v1_e0070, C_v2_e0065, C_v3_e0100은 draws.jsonl과 contraction.jsonl의 SHA-256이 동일하다.
+  - summary.json의 차이는 protocol의 checkpoint 경로, checkpoint_sha256, checkpoint_selection.criterion, out 4개뿐이다.
+  - checkpoint 파일의 해시가 다른 이유는 저장된 selection.criterion이 generation_feasible과 generation_snapshot으로 다르기 때문이다.
+
+9-5. delta 실행 코드는 git checkout이 아니라 tar로 배포했다.
+  - "서버 실행 commit"은 존재하지 않는다. 대신 다음 내용 대조로 provenance를 확인했다.
+  - 배포 기록
+    - 배포 묶음: D:\workspace\delta_bundle\stage1_campaign\code_update.tar.gz (2026-12-09 21:46, SHA-256 2c6580c5…)
+    - 배포 직후 delta와 PC의 audit_flow.py MD5가 2c0dcf30…로 같았다.
+  - 2026-12-11 재확인
+    - delta의 models/·tests/ *.py 32개를 PC 작업본과 SHA-256으로 대조했다.
+    - 줄바꿈만 정규화하면(git hash-object) git HEAD f73fcef4와 같은 blob이다. delta 파일은 CRLF, git blob은 LF.
+    - 세부 결과는 INTEGRITY_REPORT.json과 SOURCE_PROVENANCE.md에 있다.
+
+9-6. 그 밖의 정정
+  - audit의 conditional_cosine과 checkpoint 기준 S_dir는 서로 다른 지표다.
+    - conditional_cosine: reference 상태에서 계산한 teacher-forced 속도 cosine의 시간 평균
+    - S_dir: 생성된 최종 변위와 reference 변위의 cosine (generation_selection.direction_score)
+  - 동시 실행 조건: campaign은 문서의 "동시 4개" 대신 6코어 × 최대 16개 동시 실행으로 돌렸다. 사용자 서버 정책상 허용된 조정이다.
+  - 실패 후 재실행: array 첫 wave의 4개 subjob(line 1/5/6/10)이 시작 시점에 체크포인트를 일시적으로 찾지 못해 계산 없이 종료했다. 출력 폴더를 만들지 않은 채로 동일 명령으로 재실행했고, 최종 90개 모두 exit 0이다. 첫 시도 stdout은 logs/failed_first_try/에 보존되어 있다.
