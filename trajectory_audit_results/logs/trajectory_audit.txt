@@ -1,0 +1,28 @@
+{
+  "paths_sha256": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+  "split_sha256": "3e00ea5bfa951b6a375e1ab048a182dd52d80c28ca6f19018c76443db1e1168d",
+  "tolerance": 1e-09,
+  "seed": 42,
+  "dtype": "float64",
+  "sigma_min": 0.0,
+  "noise_scale_angstrom": 0.1,
+  "counts": {
+    "train": {
+      "low": 15,
+      "medium": 44,
+      "high": 97
+    },
+    "validation": {
+      "low": 2,
+      "medium": 8,
+      "high": 12
+    },
+    "test": {
+      "low": 2,
+      "medium": 5,
+      "high": 15
+    }
+  },
+  "n_paths": 200,
+  "passed": 200
+}
