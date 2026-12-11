@@ -17,7 +17,7 @@ from .flow import PolarFlow, Trajectory
 from .generation_selection import evaluate_generation, guardrails, feasible, selection_key
 
 
-def load_paths(path, device='cpu'):
+def load_paths(path, device='cpu', dtype=torch.float32):
     data = json.loads(Path(path).read_text(encoding='utf-8'))
     rows = data['trajectories']
     if not rows:
@@ -37,7 +37,7 @@ def load_paths(path, device='cpu'):
             raise ValueError('atomic numbers must be integers: '+pid)
         try:
             t = Trajectory(torch.tensor(r['z'], dtype=torch.long, device=device),
-                           *[torch.tensor(r[k], dtype=torch.float32, device=device)
+                           *[torch.tensor(r[k], dtype=dtype, device=device)
                              for k in ('frac','lattice','times')])
         except (ValueError, RuntimeError) as exc:
             raise ValueError(f'{pid}: {exc}') from exc
@@ -89,27 +89,39 @@ def cohort_paths(paths, split_file, cohort, path_file):
     return out
 
 
-def train_epoch(model, paths, settings, rng, generator, optimizer=None):
+def sample_times(rng, n=1, mode='uniform'):
+    """Equal-width strata estimate the same uniform-time objective."""
+    if n < 1 or mode not in ('uniform', 'stratified'):
+        raise ValueError('invalid time sampling')
+    if mode == 'uniform':
+        return [rng.random() for _ in range(n)]
+    return [(j + rng.random()) / n for j in range(n)]
+
+
+def train_epoch(model, paths, settings, rng, generator, optimizer=None,
+                time_samples=1, time_sampling='uniform'):
     model.train(optimizer is not None)
     order = list(paths)
     if optimizer is not None:
         rng.shuffle(order)
     totals = dict(loss=0., coordinate=0., strain=0., magnitude=0.)
-    # Every path is seen once per epoch, at a random continuous path position.
+    # One update per path; average local losses at unchanged parameters.
     with torch.set_grad_enabled(optimizer is not None):
         for r,path in order:
             if optimizer is not None:
                 optimizer.zero_grad(set_to_none=True)
-            loss, parts = model.loss(path, rng.random(), generator=generator, **settings)
-            if not torch.isfinite(loss):
-                raise FloatingPointError('nonfinite loss on '+r['path_id'])
+            for t in sample_times(rng, time_samples, time_sampling):
+                loss, parts = model.loss(path, t, generator=generator, **settings)
+                if not torch.isfinite(loss):
+                    raise FloatingPointError('nonfinite loss on '+r['path_id'])
+                if optimizer is not None:
+                    (loss if time_samples == 1 else loss/time_samples).backward()
+                totals['loss'] += float(loss.detach())/time_samples
+                for k,v in parts.items():
+                    totals[k] = totals.get(k,0.) + float(v.detach())/time_samples
             if optimizer is not None:
-                loss.backward()
                 torch.nn.utils.clip_grad_norm_(model.parameters(),1.)
                 optimizer.step()
-            totals['loss'] += float(loss.detach())
-            for k,v in parts.items():
-                totals[k] = totals.get(k,0.) + float(v.detach())
     return {k:v/len(order) for k,v in totals.items()} if order else {}
 
 
@@ -118,6 +130,8 @@ def main():
     p.add_argument('--paths', type=Path, required=True)
     p.add_argument('--out', type=Path, required=True)
     p.add_argument('--epochs', type=int, default=100)
+    p.add_argument('--time-sampling', choices=['uniform','stratified'], default='uniform')
+    p.add_argument('--time-samples', type=int, default=1, help='Local time/noise samples per training path update')
     p.add_argument('--split',type=Path,help='Fixed full-population split JSON')
     p.add_argument('--cohort',choices=['dmax_010','dmax_030','smooth_all'])
     p.add_argument('--overfit', type=int, default=0)
@@ -168,7 +182,7 @@ def main():
             not math.isfinite(v) or v<0 for v in (a.reconstruction_weight,
             a.endpoint_strain_weight,a.direction_weight,a.rollout_cap_factor)):
         p.error('invalid endpoint objective settings')
-    if min(a.epochs,a.threads,a.hidden,a.layers,a.frequencies)<1 or a.overfit<0:
+    if min(a.epochs,a.threads,a.hidden,a.layers,a.frequencies,a.time_samples)<1 or a.overfit<0:
         p.error('invalid count')
     if any(not math.isfinite(v) or v<0 for v in
            (a.noise_scale,a.floor,a.lattice_weight,a.magnitude_weight)) or not math.isfinite(a.lr) or a.lr<=0:
@@ -232,6 +246,8 @@ def main():
     provenance=dict(paths_sha256=hashlib.sha256(a.paths.read_bytes()).hexdigest(),
                     split_sha256=hashlib.sha256(a.split.read_bytes()).hexdigest() if a.split else None,
                     cohort=a.cohort,seed=a.seed,epochs=a.epochs,lr=a.lr,
+                    time_sampling=a.time_sampling,time_samples=a.time_samples,
+                    evaluation_time_sampling='uniform',evaluation_time_samples=1,
                     train_paths=len(train),validation_paths=len(val),test_paths=len(test))
     (a.out/'run_config.json').write_text(json.dumps(dict(provenance=provenance,model=config,settings=settings,
                                                         generation_selection=selection_config),indent=2))
@@ -265,7 +281,8 @@ def main():
         writer=csv.DictWriter(f,fieldnames=['epoch']+[s+'_'+k for s in ('train','val') for k in keys])
         writer.writeheader()
         for epoch in range(1,a.epochs+1):
-            tr=train_epoch(model,train,settings,rng,generator,optimizer)
+            tr=train_epoch(model,train,settings,rng,generator,optimizer,
+                           time_samples=a.time_samples,time_sampling=a.time_sampling)
             va=evaluate(val)
             row=dict(epoch=epoch,**{'train_'+k:v for k,v in tr.items()},
                      **{'val_'+k:v for k,v in va.items()})
