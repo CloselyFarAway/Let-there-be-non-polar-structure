@@ -318,8 +318,18 @@ def verify_training(root, fm, fm_hash, raw_hash, out):
     return trainings
 
 
+def run_id(proto):
+    # Original labels are provenance, not unique identifiers. A training and
+    # held-out generation may legitimately have the same CLI label.
+    if proto['population']=='development':
+        return 'A_epoch_%04d' % int(proto['epoch'])
+    require(proto['fold'] in FOLDS and proto['fold_model'] in MODELS
+            and proto['role'] in ('in_sample','held_out'),'invalid fold generation identity')
+    return '_'.join(('B',proto['fold'],proto['fold_model'],proto['role']))
+
+
 def audit_run(d, proto, fm, table, raw, fm_hash, input_hashes, trainings, maxima, out, state_index):
-    label = proto['label']
+    label = run_id(proto)
     job = 'A' if proto['population']=='development' else 'B'
     fold, model = proto.get('fold') or '', proto.get('fold_model') or ''
     role = proto.get('role') or 'development'
@@ -413,9 +423,10 @@ def audit_run(d, proto, fm, table, raw, fm_hash, input_hashes, trainings, maxima
                     x[key]=number(r.get(key))
                 if finite:
                     require(all(np.isfinite(a[i]).all() for a in (u,e,frac,cell,xi)),f'{ctx}: invalid finite state')
-                    cell_error=float(np.max(np.abs(cell[i]-lattice_from_strain(lat,e[i]))))
+                    expected_cell=lattice_from_strain(lat,e[i])
+                    cell_error=float(np.max(np.abs(cell[i]-expected_cell)))
                     maxima['generated_lattice_max_component_error_A']=max(maxima.get('generated_lattice_max_component_error_A',0.),cell_error)
-                    require(np.allclose(cell[i],lattice_from_strain(lat,e[i]),rtol=2e-4,atol=2e-5),'generated lattice does not match U/E state')
+                    require(np.allclose(cell[i],expected_cell,rtol=2e-4,atol=2e-5),'generated lattice does not match U/E state')
                     periodic_error=frac[i]-(z['polar_frac']+u[i])
                     periodic_error-=np.round(periodic_error)
                     close(0.,float(np.max(np.abs(periodic_error))),'generated_fractional_periodic_error',maxima,ctx)
@@ -500,7 +511,7 @@ def audit_run(d, proto, fm, table, raw, fm_hash, input_hashes, trainings, maxima
     dest.mkdir(parents=True)
     for name in ('protocol.json','run_summary.json','reproduction.json','references.csv','uniqueness.csv'):
         shutil.copyfile(d/name,dest/name)
-    return run_draws,run_paths,dict(run=label,job=job,fold=fold,model=model,role=role,
+    return run_draws,run_paths,dict(run=label,original_label=proto['label'],job=job,fold=fold,model=model,role=role,
         directory=str(d.resolve()),checkpoint_sha256=proto['checkpoint_sha256'],epoch=proto['epoch'],
         checkpoint_file_verified=checkpoint_verified or job=='B',paths=len(expected),draws=len(run_draws),
         finite=summary['finite'],reproduction=reproduction,source_hashes={name:digest(d/name) for name in
@@ -595,8 +606,7 @@ def main():
             proto=load(file)
             if proto.get('population') not in ('development','fold') or 'symprecs' not in proto:
                 continue
-            require(Path(proto['label']).name==proto['label'] and proto['label'] not in ('','.','..'),'unsafe label')
-            require(proto['label'] not in {r['run'] for r in runs},'duplicate run label')
+            require(run_id(proto) not in {r['run'] for r in runs},'duplicate campaign run identity')
             d,ps,run=audit_run(file.parent,proto,fm,table,raw,fm_hash,hashes,trainings,maxima,a.out,state_index)
             all_draws.extend(d); all_paths.extend(ps); runs.append(run)
             print(run['run'],run['draws'],flush=True)

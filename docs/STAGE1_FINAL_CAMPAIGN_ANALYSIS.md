@@ -14,7 +14,7 @@ python -m models.stage1.final_campaign_analysis \
 (cd stage1_final_validation_results && sha256sum -c SHA256SUMS.txt)
 ```
 
-Use a common parent containing all six Job A generation runs, 12 fixed-budget training runs, and 24 Job B generation runs. The output directory must not already exist and must be outside the input root. The raw trajectory, original split, manifest and audited path table must be available at the default repository paths (override with CLI flags if necessary). Job A checkpoint files are verified when their protocol paths are accessible; Job B last.pt files are required. No checkpoint content is loaded. This script intentionally fails on incomplete, duplicate or inconsistent campaigns; do not edit records to make a failure pass.
+Use a common parent containing all six Job A generation runs, 12 fixed-budget training runs, and 24 Job B generation runs. The output directory must not already exist and must be outside the input root. The raw trajectory, original split, manifest and audited path table must be available at the default repository paths (override with CLI flags if necessary). Job A checkpoint files are verified when their protocol paths are accessible; Job B last.pt files are required. No checkpoint content is loaded. Canonical run IDs are based on the fixed checkpoint epoch (Job A) or fold/model/role (Job B), with original labels retained in run_inventory.json. This script intentionally fails on incomplete, duplicate or inconsistent campaigns; do not edit records to make a failure pass.
 
 ## What gets published
 

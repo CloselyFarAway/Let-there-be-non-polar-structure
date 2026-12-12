@@ -1,7 +1,7 @@
 """Synthetic postprocessing tests; no model fitting or real campaign needed."""
 import unittest
 import numpy as np
-from models.stage1.final_campaign_analysis import endpoint, ros, paired, flag, rms
+from models.stage1.final_campaign_analysis import endpoint, ros, paired, flag, rms, lattice_from_strain, strain_from_lattices, run_id
 
 
 class FinalCampaignAnalysis(unittest.TestCase):
@@ -39,6 +39,17 @@ class FinalCampaignAnalysis(unittest.TestCase):
         self.assertAlmostEqual(result[-1]['delta_left_minus_right'],.75)
         with self.assertRaises(ValueError):
             paired(l,r[:-1])
+
+    def test_lattice_roundtrip(self):
+        lattice=np.array([[3.,.2,.1],[0.,4.,.2],[.3,.4,5.]])
+        strain=np.array([[.03,.01,0.],[.01,-.02,.004],[0.,.004,.01]])
+        target=lattice_from_strain(lattice,strain)
+        np.testing.assert_allclose(strain_from_lattices(lattice,target),strain,atol=1e-12)
+
+    def test_run_identity(self):
+        p=dict(population='fold',fold='fold_1',fold_model='A',role='in_sample',label='same')
+        self.assertNotEqual(run_id(p),run_id(dict(p,role='held_out')))
+        self.assertEqual(run_id(dict(population='development',epoch=19)),'A_epoch_0019')
 
     def test_flags(self):
         self.assertIsNone(flag(''))
