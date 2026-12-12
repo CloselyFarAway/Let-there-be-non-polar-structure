@@ -1,0 +1,100 @@
+{
+  "config": {
+    "input_sha256": "9d5f21a3b5da0239aafc079983f38cc8d28a290c6d8fc615d759a3404d94eca2",
+    "maxdelta": 2.0,
+    "symprec": 0.01,
+    "max_candidates": 30,
+    "search": "direct_minimal_supergroups",
+    "protocol_version": 3
+  },
+  "status": "incomplete",
+  "candidates": [
+    {
+      "case": "2",
+      "symbol": "R 3 m",
+      "sg": 160,
+      "index": "2",
+      "ik": "2",
+      "transform": "-b,a+b,2c ; 0,0,2t",
+      "lattice_valid": true,
+      "wyckoff_valid": true,
+      "checked": true,
+      "status": "over_tolerance",
+      "submitted_transform": "-b a+b 2c ; 0 0 0",
+      "submitted_matrix_fields": {
+        "x1": "0",
+        "x2": "1",
+        "x3": "0",
+        "x4": "0",
+        "y1": "-1",
+        "y2": "1",
+        "y3": "0",
+        "y4": "0",
+        "z1": "0",
+        "z2": "0",
+        "z3": "2",
+        "z4": "0"
+      }
+    },
+    {
+      "case": "6",
+      "symbol": "R -3 c",
+      "sg": 167,
+      "index": "2",
+      "ik": "1",
+      "transform": "a,b,c ; 0,0,t",
+      "lattice_valid": true,
+      "wyckoff_valid": true,
+      "checked": true,
+      "status": "error",
+      "submitted_transform": "a b c ; 0 0 0",
+      "submitted_matrix_fields": {
+        "x1": "1",
+        "x2": "0",
+        "x3": "0",
+        "x4": "0",
+        "y1": "0",
+        "y2": "1",
+        "y3": "0",
+        "y4": "0",
+        "z1": "0",
+        "z2": "0",
+        "z3": "1",
+        "z4": "0"
+      },
+      "error_type": "SymmetryUndeterminedError"
+    },
+    {
+      "case": "7",
+      "symbol": "P -43 n",
+      "sg": 218,
+      "index": "4",
+      "ik": "1",
+      "transform": "a-b,b-c,a+b+c ; t,t,t",
+      "lattice_valid": true,
+      "wyckoff_valid": true,
+      "checked": true,
+      "status": "over_tolerance",
+      "submitted_transform": "a-b b-c a+b+c ; 0 0 0",
+      "submitted_matrix_fields": {
+        "x1": "1",
+        "x2": "0",
+        "x3": "1",
+        "x4": "0",
+        "y1": "-1",
+        "y2": "1",
+        "y3": "1",
+        "y4": "0",
+        "z1": "0",
+        "z2": "-1",
+        "z3": "1",
+        "z4": "0"
+      }
+    }
+  ],
+  "training_eligible": false,
+  "input_sg": 161,
+  "input_point_group": "3m",
+  "low_symmetry_fixed_cell_only": false,
+  "truncated": false
+}

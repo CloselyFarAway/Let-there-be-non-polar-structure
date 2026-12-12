@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "Cc",
+  "trmat": "a,b,c;0,0,0",
+  "BCS": "9\n11.92914767 5.39612634 5.36852991 90.00000000 113.19630156 90.00000000\n4\nLi\t1\t4a\t0.002845\t0.237006\t0.504872\nAs\t1\t4a\t0.220180\t0.280415\t0.178907\nS\t2\t4a\t0.021398\t0.262111\t0.024209\nS\t3\t4a\t0.259122\t0.298770\t0.785760",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   11.92914767 \n_cell_length_b                   5.39612634 \n_cell_length_c                   5.36852991 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 113.19630156 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Cc' \n_symmetry_Int_Tables_number      9 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    'x,-y,z+1/2'\n3    'x+1/2,y+1/2,z'\n4    'x+1/2,-y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nLi1   Li 4 a    0.00284  0.23701  0.50487\nAs1   As 4 a    0.22018  0.28042  0.17891\nS2     S 4 a    0.02140  0.26211  0.02421\nS3     S 4 a    0.25912  0.29877  0.78576\n",
+  "SG_number": "9"
+}

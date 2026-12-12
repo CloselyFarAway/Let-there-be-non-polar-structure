@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "Pmn2_1",
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "31",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   7.00635875 \n_cell_length_b                   6.03650238 \n_cell_length_c                   5.50106484 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pmn2_1' \n_symmetry_Int_Tables_number      31 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x+1/2,-y,z+1/2'\n3    'x+1/2,-y,z+1/2'\n4    '-x,y,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nNa1   Na 2 a    0.00000  0.15347  0.49041\nNa1   Na 2 a    0.00000  0.15347  0.49041\nAs2   As 2 a    0.00000  0.82349  0.00307\nO3     O 4 b    0.20011  0.69082  0.90201\nO4     O 2 a    0.00000  0.09172  0.90660\nO5     O 2 a    0.00000  0.81651  0.31166\n",
+  "BCS": "31\n7.00635875 6.03650238 5.50106484 90.00000000 90.00000000 90.00000000\n6\nNa\t1\t2a\t0.000000\t0.153469\t0.490409\nNa\t1\t2a\t0.000000\t0.153469\t0.490409\nAs\t2\t2a\t0.000000\t0.823488\t0.003070\nO\t3\t4b\t0.200107\t0.690816\t0.902007\nO\t4\t2a\t0.000000\t0.091720\t0.906603\nO\t5\t2a\t0.000000\t0.816506\t0.311657"
+}

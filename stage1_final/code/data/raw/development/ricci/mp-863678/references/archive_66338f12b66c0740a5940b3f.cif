@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_KZn4(SbO4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.84218660
+_cell_length_b   6.84218660
+_cell_length_c   6.84218613
+_cell_angle_alpha   107.73175025
+_cell_angle_beta   107.73175025
+_cell_angle_gamma   107.73176407
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KZn4(SbO4)3
+_chemical_formula_sum   'K1 Zn4 Sb3 O12'
+_cell_volume   261.25806941
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.49639300  0.49639300  0.49639300  1
+  Zn  Zn1  1  0.50955900  0.02526600  0.63881100  1
+  Zn  Zn2  1  0.02526600  0.63881100  0.50955900  1
+  Zn  Zn3  1  0.63881100  0.50955900  0.02526600  1
+  Zn  Zn4  1  0.98245300  0.98245300  0.98245300  1
+  Sb  Sb5  1  0.65457400  0.06806300  0.19527100  1
+  Sb  Sb6  1  0.06806300  0.19527100  0.65457400  1
+  Sb  Sb7  1  0.19527100  0.65457400  0.06806300  1
+  O  O8  1  0.96271200  0.89396300  0.65520300  1
+  O  O9  1  0.89396300  0.65520300  0.96271200  1
+  O  O10  1  0.65520300  0.96271200  0.89396300  1
+  O  O11  1  0.39112200  0.25208800  0.73065500  1
+  O  O12  1  0.25208800  0.73065500  0.39112200  1
+  O  O13  1  0.73065500  0.39112200  0.25208800  1
+  O  O14  1  0.32126700  0.98645300  0.11758100  1
+  O  O15  1  0.98645300  0.11758100  0.32126700  1
+  O  O16  1  0.11758100  0.32126700  0.98645300  1
+  O  O17  1  0.53569300  0.73555300  0.16343900  1
+  O  O18  1  0.73555300  0.16343900  0.53569300  1
+  O  O19  1  0.16343900  0.53569300  0.73555300  1

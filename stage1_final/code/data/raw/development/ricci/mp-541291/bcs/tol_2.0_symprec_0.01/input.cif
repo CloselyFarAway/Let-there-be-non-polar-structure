@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Na3MoN3
+_symmetry_space_group_name_H-M   Cc
+_cell_length_a   13.64986832
+_cell_length_b   10.88514742
+_cell_length_c   6.32810381
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   116.89829147
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   9
+_chemical_formula_structural   Na3MoN3
+_chemical_formula_sum   'Na24 Mo8 N24'
+_cell_volume   838.51185419
+_cell_formula_units_Z   8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z+1/2'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  4  0.11453080  0.03344141  0.60497337  1.0
+  Na  Na1  4  0.12306264  0.47902371  0.31067986  1.0
+  Na  Na2  4  0.23210612  0.23657788  0.03471146  1.0
+  Na  Na3  4  0.36215969  0.47993003  0.13449019  1.0
+  Na  Na4  4  0.38079112  0.01725216  0.57159925  1.0
+  Na  Na5  4  0.49405393  0.21095453  0.02939962  1.0
+  Mo  Mo6  4  0.25063872  0.25868804  0.57769688  1.0
+  Mo  Mo7  4  0.49829957  0.26246900  0.50415491  1.0
+  N  N8  4  0.00420436  0.39281343  0.90995413  1.0
+  N  N9  4  0.03488464  0.13376467  0.82886719  1.0
+  N  N10  4  0.10432887  0.22019431  0.33115090  1.0
+  N  N11  4  0.24135738  0.38891311  0.74258843  1.0
+  N  N12  4  0.29808221  0.12930279  0.77537756  1.0
+  N  N13  4  0.34944095  0.30217103  0.44755425  1.0

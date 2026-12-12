@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_BaYSi4N7
+_symmetry_space_group_name_H-M   P6_3mc
+_cell_length_a   6.10545388
+_cell_length_b   6.10545388
+_cell_length_c   9.94432100
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   186
+_chemical_formula_structural   BaYSi4N7
+_chemical_formula_sum   'Ba2 Y2 Si8 N14'
+_cell_volume   321.02708634
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x-y, x, z+1/2'
+  3  '-y, x-y, z'
+  4  '-x, -y, z+1/2'
+  5  '-x+y, -x, z'
+  6  'y, -x+y, z+1/2'
+  7  'y, x, z+1/2'
+  8  'x, x-y, z'
+  9  'x-y, -y, z+1/2'
+  10  '-y, -x, z'
+  11  '-x, -x+y, z+1/2'
+  12  '-x+y, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  2  0.33333333  0.66666667  0.36290600  1.0
+  Y  Y1  2  0.33333333  0.66666667  0.73624300  1.0
+  Si  Si2  6  0.17438900  0.34877800  0.04607200  1.0
+  Si  Si3  2  0.00000000  0.00000000  0.31483400  1.0
+  N  N4  6  0.02494400  0.51247200  0.09853300  1.0
+  N  N5  6  0.15255150  0.30510300  0.87413000  1.0
+  N  N6  2  0.00000000  0.00000000  0.12371200  1.0

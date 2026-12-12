@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_H9Au(ClO)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.46116023
+_cell_length_b   7.34892409
+_cell_length_c   9.60557616
+_cell_angle_alpha   101.79190574
+_cell_angle_beta   103.01938532
+_cell_angle_gamma   107.13160292
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   H9Au(ClO)4
+_chemical_formula_sum   'H9 Au1 Cl4 O4'
+_cell_volume   280.53961075
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.94425100  0.65539600  0.21666000  1
+  H  H1  1  0.05574900  0.34460400  0.78334000  1
+  H  H2  1  0.71901700  0.66812100  0.40129300  1
+  H  H3  1  0.35454600  0.67025400  0.40217900  1
+  H  H4  1  0.28098300  0.33187900  0.59870700  1
+  H  H5  1  0.64545400  0.32974600  0.59782100  1
+  H  H6  1  0.09433600  0.87090200  0.32439500  1
+  H  H7  1  0.90566400  0.12909800  0.67560500  1
+  H  H8  1  0.50000000  0.50000000  0.50000000  1
+  Au  Au9  1  0.50000000  0.00000000  0.00000000  1
+  Cl  Cl10  1  0.68798200  0.09700600  0.25811300  1
+  Cl  Cl11  1  0.31201800  0.90299400  0.74188700  1
+  Cl  Cl12  1  0.32690300  0.67052200  0.99636700  1
+  Cl  Cl13  1  0.67309700  0.32947800  0.00363300  1
+  O  O14  1  0.02849900  0.73055700  0.32304200  1
+  O  O15  1  0.97150100  0.26944300  0.67695800  1
+  O  O16  1  0.55205400  0.64612400  0.45625000  1
+  O  O17  1  0.44794600  0.35387600  0.54375000  1

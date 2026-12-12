@@ -1,0 +1,78 @@
+{
+  "config": {
+    "input_sha256": "0b3e978ab4c6aa66c8b091846c82d2c5259423b64216e2720b73afb2a38ded6f",
+    "maxdelta": 2.0,
+    "symprec": 0.01,
+    "max_candidates": 30,
+    "search": "direct_minimal_supergroups",
+    "protocol_version": 3
+  },
+  "status": "incomplete",
+  "candidates": [
+    {
+      "case": "14",
+      "symbol": "C m m m",
+      "sg": 65,
+      "index": "2",
+      "ik": "1",
+      "transform": "c,a,b ; 0,t,0",
+      "lattice_valid": true,
+      "wyckoff_valid": true,
+      "checked": true,
+      "status": "nonpolar_candidate_unverified",
+      "submitted_transform": "c a b ; 0 0 0",
+      "submitted_matrix_fields": {
+        "x1": "0",
+        "x2": "1",
+        "x3": "0",
+        "x4": "0",
+        "y1": "0",
+        "y2": "0",
+        "y3": "1",
+        "y4": "0",
+        "z1": "1",
+        "z2": "0",
+        "z3": "0",
+        "z4": "0"
+      },
+      "reported_sg": 65,
+      "measured_sg": 65,
+      "point_group": "mmm",
+      "same_reduced_composition": true,
+      "structure": "candidate_001_sg065.cif"
+    },
+    {
+      "case": "16",
+      "symbol": "P -62 m",
+      "sg": 189,
+      "index": "3",
+      "ik": "3",
+      "transform": "c,-a+b,-a-b ; -t,-t,0",
+      "lattice_valid": true,
+      "wyckoff_valid": true,
+      "checked": true,
+      "status": "error",
+      "submitted_transform": "c -a+b -a-b ; 0 0 0",
+      "submitted_matrix_fields": {
+        "x1": "0",
+        "x2": "-1",
+        "x3": "-1",
+        "x4": "0",
+        "y1": "0",
+        "y2": "1",
+        "y3": "-1",
+        "y4": "0",
+        "z1": "1",
+        "z2": "0",
+        "z3": "0",
+        "z4": "0"
+      },
+      "error_type": "SymmetryUndeterminedError"
+    }
+  ],
+  "training_eligible": false,
+  "input_sg": 38,
+  "input_point_group": "mm2",
+  "low_symmetry_fixed_cell_only": false,
+  "truncated": false
+}

@@ -1,0 +1,32 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   4.78945400 
+_cell_length_b                   6.63485300 
+_cell_length_c                   5.85300769 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 96.72507815 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Pc' 
+_symmetry_Int_Tables_number      7 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    'x,-y,z+1/2'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+P1     P 2 a    0.49446  0.21065  0.25007
+H1     H 2 a    0.50325  0.48829  0.00163
+Pb2   Pb 2 a    0.99891  0.20164  0.74615
+O3     O 2 a    0.25826  0.07833  0.12500
+O4     O 2 a    0.37131  0.34992  0.42773
+O5     O 2 a    0.61882  0.34620  0.06310
+O6     O 2 a    0.73868  0.08336  0.37150

@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_B2S2O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.47674819
+_cell_length_b   4.47674819
+_cell_length_c   8.86737072
+_cell_angle_alpha   86.41391020
+_cell_angle_beta   93.58608980
+_cell_angle_gamma   123.05174061
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   B2S2O9
+_chemical_formula_sum   'B2 S2 O9'
+_cell_volume   148.57796978
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  B  B0  1  0.97941300  0.97555700  0.85737200  1
+  B  B1  1  0.97555700  0.97941300  0.14262800  1
+  S  S2  1  0.64442700  0.30834400  0.73586500  1
+  S  S3  1  0.30834400  0.64442700  0.26413500  1
+  O  O4  1  0.50974200  0.17307400  0.59026600  1
+  O  O5  1  0.17307400  0.50974200  0.40973400  1
+  O  O6  1  0.96175100  0.29349900  0.79703300  1
+  O  O7  1  0.29349900  0.96175100  0.20296700  1
+  O  O8  1  0.37306200  0.11610300  0.86069900  1
+  O  O9  1  0.11610300  0.37306200  0.13930100  1
+  O  O10  1  0.78362300  0.70333800  0.73659100  1
+  O  O11  1  0.70333800  0.78362300  0.26340900  1
+  O  O12  1  0.84484500  0.84484500  0.00000000  1

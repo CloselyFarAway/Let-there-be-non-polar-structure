@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_MgSiN2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.31000000
+_cell_length_b   6.50360000
+_cell_length_c   5.03050000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgSiN2
+_chemical_formula_sum   'Mg4 Si4 N8'
+_cell_volume   173.72387054
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.58470000  0.87720000  0.25000000  1
+  Mg  Mg1  1  0.41530000  0.12280000  0.75000000  1
+  Mg  Mg2  1  0.08470000  0.62280000  0.25000000  1
+  Mg  Mg3  1  0.91530000  0.37720000  0.75000000  1
+  Si  Si4  1  0.06980000  0.12540000  0.25000000  1
+  Si  Si5  1  0.93020000  0.87460000  0.75000000  1
+  Si  Si6  1  0.56980000  0.37460000  0.25000000  1
+  Si  Si7  1  0.43020000  0.62540000  0.75000000  1
+  N  N8  1  0.60970000  0.84420000  0.75000000  1
+  N  N9  1  0.39030000  0.15580000  0.25000000  1
+  N  N10  1  0.10970000  0.65580000  0.75000000  1
+  N  N11  1  0.89030000  0.34420000  0.25000000  1
+  N  N12  1  0.54800000  0.40490000  0.75000000  1
+  N  N13  1  0.45200000  0.59510000  0.25000000  1
+  N  N14  1  0.04800000  0.09510000  0.75000000  1
+  N  N15  1  0.95200000  0.90490000  0.25000000  1

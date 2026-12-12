@@ -1,0 +1,50 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   14.55578800 
+_cell_length_b                   14.55578800 
+_cell_length_c                   7.83380000 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 90.00000000 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'I4cm' 
+_symmetry_Int_Tables_number      108 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-x,-y,z'
+3    '-y,x,z'
+4    'y,-x,z'
+5    'x,-y,z+1/2'
+6    '-x,y,z+1/2'
+7    '-y,-x,z+1/2'
+8    'y,x,z+1/2'
+9    'x+1/2,y+1/2,z+1/2'
+10   '-x+1/2,-y+1/2,z+1/2'
+11   '-y+1/2,x+1/2,z+1/2'
+12   'y+1/2,-x+1/2,z+1/2'
+13   'x+1/2,-y+1/2,z'
+14   '-x+1/2,y+1/2,z'
+15   '-y+1/2,-x+1/2,z'
+16   'y+1/2,x+1/2,z'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Ga1   Ga 4 a    0.00000  0.00000  0.33032
+Ga1   Ga 4 a    0.00000  0.00000  0.33032
+Pb2   Pb 16 d    0.07136  0.22684  0.47609
+Pb3   Pb 4 b    0.00000  0.50000  0.36876
+F4     F 16 d    0.05717  0.11727  0.84075
+F5     F 16 d    0.06496  0.30739  0.86402
+F6     F 16 d    0.10667  0.24837  0.17893
+F7     F 8 c    0.07341  0.42658  0.11613
+F8     F 8 c    0.11583  0.38417  0.48281
+F9     F 8 c    0.24807  0.25193  0.95470
+F10    F 4 a    0.00000  0.00000  0.08496

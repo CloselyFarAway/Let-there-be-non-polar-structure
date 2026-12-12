@@ -1,0 +1,190 @@
+<!DOCTYPE html
+	PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+	 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US">
+<head>
+<title>Pseudosymmetry search in crystal structures</title>
+<link rev="made" href="mailto:cesar%40zylk.net" />
+<link rel="stylesheet" type="text/css" href="/html/css/bcs_style.css" />
+<script type="text/javascript">//<![CDATA[
+function selectall(){
+  t=document.forms[0].length;
+  for(i=1; i<t; i++) document.forms[0][i].checked=document.forms[0][0].checked;
+}
+    
+function checkAll(field){
+   for (i = 0; i < field.length; i++)
+      field[i].checked = true ;
+}
+
+function uncheckAll(field){
+    for (i = 0; i < field.length; i++)
+      field[i].checked = false ;
+}
+   
+function muestra() {
+   var elemento = document.getElementById("adicional");
+   elemento.style.display = "inline";
+
+   var enlace = document.getElementById("enlace");
+   enlace.style.display = "none";
+}
+
+function oculta() {
+   var elemento = document.getElementById("adicional");
+   elemento.style.display = "none";
+
+   var enlace = document.getElementById("enlace");
+   enlace.style.display = "inline";
+}
+
+
+//]]></script>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+</head>
+<body bgcolor="#ffffff">
+<table width="100%">
+  <tr>
+    <td bgcolor="#dddddd">
+      <small>
+        <a href="/">Bilbao Crystallographic Server</a> <img src="/html/gif/a.gif" alt="arrow"> Pseudosymmetry search
+      </small>
+    </td>
+    <td bgcolor="#dddddd">
+      <small> 
+        <a href="Help">Help</a> 
+      </small>
+   </td>
+  </tr>
+</table>
+<br>
+<div id="loading"><br><br><br><br><br><br><br><br><br><hr style="height:5px;color: #0080a3;background-color: #0080a3;"><h4><i>Calculations in progress... Please wait...</i></h4><img src="/html/gif/loading.gif"><br><br><hr style="height:5px;color: #0080a3;background-color: #0080a3;"></div><center><h3>Select minimal supergroups of space group <i>P</i>6<sub>3</sub><i>m</i><i>c</i> (186) </h3></center>
+The next step is to select the supergroups which the pseudosymmetry should be searched for. Each supergroup in the table can be selected by marking the corresponding checkbox.<br/><br/><center>
+</table></center><form name=form1 method="post" action="/cgi-bin/cryst/programs/pseudosym/nph-pseudosym" enctype="application/x-www-form-urlencoded"><small>Select/Unselect all:</small> <input type="checkbox" value="select_all" onclick="selectall();" /><br/><br/><input type=hidden name="SOURCE_TAG" value="706132_S00E186_a_b_c_0_0_0_0dot0000">
+<input type=hidden name="FORK_TAG" value="706132_S00E186_a_b_c_0_0_0_0dot0000">
+<table border=1 cellpadding=3 cellspacing=2>  <tr>
+    <th bgcolor=#dddddd>No. #</th>
+    <th bgcolor=#dddddd>Select</th>
+    <th bgcolor=#dddddd>HM Symb. </th>
+    <th bgcolor=#dddddd>IT Numb. </th>
+    <th bgcolor=#dddddd>Index</th>
+    <th bgcolor=#dddddd>Index i<sub>k</sub></th>
+    <th bgcolor=#dddddd>Transformation (P,p)</th>
+    <th bgcolor=#dddddd>Transformed Cell</th>
+    <th bgcolor=#dddddd>Wyckoff Positions Splitting Consideration</th>
+  </tr>
+<tr>
+   <td align=center> 1 </td>
+   <td align=center> <input type=checkbox name=cs value=1 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=183> <i>P</i>6<i>m</i><i>m</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=183&client=calcsup&way=up&what=gp> 183 </a></td>
+   <td align=center> 2 </td>
+   <td align=center> 2 </td>
+   <td><b>a,b,2c</b> ; 0,0,2t</td>
+  <td align="center"><pre>8.4492 8.4492 3.2922 90.00 90.00 120.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MTgzfHwxODZ8fE86YztLOmM7TWc6YjtPOmJ8fDEuMDAwMDAwLDAuMDAwMDAwLDAuMDAwMDAwLDAu
+MDAwMDAwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4w
+MDAwMDAsMi4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 2 </td>
+   <td align=center> <input type=checkbox name=cs value=2 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=185> <i>P</i>6<sub>3</sub><i>c</i><i>m</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=185&client=calcsup&way=up&what=gp> 185 </a></td>
+   <td align=center> 3 </td>
+   <td align=center> 3 </td>
+   <td><b>a-b,a+2b,c</b> ; 0,0,t</td>
+  <td align="center"><pre>4.8781 4.8781 6.5843 90.00 90.00 120.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MTg1fHwxODZ8fE86YztLOmM7TWc6YjtPOmJ8fDEuMDAwMDAwLDEuMDAwMDAwLDAuMDAwMDAwLDAu
+MDAwMDAwfHwtMS4wMDAwMDAsMi4wMDAwMDAsMC4wMDAwMDAsMC4wMDAwMDB8fDAuMDAwMDAwLDAu
+MDAwMDAwLDEuMDAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 3 </td>
+   <td align=center> <input type=checkbox name=cs value=3 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=186> <i>P</i>6<sub>3</sub><i>m</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=186&client=calcsup&way=up&what=gp> 186 </a></td>
+   <td align=center> 3 </td>
+   <td align=center> 3 </td>
+   <td><b>a,b,3c</b> ; 0,0,3t</td>
+  <td align="center"><pre>8.4492 8.4492 2.1948 90.00 90.00 120.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MTg2fHwxODZ8fE86YztLOmM7TWc6YjtPOmJ8fDEuMDAwMDAwLDAuMDAwMDAwLDAuMDAwMDAwLDAu
+MDAwMDAwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4w
+MDAwMDAsMy4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 4 </td>
+   <td align=center> <input type=checkbox name=cs value=4 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=186> <i>P</i>6<sub>3</sub><i>m</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=186&client=calcsup&way=up&what=gp> 186 </a></td>
+   <td align=center> 4 </td>
+   <td align=center> 4 </td>
+   <td><b>2a,2b,c</b> ; 0,0,t</td>
+  <td align="center"><pre>4.2246 4.2246 6.5843 90.00 90.00 120.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MTg2fHwxODZ8fE86YztLOmM7TWc6YjtPOmJ8fDIuMDAwMDAwLDAuMDAwMDAwLDAuMDAwMDAwLDAu
+MDAwMDAwfHwwLjAwMDAwMCwyLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4w
+MDAwMDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 5 </td>
+   <td align=center> <input type=checkbox name=cs value=5 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=186> <i>P</i>6<sub>3</sub><i>m</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=186&client=calcsup&way=up&what=gp> 186 </a></td>
+   <td align=center> 5 </td>
+   <td align=center> 5 </td>
+   <td><b>a,b,5c</b> ; 0,0,5t</td>
+  <td align="center"><font color="#000097"><pre>8.4492 8.4492 1.3169 90.00 90.00 120.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MTg2fHwxODZ8fE86YztLOmM7TWc6YjtPOmJ8fDEuMDAwMDAwLDAuMDAwMDAwLDAuMDAwMDAwLDAu
+MDAwMDAwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4w
+MDAwMDAsNS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 6 </td>
+   <td align=center> <input type=checkbox name=cs value=6 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=186> <i>P</i>6<sub>3</sub><i>m</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=186&client=calcsup&way=up&what=gp> 186 </a></td>
+   <td align=center> 7 </td>
+   <td align=center> 7 </td>
+   <td><b>a,b,7c</b> ; 0,0,7t</td>
+  <td align="center"><font color="#000097"><pre>8.4492 8.4492 0.9406 90.00 90.00 120.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MTg2fHwxODZ8fE86YztLOmM7TWc6YjtPOmJ8fDEuMDAwMDAwLDAuMDAwMDAwLDAuMDAwMDAwLDAu
+MDAwMDAwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4w
+MDAwMDAsNy4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 7 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=7 checked> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=194> <i>P</i>6<sub>3</sub><i>/m</i><i>m</i><i>c</i> </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=194&client=calcsup&way=up&what=gp> 194 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>a,b,c</b> ; 0,0,t</td>
+  <td bgcolor= "#a9a8a8" align="center"><pre>8.4492 8.4492 6.5843 90.00 90.00 120.00</pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MTk0fHwxODZ8fE86YztLOmM7TWc6YjtPOmJ8fDEuMDAwMDAwLDAuMDAwMDAwLDAuMDAwMDAwLDAu
+MDAwMDAwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4w
+MDAwMDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr></table>
+<br/>
+HINT: The initial structure is polar, which means that, in general, an origin shift will be necessary to minimize the displacements between the initial polar structure and the hypothetical idealized parent one. Please, insert a minimum grid for the optimization (in Angstroms)<br/><br/><b>Grid:</b> <input type=text name=polares value="0.4" size="3" maxlength="3"/><br/><br/><input type=hidden name=maxdelta value=2.0><input type=hidden name=formulae value=><input type=hidden name=id value=706132><input type=hidden name=what value=pseudo><input type=hidden name=showtran value=1><input type=hidden name=minimal value=1><input type=submit value=Show><input type=hidden name=tr_history value=""><input type=hidden name=automate value=""></form></center>
+<br>
+<br>
+<table bgcolor="#dddddd" width="100%">
+  <tr>
+    <td align="left">
+      <small>
+       <a href="https://cryst.ehu.es">Bilbao Crystallographic Server</a><br>
+           https://cryst.ehu.es
+      </small>
+    </td>
+    <td align="right" rowspan="2"> 
+      <small>
+        For comments, please mail to<br>
+        <a href="mailto:administrador.bcs@ehu.eus">administrador.bcs@ehu.eus</a>
+      </small>
+    </td>
+  </tr>
+</table>
+<body onload='document.getElementById("loading").style.display="none";'>
+</body>
+</html>

@@ -1,0 +1,112 @@
+[
+  {
+    "case": "1",
+    "symbol": "P 31 m",
+    "sg": 157,
+    "index": "2",
+    "ik": "2",
+    "transform": "a,b,2c ; 0,0,2t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "2",
+    "symbol": "P 3 c 1",
+    "sg": 158,
+    "index": "3",
+    "ik": "3",
+    "transform": "a-b,a+2b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "3",
+    "symbol": "P 31 c",
+    "sg": 159,
+    "index": "3",
+    "ik": "3",
+    "transform": "a,b,3c ; 0,0,3t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "4",
+    "symbol": "P 31 c",
+    "sg": 159,
+    "index": "4",
+    "ik": "4",
+    "transform": "2a,2b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "5",
+    "symbol": "P 31 c",
+    "sg": 159,
+    "index": "5",
+    "ik": "5",
+    "transform": "a,b,5c ; 0,0,5t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "6",
+    "symbol": "P 31 c",
+    "sg": 159,
+    "index": "7",
+    "ik": "7",
+    "transform": "a,b,7c ; 0,0,7t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "7",
+    "symbol": "P -31 c",
+    "sg": 163,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "8",
+    "symbol": "P 6 c c",
+    "sg": 184,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "9",
+    "symbol": "P 6 3 m c",
+    "sg": 186,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "10",
+    "symbol": "P -62 c",
+    "sg": 190,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  }
+]

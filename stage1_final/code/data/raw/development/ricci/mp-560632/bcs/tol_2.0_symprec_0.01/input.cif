@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_NaGaSiO4
+_symmetry_space_group_name_H-M   P6_3
+_cell_length_a   8.84417596
+_cell_length_b   8.84417596
+_cell_length_c   8.36032600
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   173
+_chemical_formula_structural   NaGaSiO4
+_chemical_formula_sum   'Na6 Ga6 Si6 O24'
+_cell_volume   566.32872903
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x-y, x, z+1/2'
+  3  '-y, x-y, z'
+  4  '-x, -y, z+1/2'
+  5  '-x+y, -x, z'
+  6  'y, -x+y, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  2  0.00000000  0.00000000  0.06941600  1.0
+  Na  Na1  2  0.33333333  0.66666667  0.56333400  1.0
+  Na  Na2  2  0.33333333  0.66666667  0.99079600  1.0
+  Ga  Ga3  6  0.02753100  0.68472800  0.25021400  1.0
+  Si  Si4  6  0.02470100  0.68301000  0.86517400  1.0
+  O  O5  6  0.08717100  0.55369000  0.78247000  1.0
+  O  O6  6  0.10536100  0.86686500  0.76414800  1.0
+  O  O7  6  0.11376400  0.73254300  0.04413900  1.0
+  O  O8  6  0.18875200  0.40925500  0.37970600  1.0

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_BeGeN2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.22847600
+_cell_length_b   6.03603200
+_cell_length_c   5.10771000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BeGeN2
+_chemical_formula_sum   'Be4 Ge4 N8'
+_cell_volume   161.19548889
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Be  Be0  1  0.58756700  0.87059300  0.25000000  1
+  Be  Be1  1  0.41243300  0.12940700  0.75000000  1
+  Be  Be2  1  0.08756700  0.62940700  0.25000000  1
+  Be  Be3  1  0.91243300  0.37059300  0.75000000  1
+  Ge  Ge4  1  0.58650400  0.37915000  0.25000000  1
+  Ge  Ge5  1  0.41349600  0.62085000  0.75000000  1
+  Ge  Ge6  1  0.08650400  0.12085000  0.25000000  1
+  Ge  Ge7  1  0.91349600  0.87915000  0.75000000  1
+  N  N8  1  0.58974500  0.36321900  0.75000000  1
+  N  N9  1  0.41025500  0.63678100  0.25000000  1
+  N  N10  1  0.08974500  0.13678100  0.75000000  1
+  N  N11  1  0.91025500  0.86321900  0.25000000  1
+  N  N12  1  0.56906100  0.88828300  0.75000000  1
+  N  N13  1  0.43093900  0.11171700  0.25000000  1
+  N  N14  1  0.06906100  0.61171700  0.75000000  1
+  N  N15  1  0.93093900  0.38828300  0.25000000  1

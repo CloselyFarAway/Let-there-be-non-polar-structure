@@ -1,0 +1,112 @@
+[
+  {
+    "case": "1",
+    "symbol": "P 4 m m",
+    "sg": 99,
+    "index": "2",
+    "ik": "2",
+    "transform": "a-b,a+b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "2",
+    "symbol": "P 4 b m",
+    "sg": 100,
+    "index": "2",
+    "ik": "2",
+    "transform": "a,b,2c ; 0,0,2t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "3",
+    "symbol": "P 4 b m",
+    "sg": 100,
+    "index": "3",
+    "ik": "3",
+    "transform": "a,b,3c ; 0,0,3t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "4",
+    "symbol": "P 4 b m",
+    "sg": 100,
+    "index": "5",
+    "ik": "5",
+    "transform": "a,b,5c ; 0,0,5t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "5",
+    "symbol": "P 4 b m",
+    "sg": 100,
+    "index": "7",
+    "ik": "7",
+    "transform": "a,b,7c ; 0,0,7t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "6",
+    "symbol": "P 4 b m",
+    "sg": 100,
+    "index": "9",
+    "ik": "9",
+    "transform": "a,b,9c ; 0,0,9t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "7",
+    "symbol": "P 4 b m",
+    "sg": 100,
+    "index": "9",
+    "ik": "9",
+    "transform": "3a,3b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "8",
+    "symbol": "I 4 c m",
+    "sg": 108,
+    "index": "2",
+    "ik": "2",
+    "transform": "a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "9",
+    "symbol": "P 4 /n b m",
+    "sg": 125,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 1/4,1/4,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "10",
+    "symbol": "P 4 /m b m",
+    "sg": 127,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  }
+]

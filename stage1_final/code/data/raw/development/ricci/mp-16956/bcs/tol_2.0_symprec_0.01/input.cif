@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Na3Sc2(PO4)3
+_symmetry_space_group_name_H-M   Cc
+_cell_length_a   15.35620488
+_cell_length_b   8.90405197
+_cell_length_c   9.07933739
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   123.43547232
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   9
+_chemical_formula_structural   Na3Sc2(PO4)3
+_chemical_formula_sum   'Na12 Sc8 P12 O48'
+_cell_volume   1035.99025140
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z+1/2'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  4  0.18910591  0.14861131  0.06117284  1.0
+  Na  Na1  4  0.32856330  0.42544191  0.82096808  1.0
+  Na  Na2  4  0.49281934  0.11073848  0.23562451  1.0
+  Sc  Sc3  4  0.10129987  0.24686849  0.55655553  1.0
+  Sc  Sc4  4  0.40207545  0.24674906  0.45165046  1.0
+  P  P5  4  0.14207471  0.39033624  0.24042296  1.0
+  P  P6  4  0.35984167  0.10941375  0.76298809  1.0
+  P  P7  4  0.49761351  0.45427795  0.25051043  1.0
+  O  O8  4  0.05843265  0.31828376  0.06295777  1.0
+  O  O9  4  0.06160250  0.04970869  0.41740297  1.0
+  O  O10  4  0.07441684  0.15236884  0.74465090  1.0
+  O  O11  4  0.11651750  0.36686053  0.37875428  1.0
+  O  O12  4  0.14718528  0.43940905  0.71902497  1.0
+  O  O13  4  0.24712176  0.32165113  0.29478941  1.0
+  O  O14  4  0.25676721  0.18619401  0.70351194  1.0
+  O  O15  4  0.35236782  0.06038296  0.28246532  1.0
+  O  O16  4  0.38729576  0.12711978  0.62579606  1.0
+  O  O17  4  0.41769718  0.36019056  0.26182665  1.0
+  O  O18  4  0.43765743  0.44808760  0.58592461  1.0
+  O  O19  4  0.44414535  0.18248604  0.93780321  1.0

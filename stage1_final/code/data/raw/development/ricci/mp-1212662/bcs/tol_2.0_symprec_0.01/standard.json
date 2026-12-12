@@ -1,0 +1,7 @@
+{
+  "BCS": "29\n5.68526324 8.43481240 5.08839931 90.00000000 90.00000000 90.00000000\n3\nGa\t1\t4a\t0.082777\t0.103719\t0.991152\nCl\t1\t4a\t0.007994\t0.662674\t0.595119\nO\t2\t4a\t0.127574\t0.042981\t0.642729",
+  "SG_symbol": "Pca2_1",
+  "SG_number": "29",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   5.68526324 \n_cell_length_b                   8.43481240 \n_cell_length_c                   5.08839931 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pca2_1' \n_symmetry_Int_Tables_number      29 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x+1/2,-y,z'\n4    '-x+1/2,y,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nGa1   Ga 4 a    0.08278  0.10372  0.99115\nCl1   Cl 4 a    0.00799  0.66267  0.59512\nO2     O 4 a    0.12757  0.04298  0.64273\n"
+}

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_K6Ge2O7
+_symmetry_space_group_name_H-M   Pc
+_cell_length_a   6.62786000
+_cell_length_b   9.20850100
+_cell_length_c   11.34519855
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   124.05199298
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   7
+_chemical_formula_structural   K6Ge2O7
+_chemical_formula_sum   'K12 Ge4 O14'
+_cell_volume   573.69689073
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  2  0.05077700  0.40011100  0.42907900  1.0
+  K  K1  2  0.21021200  0.22163300  0.96307500  1.0
+  K  K2  2  0.40371400  0.45920400  0.28137500  1.0
+  K  K3  2  0.59919800  0.03961800  0.72560000  1.0
+  K  K4  2  0.79117600  0.27759300  0.04404800  1.0
+  K  K5  2  0.95317200  0.10214100  0.57918500  1.0
+  Ge  Ge6  2  0.31577500  0.10754200  0.37348800  1.0
+  Ge  Ge7  2  0.68857400  0.39395100  0.63391500  1.0
+  O  O8  2  0.05713100  0.09018600  0.38142400  1.0
+  O  O9  2  0.24212400  0.15917800  0.20367600  1.0
+  O  O10  2  0.49199200  0.45339800  0.06926400  1.0
+  O  O11  2  0.50880400  0.25242800  0.49945700  1.0
+  O  O12  2  0.50995800  0.04615800  0.93989300  1.0
+  O  O13  2  0.75441700  0.33495200  0.80026900  1.0
+  O  O14  2  0.95277700  0.41813800  0.63265300  1.0

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li2CdGeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.69474000
+_cell_length_b   5.56697800
+_cell_length_c   5.23328900
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2CdGeO4
+_chemical_formula_sum   'Li4 Cd2 Ge2 O8'
+_cell_volume   195.04190893
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.74983400  0.33043100  0.91082500  1
+  Li  Li1  1  0.75016600  0.66956900  0.41082500  1
+  Li  Li2  1  0.24983400  0.66956900  0.41082500  1
+  Li  Li3  1  0.25016600  0.33043100  0.91082500  1
+  Cd  Cd4  1  0.50000000  0.17579000  0.41391500  1
+  Cd  Cd5  1  0.00000000  0.82421000  0.91391500  1
+  Ge  Ge6  1  0.00000000  0.18462800  0.40503400  1
+  Ge  Ge7  1  0.50000000  0.81537200  0.90503400  1
+  O  O8  1  0.00000000  0.87103300  0.48640100  1
+  O  O9  1  0.50000000  0.12896700  0.98640100  1
+  O  O10  1  0.00000000  0.20368600  0.06461000  1
+  O  O11  1  0.50000000  0.79631400  0.56461000  1
+  O  O12  1  0.71322100  0.66497900  0.03250300  1
+  O  O13  1  0.78677900  0.33502100  0.53250300  1
+  O  O14  1  0.21322100  0.33502100  0.53250300  1
+  O  O15  1  0.28677900  0.66497900  0.03250300  1

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Ag3PO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.48850000
+_cell_length_b   8.48850000
+_cell_length_c   5.24020000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag3PO4
+_chemical_formula_sum   'Ag9 P3 O12'
+_cell_volume   326.99446425
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.06618867  0.53309433  0.12745333  1
+  Ag  Ag1  1  0.46690567  0.53309433  0.12745333  1
+  Ag  Ag2  1  0.73285533  0.86642767  0.46078667  1
+  Ag  Ag3  1  0.80023900  0.60047800  0.79412000  1
+  Ag  Ag4  1  0.39952200  0.19976100  0.79412000  1
+  Ag  Ag5  1  0.80023900  0.19976100  0.79412000  1
+  Ag  Ag6  1  0.46690567  0.93381133  0.12745333  1
+  Ag  Ag7  1  0.13357233  0.86642767  0.46078667  1
+  Ag  Ag8  1  0.13357233  0.26714467  0.46078667  1
+  P  P9  1  0.66666667  0.33333333  0.33591733  1
+  P  P10  1  0.33333333  0.66666667  0.66925067  1
+  P  P11  1  0.00000000  0.00000000  0.00258400  1
+  O  O12  1  0.76589767  0.53179433  0.24359333  1
+  O  O13  1  0.46820567  0.23410333  0.24359333  1
+  O  O14  1  0.43256433  0.56743667  0.57692667  1
+  O  O15  1  0.09923000  0.90076900  0.91026000  1
+  O  O16  1  0.09923100  0.19846100  0.91026000  1
+  O  O17  1  0.80153900  0.90076900  0.91026000  1
+  O  O18  1  0.76589767  0.23410333  0.24359333  1
+  O  O19  1  0.43256333  0.86512767  0.57692667  1
+  O  O20  1  0.13487233  0.56743567  0.57692667  1
+  O  O21  1  0.66666667  0.33333333  0.63561333  1
+  O  O22  1  0.33333333  0.66666667  0.96894667  1
+  O  O23  1  0.00000000  0.00000000  0.30228000  1

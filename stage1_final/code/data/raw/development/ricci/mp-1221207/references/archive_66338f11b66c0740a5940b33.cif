@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Na4Ca2SiP4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.15329109
+_cell_length_b   9.15329109
+_cell_length_c   6.99243927
+_cell_angle_alpha   89.02026874
+_cell_angle_beta   90.97973126
+_cell_angle_gamma   60.36840576
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na4Ca2SiP4
+_chemical_formula_sum   'Na8 Ca4 Si2 P8'
+_cell_volume   508.93566300
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.52657400  0.94337900  0.03630100  1
+  Na  Na1  1  0.05662100  0.47342600  0.53630100  1
+  Na  Na2  1  0.13753500  0.71933200  0.83348700  1
+  Na  Na3  1  0.28066800  0.86246500  0.33348700  1
+  Na  Na4  1  0.71236400  0.13594300  0.86664500  1
+  Na  Na5  1  0.86405700  0.28763600  0.36664500  1
+  Na  Na6  1  0.15028200  0.13963000  0.85173400  1
+  Na  Na7  1  0.86037000  0.84971800  0.35173400  1
+  Ca  Ca8  1  0.94756600  0.52818100  0.03557000  1
+  Ca  Ca9  1  0.47181900  0.05243400  0.53557000  1
+  Ca  Ca10  1  0.52078900  0.53015600  0.03293900  1
+  Ca  Ca11  1  0.46984400  0.47921100  0.53293900  1
+  Si  Si12  1  0.33719100  0.32962200  0.14771700  1
+  Si  Si13  1  0.67037800  0.66280900  0.64771700  1
+  P  P14  1  0.34012700  0.33549400  0.81908200  1
+  P  P15  1  0.66450600  0.65987300  0.31908200  1
+  P  P16  1  0.79737900  0.39293900  0.77047000  1
+  P  P17  1  0.60706100  0.20262100  0.27047000  1
+  P  P18  1  0.39310700  0.80098300  0.73690700  1
+  P  P19  1  0.19901700  0.60689300  0.23690700  1
+  P  P20  1  0.79863600  0.80600800  0.75079000  1
+  P  P21  1  0.19399200  0.20136400  0.25079000  1

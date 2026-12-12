@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SiO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.08853800
+_cell_length_b   8.33443500
+_cell_length_c   5.22988800
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   119.10989400
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SiO2
+_chemical_formula_sum   'Si4 O8'
+_cell_volume   193.78406354
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.25231000  0.43622600  0.66574400  1
+  Si  Si1  1  0.74769000  0.93622600  0.33425600  1
+  Si  Si2  1  0.41343400  0.06127400  0.66574400  1
+  Si  Si3  1  0.58656600  0.56127400  0.33425600  1
+  O  O4  1  0.11040100  0.95487500  0.48576000  1
+  O  O5  1  0.88959900  0.45487500  0.51424000  1
+  O  O6  1  0.33021100  0.24875000  0.66042200  1
+  O  O7  1  0.66978900  0.74875000  0.33957800  1
+  O  O8  1  0.37535900  0.54262500  0.48576000  1
+  O  O9  1  0.62464100  0.04262500  0.51424000  1
+  O  O10  1  0.40363600  0.49875000  0.00000000  1
+  O  O11  1  0.59636400  0.99875000  0.00000000  1

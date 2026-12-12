@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Sr3Se2(ClO3)2
+_symmetry_space_group_name_H-M   C2
+_cell_length_a   13.38511200
+_cell_length_b   5.63848200
+_cell_length_c   6.78660897
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   96.24322343
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   5
+_chemical_formula_structural   Sr3Se2(ClO3)2
+_chemical_formula_sum   'Sr6 Se4 Cl4 O12'
+_cell_volume   509.15927078
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y, -z'
+  3  'x+1/2, y+1/2, z'
+  4  '-x+1/2, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  4  0.21241100  0.49892700  0.21210000  1.0
+  Sr  Sr1  2  0.00000000  0.98271700  0.00000000  1.0
+  Se  Se2  4  0.09651400  0.49822500  0.73511400  1.0
+  Cl  Cl3  4  0.16065150  0.99970250  0.37531400  1.0
+  O  O4  4  0.02734700  0.50290500  0.22834000  1.0
+  O  O5  4  0.14220950  0.26244550  0.88522200  1.0
+  O  O6  4  0.14306300  0.73493700  0.88466100  1.0

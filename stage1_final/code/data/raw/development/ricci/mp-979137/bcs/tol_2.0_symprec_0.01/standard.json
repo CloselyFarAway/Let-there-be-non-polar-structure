@@ -1,0 +1,7 @@
+{
+  "trmat": "a,b,c;0,0,0",
+  "BCS": "156\n4.20209387 4.20209387 4.94781900 90.00000000 90.00000000 120.00000000\n4\nSr\t1\t1a\t0.000000\t0.000000\t0.996858\nGa\t1\t1c\t0.666667\t0.333333\t0.547676\nSi\t2\t1b\t0.333333\t0.666667\t0.444042\nH\t3\t1c\t0.666667\t0.333333\t0.908324",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   4.20209387 \n_cell_length_b                   4.20209387 \n_cell_length_c                   4.94781900 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'P3m1' \n_symmetry_Int_Tables_number      156 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    '-y,-x,z'\n5    '-x+y,y,z'\n6    'x,x-y,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nSr1   Sr 1 a    0.00000  0.00000  0.99686\nGa1   Ga 1 c    0.66667  0.33333  0.54768\nSi2   Si 1 b    0.33333  0.66667  0.44404\nH3     H 1 c    0.66667  0.33333  0.90832\n",
+  "SG_number": "156",
+  "SG_symbol": "P3m1"
+}

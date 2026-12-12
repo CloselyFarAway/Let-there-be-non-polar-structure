@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_KCu(BiS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.21545960
+_cell_length_b   7.21545960
+_cell_length_c   14.39898100
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   147.53617536
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KCu(BiS2)2
+_chemical_formula_sum   'K2 Cu2 Bi4 S8'
+_cell_volume   402.38850569
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.88830000  0.11170000  0.25641700  1
+  K  K1  1  0.11170000  0.88830000  0.75641700  1
+  Cu  Cu2  1  0.85335900  0.14664100  0.72556200  1
+  Cu  Cu3  1  0.14664100  0.85335900  0.22556200  1
+  Bi  Bi4  1  0.65090600  0.34909400  0.04562300  1
+  Bi  Bi5  1  0.34909400  0.65090600  0.54562300  1
+  Bi  Bi6  1  0.61771300  0.38228700  0.42902600  1
+  Bi  Bi7  1  0.38228700  0.61771300  0.92902600  1
+  S  S8  1  0.01706400  0.98293600  0.97551900  1
+  S  S9  1  0.98293600  0.01706400  0.47551900  1
+  S  S10  1  0.42887100  0.57112900  0.74812900  1
+  S  S11  1  0.57112900  0.42887100  0.24812900  1
+  S  S12  1  0.26787100  0.73212900  0.11114500  1
+  S  S13  1  0.73212900  0.26787100  0.61114500  1
+  S  S14  1  0.74790400  0.25209600  0.88288000  1
+  S  S15  1  0.25209600  0.74790400  0.38288000  1

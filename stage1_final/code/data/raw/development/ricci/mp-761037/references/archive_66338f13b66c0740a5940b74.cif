@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Hg(ClO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.76577294
+_cell_length_b   5.74800800
+_cell_length_c   9.45318905
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   97.71838966
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hg(ClO3)2
+_chemical_formula_sum   'Hg2 Cl4 O12'
+_cell_volume   310.45643464
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.06067300  0.75000000  0.16997400  1
+  Hg  Hg1  1  0.93932700  0.25000000  0.83002600  1
+  Cl  Cl2  1  0.25736200  0.25000000  0.60163400  1
+  Cl  Cl3  1  0.74263800  0.75000000  0.39836600  1
+  Cl  Cl4  1  0.64107100  0.75000000  0.86403000  1
+  Cl  Cl5  1  0.35892900  0.25000000  0.13597000  1
+  O  O6  1  0.13421900  0.45657600  0.66298500  1
+  O  O7  1  0.86578100  0.95657600  0.33701500  1
+  O  O8  1  0.13421900  0.04342400  0.66298500  1
+  O  O9  1  0.86578100  0.54342400  0.33701500  1
+  O  O10  1  0.24773200  0.03967100  0.04767700  1
+  O  O11  1  0.75226800  0.53967100  0.95232300  1
+  O  O12  1  0.27668400  0.25000000  0.27495900  1
+  O  O13  1  0.72331600  0.75000000  0.72504100  1
+  O  O14  1  0.50779100  0.25000000  0.66126600  1
+  O  O15  1  0.49220900  0.75000000  0.33873400  1
+  O  O16  1  0.75226800  0.96032900  0.95232300  1
+  O  O17  1  0.24773200  0.46032900  0.04767700  1

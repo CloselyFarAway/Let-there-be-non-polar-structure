@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CuBi(WO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.15565621
+_cell_length_b   6.11834228
+_cell_length_c   6.24079669
+_cell_angle_alpha   108.71254975
+_cell_angle_beta   91.75744826
+_cell_angle_gamma   113.45934505
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuBi(WO4)2
+_chemical_formula_sum   'Cu1 Bi1 W2 O8'
+_cell_volume   168.17635244
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.00000000  0.00000000  0.00000000  1
+  Bi  Bi1  1  0.50000000  0.00000000  0.50000000  1
+  W  W2  1  0.25649600  0.51904300  0.84125800  1
+  W  W3  1  0.74350400  0.48095700  0.15874200  1
+  O  O4  1  0.00946000  0.73336200  0.42621500  1
+  O  O5  1  0.99054000  0.26663800  0.57378500  1
+  O  O6  1  0.02996300  0.69966600  0.97404700  1
+  O  O7  1  0.97003700  0.30033400  0.02595300  1
+  O  O8  1  0.47569900  0.31337600  0.84056300  1
+  O  O9  1  0.52430100  0.68662400  0.15943700  1
+  O  O10  1  0.49735700  0.75204200  0.73119700  1
+  O  O11  1  0.50264300  0.24795800  0.26880300  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Cs4Sb2O5
+_symmetry_space_group_name_H-M   Cm
+_cell_length_a   10.68109676
+_cell_length_b   6.96095403
+_cell_length_c   8.16299331
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   99.09426001
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   8
+_chemical_formula_structural   Cs4Sb2O5
+_chemical_formula_sum   'Cs8 Sb4 O10'
+_cell_volume   599.29439767
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  2  0.00472400  0.00000000  0.00806698  1.0
+  Cs  Cs1  2  0.16033372  0.50000000  0.14908774  1.0
+  Cs  Cs2  2  0.32971194  0.00000000  0.84732522  1.0
+  Cs  Cs3  2  0.49713018  0.50000000  0.49861136  1.0
+  Sb  Sb4  2  0.15128881  0.50000000  0.67643205  1.0
+  Sb  Sb5  2  0.35565953  0.00000000  0.33546363  1.0
+  O  O6  4  0.08530499  0.28661717  0.78478933  1.0
+  O  O7  4  0.37640925  0.21237336  0.19268088  1.0
+  O  O8  2  0.03464283  0.50000000  0.45879262  1.0

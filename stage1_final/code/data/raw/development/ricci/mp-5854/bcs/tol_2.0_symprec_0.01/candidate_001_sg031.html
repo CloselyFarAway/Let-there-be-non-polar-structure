@@ -1,0 +1,137 @@
+<!DOCTYPE html
+	PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+	 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US">
+<head>
+<title>Pseudosymmetry search in crystal structures</title>
+<link rev="made" href="mailto:cesar%40zylk.net" />
+<link rel="stylesheet" type="text/css" href="/html/css/bcs_style.css" />
+<script type="text/javascript">//<![CDATA[
+function selectall(){
+  t=document.forms[0].length;
+  for(i=1; i<t; i++) document.forms[0][i].checked=document.forms[0][0].checked;
+}
+    
+function checkAll(field){
+   for (i = 0; i < field.length; i++)
+      field[i].checked = true ;
+}
+
+function uncheckAll(field){
+    for (i = 0; i < field.length; i++)
+      field[i].checked = false ;
+}
+   
+function muestra() {
+   var elemento = document.getElementById("adicional");
+   elemento.style.display = "inline";
+
+   var enlace = document.getElementById("enlace");
+   enlace.style.display = "none";
+}
+
+function oculta() {
+   var elemento = document.getElementById("adicional");
+   elemento.style.display = "none";
+
+   var enlace = document.getElementById("enlace");
+   enlace.style.display = "inline";
+}
+
+
+//]]></script>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+</head>
+<body bgcolor="#ffffff">
+<table width="100%">
+  <tr>
+    <td bgcolor="#dddddd">
+      <small>
+        <a href="/">Bilbao Crystallographic Server</a> <img src="/html/gif/a.gif" alt="arrow"> Pseudosymmetry search
+      </small>
+    </td>
+    <td bgcolor="#dddddd">
+      <small> 
+        <a href="Help">Help</a> 
+      </small>
+   </td>
+  </tr>
+</table>
+<br>
+<h2>Result for pseudosymmetry search</h2><h3>Formulae</h3><br/><h3>Input of the program</h3><b>Initial structure:</b><pre>33
+5.40127230 6.35097180 5.00599204 90.00000000 90.00000000 90.00000000
+4
+Li	1	4a	0.082020	0.624386	0.999388
+Ga	1	4a	0.082461	0.126218	0.004305
+O	2	4a	0.070753	0.114236	0.375442
+O	3	4a	0.090999	0.636549	0.394066
+</pre><b>Maximum tolerance:</b> 2.0<br/><br/><b>Grid:</b> 0.4 Angstroms<br/><br/><h3>Summary search results</h3>Pseudosymmetry search for a user-defined supergroup transformation.<br/><br/><table border=1 cellpadding=3 cellspacing=1><tr bgcolor='#dddddd'>
+  <th>Case #</th>
+  <th>Supergroup G</th>
+  <th>Index i</th>
+  <th>Index i<sub>k</sub></th>
+  <th>(P,p)</th>
+  <th>Tr. Matrix</th>
+  <th>&Delta;<sub>max</sub></th>  <th>u<sub>max</sub></th></tr><tr><td align=center bgcolor="#efefef">1</td><td align=center bgcolor="#efefef"><i>P</i><i>m</i><i>n</i>2<sub>1</sub> (31)</td><td align=center>2</td><td align=center>2</td><td><b>-2b,a,c</b> ; 1/4,0,0</td><td><pre>[     0     1     0 ] [    1/4]
+[    -2     0     0 ] [      0]
+[     0     0     1 ] [      0]</pre></td><td align=center bgcolor="#efefef">1.5992</td><td align=center bgcolor="#efefef">0.7996</td></tr></table><h3>Idealized structures</h3><h4>1# Supergroup <i>P</i><i>m</i><i>n</i>2<sub>1</sub> (31): <b>-2b,a,c</b> ; 1/4,0,0 and index 2 </h4><b>Displacements:</b><br/><br/><table border="1" cellspacing="1" cellpadding="3"><tbody><th bgcolor=#dddddd>Atom</th><th bgcolor=#dddddd>Idealized Coordinates</th><th bgcolor=#dddddd>u<sub>x</sub></th><th bgcolor=#dddddd>u<sub>y</sub></th><th bgcolor=#dddddd>u<sub>z</sub></th><th bgcolor=#dddddd>|u|</th> <tr><td>Li1</td><td>(0.0820, 0.7500, 0.9994)</td><td>0.000000</td><td>-0.125614</td><td>0.000000</td><td>0.7978</td></tr><tr><td>Ga1</td><td>(0.0825, 0.2500, 0.0043)</td><td>0.000000</td><td>-0.123782</td><td>0.000000</td><td>0.7861</td></tr><tr><td>O2</td><td>(0.0809, 0.9888, 0.3848)</td><td>-0.010123</td><td>0.125392</td><td>-0.009312</td><td>0.7996</td></tr><tr><td>O3</td><td>(0.0809, 0.5112, 0.3848)</td><td>0.010123</td><td>0.125392</td><td>0.009312</td><td>0.7996</td></tr></tbody></table><br/><br/>
+NOTE: u<sub>x</sub>, u<sub>y</sub> and u<sub>z</sub> are given in relative units. |u| is the absolute displacement given in &Aring;<br/><br/><b>Idealized structure (subgroup setting):</b><br/><pre>33
+5.4013 6.3510 5.0060 90.00 90.00 90.00
+4
+Li	1	4a	0.082020	0.750000	0.999388
+Ga	1	4a	0.082461	0.250000	0.004305
+O	2	4a	0.080876	0.988844	0.384754
+O	3	4a	0.080876	0.511157	0.384754
+</pre><b>Idealized structure (supergroup setting):</b><br/><pre>31
+6.3510 2.7006 5.0060 90.00 90.00 90.00
+3
+Li	1	2a	0.000000	0.835960	0.999388
+Ga	1	2a	0.500000	0.835078	0.004305
+O	2	4b	0.238844	0.838248	0.384754
+</pre>Notes:<br/><ul><li>Idealized structure with space group 31 related with the given by the transformation <b>-2b,a,c</b> ; 1/4,0,0 and index 2</li><li>Cell parameters have not been symmetrized. They may include in general some symmetry breaking strain, to be removed by hand.</li><li>Some problems might be present in the assignment of Wyckoff positions of the idealized orbits due to the decimal point errors.</li></ul><pre><table><tr><td><form name="pursuit1" action="nph-pseudosym"  target=_blank method=POST><input type=hidden name=stru value="31
+6.3510 2.7006 5.0060 90.00 90.00 90.00
+3
+Li    1   -  0.00000  0.83596  0.99939
+Ga    1   -  0.50000  0.83508  0.00430
+O     2   -  0.23884  0.83825  0.38475
+#O     3   -  0.76116  0.83825  0.38475
+"><input type=hidden name=maxik value="checked"><input type=submit name="pursuit" value="Continue to search for pseudosymmetry with this structure (#31)"><input type=hidden name=what value=minsup><input type=hidden name=tr_history value="<i>P</i><i>n</i><i>a</i>2<sub>1</sub> (#33) -- <i>P</i><i>m</i><i>n</i>2<sub>1</sub> (#31): <b>-2b,a,c</b> ; 1/4,0,0 [2]
+"><input type=hidden name=formulae value=""><input type=hidden name=FORK_TAG value="2237006_S01E031_-2b_a_c_1ovr4_0_0_0dot7996"><input type=hidden name=SOURCE_TAG value=""><input type=hidden name=automate value=""><input type=hidden name=maxdelta value="2.0"></form></td><td><form name="pursuit1" action="/cgi-bin/cryst/programs/nph-jmol"  target=_blank method=POST><input type=hidden name=stru value="31
+6.3510 2.7006 5.0060 90.00 90.00 90.00
+3
+Li    1   -  0.00000  0.83596  0.99939
+Ga    1   -  0.50000  0.83508  0.00430
+O     2   -  0.23884  0.83825  0.38475
+#O     3   -  0.76116  0.83825  0.38475
+"><input type=submit name="submit" value="Visualize this structure"><input type=hidden name=from value=visualize></form></td><td><form name="tocif1" action="/cgi-bin/cryst/programs/stru2cif.pl" method=POST><input type=hidden name=stru value="31
+6.3510 2.7006 5.0060 90.00 90.00 90.00
+3
+Li    1   -  0.00000  0.83596  0.99939
+Ga    1   -  0.50000  0.83508  0.00430
+O     2   -  0.23884  0.83825  0.38475
+#O     3   -  0.76116  0.83825  0.38475
+"><input type=submit name="submit" value="CIF File"></form></td></tr></table></pre><span id="adicional" style="display:none"><a id="enlace2" href="#" onclick="oculta(); return false;">[ Click here to hide full report ]</a><h2>Pseudosymmetry search full report</h2><h4>1# Supergroup <i>P</i><i>m</i><i>n</i>2<sub>1</sub> (31): <b>-2b,a,c</b> ; 1/4,0,0 and index 2 </h4><b>Transformation matrix:</b> <b>-2b,a,c</b> ; 1/4,0,0 (index = 2)<br/><pre>[     0     1     0 ] [    1/4]
+[    -2     0     0 ] [      0]
+[     0     0     1 ] [      0]</pre><b>Coset representative:</b> -x,y+1/2,z+1/2<br/><br/><b>Maximum distance:</b> 1.5992<br/><br/><b>Pairings and distances:</b><br/><br/><table border="1" cellspacing="1" cellpadding="3"><tbody><tr><th bgcolor=#dddddd>Atom in S</th><th bgcolor=#dddddd>Coordinates in S</th><th bgcolor=#dddddd>Atom in gS</th><th bgcolor=#dddddd>&Delta;<sub>x</sub></th><th bgcolor=#dddddd>&Delta;<sub>y</sub></th><th bgcolor=#dddddd>&Delta;<sub>z</sub></th><th bgcolor=#dddddd>|&Delta;|</th><tr><td bgcolor=#ffffff align=center>Li1[1]</td><td bgcolor=#ffffff align=center>(0.082020,0.624386,0.999388)</td><td bgcolor=#ffffff align=center>Li1[2]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> -0.2512 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>1.5955</td></tr><tr><td bgcolor=#eeeeee align=center>Li1[2]</td><td bgcolor=#eeeeee align=center>(0.917980,0.375614,0.499388)</td><td bgcolor=#eeeeee align=center>Li1[1]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> 0.2512 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>1.5955</td></tr><tr><td bgcolor=#ffffff align=center>Li1[3]</td><td bgcolor=#ffffff align=center>(0.582020,0.875614,0.999388)</td><td bgcolor=#ffffff align=center>Li1[4]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> 0.2512 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>1.5955</td></tr><tr><td bgcolor=#eeeeee align=center>Li1[4]</td><td bgcolor=#eeeeee align=center>(0.417980,0.124386,0.499388)</td><td bgcolor=#eeeeee align=center>Li1[3]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> -0.2512 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>1.5955</td></tr><tr><td bgcolor=#ffffff align=center>Ga1[1]</td><td bgcolor=#ffffff align=center>(0.082461,0.126218,0.004305)</td><td bgcolor=#ffffff align=center>Ga1[2]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> -0.2476 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>1.5723</td></tr><tr><td bgcolor=#eeeeee align=center>Ga1[2]</td><td bgcolor=#eeeeee align=center>(0.917539,0.873782,0.504305)</td><td bgcolor=#eeeeee align=center>Ga1[1]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> 0.2476 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>1.5723</td></tr><tr><td bgcolor=#ffffff align=center>Ga1[3]</td><td bgcolor=#ffffff align=center>(0.582461,0.373782,0.004305)</td><td bgcolor=#ffffff align=center>Ga1[4]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> 0.2476 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>1.5723</td></tr><tr><td bgcolor=#eeeeee align=center>Ga1[4]</td><td bgcolor=#eeeeee align=center>(0.417539,0.626218,0.504305)</td><td bgcolor=#eeeeee align=center>Ga1[3]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> -0.2476 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>1.5723</td></tr><tr><td bgcolor=#ffffff align=center>O2[1]</td><td bgcolor=#ffffff align=center>(0.070753,0.114236,0.375442)</td><td bgcolor=#ffffff align=center>O3[2]</td><td bgcolor=#ffffff align=center> -0.0202 </td><td bgcolor=#ffffff align=center> 0.2508 </td><td bgcolor=#ffffff align=center> -0.0186 </td><td bgcolor=#ffffff align=center>1.5992</td></tr><tr><td bgcolor=#eeeeee align=center>O2[2]</td><td bgcolor=#eeeeee align=center>(0.929247,0.885764,0.875442)</td><td bgcolor=#eeeeee align=center>O3[1]</td><td bgcolor=#eeeeee align=center> 0.0202 </td><td bgcolor=#eeeeee align=center> -0.2508 </td><td bgcolor=#eeeeee align=center> -0.0186 </td><td bgcolor=#eeeeee align=center>1.5992</td></tr><tr><td bgcolor=#ffffff align=center>O2[3]</td><td bgcolor=#ffffff align=center>(0.570753,0.385764,0.375442)</td><td bgcolor=#ffffff align=center>O3[4]</td><td bgcolor=#ffffff align=center> -0.0202 </td><td bgcolor=#ffffff align=center> -0.2508 </td><td bgcolor=#ffffff align=center> -0.0186 </td><td bgcolor=#ffffff align=center>1.5992</td></tr><tr><td bgcolor=#eeeeee align=center>O2[4]</td><td bgcolor=#eeeeee align=center>(0.429247,0.614236,0.875442)</td><td bgcolor=#eeeeee align=center>O3[3]</td><td bgcolor=#eeeeee align=center> 0.0202 </td><td bgcolor=#eeeeee align=center> 0.2508 </td><td bgcolor=#eeeeee align=center> -0.0186 </td><td bgcolor=#eeeeee align=center>1.5992</td></tr><tr><td bgcolor=#ffffff align=center>O3[1]</td><td bgcolor=#ffffff align=center>(0.090999,0.636549,0.394066)</td><td bgcolor=#ffffff align=center>O2[2]</td><td bgcolor=#ffffff align=center> 0.0202 </td><td bgcolor=#ffffff align=center> 0.2508 </td><td bgcolor=#ffffff align=center> 0.0186 </td><td bgcolor=#ffffff align=center>1.5992</td></tr><tr><td bgcolor=#eeeeee align=center>O3[2]</td><td bgcolor=#eeeeee align=center>(0.909001,0.363451,0.894066)</td><td bgcolor=#eeeeee align=center>O2[1]</td><td bgcolor=#eeeeee align=center> -0.0202 </td><td bgcolor=#eeeeee align=center> -0.2508 </td><td bgcolor=#eeeeee align=center> 0.0186 </td><td bgcolor=#eeeeee align=center>1.5992</td></tr><tr><td bgcolor=#ffffff align=center>O3[3]</td><td bgcolor=#ffffff align=center>(0.590999,0.863451,0.394066)</td><td bgcolor=#ffffff align=center>O2[4]</td><td bgcolor=#ffffff align=center> 0.0202 </td><td bgcolor=#ffffff align=center> -0.2508 </td><td bgcolor=#ffffff align=center> 0.0186 </td><td bgcolor=#ffffff align=center>1.5992</td></tr><tr><td bgcolor=#eeeeee align=center>O3[4]</td><td bgcolor=#eeeeee align=center>(0.409001,0.136549,0.894066)</td><td bgcolor=#eeeeee align=center>O2[3]</td><td bgcolor=#eeeeee align=center> -0.0202 </td><td bgcolor=#eeeeee align=center> 0.2508 </td><td bgcolor=#eeeeee align=center> 0.0186 </td><td bgcolor=#eeeeee align=center>1.5992</td></tr></tbody></table><br/>
+NOTE: &Delta;<sub>x</sub>, &Delta;<sub>y</sub> and &Delta<sub>z</sub> are given in relative units. |&Delta;| is the absolute distance given in &Aring;<br/><br/><b>Displacements:</b><br/><br/><table border="1" cellspacing="1" cellpadding="3"><tbody><th bgcolor=#dddddd>Atom</th><th bgcolor=#dddddd>Idealized Coordinates</th><th bgcolor=#dddddd>u<sub>x</sub></th><th bgcolor=#dddddd>u<sub>y</sub></th><th bgcolor=#dddddd>u<sub>z</sub></th><th bgcolor=#dddddd>|u|</th> <tr><td>Li1[1]</td><td>(0.0820, 0.7500, 0.9994)</td><td>0.000000</td><td>-0.125614</td><td>0.000000</td><td>0.7978</td></tr><tr><td>Li1[2]</td><td>(0.9180, 0.2500, 0.4994)</td><td>0.000000</td><td>0.125614</td><td>0.000000</td><td>0.7978</td></tr><tr><td>Li1[3]</td><td>(0.5820, 0.7500, 0.9994)</td><td>0.000000</td><td>0.125614</td><td>0.000000</td><td>0.7978</td></tr><tr><td>Li1[4]</td><td>(0.4180, 0.2500, 0.4994)</td><td>0.000000</td><td>-0.125614</td><td>0.000000</td><td>0.7978</td></tr><tr><td>Ga1[1]</td><td>(0.0825, 0.2500, 0.0043)</td><td>0.000000</td><td>-0.123782</td><td>0.000000</td><td>0.7861</td></tr><tr><td>Ga1[2]</td><td>(0.9175, 0.7500, 0.5043)</td><td>0.000000</td><td>0.123782</td><td>0.000000</td><td>0.7861</td></tr><tr><td>Ga1[3]</td><td>(0.5825, 0.2500, 0.0043)</td><td>0.000000</td><td>0.123782</td><td>0.000000</td><td>0.7861</td></tr><tr><td>Ga1[4]</td><td>(0.4175, 0.7500, 0.5043)</td><td>0.000000</td><td>-0.123782</td><td>0.000000</td><td>0.7861</td></tr><tr><td>O2[1]</td><td>(0.0809, 0.9888, 0.3848)</td><td>-0.010123</td><td>0.125392</td><td>-0.009312</td><td>0.7996</td></tr><tr><td>O2[2]</td><td>(0.9191, 0.0112, 0.8848)</td><td>0.010123</td><td>-0.125392</td><td>-0.009312</td><td>0.7996</td></tr><tr><td>O2[3]</td><td>(0.5809, 0.5112, 0.3848)</td><td>-0.010123</td><td>-0.125392</td><td>-0.009312</td><td>0.7996</td></tr><tr><td>O2[4]</td><td>(0.4191, 0.4888, 0.8848)</td><td>0.010123</td><td>0.125392</td><td>-0.009312</td><td>0.7996</td></tr><tr><td>O3[1]</td><td>(0.0809, 0.5112, 0.3848)</td><td>0.010123</td><td>0.125392</td><td>0.009312</td><td>0.7996</td></tr><tr><td>O3[2]</td><td>(0.9191, 0.4888, 0.8848)</td><td>-0.010123</td><td>-0.125392</td><td>0.009312</td><td>0.7996</td></tr><tr><td>O3[3]</td><td>(0.5809, 0.9888, 0.3848)</td><td>0.010123</td><td>-0.125392</td><td>0.009312</td><td>0.7996</td></tr><tr><td>O3[4]</td><td>(0.4191, 0.0112, 0.8848)</td><td>-0.010123</td><td>0.125392</td><td>0.009312</td><td>0.7996</td></tr></tbody></table><br/><br/>
+NOTE: u<sub>x</sub>, u<sub>y</sub> and u<sub>z</sub> are given in relative units. |u| is the absolute displacement given in &Aring;<br/><br/><b>Wyckoff Position Splittings:</b><br/><br/><table border="1" cellspacing="1" cellpadding="3"><tbody><th bgcolor=#dddddd>Atom in G</th><th bgcolor=#dddddd>Atom(s) in H</th><tr><td>Ga1    </td><td> Ga1</td></tr><tr><td>Li1    </td><td> Li1</td></tr><tr><td>O2     </td><td> O3</td></tr><tr><td>O3     </td><td> O2</td></tr></tbody></table><br/><br/><a id="enlace2" href="#" onclick="oculta(); return false;">[ Click here to hide full report ]</a></span><a id="enlace" href="#" onclick="muestra(); return false;">[ Click here to see full report ]</a><br>
+<br>
+<table bgcolor="#dddddd" width="100%">
+  <tr>
+    <td align="left">
+      <small>
+       <a href="https://cryst.ehu.es">Bilbao Crystallographic Server</a><br>
+           https://cryst.ehu.es
+      </small>
+    </td>
+    <td align="right" rowspan="2"> 
+      <small>
+        For comments, please mail to<br>
+        <a href="mailto:administrador.bcs@ehu.eus">administrador.bcs@ehu.eus</a>
+      </small>
+    </td>
+  </tr>
+</table>
+<body onload='document.getElementById("loading").style.display="none";'>
+</body>
+</html>

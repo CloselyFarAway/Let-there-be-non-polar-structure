@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_AsClOF8
+_symmetry_space_group_name_H-M   Pna2_1
+_cell_length_a   15.03897400
+_cell_length_b   5.37591400
+_cell_length_c   8.29472500
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   33
+_chemical_formula_structural   AsClOF8
+_chemical_formula_sum   'As4 Cl4 O4 F32'
+_cell_volume   670.61384182
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z+1/2'
+  3  '-x+1/2, y+1/2, z+1/2'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  4  0.09793200  0.88818300  0.44197200  1.0
+  Cl  Cl1  4  0.11320000  0.62574800  0.98813600  1.0
+  O  O2  4  0.16580700  0.83791900  0.97233700  1.0
+  F  F3  4  0.00587400  0.74733700  0.54059000  1.0
+  F  F4  4  0.02882100  0.15413200  0.40003300  1.0
+  F  F5  4  0.05868900  0.74856100  0.25626400  1.0
+  F  F6  4  0.11952800  0.48072300  0.81544000  1.0
+  F  F7  4  0.13311300  0.02601100  0.62269800  1.0
+  F  F8  4  0.16323200  0.62287500  0.47810700  1.0
+  F  F9  4  0.17253500  0.41568800  0.08103100  1.0
+  F  F10  4  0.18484200  0.02924900  0.33336200  1.0

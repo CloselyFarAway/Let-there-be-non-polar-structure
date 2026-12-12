@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_NbBr2O
+_symmetry_space_group_name_H-M   C2
+_cell_length_a   14.41039201
+_cell_length_b   3.92237750
+_cell_length_c   7.06102318
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   105.15623452
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   5
+_chemical_formula_structural   NbBr2O
+_chemical_formula_sum   'Nb4 Br8 O4'
+_cell_volume   385.22774010
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y, -z'
+  3  'x+1/2, y+1/2, z'
+  4  '-x+1/2, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  4  0.00006842  0.00849653  0.78592823  1.0
+  Br  Br1  4  0.12773896  0.05070037  0.56762265  1.0
+  Br  Br2  4  0.15128576  0.04576112  0.08176448  1.0
+  O  O3  4  0.00039755  0.53988275  0.77973545  1.0

@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_H7ClO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.50526782
+_cell_length_b   6.50526782
+_cell_length_c   6.11827208
+_cell_angle_alpha   78.57810515
+_cell_angle_beta   101.42189485
+_cell_angle_gamma   65.32379279
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   H7ClO3
+_chemical_formula_sum   'H14 Cl2 O6'
+_cell_volume   218.86057332
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  H  H0  1  0.01942300  0.01942300  0.25000000  1
+  H  H1  1  0.98057700  0.98057700  0.75000000  1
+  H  H2  1  0.35664000  0.04529400  0.20081500  1
+  H  H3  1  0.95470600  0.64336000  0.70081500  1
+  H  H4  1  0.73462000  0.49334500  0.18976400  1
+  H  H5  1  0.50665500  0.26538000  0.68976400  1
+  H  H6  1  0.49334500  0.73462000  0.31023600  1
+  H  H7  1  0.26538000  0.50665500  0.81023600  1
+  H  H8  1  0.50000000  0.00000000  0.50000000  1
+  H  H9  1  0.00000000  0.50000000  0.00000000  1
+  H  H10  1  0.47813000  0.47813000  0.25000000  1
+  H  H11  1  0.52187000  0.52187000  0.75000000  1
+  H  H12  1  0.04529400  0.35664000  0.29918500  1
+  H  H13  1  0.64336000  0.95470600  0.79918500  1
+  Cl  Cl14  1  0.90024600  0.90024600  0.25000000  1
+  Cl  Cl15  1  0.09975400  0.09975400  0.75000000  1
+  O  O16  1  0.41255300  0.92901900  0.35583800  1
+  O  O17  1  0.07098100  0.58744700  0.85583800  1
+  O  O18  1  0.56651700  0.56651700  0.25000000  1
+  O  O19  1  0.43348300  0.43348300  0.75000000  1
+  O  O20  1  0.58744700  0.07098100  0.64416200  1
+  O  O21  1  0.92901900  0.41255300  0.14416200  1

@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Na3HfF7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.48657123
+_cell_length_b   5.48657123
+_cell_length_c   6.29671676
+_cell_angle_alpha   66.70976691
+_cell_angle_beta   113.29023309
+_cell_angle_gamma   89.23077096
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3HfF7
+_chemical_formula_sum   'Na3 Hf1 F7'
+_cell_volume   156.64372380
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.81402400  0.72036900  0.09211600  1
+  Na  Na1  1  0.27963100  0.18597600  0.09211600  1
+  Na  Na2  1  0.56696000  0.43304000  0.64541300  1
+  Hf  Hf3  1  0.09967200  0.90032800  0.62770800  1
+  F  F4  1  0.90057300  0.09942700  0.74811300  1
+  F  F5  1  0.95138800  0.59549900  0.83209400  1
+  F  F6  1  0.40450100  0.04861200  0.83209400  1
+  F  F7  1  0.72736100  0.92303900  0.35344400  1
+  F  F8  1  0.07696100  0.27263900  0.35344400  1
+  F  F9  1  0.42652200  0.57347800  0.88534000  1
+  F  F10  1  0.20635800  0.79364200  0.38811700  1

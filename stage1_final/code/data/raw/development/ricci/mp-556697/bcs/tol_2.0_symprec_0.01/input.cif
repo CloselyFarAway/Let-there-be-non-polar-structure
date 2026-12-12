@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_CaTa2Bi2O9
+_symmetry_space_group_name_H-M   Cmc2_1
+_cell_length_a   25.35494600
+_cell_length_b   5.49404200
+_cell_length_c   5.55636200
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   36
+_chemical_formula_structural   CaTa2Bi2O9
+_chemical_formula_sum   'Ca4 Ta8 Bi8 O36'
+_cell_volume   774.00755103
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z+1/2'
+  3  '-x, y, z'
+  4  'x, -y, z+1/2'
+  5  'x+1/2, y+1/2, z'
+  6  '-x+1/2, -y+1/2, z+1/2'
+  7  '-x+1/2, y+1/2, z'
+  8  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  4  0.00000000  0.24457000  0.00069500  1.0
+  Ta  Ta1  8  0.08110050  0.25210150  0.46569200  1.0
+  Bi  Bi2  8  0.19923150  0.21781850  0.04278900  1.0
+  O  O3  8  0.06116850  0.03599650  0.73203300  1.0
+  O  O4  8  0.08591350  0.45284050  0.15530900  1.0
+  O  O5  8  0.15355600  0.16774100  0.44817300  1.0
+  O  O6  8  0.24953600  0.48718900  0.26707500  1.0
+  O  O7  4  0.00000000  0.32775800  0.42726600  1.0

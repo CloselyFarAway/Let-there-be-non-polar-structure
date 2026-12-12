@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Li2CdSnS4
+_symmetry_space_group_name_H-M   Pmn2_1
+_cell_length_a   8.07699300
+_cell_length_b   7.04438600
+_cell_length_c   6.57568400
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   31
+_chemical_formula_structural   Li2CdSnS4
+_chemical_formula_sum   'Li4 Cd2 Sn2 S8'
+_cell_volume   374.13969376
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x+1/2, -y, z+1/2'
+  3  '-x, y, z'
+  4  'x+1/2, -y, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  4  0.24663900  0.66792700  0.69534800  1.0
+  Cd  Cd1  2  0.00000000  0.84256400  0.19514700  1.0
+  Sn  Sn2  2  0.00000000  0.17096000  0.69160600  1.0
+  S  S3  4  0.24082600  0.33849000  0.82114700  1.0
+  S  S4  2  0.00000000  0.18697900  0.32331400  1.0
+  S  S5  2  0.00000000  0.84206000  0.80248400  1.0

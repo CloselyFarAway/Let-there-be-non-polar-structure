@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_KYGeS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.50419678
+_cell_length_b   6.71161600
+_cell_length_c   8.76751898
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   107.34797991
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KYGeS4
+_chemical_formula_sum   'K2 Y2 Ge2 S8'
+_cell_volume   365.32435485
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.26647400  0.25000000  0.06508400  1
+  K  K1  1  0.73352600  0.75000000  0.93491600  1
+  Y  Y2  1  0.77425200  0.75000000  0.44830400  1
+  Y  Y3  1  0.22574800  0.25000000  0.55169600  1
+  Ge  Ge4  1  0.22712200  0.75000000  0.32575700  1
+  Ge  Ge5  1  0.77287800  0.25000000  0.67424300  1
+  S  S6  1  0.43189600  0.75000000  0.16712900  1
+  S  S7  1  0.56810400  0.25000000  0.83287100  1
+  S  S8  1  0.99572400  0.49508200  0.29094300  1
+  S  S9  1  0.00427600  0.99508200  0.70905700  1
+  S  S10  1  0.99572400  0.00491800  0.29094300  1
+  S  S11  1  0.00427600  0.50491800  0.70905700  1
+  S  S12  1  0.56353400  0.25000000  0.42295100  1
+  S  S13  1  0.43646600  0.75000000  0.57704900  1

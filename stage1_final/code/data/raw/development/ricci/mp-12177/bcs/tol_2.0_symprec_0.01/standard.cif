@@ -1,0 +1,32 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   5.39747983 
+_cell_length_b                   4.71663094 
+_cell_length_c                   7.97540373 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 104.17648174 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'P2_1' 
+_symmetry_Int_Tables_number      4 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-x,y+1/2,-z'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Te1   Te 2 a    0.25673  0.50704  0.01124
+Te1   Te 2 a    0.25673  0.50704  0.01124
+O2     O 2 a    0.03467  0.76876  0.09787
+O3     O 2 a    0.12539  0.46080  0.49238
+O4     O 2 a    0.16506  0.70270  0.79351
+O5     O 2 a    0.33537  0.32714  0.22568
+O6     O 2 a    0.46790  0.26710  0.90742

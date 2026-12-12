@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   9.69215586 \n_cell_length_b                   9.69215586 \n_cell_length_c                   7.60142200 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'P6_3mc' \n_symmetry_Int_Tables_number      186 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    '-x,-y,z+1/2'\n5    'y,-x+y,z+1/2'\n6    'x-y,x,z+1/2'\n7    '-y,-x,z'\n8    '-x+y,y,z'\n9    'x,x-y,z'\n10   'y,x,z+1/2'\n11   'x-y,-y,z+1/2'\n12   '-x,-x+y,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nNa1   Na 6 c    0.13645  0.86355  0.16973\nSr1   Sr 6 c    0.04422  0.52211  0.49885\nGa2   Ga 2 b    0.33333  0.66667  0.87332\nAs3   As 6 c    0.18887  0.37774  0.77807\nAs4   As 2 b    0.33333  0.66667  0.21785\n",
+  "SG_symbol": "P6_3mc",
+  "BCS": "186\n9.69215586 9.69215586 7.60142200 90.00000000 90.00000000 120.00000000\n5\nNa\t1\t6c\t0.136446\t0.863554\t0.169731\nSr\t1\t6c\t0.044222\t0.522111\t0.498847\nGa\t2\t2b\t0.333333\t0.666667\t0.873322\nAs\t3\t6c\t0.188870\t0.377740\t0.778066\nAs\t4\t2b\t0.333333\t0.666667\t0.217847",
+  "SG_number": "186",
+  "trmat": "a,b,c;0,0,0"
+}

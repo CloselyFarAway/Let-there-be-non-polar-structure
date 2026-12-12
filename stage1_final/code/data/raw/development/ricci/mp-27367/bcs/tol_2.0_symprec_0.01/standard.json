@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "Pca2_1",
+  "SG_number": "29",
+  "BCS": "29\n5.50715117 7.55280572 6.08236604 90.00000000 90.00000000 90.00000000\n4\nSe\t1\t4a\t0.039089\t0.815263\t0.254776\nO\t1\t4a\t0.240225\t0.908530\t0.888620\nF\t2\t4a\t0.124008\t0.274821\t0.977675\nF\t3\t4a\t0.163935\t0.608816\t0.196927",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   5.50715117 \n_cell_length_b                   7.55280572 \n_cell_length_c                   6.08236604 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pca2_1' \n_symmetry_Int_Tables_number      29 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x+1/2,-y,z'\n4    '-x+1/2,y,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nSe1   Se 4 a    0.03909  0.81526  0.25478\nO1     O 4 a    0.24022  0.90853  0.88862\nF2     F 4 a    0.12401  0.27482  0.97767\nF3     F 4 a    0.16393  0.60882  0.19693\n",
+  "trmat": "a,b,c;0,0,0"
+}

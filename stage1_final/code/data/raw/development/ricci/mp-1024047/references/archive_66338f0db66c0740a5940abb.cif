@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Na6ZnSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.39015400
+_cell_length_b   9.39015408
+_cell_length_c   7.23994900
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.99999972
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na6ZnSe4
+_chemical_formula_sum   'Na12 Zn2 Se8'
+_cell_volume   552.85542189
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.70323300  0.85161700  0.64977000  1
+  Na  Na1  1  0.14838300  0.85161700  0.64977000  1
+  Na  Na2  1  0.14838300  0.29676700  0.64977000  1
+  Na  Na3  1  0.29676700  0.14838300  0.14977000  1
+  Na  Na4  1  0.85161700  0.14838300  0.14977000  1
+  Na  Na5  1  0.85161700  0.70323300  0.14977000  1
+  Na  Na6  1  0.93891300  0.46945600  0.47706700  1
+  Na  Na7  1  0.53054400  0.46945600  0.47706700  1
+  Na  Na8  1  0.53054400  0.06108700  0.47706700  1
+  Na  Na9  1  0.06108700  0.53054400  0.97706700  1
+  Na  Na10  1  0.46945600  0.53054400  0.97706700  1
+  Na  Na11  1  0.46945600  0.93891300  0.97706700  1
+  Zn  Zn12  1  0.33333300  0.66666700  0.35861100  1
+  Zn  Zn13  1  0.66666700  0.33333300  0.85861100  1
+  Se  Se14  1  0.33333300  0.66666700  0.70634800  1
+  Se  Se15  1  0.66666700  0.33333300  0.20634800  1
+  Se  Se16  1  0.62666400  0.81333100  0.25208100  1
+  Se  Se17  1  0.18666900  0.81333200  0.25208100  1
+  Se  Se18  1  0.18666800  0.37333700  0.25208100  1
+  Se  Se19  1  0.37333700  0.18666900  0.75208100  1
+  Se  Se20  1  0.81333100  0.18666800  0.75208100  1
+  Se  Se21  1  0.81333200  0.62666400  0.75208100  1

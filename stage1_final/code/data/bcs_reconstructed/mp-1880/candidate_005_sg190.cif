@@ -1,0 +1,24 @@
+data_bcs_reconstructed
+_cell_length_a 4.5221717045
+_cell_length_b 4.5221717045
+_cell_length_c 7.1373000000
+_cell_angle_alpha 90.0000000000
+_cell_angle_beta 90.0000000000
+_cell_angle_gamma 120.0000000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Sb1 Sb 0.6666666667 0.3333333333 0.2500000000 1
+Sb2 Sb 0.3333333333 0.6666666667 0.7500000000 1
+F3 F 0.3333333333 0.6666666667 0.0686810000 1
+F4 F 0.3333333333 0.6666666667 0.4313190000 1
+F5 F 0.6666666667 0.3333333333 0.5686810000 1
+F6 F 0.6666666667 0.3333333333 0.9313190000 1
+F7 F 0.0000000000 0.0000000000 0.2500000000 1
+F8 F 0.0000000000 0.0000000000 0.7500000000 1

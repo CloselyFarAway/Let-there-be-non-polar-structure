@@ -1,0 +1,24 @@
+data_bcs_reconstructed
+_cell_length_a 7.7189000000
+_cell_length_b 3.0618000000
+_cell_length_c 5.6189000000
+_cell_angle_alpha 90.0000000000
+_cell_angle_beta 90.0000000000
+_cell_angle_gamma 90.0000000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Ca1 Ca 0.0000000000 0.8340800000 0.9774470000 1
+Ca2 Ca 0.5000000000 0.1659200000 0.4774470000 1
+Sn3 Sn 0.5000000000 0.8611740000 0.9942180000 1
+Sn4 Sn 0.0000000000 0.1388260000 0.4942180000 1
+N5 N 0.2277700000 0.8516180000 0.3846680000 1
+N6 N 0.2722300000 0.1483820000 0.8846680000 1
+N7 N 0.7722300000 0.8516180000 0.3846680000 1
+N8 N 0.7277700000 0.1483820000 0.8846680000 1

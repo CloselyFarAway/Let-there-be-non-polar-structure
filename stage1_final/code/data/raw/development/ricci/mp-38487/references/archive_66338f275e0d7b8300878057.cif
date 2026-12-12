@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Li7BiO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.52970000
+_cell_length_b   5.58370000
+_cell_length_c   6.04740000
+_cell_angle_alpha   63.56000000
+_cell_angle_beta   64.55000000
+_cell_angle_gamma   60.94000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li7BiO6
+_chemical_formula_sum   'Li7 Bi1 O6'
+_cell_volume   140.60302663
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.09910000  0.25480000  0.63160000  1
+  Li  Li1  1  0.48310000  0.62810000  0.62120000  1
+  Li  Li2  1  0.36540000  0.85060000  0.96850000  1
+  Li  Li3  1  0.63460000  0.14940000  0.03150000  1
+  Li  Li4  1  0.51690000  0.37190000  0.37880000  1
+  Li  Li5  1  0.90090000  0.74520000  0.36840000  1
+  Li  Li6  1  0.00000000  0.00000000  0.50000000  1
+  Bi  Bi7  1  0.00000000  0.50000000  0.00000000  1
+  O  O8  1  0.10530000  0.87680000  0.77180000  1
+  O  O9  1  0.23110000  0.40990000  0.25390000  1
+  O  O10  1  0.61200000  0.73370000  0.23910000  1
+  O  O11  1  0.38800000  0.26630000  0.76090000  1
+  O  O12  1  0.76890000  0.59010000  0.74610000  1
+  O  O13  1  0.89470000  0.12320000  0.22820000  1

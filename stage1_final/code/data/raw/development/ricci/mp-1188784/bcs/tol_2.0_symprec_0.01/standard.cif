@@ -1,0 +1,33 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   8.07699300 
+_cell_length_b                   7.04438600 
+_cell_length_c                   6.57568400 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 90.00000000 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Pmn2_1' 
+_symmetry_Int_Tables_number      31 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-x+1/2,-y,z+1/2'
+3    'x+1/2,-y,z+1/2'
+4    '-x,y,z'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Li1   Li 4 b    0.24664  0.66793  0.69535
+Cd1   Cd 2 a    0.00000  0.84256  0.19515
+Sn2   Sn 2 a    0.00000  0.17096  0.69161
+S3     S 4 b    0.24083  0.33849  0.82115
+S4     S 2 a    0.00000  0.18698  0.32331
+S5     S 2 a    0.00000  0.84206  0.80248

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ca2BiAsO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.55932518
+_cell_length_b   7.55932518
+_cell_length_c   5.61043600
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   106.68596043
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2BiAsO6
+_chemical_formula_sum   'Ca4 Bi2 As2 O12'
+_cell_volume   307.09985607
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.09231700  0.30584700  0.38107700  1
+  Ca  Ca1  1  0.90768300  0.69415300  0.88107700  1
+  Ca  Ca2  1  0.30584700  0.09231700  0.88107700  1
+  Ca  Ca3  1  0.69415300  0.90768300  0.38107700  1
+  Bi  Bi4  1  0.41088700  0.58911300  0.89127000  1
+  Bi  Bi5  1  0.58911300  0.41088700  0.39127000  1
+  As  As6  1  0.18237200  0.81762800  0.33810000  1
+  As  As7  1  0.81762800  0.18237200  0.83810000  1
+  O  O8  1  0.34400700  0.34978300  0.63123300  1
+  O  O9  1  0.65599300  0.65021700  0.13123300  1
+  O  O10  1  0.34978300  0.34400700  0.13123300  1
+  O  O11  1  0.65021700  0.65599300  0.63123300  1
+  O  O12  1  0.08893000  0.59790900  0.22474700  1
+  O  O13  1  0.91107000  0.40209100  0.72474700  1
+  O  O14  1  0.59790900  0.08893000  0.72474700  1
+  O  O15  1  0.40209100  0.91107000  0.22474700  1
+  O  O16  1  0.81791700  0.18208300  0.14526500  1
+  O  O17  1  0.18208300  0.81791700  0.64526500  1
+  O  O18  1  0.94691100  0.05308900  0.70582100  1
+  O  O19  1  0.05308900  0.94691100  0.20582100  1

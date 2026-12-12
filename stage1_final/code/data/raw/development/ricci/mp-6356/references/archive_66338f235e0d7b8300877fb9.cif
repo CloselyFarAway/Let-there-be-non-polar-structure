@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Cd2GaAgS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.24200300
+_cell_length_b   7.00584300
+_cell_length_c   6.69412400
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd2GaAgS4
+_chemical_formula_sum   'Cd4 Ga2 Ag2 S8'
+_cell_volume   386.53330641
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.74737400  0.17515400  0.92497600  1
+  Cd  Cd1  1  0.75262600  0.82484600  0.42497600  1
+  Cd  Cd2  1  0.24737400  0.82484600  0.42497600  1
+  Cd  Cd3  1  0.25262600  0.17515400  0.92497600  1
+  Ga  Ga4  1  0.50000000  0.67705000  0.92852900  1
+  Ga  Ga5  1  0.00000000  0.32295000  0.42852900  1
+  Ag  Ag6  1  0.50000000  0.34165100  0.42793100  1
+  Ag  Ag7  1  0.00000000  0.65834900  0.92793100  1
+  S  S8  1  0.00000000  0.63439400  0.54440200  1
+  S  S9  1  0.50000000  0.36560600  0.04440200  1
+  S  S10  1  0.50000000  0.67771500  0.58301900  1
+  S  S11  1  0.00000000  0.32228500  0.08301900  1
+  S  S12  1  0.73408700  0.82452800  0.04096500  1
+  S  S13  1  0.76591300  0.17547200  0.54096500  1
+  S  S14  1  0.23408700  0.17547200  0.54096500  1
+  S  S15  1  0.26591300  0.82452800  0.04096500  1

@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_AgIO3
+_symmetry_space_group_name_H-M   Pca2_1
+_cell_length_a   15.25444032
+_cell_length_b   7.23941537
+_cell_length_c   5.66928603
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   29
+_chemical_formula_structural   AgIO3
+_chemical_formula_sum   'Ag8 I8 O24'
+_cell_volume   626.07756646
+_cell_formula_units_Z   8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z+1/2'
+  3  '-x+1/2, y, z+1/2'
+  4  'x+1/2, -y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  4  0.20464690  0.60026744  0.50669474  1.0
+  Ag  Ag1  4  0.20823313  0.12517457  0.49732230  1.0
+  I  I2  4  0.08684571  0.35980362  0.02321560  1.0
+  I  I3  4  0.08786960  0.86425924  0.09500836  1.0
+  O  O4  4  0.06835277  0.67464984  0.30377665  1.0
+  O  O5  4  0.07062145  0.05477401  0.30043945  1.0
+  O  O6  4  0.10406377  0.55279655  0.82199940  1.0
+  O  O7  4  0.11296374  0.16819878  0.82555016  1.0
+  O  O8  4  0.19430655  0.36765031  0.17032494  1.0
+  O  O9  4  0.20677831  0.85959199  0.11926941  1.0

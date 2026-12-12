@@ -1,0 +1,7 @@
+{
+  "SG_number": "4",
+  "SG_symbol": "P2_1",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   6.17403614 \n_cell_length_b                   11.20051481 \n_cell_length_c                   7.16285662 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 98.82599345 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'P2_1' \n_symmetry_Int_Tables_number      4 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,y+1/2,-z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nAl1   Al 2 a    0.41409  0.40968  0.48410\nI1     I 2 a    0.00490  0.75402  0.19567\nCl2   Cl 2 a    0.21025  0.12968  0.01907\nCl3   Cl 2 a    0.22805  0.90120  0.48941\nCl4   Cl 2 a    0.27455  0.79166  0.00737\nCl5   Cl 2 a    0.30152  0.45140  0.19811\nCl6   Cl 2 a    0.30439  0.22983  0.54722\nCl7   Cl 2 a    0.31973  0.53152  0.68114\n",
+  "BCS": "4\n6.17403614 11.20051481 7.16285662 90.00000000 98.82599345 90.00000000\n8\nAl\t1\t2a\t0.414091\t0.409681\t0.484096\nI\t1\t2a\t0.004901\t0.754020\t0.195671\nCl\t2\t2a\t0.210255\t0.129682\t0.019072\nCl\t3\t2a\t0.228053\t0.901204\t0.489408\nCl\t4\t2a\t0.274548\t0.791665\t0.007371\nCl\t5\t2a\t0.301520\t0.451400\t0.198113\nCl\t6\t2a\t0.304392\t0.229825\t0.547216\nCl\t7\t2a\t0.319729\t0.531521\t0.681137",
+  "trmat": "a,b,c;0,0,0"
+}
