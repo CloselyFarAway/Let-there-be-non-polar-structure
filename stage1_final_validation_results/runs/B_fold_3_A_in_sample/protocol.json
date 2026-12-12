@@ -1,0 +1,201 @@
+{
+  "label": "fold_3_A_in_sample",
+  "population": "fold",
+  "role": "in_sample",
+  "fold": "fold_3",
+  "fold_model": "A",
+  "checkpoint": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_3_A/last.pt",
+  "checkpoint_sha256": "223a6334c4855187d7aaa2bd22d02408f68fe6492e1debda7531c9b3df7ddec1",
+  "epoch": 100,
+  "checkpoint_provenance": {
+    "paths_sha256": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+    "split_sha256": null,
+    "fold_manifest_sha256": "6ca45db6328b312b316520ea63cfd751566b12c0b89cb0cda0b4dfdf0697747b",
+    "fold": "fold_3",
+    "fold_model": "A",
+    "cohort": "fold_3/A",
+    "mode": "fixed_budget",
+    "seed": 42,
+    "epochs": 100,
+    "lr": 0.001,
+    "time_sampling": "uniform",
+    "time_samples": 1,
+    "train_paths": 11,
+    "validation_paths": 0,
+    "test_paths": 0
+  },
+  "settings": {
+    "noise_scale": 0.25,
+    "floor": 0.01,
+    "lattice_weight": 1.0,
+    "magnitude_weight": 1.0
+  },
+  "model_config": {
+    "hidden": 128,
+    "layers": 4,
+    "frequencies": 16
+  },
+  "paths_sha256": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+  "split_sha256": null,
+  "fold_manifest_sha256": "6ca45db6328b312b316520ea63cfd751566b12c0b89cb0cda0b4dfdf0697747b",
+  "path_table_sha256": "a68970d7e1bc863abec2fa64bfd3bbf6b16db2f58d192fc3e43bf916521abbff",
+  "conditions": {
+    "N0": [
+      0.0,
+      0.01
+    ],
+    "N1": [
+      0.125,
+      0.01
+    ],
+    "N2": [
+      0.25,
+      0.01
+    ]
+  },
+  "candidates": 10,
+  "steps": 64,
+  "seed": 42,
+  "solver": "euler",
+  "cap_factor": 5.0,
+  "cap_floor": 0.01,
+  "strain_limit": 0.3,
+  "save_history": true,
+  "symprecs": [
+    0.001,
+    0.01,
+    0.05,
+    0.1
+  ],
+  "primary_symprec": 0.01,
+  "angle_tolerance_deg": 5.0,
+  "min_distance_angstrom": 0.5,
+  "lattice_screen": {
+    "min_angle_deg": 20.0,
+    "max_angle_deg": 160.0,
+    "min_volume_ratio": 0.5,
+    "max_volume_ratio": 2.0
+  },
+  "structure_matcher": {
+    "ltol": 0.2,
+    "stol": 0.3,
+    "angle_tol": 5.0,
+    "primitive_cell": true,
+    "attempt_supercell": false,
+    "allow_subset": false,
+    "variants": {
+      "scaled": {
+        "scale": true
+      },
+      "unscaled": {
+        "scale": false
+      }
+    }
+  },
+  "uniqueness": "greedy clusters at primary symprec: same space group and StructureMatcher.fit",
+  "reference_floor": 0.01,
+  "smoke": false,
+  "threads": 6,
+  "versions": {
+    "python": "3.14.6",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.3",
+    "pymatgen": "2026.5.4",
+    "spglib": "2.7.0",
+    "platform": "Linux-5.14.0-503.14.1.el9_5.x86_64-x86_64-with-glibc2.34"
+  },
+  "selected_path_ids": [
+    "wfid_1562199296.16002539",
+    "wfid_1562199296.32626762",
+    "wfid_1562345063.29510504",
+    "wfid_1562345064.01802743",
+    "wfid_1562345068.11764927",
+    "wfid_1562345069.03136189",
+    "wfid_1562345073.70348192",
+    "wfid_1562345080.19562594",
+    "wfid_1562345080.99369532",
+    "wfid_1562345086.70080946",
+    "wfid_1562345089.13746210"
+  ],
+  "leakage": {
+    "cfm_training_paths": [
+      "wfid_1562199296.16002539",
+      "wfid_1562199296.32626762",
+      "wfid_1562345063.29510504",
+      "wfid_1562345064.01802743",
+      "wfid_1562345068.11764927",
+      "wfid_1562345069.03136189",
+      "wfid_1562345073.70348192",
+      "wfid_1562345080.19562594",
+      "wfid_1562345080.99369532",
+      "wfid_1562345086.70080946",
+      "wfid_1562345089.13746210"
+    ],
+    "outer_paths": [
+      "wfid_1562199295.82524035",
+      "wfid_1562199295.87807235",
+      "wfid_1562199296.04072234",
+      "wfid_1562199296.70345448",
+      "wfid_1562345060.20349732",
+      "wfid_1562345063.80485743",
+      "wfid_1562345064.51602404",
+      "wfid_1562345065.02973794",
+      "wfid_1562345068.26681921",
+      "wfid_1562345068.96362730",
+      "wfid_1562345069.20163833",
+      "wfid_1562345070.54182585",
+      "wfid_1562345070.64579894",
+      "wfid_1562345070.86402364",
+      "wfid_1562345071.87614530",
+      "wfid_1562345071.93467738",
+      "wfid_1562345072.89491942",
+      "wfid_1562345073.13297542",
+      "wfid_1562345077.01048358",
+      "wfid_1562345077.14704718",
+      "wfid_1562345078.33658421",
+      "wfid_1562345078.54041242",
+      "wfid_1562345080.93250415",
+      "wfid_1562345083.62247248",
+      "wfid_1562345084.34740380",
+      "wfid_1562345084.74762742",
+      "wfid_1562345085.39184383",
+      "wfid_1562345087.78522502",
+      "wfid_1562345088.07662185",
+      "wfid_1562345090.37034900",
+      "wfid_1562345091.36271002",
+      "wfid_1562345093.29957585",
+      "wfid_1562345093.42856192",
+      "wfid_1562345093.59972440",
+      "wfid_1562345095.48459868",
+      "wfid_1562345095.70366936",
+      "wfid_1562345096.22998438",
+      "wfid_1562345096.42937982",
+      "wfid_1562345096.53537136",
+      "wfid_1562345096.61294252",
+      "wfid_1562345097.07894293",
+      "wfid_1562345097.68976538",
+      "wfid_1562345100.02925969",
+      "wfid_1562345101.99111429",
+      "wfid_1562345103.54083952",
+      "wfid_1562345104.79543572",
+      "wfid_1562345106.35940545",
+      "wfid_1562345111.91150344",
+      "wfid_1562345112.11438196",
+      "wfid_1562345112.28048731",
+      "wfid_1562345113.04187974",
+      "wfid_1562345115.11396023",
+      "wfid_1562345115.26181400",
+      "wfid_1562345115.59588544",
+      "wfid_1562345117.74137700",
+      "wfid_1562345118.41939438",
+      "wfid_1562345118.64838432",
+      "wfid_1562345118.94396078",
+      "wfid_1562345119.24225097"
+    ],
+    "population_equals_training": true,
+    "population_equals_outer": false,
+    "training_outer_overlap": 0,
+    "historical_test_in_population": 0
+  },
+  "target_fields": "states/*.npz keys prefixed target_ are reference-only (training target / evaluation); inference inputs are z, polar_frac, polar_lattice and generated fields"
+}

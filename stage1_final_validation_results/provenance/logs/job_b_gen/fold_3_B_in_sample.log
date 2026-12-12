@@ -1,0 +1,62 @@
+1/35 wfid_1562199296.21214937 in_sample 7s
+2/35 wfid_1562199296.55106864 in_sample 9s
+3/35 wfid_1562199296.66891517 in_sample 11s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+4/35 wfid_1562345065.11062718 in_sample 14s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+5/35 wfid_1562345065.17991627 in_sample 16s
+6/35 wfid_1562345065.45762179 in_sample 20s
+7/35 wfid_1562345065.65066324 in_sample 25s
+8/35 wfid_1562345067.39360264 in_sample 28s
+9/35 wfid_1562345067.50179482 in_sample 38s
+10/35 wfid_1562345071.77195440 in_sample 40s
+11/35 wfid_1562345074.16515924 in_sample 43s
+12/35 wfid_1562345075.60077746 in_sample 46s
+13/35 wfid_1562345076.32521814 in_sample 49s
+14/35 wfid_1562345077.72055408 in_sample 61s
+15/35 wfid_1562345077.98674939 in_sample 64s
+16/35 wfid_1562345078.17038961 in_sample 67s
+17/35 wfid_1562345078.78578590 in_sample 80s
+18/35 wfid_1562345081.30847872 in_sample 83s
+19/35 wfid_1562345082.84911275 in_sample 86s
+20/35 wfid_1562345084.84452891 in_sample 91s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+21/35 wfid_1562345085.18772603 in_sample 92s
+22/35 wfid_1562345085.34572722 in_sample 93s
+23/35 wfid_1562345086.50809338 in_sample 96s
+24/35 wfid_1562345087.96868747 in_sample 100s
+25/35 wfid_1562345088.40370432 in_sample 101s
+26/35 wfid_1562345088.64692719 in_sample 105s
+27/35 wfid_1562345090.19555210 in_sample 108s
+28/35 wfid_1562345090.28098999 in_sample 111s
+29/35 wfid_1562345091.53870848 in_sample 114s
+30/35 wfid_1562345092.46694443 in_sample 117s
+31/35 wfid_1562345096.05165490 in_sample 120s
+32/35 wfid_1562345097.33024928 in_sample 122s
+33/35 wfid_1562345105.66292123 in_sample 124s
+34/35 wfid_1562345108.76820757 in_sample 140s
+35/35 wfid_1562345111.73469268 in_sample 144s
+done {"paths": 35, "draws": 735, "wall_seconds": 143.5782618522644, "finite": 735, "geometry_valid": 735, "valid_nonpolar_primary": 0} reproduction null

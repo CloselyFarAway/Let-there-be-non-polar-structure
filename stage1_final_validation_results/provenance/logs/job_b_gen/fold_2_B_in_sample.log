@@ -1,0 +1,46 @@
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+1/35 wfid_1562199296.04072234 in_sample 2s
+2/35 wfid_1562199296.21214937 in_sample 6s
+3/35 wfid_1562345060.20349732 in_sample 8s
+4/35 wfid_1562345063.80485743 in_sample 13s
+5/35 wfid_1562345067.39360264 in_sample 15s
+6/35 wfid_1562345068.26681921 in_sample 20s
+7/35 wfid_1562345070.54182585 in_sample 22s
+8/35 wfid_1562345070.86402364 in_sample 25s
+9/35 wfid_1562345071.77195440 in_sample 27s
+10/35 wfid_1562345073.13297542 in_sample 29s
+11/35 wfid_1562345075.60077746 in_sample 32s
+12/35 wfid_1562345077.98674939 in_sample 34s
+13/35 wfid_1562345078.17038961 in_sample 36s
+14/35 wfid_1562345078.33658421 in_sample 39s
+15/35 wfid_1562345080.93250415 in_sample 41s
+16/35 wfid_1562345081.30847872 in_sample 44s
+17/35 wfid_1562345082.84911275 in_sample 47s
+18/35 wfid_1562345084.84452891 in_sample 51s
+19/35 wfid_1562345085.18772603 in_sample 52s
+20/35 wfid_1562345085.34572722 in_sample 53s
+21/35 wfid_1562345085.39184383 in_sample 55s
+22/35 wfid_1562345088.64692719 in_sample 59s
+23/35 wfid_1562345090.37034900 in_sample 62s
+24/35 wfid_1562345091.36271002 in_sample 65s
+25/35 wfid_1562345091.53870848 in_sample 68s
+26/35 wfid_1562345092.46694443 in_sample 71s
+27/35 wfid_1562345093.29957585 in_sample 72s
+28/35 wfid_1562345095.48459868 in_sample 79s
+29/35 wfid_1562345096.05165490 in_sample 81s
+30/35 wfid_1562345096.22998438 in_sample 87s
+31/35 wfid_1562345096.53537136 in_sample 90s
+32/35 wfid_1562345096.61294252 in_sample 92s
+33/35 wfid_1562345097.33024928 in_sample 93s
+34/35 wfid_1562345108.76820757 in_sample 102s
+35/35 wfid_1562345111.73469268 in_sample 106s
+done {"paths": 35, "draws": 735, "wall_seconds": 105.97741389274597, "finite": 735, "geometry_valid": 735, "valid_nonpolar_primary": 0} reproduction null

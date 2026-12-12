@@ -1,0 +1,13 @@
+fold,model,checkpoint_sha256,path,train_paths,optimizer_updates,wall_seconds
+fold_1,A,072080f41c573f0819779bf681c6e6c2c725d67ff572d70e1a49f50e020f5ebe,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_1_A/last.pt,11,1100,29.284924268722534
+fold_1,B,53b3c85085fa7daa2bad00236ebee987bd8c2c766d5a1d5f03d3a27331391464,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_1_B/last.pt,34,3400,64.23475885391235
+fold_1,C,e451bb8ede8b2f460b38255c473df8c9dce529e50d38fc8ccefc3ef214e01287,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_1_C/last.pt,73,7300,707.4303195476532
+fold_1,D,f49a6bd24fd427b003da6e3782204205961c7eadddd222a0dc437021c65daa2e,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_1_D/last.pt,118,11800,1080.4422781467438
+fold_2,A,ff961ce717223d16b486dfbfb084eee9a51fe68066329be70913a930b363f817,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_2_A/last.pt,12,1200,34.68838953971863
+fold_2,B,32230506de86f815ccb5d2208a670f141d12f9a0c158d8f11648794b46b716c9,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_2_B/last.pt,35,3500,79.73844718933105
+fold_2,C,c4c5e6ec61a8be5f647b97ed6d6f32a240d59d24ab439918eb1d26bd88e88e22,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_2_C/last.pt,72,7200,261.15181159973145
+fold_2,D,7f4ce4c051292ab12bb68cce7f8aa4b8b95454760a8204d7d64df730b8d70e37,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_2_D/last.pt,119,11900,356.46246671676636
+fold_3,A,223a6334c4855187d7aaa2bd22d02408f68fe6492e1debda7531c9b3df7ddec1,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_3_A/last.pt,11,1100,24.094974994659424
+fold_3,B,ee7d4eb7999ae7783b3ef2c9af604097a606617d847a5bc9cd9fd109146a4a74,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_3_B/last.pt,35,3500,75.83287286758423
+fold_3,C,0d407836e30282ad58f43c2fb2b483b289529f47e4551d7236fee12933319347,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_3_C/last.pt,73,7300,735.7060217857361
+fold_3,D,a3f344b85c83c590d36e34a624dc485de7c87d4bba3fa5f9d496c3fca9a0249b,/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_3_D/last.pt,119,11900,1132.9747891426086

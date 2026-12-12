@@ -1,0 +1,2 @@
+# Keep exact bytes so SHA256SUMS*.txt verify on every checkout (no EOL conversion).
+* -text

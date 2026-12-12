@@ -1,0 +1,7 @@
+The analysis was run with --manifest inputs/manifest_windows_crlf.json (sha256 1eb79f4c...).
+That is the exact file whose hash is recorded in grouped_3fold_splits.json (provenance.manifest_sha256):
+the Windows working copy (CRLF). The git blob deployed with the code (data/raw/manifest.json, LF,
+sha256 64f12c4f...) has identical content up to line endings; see integrity/manifest_eol_check.txt.
+No result, tolerance or check was changed. setup_final.sh's fold verification reported
+passed=false only for manifest_sha256_matches (integrity/fold_verification.json); the analysis
+re-ran fold verification with the CRLF manifest (../fold_verification.json).

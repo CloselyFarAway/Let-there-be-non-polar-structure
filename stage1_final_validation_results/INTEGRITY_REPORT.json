@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "inputs": {
+    "paths": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+    "split": "3e00ea5bfa951b6a375e1ab048a182dd52d80c28ca6f19018c76443db1e1168d",
+    "manifest": "1eb79f4c01877da1b0d78e20274bcf369fa86b50786708249669dde28d4a1e02",
+    "table": "a68970d7e1bc863abec2fa64bfd3bbf6b16db2f58d192fc3e43bf916521abbff"
+  },
+  "fold_manifest_sha256": "6ca45db6328b312b316520ea63cfd751566b12c0b89cb0cda0b4dfdf0697747b",
+  "analysis_sha256": "f9f5d92aa553f70fcabae00b229e68304b14f9245a23242eb7b0aacc8b6ada04",
+  "runs": 30,
+  "training_runs": 12,
+  "draws": 73692,
+  "finite": 73692,
+  "path_conditions": 9612,
+  "state_files": 2492,
+  "endpoint_max_abs_difference": {
+    "target_log_strain_norm_error": 3.648926777945006e-07,
+    "reference_rms": 1.3229442469286923e-07,
+    "generated_lattice_max_component_error_A": 8.468184674370605e-06,
+    "generated_fractional_periodic_error": 8.933639517039182e-08,
+    "rmsd": 6.722532641667556e-08,
+    "strain_error": 3.25059480527079e-07,
+    "predicted_rms": 6.165449861761374e-08,
+    "predicted_dmax": 2.4554581967706213e-07,
+    "relative_rmsd": 1.2067477150878858e-06,
+    "amplitude_ratio": 1.207682480242056e-06,
+    "projection": 2.9567085935156e-07,
+    "transverse": 1.197279694054032e-06,
+    "cosine": 9.663803299253537e-08,
+    "initial_centered_rms": 1.6539311031849024e-08
+  },
+  "notes": [
+    "Independent coordinate/state recomputation; crystallographic flags audited for consistency, not rerun.",
+    "All attempted candidates count in validity rates; reconstruction is finite-only with coverage.",
+    "Group bootstrap conditional on fixed fitted models; one training seed, no independent seed uncertainty.",
+    "Checkpoint runtime code hashes and scheduler exits require separate server provenance."
+  ]
+}

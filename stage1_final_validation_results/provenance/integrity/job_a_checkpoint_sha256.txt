@@ -1,0 +1,6 @@
+717c8ec95441841d5f597991e49ce0e7d7c38ac60afea81f2e7376396d69d36c  /home/CMCL/jinhyeon/AI_TOMS/gnn_try/Let-there-be-non-polar-structure/outputs/stage1/before_audit/dmax_030_v1_gs/best.pt
+74b7c5a2548d15c3a2a3e0ed0a583f51f7469b2b59ec89dd07ce4fb9719bdbc1  /home/CMCL/jinhyeon/AI_TOMS/gnn_try/Let-there-be-non-polar-structure/outputs/stage1/before_audit/dmax_030_v1_gs/best_generation.pt
+091f01a02f705f0bd4254f9a20688a783c32d48b4af4973c0f764b9a0d964208  /home/CMCL/jinhyeon/AI_TOMS/gnn_try/Let-there-be-non-polar-structure/outputs/stage1/trajectory_update/dmax_030_v1_gs_u9/best.pt
+3548650e870c97901ee294196a710f3af28200222ac73d2a6f9d35361a754b8c  /home/CMCL/jinhyeon/AI_TOMS/gnn_try/Let-there-be-non-polar-structure/outputs/stage1/trajectory_update/dmax_030_v1_gs_s9/best.pt
+86a1b3d8b59f94d145d95b1c1c896556d9823d296e0fe887988011c821ca7d3c  /home/CMCL/jinhyeon/AI_TOMS/gnn_try/Let-there-be-non-polar-structure/outputs/stage1/trajectory_update/dmax_030_v1_gs_u9/best_generation.pt
+63942f437df7982adf9749dad691a244a2d36995cc4a5ec118ef8689d4b0908b  /home/CMCL/jinhyeon/AI_TOMS/gnn_try/Let-there-be-non-polar-structure/outputs/stage1/trajectory_update/dmax_030_v1_gs_s9/best_generation.pt

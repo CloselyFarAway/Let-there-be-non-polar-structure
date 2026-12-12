@@ -1,0 +1,23 @@
+	Command being timed: "python -m models.stage1.generation_audit --population fold --paths data/generated/stage1/smidt_full/trajectories.json --path-table trajectory_audit_results/path_table.csv --fold-manifest trajectory_audit_results/grouped_3fold/grouped_3fold_splits.json --fold fold_2 --fold-model D --role in_sample --checkpoint /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/train/fold_2_D/last.pt --label fold_2_D_in_sample --conditions N0,N1,N2 --candidates 10 --steps 64 --seed 42 --cap-factor 5.0 --strain-limit 0.3 --save-history --threads 6 --out /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_D_in_sample"
+	User time (seconds): 3082.93
+	System time (seconds): 83.70
+	Percent of CPU this job got: 563%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:22.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 942540
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 168
+	Minor (reclaiming a frame) page faults: 8355706
+	Voluntary context switches: 11159
+	Involuntary context switches: 8293
+	Swaps: 0
+	File system inputs: 3944
+	File system outputs: 138976
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

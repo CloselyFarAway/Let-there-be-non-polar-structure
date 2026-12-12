@@ -1,0 +1,30 @@
+#!/bin/bash
+#PBS -N s1f_jobB_train
+#PBS -l select=1:ncpus=6:mem=8gb
+#PBS -j oe
+# Job B: fixed-budget fits, 3 folds x 4 models (A, B, C, D), V1 Uniform-1,
+# 100 epochs, seed 42; last.pt only; no outer/validation/test evaluation.
+#   index 1-4 fold_1 A-D, 5-8 fold_2 A-D, 9-12 fold_3 A-D
+# Submit from ~/AI_TOMS/gnn_try/stage1_final:  qsub -J 1-12 job_b_train.pbs
+set -euo pipefail
+BASE=~/AI_TOMS/gnn_try/stage1_final
+cd $BASE/code
+source ~/venvs/ltb/bin/activate
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6
+I=${IDX:-$PBS_ARRAY_INDEX}
+[ "$I" -ge 1 ] && [ "$I" -le 12 ] || { echo "bad index $I"; exit 2; }
+FOLD=fold_$(( (I-1)/4 + 1 ))
+MODELS=(A B C D); MODEL=${MODELS[$(( (I-1)%4 ))]}
+NAME=${FOLD}_${MODEL}
+OUT=$BASE/runs/job_b/train/$NAME
+LOG=$BASE/runs/job_b/train/logs; mkdir -p $LOG
+[ -e "$OUT" ] && { echo "refusing: $OUT exists"; exit 3; }
+/usr/bin/time -v -o $LOG/$NAME.time python -m models.stage1.train_flow \
+  --paths data/generated/stage1/smidt_full/trajectories.json \
+  --fold-manifest trajectory_audit_results/grouped_3fold/grouped_3fold_splits.json \
+  --fold $FOLD --fold-model $MODEL \
+  --epochs 100 --seed 42 --lr 0.001 --threads 6 \
+  --hidden 128 --layers 4 --frequencies 16 \
+  --noise-scale 0.25 --floor 0.01 --lattice-weight 1.0 --magnitude-weight 1.0 \
+  --time-sampling uniform --time-samples 1 \
+  --out $OUT > $LOG/$NAME.log 2>&1

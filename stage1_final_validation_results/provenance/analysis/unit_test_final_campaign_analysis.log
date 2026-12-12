@@ -1,0 +1,11 @@
+test_endpoint_identity (test_final_campaign_analysis.FinalCampaignAnalysis.test_endpoint_identity) ... ok
+test_flags (test_final_campaign_analysis.FinalCampaignAnalysis.test_flags) ... ok
+test_lattice_roundtrip (test_final_campaign_analysis.FinalCampaignAnalysis.test_lattice_roundtrip) ... ok
+test_paired_clusters (test_final_campaign_analysis.FinalCampaignAnalysis.test_paired_clusters) ... ok
+test_ros_distinct_support (test_final_campaign_analysis.FinalCampaignAnalysis.test_ros_distinct_support) ... ok
+test_run_identity (test_final_campaign_analysis.FinalCampaignAnalysis.test_run_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.016s
+
+OK

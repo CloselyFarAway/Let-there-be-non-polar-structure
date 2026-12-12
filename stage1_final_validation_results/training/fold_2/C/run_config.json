@@ -1,0 +1,36 @@
+{
+  "provenance": {
+    "paths_sha256": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+    "split_sha256": null,
+    "fold_manifest_sha256": "6ca45db6328b312b316520ea63cfd751566b12c0b89cb0cda0b4dfdf0697747b",
+    "fold": "fold_2",
+    "fold_model": "C",
+    "cohort": "fold_2/C",
+    "mode": "fixed_budget",
+    "seed": 42,
+    "epochs": 100,
+    "lr": 0.001,
+    "time_sampling": "uniform",
+    "time_samples": 1,
+    "train_paths": 72,
+    "validation_paths": 0,
+    "test_paths": 0
+  },
+  "model": {
+    "hidden": 128,
+    "layers": 4,
+    "frequencies": 16
+  },
+  "settings": {
+    "noise_scale": 0.25,
+    "floor": 0.01,
+    "lattice_weight": 1.0,
+    "magnitude_weight": 1.0
+  },
+  "generation_selection": null,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "grad_clip_norm": 1.0
+  }
+}
