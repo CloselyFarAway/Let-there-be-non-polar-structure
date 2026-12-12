@@ -1,6 +1,6 @@
 # Let there be non-polar structure
 
-**Research project | current status: 2026-12-12 — Stage 1 final validation protocol frozen; Stage 2 and dataset expansion next**
+**Research project | current status: 2026-12-12 — Stage 1 final campaign completed; scientific review before Stage 2**
 
 Discover plausible nonpolar reference structures from known polar crystals
 using scientifically informed stochastic generation and low-cost
@@ -242,10 +242,79 @@ to a reference-distinct nonpolar candidate. Verify the relationship
 empirically and preserve failures in attempted-candidate denominators.
 Symmetry tolerance and structural matching settings must be explicit.
 
+### 3.5 Final campaign — completed, negative result and research reset
+
+[Compact results](stage1_final_validation_results/) are pinned to publication
+commit [2d2bb01](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/tree/2d2bb01cdf904783f8d3706c72684e0155cf219d/stage1_final_validation_results).
+Execution source commit c662ad6c2731901f955b462a293b0bfd59212438 and
+analysis source commit 40177fcc82f633b65cc21585f4fd7724142889ff are distinct.
+The recorded integrity report passed: 43,788 Job A draws, 29,904 Job B
+draws, 73,692 finite draws, 30 generation runs, 12 training runs and
+9,612 path-condition records. Recorded scheduler exits were 42/42 zero;
+analysis-specific tests 6/6, all tests 82/82 and analysis output checksum
+208/208 OK. The initial manifest hash mismatch was resolved using the
+original CRLF manifest recorded in the frozen split, not relaxed checks.
+These are published server verification records, not a fresh independent
+binary/checksum or crystallographic rerun for this README.
+
+At the prespecified symprec 0.01 Å, Job A produced 2 valid nonpolar draws
+out of 43,788 (both seen-path N1, epochs 70 and 85; reference-distinct,
+not established physical parents). Job B produced zero in 14,952 held-out
+and zero in 14,952 in-sample draws. Full reference recovery was zero
+across both jobs at this tolerance. Larger tolerances are sensitivity
+analyses, not replacements for the primary criterion.
+
+Job A, pooled across six checkpoints and 178 paths (descriptive, not
+independent training replicates):
+
+| Condition | Mean RMSD (Å) | Best-of-K RMSD (Å) | Mean cosine | Valid nonpolar at 0.01 Å |
+| --- | ---: | ---: | ---: | ---: |
+| N0 | 0.2720 | 0.2720 | 0.3512 | 0/1068 |
+| N1 | 0.2739 | 0.2688 | 0.3329 | 2/10680 |
+| N2 | 0.2790 | 0.2691 | 0.2947 | 0/10680 |
+| N3 | 0.2958 | 0.2769 | 0.2100 | 0/10680 |
+| N4 | 0.2778 | 0.2688 | 0.3036 | 0/10680 |
+
+N0 has K=1, stochastic conditions K=10. Reducing frozen-checkpoint
+inference noise improves average reconstruction but does not establish
+the optimal training prior or meaningful parent diversity.
+
+Job B, pooled held-out N0 ratio-of-sums coordinate skill:
+
+| Model | Low | Medium | High | All |
+| --- | ---: | ---: | ---: | ---: |
+| A | -3.483 | -0.224 | -0.005 | -0.015 |
+| B | -2.341 | -0.367 | -0.005 | -0.018 |
+| C | -39.514 | -4.858 | -0.096 | -0.273 |
+| D | -10.505 | -1.909 | +0.003 | -0.061 |
+
+All four models fail to exceed the zero-displacement coordinate baseline
+on the pooled held-out population at N0, N1 and N2. A and B improve
+on D in their own low/medium bands in paired RMSD comparisons; C is
+worse than D on high distortion. Relative advantage is not absolute
+parent-directed competence. Equal epochs entail unequal optimizer
+updates; one training seed and overlapping folds limit causal claims.
+In-sample N0 skill ranges A 0.810–0.874, B 0.818–0.856,
+C 0.257–0.383, D 0.263–0.311, showing a generalization gap and
+additional difficulty fitting high-distortion paths.
+
+The result does not prove that data scarcity is the sole cause, that
+CFM is inherently unsuitable, or that GAN will repair the failure.
+Endpoint scores do not establish where along the generated trajectory
+parent-directed information is lost. The earlier numerical controls
+apply only to their audited cases. The archive path is geometric
+supervision, not a physical switching trajectory.
+
+Sources: [integrity report](stage1_final_validation_results/INTEGRITY_REPORT.json),
+[summary](stage1_final_validation_results/summary.csv),
+[paired comparisons](stage1_final_validation_results/paired_comparisons.csv),
+[training matrix](stage1_final_validation_results/training_matrix.csv),
+[provenance](stage1_final_validation_results/provenance/).
+
 ## 4. How we get there — final Stage 1 campaign
 
-**Status: split frozen and protocol agreed; Job A/B results not yet
-published or verified.** No new architecture, loss, noise schedule,
+**Status: Job A/B completed and compact results published; see section 3.5.
+The following records the frozen experimental protocol, not a new run request.** No new architecture, loss, noise schedule,
 time weighting or Ricci fitting is authorized by this documentation.
 
 ### Job A: crystallographic audit of the noise study
@@ -316,8 +385,54 @@ never inference features.
 
 ## 5. Where next — GAN and Ricci, without endless Stage 1 changes
 
-After the final campaign, review the evidence and stop automatic CFM
-hyperparameter sweeps. Two connected research tracks:
+The final campaign has now been reviewed. Pause automatic CFM
+hyperparameter sweeps and do not select a final model. The scientific
+question is unchanged: discover plausible nonpolar parents from polar
+structures. Reassess the information delivered by each stage before
+adding architectural complexity.
+
+The intended division of labor remains a hypothesis: species-scaled
+noise explores candidate deformations; CFM learns parent-directed
+geometric transport; Stage 2 refines candidate geometry toward
+crystallographic consistency; an external evaluator determines actual
+space group and tests candidate parent relations. An assigned label
+alone cannot make a geometry satisfy that space group. Nonpolar
+classification is not sufficient evidence for a valid parent.
+
+**Immediate decision gate (proposed, not executed):** determine whether
+the existing CFM provides transferable information beyond polar-only
+conditioning, using saved states and diagnostic reference paths. Separate
+teacher-forced velocity, generated displacement direction and magnitude,
+strain, and symmetry residuals. Compare early/middle/late windows only
+where data support them; reference directions are diagnostics, never
+inference features. Check conditional ambiguity (one known reference
+does not establish uniqueness), training coverage, representation and
+symmetry-mode information. Do not infer a causal failure mechanism
+from endpoint averages alone.
+
+For a residual refinement proposal, write the coordinate prediction as
+d_hat = a n (a >= 0, unit n when a > 0) and allow learned corrections to
+both a and n, or equivalently a general Cartesian residual delta d.
+If c is the cosine to the reference and rho the amplitude ratio, the
+single-draw relative squared error is 1 + rho^2 - 2 rho c.
+Magnitude-only correction cannot repair a wrong direction; for c <= 0
+the best nonnegative scalar along the fixed direction is zero. A
+reference-free generator must learn corrections from inference-available
+conditioning, not use the unknown reference direction. A symmetry-aware
+projection is a possible explicit constraint when candidate space group,
+setting and site mapping are available; it is not equivalent to GAN or
+to a space-group classifier.
+
+Before attributing benefit to adversarial training, compare a polar-only
+supervised predictor, frozen CFM, polar-conditioned supervised residual
+refiner, and the same refiner with an adversarial term, on identical
+leakage-controlled held-out groups and candidate budgets. Assess both
+coordinate skill and actual nonpolar/parent validity; retain diversity.
+If CFM conditioning does not improve over polar-only conditioning,
+reconsider its role rather than assuming a GAN will recover missing
+information. No new training or architecture is approved by this note.
+
+Two connected research tracks remain:
 
 **Stage 2:** design the conditional residual generator and structural
 discriminator; compare polar-only, CFM endpoint, and (if useful) CFM
@@ -446,6 +561,7 @@ ID replacements. See [DATA_POLICY.md](docs/DATA_POLICY.md).
 | [trajectory_audit_results](trajectory_audit_results/README.md) / [trajectory_update_results](trajectory_update_results/README.md) | Completed target audit and sampling fits |
 | [grouped_3fold](trajectory_audit_results/grouped_3fold/README.md) | Frozen current comparison membership |
 | [noise_study.py](models/stage1/noise_study.py) | Noise calibration and frozen-checkpoint intervention |
+| [Final campaign analysis](docs/STAGE1_FINAL_CAMPAIGN_ANALYSIS.md) / [published results](stage1_final_validation_results/) | Completed campaign protocol, metrics and provenance |
 | [BCS.md](docs/BCS.md) | Conventional pseudosymmetry baseline |
 | [STAGE1_TRAINING.md](docs/STAGE1_TRAINING.md) / [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Legacy endpoint baseline and shared backbone |
 | [PROVENANCE.md](docs/PROVENANCE.md) / [DATASET.md](docs/DATASET.md) | Literature/code attribution and source acquisition |
