@@ -103,6 +103,21 @@ def rms(x):
     return float(np.sqrt(np.mean(np.sum(x*x, axis=-1))))
 
 
+def lattice_from_strain(lattice, strain):
+    c = np.linalg.cholesky(lattice@lattice.T)
+    values, vectors = np.linalg.eigh((strain+strain.T)/2)
+    exp_e = (vectors*np.exp(values))@vectors.T
+    return c@exp_e@np.linalg.solve(c,lattice)
+
+
+def strain_from_lattices(lattice, target):
+    c = np.linalg.cholesky(lattice@lattice.T)
+    x = np.linalg.solve(c,target)
+    values, vectors = np.linalg.eigh(x@x.T)
+    require(np.all(values>0), 'nonpositive reference stretch')
+    return (vectors*(.5*np.log(values)))@vectors.T
+
+
 def endpoint(u, e, target_u, target_e, lattice):
     """Independent float64 endpoint metrics in the polar-reference chart."""
     p, q = centered(u)@lattice, centered(target_u)@lattice
@@ -371,6 +386,8 @@ def audit_run(d, proto, fm, table, raw, fm_hash, input_hashes, trainings, maxima
             lat=z['polar_lattice'].astype(float)
             tu=z['target_offset'].astype(float); te=z['target_strain'].astype(float)
             require(np.allclose(tu,centered(z['target_frac']-z['polar_frac']),atol=2e-6,rtol=2e-5),'target offset')
+            independent_te=strain_from_lattices(lat,z['target_lattice'])
+            close(0.,float(np.linalg.norm(te-independent_te)),'target_log_strain_norm_error',maxima,pid)
             close(float(meta['endpoint_rms']),rms(centered(tu)@lat),'reference_rms',maxima,pid)
             u,e,frac,cell,xi=(z[k].astype(float) for k in ('offset','strain','frac','lattice','initial_noise'))
             require(u.shape==(len(rows),len(z['z']),3) and e.shape==(len(rows),3,3),'state shapes')
@@ -396,7 +413,13 @@ def audit_run(d, proto, fm, table, raw, fm_hash, input_hashes, trainings, maxima
                     x[key]=number(r.get(key))
                 if finite:
                     require(all(np.isfinite(a[i]).all() for a in (u,e,frac,cell,xi)),f'{ctx}: invalid finite state')
-                    calc,v=endpoint(u[i],e[i],tu,te,lat)
+                    cell_error=float(np.max(np.abs(cell[i]-lattice_from_strain(lat,e[i]))))
+                    maxima['generated_lattice_max_component_error_A']=max(maxima.get('generated_lattice_max_component_error_A',0.),cell_error)
+                    require(np.allclose(cell[i],lattice_from_strain(lat,e[i]),rtol=2e-4,atol=2e-5),'generated lattice does not match U/E state')
+                    periodic_error=frac[i]-(z['polar_frac']+u[i])
+                    periodic_error-=np.round(periodic_error)
+                    close(0.,float(np.max(np.abs(periodic_error))),'generated_fractional_periodic_error',maxima,ctx)
+                    calc,v=endpoint(u[i],e[i],tu,independent_te,lat)
                     for key in ('rmsd','strain_error','predicted_rms','predicted_dmax','reference_rms'):
                         close(number(r.get(key)),calc[key],key,maxima,ctx)
                         require(number(r.get(key)) is not None,f'{ctx}: missing {key}')
@@ -437,7 +460,22 @@ def audit_run(d, proto, fm, table, raw, fm_hash, input_hashes, trainings, maxima
                     x['sg_'+tag]=r['sg_'+tag]; x['pg_'+tag]=r['pg_'+tag]
                     for key in ('same_sg_as_reference','full_recovery','reference_distinct_nonpolar'):
                         x[key+'_'+tag]=flag(r[key+'_'+tag])
+                    same=(r['sg_'+tag]==ref['reference_sg_'+tag]
+                          if r['sg_'+tag] and ref['reference_sg_'+tag] else None)
+                    require(x['same_sg_as_reference_'+tag]==same,'space group recovery flag')
+                    recovered=bool(x['geometry_valid'] and same is True and x['matches_reference_scaled'] is True)
+                    require(x['full_recovery_'+tag]==recovered and
+                            x['reference_distinct_nonpolar_'+tag]==bool(valid and not recovered),'structure recovery flags')
                 run_draws.append(x)
+            # N1/N2/N3 differ only by a scalar noise multiplier; verify actual
+            # pre-cap centered noise vectors, not merely recorded seeds.
+            by_key={key:i for i,key in enumerate(keys)}
+            for c,ratio in (('N1',.5),('N3',2.)):
+                if c in conditions:
+                    for k in range(1,11):
+                        j,h=by_key[c,k],by_key['N2',k]
+                        if flag(rows[j]['finite']) and flag(rows[h]['finite']):
+                            require(np.allclose(xi[j],ratio*xi[h],atol=2e-6,rtol=2e-5),'paired Gaussian noise mismatch')
             for c in conditions:
                 xs=run_draws[-len(rows):]
                 xs=[x for x in xs if x['condition']==c]
@@ -508,7 +546,9 @@ def summarize(paths, draws, out):
     write_csv(out/'paired_comparisons.csv',comparisons)
     # Descriptive association, not independent draws or a new selection score.
     assoc=[]
-    for key,rs in groups_of(draws,('job','run','population','condition','band')).items():
+    # Preserve per-run associations and add pooled OOF by specialist.
+    pooled=[dict(r,run='pooled_OOF_'+r['model']) for r in draws if r['job']=='B' and r['role']=='held_out']
+    for key,rs in groups_of(draws+pooled,('job','run','population','condition','band')).items():
         for tag in TAGS:
             eligible=[r for r in rs if r['finite'] and r['input_polar_'+tag] is True and r['draw_skill_positive'] is not None]
             for lo,hi in ((None,0.),(0.,.5),(.5,.9),(.9,None)):
