@@ -99,15 +99,24 @@ def sample_times(rng, n=1, mode='uniform'):
 
 
 def train_epoch(model, paths, settings, rng, generator, optimizer=None,
-                time_samples=1, time_sampling='uniform'):
+                time_samples=1, time_sampling='uniform', limit=None, seen=None):
+    """One pass over paths; `limit` truncates a training epoch after the full
+    shuffle (final partial epoch of an exact update budget) and `seen`
+    collects the path IDs actually used."""
     model.train(optimizer is not None)
     order = list(paths)
     if optimizer is not None:
         rng.shuffle(order)
+    if limit is not None:
+        if optimizer is None or not 1 <= limit <= len(order):
+            raise ValueError('invalid update limit')
+        order = order[:limit]
     totals = dict(loss=0., coordinate=0., strain=0., magnitude=0.)
     # One update per path; average local losses at unchanged parameters.
     with torch.set_grad_enabled(optimizer is not None):
         for r,path in order:
+            if seen is not None:
+                seen.append(r['path_id'])
             if optimizer is not None:
                 optimizer.zero_grad(set_to_none=True)
             for t in sample_times(rng, time_samples, time_sampling):
@@ -129,7 +138,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--paths', type=Path, required=True)
     p.add_argument('--out', type=Path, required=True)
-    p.add_argument('--epochs', type=int, default=100)
+    p.add_argument('--epochs', type=int, help='Default 100; not with --max-updates')
     p.add_argument('--time-sampling', choices=['uniform','stratified'], default='uniform')
     p.add_argument('--time-samples', type=int, default=1, help='Local time/noise samples per training path update')
     p.add_argument('--split',type=Path,help='Fixed full-population split JSON')
@@ -167,13 +176,23 @@ def main():
     p.add_argument('--fold-manifest',type=Path,help='Opt-in fixed-budget mode: canonical grouped-fold membership JSON')
     p.add_argument('--fold',choices=['fold_1','fold_2','fold_3'],help='Held-out outer fold (fixed-budget mode)')
     p.add_argument('--fold-model',choices=['A','B','C','D'],help='Distortion cohort (fixed-budget mode)')
+    p.add_argument('--max-updates',type=int,help='Fixed-budget mode: stop after exactly this many optimizer updates '
+                                                    '(final partial epoch allowed); replaces --epochs')
+    p.add_argument('--expansion-membership',type=Path,help='Fixed-budget mode: frozen training-only expansion membership JSON')
+    p.add_argument('--expansion-paths',type=Path,help='Trajectory file of the expansion membership')
     a=p.parse_args()
+    if a.max_updates is not None and a.epochs is not None:
+        p.error('--max-updates replaces --epochs')
+    if a.max_updates is None and a.epochs is None:
+        a.epochs=100
     if a.fold_manifest or a.fold or a.fold_model:
         if not (a.fold_manifest and a.fold and a.fold_model):
             p.error('--fold-manifest, --fold and --fold-model must be supplied together')
         if a.split or a.cohort or a.overfit or a.generation_every or a.generation_baseline:
             p.error('fixed-budget mode excludes --split/--cohort/--overfit and generation selection')
         return train_fixed_budget(a,p)
+    if a.max_updates is not None or a.expansion_membership or a.expansion_paths:
+        p.error('--max-updates and expansion membership require fixed-budget mode')
     if not math.isfinite(a.sigma_min) or not 0<=a.sigma_min<1:
         p.error('--sigma-min must be in [0,1)')
     if a.sigma_min and (a.reconstruction_weight or a.endpoint_strain_weight or a.direction_weight):
@@ -351,13 +370,23 @@ def train_fixed_budget(a, p):
     training objective only and saves last.pt. No best/auxiliary/generation
     checkpoint, no early stopping, no reload. The outer fold is only loaded to
     verify it is disjoint from training; it is never passed to the model.
+
+    Opt-in extensions (Stage 1 Extension); without them every output file is
+    unchanged: --path-kind linear (endpoint-linear conditional path),
+    --max-updates (exact optimizer-update budget, final partial epoch allowed)
+    and a frozen training-only expansion membership added to cohort D.
     """
     import time
     from .grouped_folds import fold_cohort
-    if (a.time_samples!=1 or a.time_sampling!='uniform' or a.sigma_min or a.path_kind!='archive'
+    if (a.time_samples!=1 or a.time_sampling!='uniform' or a.sigma_min
             or a.prior_kind!='species' or a.reconstruction_weight or a.endpoint_strain_weight or a.direction_weight):
         p.error('fixed-budget mode is restricted to the V1 Uniform-1 objective')
-    if min(a.epochs,a.threads,a.hidden,a.layers,a.frequencies)<1:
+    if bool(a.expansion_membership)!=bool(a.expansion_paths):
+        p.error('--expansion-membership and --expansion-paths must be supplied together')
+    if a.expansion_membership and a.fold_model!='D':
+        p.error('expansion membership extends the full cohort D only')
+    extended=a.max_updates is not None or a.expansion_membership is not None
+    if min(a.max_updates if a.epochs is None else a.epochs,a.threads,a.hidden,a.layers,a.frequencies)<1:
         p.error('invalid count')
     if any(not math.isfinite(v) or v<0 for v in
            (a.noise_scale,a.floor,a.lattice_weight,a.magnitude_weight)) or not math.isfinite(a.lr) or a.lr<=0:
@@ -369,53 +398,100 @@ def train_fixed_budget(a, p):
     paths=load_paths(a.paths,a.device)
     try:
         train,outer=fold_cohort(a.fold_manifest,a.fold,a.fold_model,paths,a.paths)
+        extra=[]
+        if a.expansion_membership:
+            from .training_expansion import expansion_cohort
+            extra=expansion_cohort(a.expansion_membership,a.fold,a.path_kind,a.fold_manifest,a.paths,paths,
+                                   a.expansion_paths,load_paths(a.expansion_paths,a.device))
     except ValueError as exc:
         p.error(str(exc))
     del outer
+    base_train=len(train)
+    train=train+extra
     config=dict(hidden=a.hidden,layers=a.layers,frequencies=a.frequencies)
     settings=dict(noise_scale=a.noise_scale,floor=a.floor,lattice_weight=a.lattice_weight,
                   magnitude_weight=a.magnitude_weight)
+    if a.path_kind!='archive':
+        settings['path_kind']=a.path_kind
+    # Nothing above draws from the torch RNG: initial parameters depend on the seed only.
     model=PolarFlow(**config).to(a.device)
     optimizer=torch.optim.AdamW(model.parameters(),lr=a.lr)
     rng=random.Random(a.seed)
     generator=torch.Generator(device=a.device).manual_seed(a.seed)
     a.out.mkdir(parents=True,exist_ok=True)
     manifest=json.loads(a.fold_manifest.read_text(encoding='utf-8'))
-    (a.out/'split.json').write_text(json.dumps(dict(
-        train=[r['path_id'] for r,_ in train],
-        outer_evaluation_not_used_in_training=manifest['folds'][a.fold]['outer_evaluation'],
-        historical_test_not_used=manifest['historical_test']),indent=2))
+    split=dict(train=[r['path_id'] for r,_ in train[:base_train]],
+               outer_evaluation_not_used_in_training=manifest['folds'][a.fold]['outer_evaluation'],
+               historical_test_not_used=manifest['historical_test'])
+    if extra:
+        split['train_expansion']=[r['path_id'] for r,_ in extra]
+    (a.out/'split.json').write_text(json.dumps(split,indent=2))
+    budget=a.max_updates if a.max_updates is not None else a.epochs*len(train)
+    epochs=a.epochs if a.max_updates is None else math.ceil(budget/len(train))
     provenance=dict(paths_sha256=hashlib.sha256(a.paths.read_bytes()).hexdigest(),split_sha256=None,
                     fold_manifest_sha256=hashlib.sha256(a.fold_manifest.read_bytes()).hexdigest(),
                     fold=a.fold,fold_model=a.fold_model,cohort=f'{a.fold}/{a.fold_model}',
-                    mode='fixed_budget',seed=a.seed,epochs=a.epochs,lr=a.lr,
+                    mode='fixed_budget',seed=a.seed,epochs=epochs,lr=a.lr,
                     time_sampling=a.time_sampling,time_samples=a.time_samples,
                     train_paths=len(train),validation_paths=0,test_paths=0)
+    if extended:
+        provenance.update(max_updates=a.max_updates,path_kind=a.path_kind,base_train_paths=base_train,
+                          expansion_train_paths=len(extra),
+                          initial_parameters_sha256=state_digest(model))
+        if extra:
+            provenance.update(expansion_membership_sha256=hashlib.sha256(a.expansion_membership.read_bytes()).hexdigest(),
+                              expansion_paths_sha256=hashlib.sha256(a.expansion_paths.read_bytes()).hexdigest())
     (a.out/'run_config.json').write_text(json.dumps(dict(provenance=provenance,model=config,settings=settings,
                                                         generation_selection=None,
                                                         optimizer=dict(name='AdamW',lr=a.lr,grad_clip_norm=1.)),indent=2))
     updates=0
+    seen=[] if extended else None
     start=time.time()
     with (a.out/'history.csv').open('w',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=['epoch']+['train_'+k for k in ('loss','coordinate','strain','magnitude')]
-                              +['optimizer_updates','wall_seconds'])
+                              +['optimizer_updates','wall_seconds']+(['epoch_updates'] if extended else []))
         writer.writeheader()
-        for epoch in range(1,a.epochs+1):
+        for epoch in range(1,epochs+1):
+            step=min(len(train),budget-updates)
             tr=train_epoch(model,train,settings,rng,generator,optimizer,
-                           time_samples=a.time_samples,time_sampling=a.time_sampling)
-            updates+=len(train)
+                           time_samples=a.time_samples,time_sampling=a.time_sampling,
+                           limit=step if step<len(train) else None,seen=seen)
+            updates+=step
             row=dict(epoch=epoch,**{'train_'+k:v for k,v in tr.items()},
                      optimizer_updates=updates,wall_seconds=round(time.time()-start,3))
+            if extended:
+                row['epoch_updates']=step
             writer.writerow(row);f.flush()
             print(row,flush=True)
-    torch.save(dict(model=model.state_dict(),config=config,settings=settings,epoch=a.epochs,
+    if updates!=budget:
+        raise RuntimeError('optimizer update budget not met')
+    torch.save(dict(model=model.state_dict(),config=config,settings=settings,epoch=epochs,
                     provenance=provenance,selection=dict(criterion='fixed_budget_last',score=None,protocol=None)),
                a.out/'last.pt')
-    (a.out/'training_summary.json').write_text(json.dumps(dict(
-        epochs=a.epochs,train_paths=len(train),optimizer_updates=updates,
-        wall_seconds=time.time()-start,threads=a.threads,checkpoint='last.pt',
-        evaluated=dict(outer_fold=False,validation=False,historical_test=False),
-        note='fixed budget; training objective only; no checkpoint selection'),indent=2))
+    summary=dict(epochs=epochs,train_paths=len(train),optimizer_updates=updates,
+                 wall_seconds=time.time()-start,threads=a.threads,checkpoint='last.pt',
+                 evaluated=dict(outer_fold=False,validation=False,historical_test=False),
+                 note='fixed budget; training objective only; no checkpoint selection')
+    if extended:
+        summary.update(final_epoch_updates=step,complete_epochs=updates//len(train),
+                       note=summary['note']+'; equal update budgets do not imply equal convergence')
+        exposure={}
+        for pid in seen:
+            exposure[pid]=exposure.get(pid,0)+1
+        expansion_ids={r['path_id'] for r,_ in extra}
+        (a.out/'exposure.json').write_text(json.dumps(dict(
+            updates_by_source=dict(base=sum(v for k,v in exposure.items() if k not in expansion_ids),
+                                   expansion=sum(v for k,v in exposure.items() if k in expansion_ids)),
+            updates_per_path=dict(sorted(exposure.items())),
+            paths_never_used=sorted({r['path_id'] for r,_ in train}-set(exposure))),indent=2))
+    (a.out/'training_summary.json').write_text(json.dumps(summary,indent=2))
+
+
+def state_digest(model):
+    h=hashlib.sha256()
+    for k,v in model.state_dict().items():
+        h.update(k.encode()); h.update(v.detach().cpu().contiguous().numpy().tobytes())
+    return h.hexdigest()
 
 
 if __name__=='__main__':
