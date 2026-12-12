@@ -227,3 +227,66 @@ train/validation and repeatable path-ID audit selectors, protocol path
 membership and prior scale/cap records; no model or data changes.
 Server manifest is scheduler-independent; no jobs submitted here.
 Tests added, not yet executed on the server. See STAGE1_SERVER_CAMPAIGN.md.
+
+## 2026-12-11 — Independent audit and target/time-sampling follow-up
+
+The [independent audit report](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/blob/5092f801a093b3e80d97d9266e80180a7a03dc05/audit_stage1_verified/RESEARCH_AUDIT_VERIFIED.md) documents 99 runs and
+22,078 draws, including benchmarks. Same-field Euler64/Heun256 differences
+are small relative to reference errors (median ratio 0.195% in tested draws).
+A/C/D/E and seed43 controls are complete; fine panel B is NOT RUN.
+Teacher-forced velocity cosine and generated endpoint direction are distinct.
+Train/validation common-support results indicate incomplete fitting and
+additional generalization limitations. No causal attribution to a single
+model component or proof of terminal/branching behavior.
+
+Commit 38fb0afa added target consistency checks and optional time sampling.
+[Trajectory audit](../trajectory_audit_results/README.md) reports 200/200
+passes, 57 unit tests, and exact short default-mode regression. The 15-run
+[time-sampling study](../trajectory_update_results/README.md) completed.
+Uniform-9 vs Stratified-9 selected-checkpoint validation mean RMSD
+0.26023 vs 0.25923 Å across seven paired seeds; the paired difference
+interval includes zero. Uniform-1 is retained for the next comparison.
+The historical U1 checkpoint selection was not exactly reproduced at 100
+epochs (epoch 90 vs 70); no full-run equivalence claim.
+
+## 2026-12-12 — Noise diagnostics and evaluation decision
+
+Researcher supplied noise_study_2026-12-12.zip; previous conversation
+analysis reports 43,788 finite rollouts across six checkpoints and 178
+paths, N0–N4. The noise study implementation/tests are in the research
+branch. The raw archive and reproducible result tables have not yet been
+published together; archive was not reopened for this documentation update.
+Reported trends: low distortion overprediction and large relative noise;
+excluded high distortion underprediction and persistent longitudinal error
+at zero noise. Noise reduction improves mean reconstruction on tested
+frozen fields but does not establish training-prior optimality or valid
+parent diversity. Do not infer near-perfect fitting from these trends.
+
+Decision: final crystallographic audit at four symprec values, primary
+0.01 Å; distinguish nonpolar, centrosymmetric, space-group recovery,
+structure matching and distinct nonpolar candidates. Add ratio-of-sums
+skill for evaluation only; verify relation to nonpolar outcomes. Preserve
+V1 and existing training noise. No new loss, radius descriptor, biased
+time sampling or architecture change is adopted.
+
+## 2026-12-12 — Freeze grouped 3-fold and final handoff
+
+Commit 7e39d788 freezes the exact 200-path membership, seed-42 greedy
+reproduction algorithm and verified fold counts at
+[grouped_3fold](../trajectory_audit_results/grouped_3fold/README.md).
+178 development paths / 125 groups; 22 historical test paths excluded.
+Outer counts (low, medium, high): (6,18,36), (5,17,37), (6,17,36).
+Disjoint A/B/C specialists and D union; 12 fits, Uniform-1 V1, 100 epochs,
+last.pt, no outer evaluation or selection during fitting. The protocol is
+agreed; no results or new trainer implementation are claimed here.
+Preserve same-fold CFM training and held-out generations separately for
+GAN; other-fold OOF data can indirectly leak the held-out target.
+In-sample/out-of-sample input shift remains open. No nested fitting yet.
+
+Next: GAN formulation and Ricci dataset expansion. Correct the source-role
+confusion: Ricci components are polar, relaxed nonpolar and unrelaxed
+nonpolar; no opposite polar component established. Use role-reviewed
+aligned endpoints and, when useful, ISODISTORT modes or geometric paths.
+Keep physical switching/DFT validation separate. The current README
+supersedes the old active failure-analysis roadmap; earlier documents and
+all experimental results are retained. Documentation-only update.
