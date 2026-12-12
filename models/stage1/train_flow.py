@@ -164,7 +164,16 @@ def main():
     p.add_argument('--generation-strain-limit',type=float,default=.30)
     p.add_argument('--generation-rmsd-factor',type=float,default=1.1)
     p.add_argument('--generation-strain-factor',type=float,default=1.1)
+    p.add_argument('--fold-manifest',type=Path,help='Opt-in fixed-budget mode: canonical grouped-fold membership JSON')
+    p.add_argument('--fold',choices=['fold_1','fold_2','fold_3'],help='Held-out outer fold (fixed-budget mode)')
+    p.add_argument('--fold-model',choices=['A','B','C','D'],help='Distortion cohort (fixed-budget mode)')
     a=p.parse_args()
+    if a.fold_manifest or a.fold or a.fold_model:
+        if not (a.fold_manifest and a.fold and a.fold_model):
+            p.error('--fold-manifest, --fold and --fold-model must be supplied together')
+        if a.split or a.cohort or a.overfit or a.generation_every or a.generation_baseline:
+            p.error('fixed-budget mode excludes --split/--cohort/--overfit and generation selection')
+        return train_fixed_budget(a,p)
     if not math.isfinite(a.sigma_min) or not 0<=a.sigma_min<1:
         p.error('--sigma-min must be in [0,1)')
     if a.sigma_min and (a.reconstruction_weight or a.endpoint_strain_weight or a.direction_weight):
@@ -333,6 +342,80 @@ def main():
         metrics['generation_selected_epoch']=best_generation[1] if best_generation else None
         metrics['note']+='; train/validation/test objective metrics refer to best.pt (total), not best_generation.pt'
     (a.out/'metrics.json').write_text(json.dumps(metrics,indent=2))
+
+
+def train_fixed_budget(a, p):
+    """Grouped-fold fixed budget: no outer, validation or test evaluation.
+
+    Trains on the manifest's exact cohort membership for a.epochs, logs the
+    training objective only and saves last.pt. No best/auxiliary/generation
+    checkpoint, no early stopping, no reload. The outer fold is only loaded to
+    verify it is disjoint from training; it is never passed to the model.
+    """
+    import time
+    from .grouped_folds import fold_cohort
+    if (a.time_samples!=1 or a.time_sampling!='uniform' or a.sigma_min or a.path_kind!='archive'
+            or a.prior_kind!='species' or a.reconstruction_weight or a.endpoint_strain_weight or a.direction_weight):
+        p.error('fixed-budget mode is restricted to the V1 Uniform-1 objective')
+    if min(a.epochs,a.threads,a.hidden,a.layers,a.frequencies)<1:
+        p.error('invalid count')
+    if any(not math.isfinite(v) or v<0 for v in
+           (a.noise_scale,a.floor,a.lattice_weight,a.magnitude_weight)) or not math.isfinite(a.lr) or a.lr<=0:
+        p.error('invalid training settings')
+    if a.out.exists() and any(a.out.iterdir()):
+        p.error('output already exists')
+    torch.set_num_threads(a.threads)
+    torch.manual_seed(a.seed)
+    paths=load_paths(a.paths,a.device)
+    try:
+        train,outer=fold_cohort(a.fold_manifest,a.fold,a.fold_model,paths,a.paths)
+    except ValueError as exc:
+        p.error(str(exc))
+    del outer
+    config=dict(hidden=a.hidden,layers=a.layers,frequencies=a.frequencies)
+    settings=dict(noise_scale=a.noise_scale,floor=a.floor,lattice_weight=a.lattice_weight,
+                  magnitude_weight=a.magnitude_weight)
+    model=PolarFlow(**config).to(a.device)
+    optimizer=torch.optim.AdamW(model.parameters(),lr=a.lr)
+    rng=random.Random(a.seed)
+    generator=torch.Generator(device=a.device).manual_seed(a.seed)
+    a.out.mkdir(parents=True,exist_ok=True)
+    manifest=json.loads(a.fold_manifest.read_text(encoding='utf-8'))
+    (a.out/'split.json').write_text(json.dumps(dict(
+        train=[r['path_id'] for r,_ in train],
+        outer_evaluation_not_used_in_training=manifest['folds'][a.fold]['outer_evaluation'],
+        historical_test_not_used=manifest['historical_test']),indent=2))
+    provenance=dict(paths_sha256=hashlib.sha256(a.paths.read_bytes()).hexdigest(),split_sha256=None,
+                    fold_manifest_sha256=hashlib.sha256(a.fold_manifest.read_bytes()).hexdigest(),
+                    fold=a.fold,fold_model=a.fold_model,cohort=f'{a.fold}/{a.fold_model}',
+                    mode='fixed_budget',seed=a.seed,epochs=a.epochs,lr=a.lr,
+                    time_sampling=a.time_sampling,time_samples=a.time_samples,
+                    train_paths=len(train),validation_paths=0,test_paths=0)
+    (a.out/'run_config.json').write_text(json.dumps(dict(provenance=provenance,model=config,settings=settings,
+                                                        generation_selection=None,
+                                                        optimizer=dict(name='AdamW',lr=a.lr,grad_clip_norm=1.)),indent=2))
+    updates=0
+    start=time.time()
+    with (a.out/'history.csv').open('w',newline='') as f:
+        writer=csv.DictWriter(f,fieldnames=['epoch']+['train_'+k for k in ('loss','coordinate','strain','magnitude')]
+                              +['optimizer_updates','wall_seconds'])
+        writer.writeheader()
+        for epoch in range(1,a.epochs+1):
+            tr=train_epoch(model,train,settings,rng,generator,optimizer,
+                           time_samples=a.time_samples,time_sampling=a.time_sampling)
+            updates+=len(train)
+            row=dict(epoch=epoch,**{'train_'+k:v for k,v in tr.items()},
+                     optimizer_updates=updates,wall_seconds=round(time.time()-start,3))
+            writer.writerow(row);f.flush()
+            print(row,flush=True)
+    torch.save(dict(model=model.state_dict(),config=config,settings=settings,epoch=a.epochs,
+                    provenance=provenance,selection=dict(criterion='fixed_budget_last',score=None,protocol=None)),
+               a.out/'last.pt')
+    (a.out/'training_summary.json').write_text(json.dumps(dict(
+        epochs=a.epochs,train_paths=len(train),optimizer_updates=updates,
+        wall_seconds=time.time()-start,threads=a.threads,checkpoint='last.pt',
+        evaluated=dict(outer_fold=False,validation=False,historical_test=False),
+        note='fixed budget; training objective only; no checkpoint selection'),indent=2))
 
 
 if __name__=='__main__':

@@ -105,15 +105,21 @@ def endpoint_metrics(p, q, strain_error):
 
 @torch.no_grad()
 def study_path(model, path, path_id, settings, conditions, *, candidates=10, steps=64,
-               seed=42, cap_factor=5., strain_limit=.30):
-    """Draw records and per-condition aggregates for one path."""
+               seed=42, cap_factor=5., strain_limit=.30, keep_states=False, keep_history=False):
+    """Draw records and per-condition aggregates for one path.
+
+    keep_states adds result['states'], aligned with result['draws'] (None for
+    failed draws): initial noise, endpoint (U, E), generated frac and lattice;
+    keep_history also adds the (steps+1)-frame (U, E) rollout history.
+    Neither option changes any draw or aggregate.
+    """
     prior_kind = settings.get('prior_kind', 'species')
     h = model.polar_context(path.z, path.polar, path.lattice)
     rms, maximum = model.scales(h, path.z)
     caps = (maximum+settings['floor'])*cap_factor
     q = center(path.offsets[-1])@path.lattice
     target_strain = path.strains[-1]
-    draws, rows = [], {}
+    draws, rows, states = [], {}, []
     for name in conditions:
         scale, floor = CONDITIONS[name]
         deterministic = scale == 0
@@ -122,6 +128,7 @@ def study_path(model, path, path_id, settings, conditions, *, candidates=10, ste
             s = draw_seed(seed, path_id, k)
             r = dict(condition=name, noise_scale=scale, noise_floor=floor, candidate=k+1,
                      seed=s, finite=False)
+            state = None
             try:
                 # Fresh generator per draw: identical standard normals across conditions.
                 xi = noise_draw(path.z, path.lattice, rms, scale, floor,
@@ -130,7 +137,14 @@ def study_path(model, path, path_id, settings, conditions, *, candidates=10, ste
                          initial_cap_hit=bound_offset(xi, path.lattice, caps)[1] if cap_factor else False)
                 pred = rollout(model, path.z, path.polar, path.lattice, steps=steps,
                                floor=settings['floor'], cap_factor=cap_factor,
-                               strain_limit=strain_limit, polar_h=h, initial_noise=xi)
+                               strain_limit=strain_limit, polar_h=h, initial_noise=xi,
+                               save_path=keep_history)
+                if keep_states:
+                    state = dict(initial_noise=xi, offset=pred['offset'], strain=pred['strain'],
+                                 frac=pred['frac'], lattice=pred['lattice'])
+                    if keep_history:
+                        state.update(history_offset=torch.stack([f['offset'] for f in pred['frames']]),
+                                     history_strain=torch.stack([f['strain'] for f in pred['frames']]))
                 p = center(pred['offset'])@path.lattice
                 strain = float((pred['strain']-target_strain).norm())
                 m = endpoint_metrics(p, q, strain)
@@ -142,7 +156,9 @@ def study_path(model, path, path_id, settings, conditions, *, candidates=10, ste
                 vectors.append(p.flatten())
             except (FloatingPointError, ValueError, torch.linalg.LinAlgError) as exc:
                 r['error'] = f'{type(exc).__name__}: {exc}'
+                state = None
             group.append(r)
+            states.append(state)
         ok = [r for r in group if r['finite']]
         n = len(q)
         if deterministic:
@@ -166,7 +182,10 @@ def study_path(model, path, path_id, settings, conditions, *, candidates=10, ste
                           mean_strain_cap_hits=average([r['strain_cap_hits'] for r in ok]),
                           max_abs_identity_residual=max(residuals, default=None))
         draws.extend(group)
-    return dict(rms=rms, maximum=maximum, draws=draws, rows=rows)
+    out = dict(rms=rms, maximum=maximum, draws=draws, rows=rows)
+    if keep_states:
+        out['states'] = states
+    return out
 
 
 def calibration_row(path, rms, settings, study, mc_draws, mc_seed):
