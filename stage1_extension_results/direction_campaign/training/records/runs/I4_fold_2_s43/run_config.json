@@ -1,0 +1,44 @@
+{
+  "provenance": {
+    "paths_sha256": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+    "split_sha256": null,
+    "fold_manifest_sha256": "6ca45db6328b312b316520ea63cfd751566b12c0b89cb0cda0b4dfdf0697747b",
+    "fold": "fold_2",
+    "fold_model": "D",
+    "cohort": "fold_2/D",
+    "mode": "fixed_budget",
+    "seed": 43,
+    "epochs": 43,
+    "lr": 0.001,
+    "time_sampling": "uniform",
+    "time_samples": 1,
+    "train_paths": 283,
+    "validation_paths": 0,
+    "test_paths": 0,
+    "max_updates": 11900,
+    "path_kind": "linear",
+    "base_train_paths": 119,
+    "expansion_train_paths": 164,
+    "initial_parameters_sha256": "443c6819a7b556f808696b51941ae609f4b530310f7e6e53bcc8061d2f889a75",
+    "expansion_membership_sha256": "7f3b7384dc2ce028c6705f67282be210130b2f0a4c44ca031245715ee0c420a4",
+    "expansion_paths_sha256": "ffb610cbf68f382dcd5066800cd3e754c2381b8cc4ebd90eb4b9347f30359da0"
+  },
+  "model": {
+    "hidden": 128,
+    "layers": 4,
+    "frequencies": 16
+  },
+  "settings": {
+    "noise_scale": 0.25,
+    "floor": 0.01,
+    "lattice_weight": 1.0,
+    "magnitude_weight": 1.0,
+    "path_kind": "linear"
+  },
+  "generation_selection": null,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "grad_clip_norm": 1.0
+  }
+}

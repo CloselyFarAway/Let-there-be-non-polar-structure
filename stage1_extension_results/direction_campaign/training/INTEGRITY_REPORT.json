@@ -1,0 +1,110 @@
+{
+ "schema": "stage1_extension_training_integrity/v1",
+ "checks": [
+  {
+   "check": "outer population: 178 unique Smidt paths, disjoint folds",
+   "passed": true,
+   "per_fold": {
+    "fold_1": 60,
+    "fold_2": 59,
+    "fold_3": 59
+   }
+  },
+  {
+   "check": "outer population: 125 composition/alias groups",
+   "passed": true,
+   "groups": 125
+  },
+  {
+   "check": "historical test: 22 paths, disjoint from outer population",
+   "passed": true,
+   "historical": 22
+  },
+  {
+   "check": "fold manifest SHA256 (server copy)",
+   "passed": true
+  },
+  {
+   "check": "Smidt trajectories SHA256 (server copy)",
+   "passed": true
+  },
+  {
+   "check": "Ricci membership / paths SHA256 (server inputs = published)",
+   "passed": true
+  },
+  {
+   "check": "Ricci expansion: same 164 verified relaxed paths in every fold, none excluded",
+   "passed": true
+  },
+  {
+   "check": "Ricci expansion: no composition shared with any Smidt path (outer, train or historical)",
+   "passed": true,
+   "note": "alias-ID screening is in ricci_membership_2026-12-12/audit_report.json"
+  },
+  {
+   "check": "server code tarball equals git archive of the recorded commit",
+   "passed": true,
+   "commit": "42693861642f085031c16bfa231a6dc02b459021",
+   "sha256": "60af13cb9003483b739b840cfab42e83797e74c424be80c8afc42d9cb004d52d"
+  },
+  {
+   "check": "scheduler: array 1611 finished, parent exit 0, 54 subjobs",
+   "passed": true
+  },
+  {
+   "check": "54 run records present and internally consistent",
+   "passed": true,
+   "failed_runs": []
+  },
+  {
+   "check": "Smidt training counts 118/119/119 and expanded 282/283/283",
+   "passed": true
+  },
+  {
+   "check": "exact optimizer updates 11800/11900/11900",
+   "passed": true
+  },
+  {
+   "check": "initial parameters identical across the 6 arms for each fold/seed",
+   "passed": true
+  },
+  {
+   "check": "initial parameters differ between seeds",
+   "passed": true,
+   "identical_across_folds_within_seed": {
+    "42": true,
+    "43": true,
+    "44": true
+   }
+  },
+  {
+   "check": "all 54 checkpoints distinct files",
+   "passed": true
+  },
+  {
+   "check": "no outer-fold, validation or historical evaluation during training; last.pt only",
+   "passed": true
+  },
+  {
+   "check": "C-2 seed 42 model parameters tensor-equal to final-campaign Model D (all folds)",
+   "passed": true
+  },
+  {
+   "check": "C-2 seed 42 training history numerically identical to Model D (all folds)",
+   "passed": true,
+   "max_abs_diff": {
+    "fold_1": 0.0,
+    "fold_2": 0.0,
+    "fold_3": 0.0
+   }
+  }
+ ],
+ "scope": "training campaign only; no generation or held-out evaluation was run or read",
+ "passed": true,
+ "limitations": [
+  "Equal optimizer updates do not imply equal convergence or equal per-material exposure: in Smidt+Ricci arms about 58% of updates go to Ricci paths, so each Smidt path is seen ~42 times versus 100 in Smidt-only arms.",
+  "Training loss in Smidt+Ricci arms averages over Smidt and Ricci paths; it is not a Smidt-only objective and is not comparable across data arms. Linear and archive arms have different targets; alpha=0.25 arms include training noise. Training loss is not used to infer generation accuracy or to select checkpoints.",
+  "Ricci is training-only; no Ricci held-out evaluation exists in this campaign.",
+  "Checkpoints, optimizer state and raw trajectories stay on the calculation server; only their SHA256 are recorded. Checkpoints contain model parameters only (no optimizer state)."
+ ]
+}

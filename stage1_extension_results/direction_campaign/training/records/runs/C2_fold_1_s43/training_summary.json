@@ -1,0 +1,16 @@
+{
+  "epochs": 100,
+  "train_paths": 118,
+  "optimizer_updates": 11800,
+  "wall_seconds": 1074.5273010730743,
+  "threads": 6,
+  "checkpoint": "last.pt",
+  "evaluated": {
+    "outer_fold": false,
+    "validation": false,
+    "historical_test": false
+  },
+  "note": "fixed budget; training objective only; no checkpoint selection; equal update budgets do not imply equal convergence",
+  "final_epoch_updates": 118,
+  "complete_epochs": 100
+}

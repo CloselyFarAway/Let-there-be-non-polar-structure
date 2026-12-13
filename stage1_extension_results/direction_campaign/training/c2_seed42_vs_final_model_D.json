@@ -1,0 +1,80 @@
+{
+ "fold_1": {
+  "checkpoint_file_sha256_new": "5ccb5db5175a035aceab4374c330f5dc898c621d0e8458c3eb16f46feeb34114",
+  "checkpoint_file_sha256_modelD": "f49a6bd24fd427b003da6e3782204205961c7eadddd222a0dc437021c65daa2e",
+  "checkpoint_files_byte_identical": false,
+  "model_state_dict_tensor_equal": true,
+  "n_tensors": 52,
+  "history_rows": [
+   100,
+   100
+  ],
+  "history_max_abs_diff": 0.0,
+  "history_columns_compared": [
+   "train_loss",
+   "train_coordinate",
+   "train_strain",
+   "train_magnitude",
+   "optimizer_updates"
+  ],
+  "run_config_shared_keys_that_differ": {},
+  "new_config_keys_absent_in_modelD": [
+   "provenance.base_train_paths",
+   "provenance.expansion_train_paths",
+   "provenance.max_updates",
+   "provenance.path_kind"
+  ]
+ },
+ "fold_2": {
+  "checkpoint_file_sha256_new": "0274a0ca04f96f1cd1a9d6cdd6cc4208eb3b177a7af22908452bb931cd2c0e8c",
+  "checkpoint_file_sha256_modelD": "7f4ce4c051292ab12bb68cce7f8aa4b8b95454760a8204d7d64df730b8d70e37",
+  "checkpoint_files_byte_identical": false,
+  "model_state_dict_tensor_equal": true,
+  "n_tensors": 52,
+  "history_rows": [
+   100,
+   100
+  ],
+  "history_max_abs_diff": 0.0,
+  "history_columns_compared": [
+   "train_loss",
+   "train_coordinate",
+   "train_strain",
+   "train_magnitude",
+   "optimizer_updates"
+  ],
+  "run_config_shared_keys_that_differ": {},
+  "new_config_keys_absent_in_modelD": [
+   "provenance.base_train_paths",
+   "provenance.expansion_train_paths",
+   "provenance.max_updates",
+   "provenance.path_kind"
+  ]
+ },
+ "fold_3": {
+  "checkpoint_file_sha256_new": "cac6f6c7f1f094146e95f12e6b9843c11477a75be77feb593eb4486b0eee489f",
+  "checkpoint_file_sha256_modelD": "a3f344b85c83c590d36e34a624dc485de7c87d4bba3fa5f9d496c3fca9a0249b",
+  "checkpoint_files_byte_identical": false,
+  "model_state_dict_tensor_equal": true,
+  "n_tensors": 52,
+  "history_rows": [
+   100,
+   100
+  ],
+  "history_max_abs_diff": 0.0,
+  "history_columns_compared": [
+   "train_loss",
+   "train_coordinate",
+   "train_strain",
+   "train_magnitude",
+   "optimizer_updates"
+  ],
+  "run_config_shared_keys_that_differ": {},
+  "new_config_keys_absent_in_modelD": [
+   "provenance.base_train_paths",
+   "provenance.expansion_train_paths",
+   "provenance.max_updates",
+   "provenance.path_kind"
+  ]
+ }
+}
