@@ -1,0 +1,4 @@
+1/3 wfid_1562199296.16002539 held_out 2s
+2/3 wfid_1562199296.55106864 held_out 5s
+3/3 wfid_1562199296.66891517 held_out 6s
+done {"paths": 3, "draws": 63, "wall_seconds": 6.497324466705322, "finite": 63, "geometry_valid": 63, "valid_nonpolar_primary": 0} reproduction null

@@ -1,0 +1,67 @@
+{
+ "array_1621": {
+  "parent": {
+   "job": "1621",
+   "state": "F",
+   "exit": 0
+  },
+  "subjobs": 54,
+  "all_exit_0": true
+ },
+ "single_jobs": {
+  "1612": {
+   "state": "F",
+   "exit": 0
+  },
+  "1613": {
+   "state": "F",
+   "exit": 0
+  },
+  "1614": {
+   "state": "F",
+   "exit": 0
+  },
+  "1615": {
+   "state": "F",
+   "exit": 0
+  },
+  "1616": {
+   "state": "F",
+   "exit": 0
+  },
+  "1617": {
+   "state": "F",
+   "exit": 0
+  },
+  "1618": {
+   "state": "F",
+   "exit": 0
+  },
+  "1619": {
+   "state": "F",
+   "exit": 0
+  },
+  "1620": {
+   "state": "F",
+   "exit": 0
+  },
+  "1622": {
+   "state": "F",
+   "exit": 0
+  },
+  "1623": {
+   "state": "F",
+   "exit": 0
+  }
+ },
+ "all_single_exit_0": true,
+ "gen_time_files": 54,
+ "gen_time_all_exit_0": true,
+ "roles": {
+  "1612-1619": "smoke generation (3 paths)",
+  "1620": "draw verification smoke",
+  "1621[]": "54 held-out generations",
+  "1622": "draw verification full",
+  "1623": "analysis"
+ }
+}

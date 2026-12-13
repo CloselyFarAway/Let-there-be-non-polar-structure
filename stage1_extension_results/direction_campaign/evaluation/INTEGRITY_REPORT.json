@@ -1,0 +1,307 @@
+{
+  "schema": "stage1_extension_direction_integrity/v1",
+  "passed": true,
+  "checks": {
+    "runs": true,
+    "n0_generations": true,
+    "n1_n2_generations": true,
+    "oof_coverage_each_arm_seed_condition": true,
+    "oof_groups": true,
+    "draw_verification_passed": true,
+    "common_random_numbers": true,
+    "verified_runs": true
+  },
+  "counts": {
+    "N0": 3204,
+    "N1_plus_N2": 32040,
+    "total": 35244,
+    "finite": 35244,
+    "path_rows": 6408,
+    "states": 3204
+  },
+  "input_sha256": {
+    "paths": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+    "table": "a68970d7e1bc863abec2fa64bfd3bbf6b16db2f58d192fc3e43bf916521abbff",
+    "folds": "6ca45db6328b312b316520ea63cfd751566b12c0b89cb0cda0b4dfdf0697747b"
+  },
+  "max_recompute_differences": {
+    "target_log_strain_norm_error": 3.648926777945006e-07,
+    "reference_rms": 1.3229442469286923e-07,
+    "generated_lattice_max_component_error_A": 8.766801244064482e-06,
+    "generated_fractional_periodic_error": 8.922195426919188e-08,
+    "rmsd": 6.403851671166194e-08,
+    "strain_error": 3.5002000405709444e-07,
+    "predicted_rms": 4.070146197854285e-08,
+    "predicted_dmax": 1.4165517381314885e-07,
+    "relative_rmsd": 1.9110873239469583e-06,
+    "amplitude_ratio": 1.91430579121743e-06,
+    "projection": 1.0916270980487752e-06,
+    "transverse": 1.8858944699218227e-06,
+    "cosine": 6.474779201681713e-08,
+    "initial_centered_rms": 1.1862511362092931e-08
+  },
+  "c2_seed42_vs_final_model_D_generation": [
+    {
+      "new": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_1_s42_held_out",
+      "old": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_1_D_held_out",
+      "draws_new": 1260,
+      "missing_in_old": 0,
+      "csv_columns": {
+        "finite": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "initial_centered_rms": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "rmsd": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "strain_error": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "cosine": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "projection": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "transverse": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "predicted_rms": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "geometry_valid": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "valid_nonpolar_0p01": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "same_sg_as_reference_0p01": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        }
+      },
+      "arrays": {
+        "initial_noise": {
+          "paths": 60,
+          "max_abs_diff": 0.0
+        },
+        "offset": {
+          "paths": 60,
+          "max_abs_diff": 0.0
+        },
+        "strain": {
+          "paths": 60,
+          "max_abs_diff": 0.0
+        },
+        "frac": {
+          "paths": 60,
+          "max_abs_diff": 0.0
+        },
+        "lattice": {
+          "paths": 60,
+          "max_abs_diff": 0.0
+        },
+        "history_offset": {
+          "paths": 60,
+          "max_abs_diff": 0.0
+        },
+        "history_strain": {
+          "paths": 60,
+          "max_abs_diff": 0.0
+        }
+      }
+    },
+    {
+      "new": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_2_s42_held_out",
+      "old": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_D_held_out",
+      "draws_new": 1239,
+      "missing_in_old": 0,
+      "csv_columns": {
+        "finite": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "initial_centered_rms": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "rmsd": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "strain_error": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "cosine": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "projection": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "transverse": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "predicted_rms": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "geometry_valid": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "valid_nonpolar_0p01": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "same_sg_as_reference_0p01": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        }
+      },
+      "arrays": {
+        "initial_noise": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "offset": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "strain": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "frac": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "lattice": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "history_offset": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "history_strain": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        }
+      }
+    },
+    {
+      "new": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_3_s42_held_out",
+      "old": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_3_D_held_out",
+      "draws_new": 1239,
+      "missing_in_old": 0,
+      "csv_columns": {
+        "finite": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "initial_centered_rms": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "rmsd": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "strain_error": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "cosine": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "projection": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "transverse": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "predicted_rms": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "geometry_valid": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "valid_nonpolar_0p01": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        },
+        "same_sg_as_reference_0p01": {
+          "max_abs_diff": 0.0,
+          "nonnumeric_mismatch": 0
+        }
+      },
+      "arrays": {
+        "initial_noise": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "offset": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "strain": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "frac": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "lattice": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "history_offset": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        },
+        "history_strain": {
+          "paths": 59,
+          "max_abs_diff": 0.0
+        }
+      }
+    }
+  ],
+  "definitions": {
+    "primary_symprec": 0.01,
+    "symprec_sensitivity": [
+      0.001,
+      0.05,
+      0.1
+    ],
+    "direction_support": "stored cosine/projection/amplitude_ratio: historical support r >= 0.01 A; *_pos: independent float64 recompute for every r > 0; cosine undefined if |p| < 1e-8 (stationary, counted in stationary_draws)",
+    "oracle": "per draw max(0, cos)^2 with cos = cosine_pos; 0 for a stationary prediction; undefined for r = 0 or failed draws; path value = mean over finite draws; aggregate = sum r^2 * path value / sum r^2 on support r > 0 (oracle_ros_positive) or r >= 0.01 (oracle_ros_cutoff_001); ros_on_oracle_support_* is the actual ratio-of-sums skill on exactly the same paths",
+    "ros": "final_campaign_analysis.ros: 1 - sum mean_k e^2 / sum r^2 over finite draws; all / positive / 0.01 support",
+    "best_of_k": "per path minimum e^2 over finite candidates; ratio of sums as ros",
+    "bias_dispersion": "mean_k e^2 = bias2 + dispersion2 (per-site mean squares in A^2) about the candidate mean",
+    "validity": "all attempted candidates are the denominator of *_draw_rate and *_rate; failed draws count as invalid",
+    "contrasts": "matched (training seed, outer path) units; mean metrics averaged over units; ratio metrics recomputed per arm on the common support; 95% percentile bootstrap over composition/alias groups (2000, seed 42), conditional on the fitted models; seed variability reported separately (seed_estimates, seed_sd); units are not independent materials",
+    "not_claimed": "N0 (K=1) versus N1/N2 (K=10) best-of-K differences do not isolate the effect of noise; oracle skill is not a deployable refinement; space-group classification alone does not validate a physical parent; Ricci is training-only (no Ricci held-out result)"
+  }
+}

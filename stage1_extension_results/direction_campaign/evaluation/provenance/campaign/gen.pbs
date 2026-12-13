@@ -1,0 +1,42 @@
+#!/bin/bash
+#PBS -N s1x_gen
+#PBS -l select=1:ncpus=6:mem=8gb
+#PBS -j oe
+# Stage 1 Extension held-out generation, protocol frozen 2026-12-13
+# (stage1_extension_results/direction_campaign/training/generation_protocol_frozen.json).
+# Same index map as fit.pbs: index-1 = arm*9 + fold*3 + seed (arms I1 I2 I3 I4 C1 C2; folds 1-3; seeds 42 43 44).
+# last.pt; own fold's Smidt outer paths (historical test excluded); seed 42; Euler 64; cap 5; strain 0.30;
+# N0 (alpha 0, K=1) all arms; N1 (0.125) and N2 (0.25), K=10, for I3 I4 C2; 64-step U/E history saved.
+# Full:  qsub -J 1-54 gen.pbs            Smoke: qsub -v IDX=<i>,SMOKE=<n paths> gen.pbs
+set -euo pipefail
+BASE=~/AI_TOMS/gnn_try/stage1_extension
+cd $BASE/code
+source ~/venvs/ltb/bin/activate
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6
+I=${IDX:-$PBS_ARRAY_INDEX}
+SMOKE=${SMOKE:-0}
+[ "$I" -ge 1 ] && [ "$I" -le 54 ] || { echo "bad index $I"; exit 2; }
+J=$(( I-1 ))
+ARMS=(I1 I2 I3 I4 C1 C2)
+CONDS=(N0 N0 N0,N1,N2 N0,N1,N2 N0 N0,N1,N2)
+A=$(( J/9 )); F=$(( (J%9)/3 + 1 )); SEED=$(( 42 + J%3 ))
+ARM=${ARMS[$A]}; FOLD=fold_$F
+NAME=${ARM}_${FOLD}_s${SEED}
+CK=$BASE/runs/fits/$NAME/last.pt
+for a in "${ARMS[@]}"; do for f in 1 2 3; do for s in 42 43 44; do
+  d=$BASE/runs/fits/${a}_fold_${f}_s${s}
+  [ -s "$d/last.pt" ] && [ -s "$d/training_summary.json" ] || { echo "refusing: $d not finished"; exit 4; }
+done; done; done
+EXTRA=(); ROOT=$BASE/runs/gen
+if [ "$SMOKE" -gt 0 ]; then EXTRA=(--limit-paths $SMOKE); ROOT=$BASE/runs/gen_smoke; fi
+OUT=$ROOT/${NAME}_held_out
+LOG=$ROOT/logs; mkdir -p $LOG
+[ -e "$OUT" ] && { echo "refusing: $OUT exists"; exit 3; }
+/usr/bin/time -v -o $LOG/${NAME}_held_out.time python -m models.stage1.generation_audit --population fold \
+  --paths data/generated/stage1/smidt_full/trajectories.json \
+  --path-table trajectory_audit_results/path_table.csv \
+  --fold-manifest trajectory_audit_results/grouped_3fold/grouped_3fold_splits.json \
+  --fold $FOLD --fold-model D --role held_out \
+  --checkpoint $CK --label ${NAME}_held_out --conditions ${CONDS[$A]} \
+  --candidates 10 --steps 64 --seed 42 --cap-factor 5.0 --strain-limit 0.3 --save-history \
+  --threads 6 "${EXTRA[@]}" --out $OUT > $LOG/${NAME}_held_out.log 2>&1

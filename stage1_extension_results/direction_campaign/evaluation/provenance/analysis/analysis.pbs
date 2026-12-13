@@ -1,0 +1,20 @@
+#!/bin/bash
+#PBS -N s1x_analysis
+#PBS -l select=1:ncpus=6:mem=32gb
+#PBS -j oe
+# Read-only direction-campaign analysis (code e27fa332) of the 54 held-out generations.
+set -uo pipefail
+B=~/AI_TOMS/gnn_try/stage1_extension
+A=$B/analysis_e27fa332
+cd $A/code
+source ~/venvs/ltb/bin/activate
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6
+[ -e $A/results ] && { echo "refusing: results exist"; exit 3; }
+python -c "import json,sys; sys.exit(0 if json.load(open('$B/runs/verify_full/draw_verification.json'))['passed'] else 1)" \
+  || { echo "draw verification did not pass"; exit 4; }
+python -m unittest discover -s tests -p "test_*.py" > $A/unit_tests.log 2>&1; echo "unit tests exit $?" >> $A/unit_tests.log
+echo "host $(hostname) start $(date -Is)" > $A/analysis_run.log
+CMD="python -m models.stage1.extension_direction_analysis --gen-root $B/runs/gen --fits-root $B/runs/fits --verify $B/runs/verify_full --out $A/results"
+echo "$CMD" >> $A/analysis_run.log
+/usr/bin/time -v $CMD >> $A/analysis_run.log 2> $A/analysis_run.time
+echo "exit $? end $(date -Is)" >> $A/analysis_run.log

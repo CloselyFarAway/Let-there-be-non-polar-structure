@@ -1,0 +1,78 @@
+1/59 wfid_1562199296.16002539 held_out 2s
+2/59 wfid_1562199296.55106864 held_out 5s
+3/59 wfid_1562199296.66891517 held_out 7s
+4/59 wfid_1562199296.73456920 held_out 9s
+5/59 wfid_1562345061.28565377 held_out 28s
+6/59 wfid_1562345061.85187620 held_out 35s
+7/59 wfid_1562345063.09303946 held_out 37s
+8/59 wfid_1562345063.38077530 held_out 39s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+9/59 wfid_1562345065.11062718 held_out 42s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+10/59 wfid_1562345065.17991627 held_out 45s
+11/59 wfid_1562345065.45762179 held_out 48s
+12/59 wfid_1562345065.65066324 held_out 52s
+13/59 wfid_1562345067.21007940 held_out 56s
+14/59 wfid_1562345067.50179482 held_out 63s
+15/59 wfid_1562345068.84228879 held_out 66s
+16/59 wfid_1562345069.03136189 held_out 70s
+17/59 wfid_1562345071.44504562 held_out 73s
+18/59 wfid_1562345073.88793953 held_out 76s
+19/59 wfid_1562345074.16515924 held_out 83s
+20/59 wfid_1562345074.60128275 held_out 89s
+21/59 wfid_1562345075.73274781 held_out 94s
+22/59 wfid_1562345076.32521814 held_out 101s
+23/59 wfid_1562345077.72055408 held_out 110s
+24/59 wfid_1562345078.25607094 held_out 112s
+25/59 wfid_1562345078.78578590 held_out 124s
+26/59 wfid_1562345079.80563577 held_out 132s
+27/59 wfid_1562345080.19562594 held_out 133s
+28/59 wfid_1562345080.72611869 held_out 138s
+29/59 wfid_1562345080.99369532 held_out 143s
+30/59 wfid_1562345082.41349074 held_out 151s
+31/59 wfid_1562345083.13307328 held_out 155s
+32/59 wfid_1562345083.35483635 held_out 162s
+33/59 wfid_1562345083.68955336 held_out 187s
+34/59 wfid_1562345085.47191419 held_out 189s
+35/59 wfid_1562345086.50809338 held_out 191s
+36/59 wfid_1562345086.57526556 held_out 194s
+37/59 wfid_1562345086.70080946 held_out 197s
+38/59 wfid_1562345086.82500871 held_out 551s
+39/59 wfid_1562345087.96868747 held_out 554s
+40/59 wfid_1562345088.40370432 held_out 555s
+41/59 wfid_1562345090.19555210 held_out 558s
+42/59 wfid_1562345090.28098999 held_out 561s
+43/59 wfid_1562345090.67222161 held_out 569s
+44/59 wfid_1562345092.91429073 held_out 574s
+45/59 wfid_1562345093.12462394 held_out 579s
+46/59 wfid_1562345093.87340147 held_out 582s
+47/59 wfid_1562345096.76465275 held_out 587s
+48/59 wfid_1562345099.15877093 held_out 590s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+49/59 wfid_1562345100.87211791 held_out 593s
+50/59 wfid_1562345100.97005996 held_out 596s
+51/59 wfid_1562345101.21075848 held_out 605s
+52/59 wfid_1562345104.65432837 held_out 609s
+53/59 wfid_1562345104.93967568 held_out 611s
+54/59 wfid_1562345105.66292123 held_out 613s
+55/59 wfid_1562345106.82651466 held_out 625s
+56/59 wfid_1562345114.14736365 held_out 629s
+57/59 wfid_1562345115.68239992 held_out 638s
+58/59 wfid_1562345116.34885480 held_out 639s
+59/59 wfid_1562345118.45837326 held_out 642s
+done {"paths": 59, "draws": 1239, "wall_seconds": 641.8738033771515, "finite": 1239, "geometry_valid": 1202, "valid_nonpolar_primary": 0} reproduction null
