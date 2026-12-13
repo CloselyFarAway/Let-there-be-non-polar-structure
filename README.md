@@ -1,6 +1,6 @@
 # Let there be non-polar structure
 
-**Research project | current status: 2026-12-13 — single-reference direction extension completed; conditional multimodal design next**
+**Research project | current status: 2026-12-13 — multimodal v1 inputs frozen; Phase A–D validation in progress**
 
 Discover plausible nonpolar reference structures from known polar crystals
 using scientifically informed stochastic generation and low-cost
@@ -507,7 +507,7 @@ If CFM conditioning does not improve over polar-only conditioning,
 reconsider its role rather than assuming a GAN will recover missing
 information. No new training or architecture is approved by this note.
 
-**Immediate multimodal design gate (proposed, not implemented):** For each
+**Historical multimodal design gate (initial proposal; implementation status in section 5.1):** For each
 polar condition c, construct a deduplicated, verified set of parent states
 X_ref,nu in one aligned gauge. Sample c uniformly, then a parent with declared
 weights, then a polar-only noise draw. The terminal law is a finite mixture
@@ -560,6 +560,249 @@ and prospective screening, use DFT relaxation, Berry-phase polarization
 and appropriate barrier calculations for promising candidates. Zhang &
 Zhu remains intended external evaluation; verify overlap and avoid tuning
 on it. No claim of a working nonpolar discovery system is made yet.
+
+
+### 5.1 Multimodal v1 — frozen inputs, initial implementation and validation (2026-12-13)
+
+The historical design gate above has advanced to an implemented controlled
+experiment. The original single-reference results and parent database are
+unchanged. See [Parent Database v1](stage1_multimodal_results/parent_database/README.md)
+(publication commit db807af), Phase A–D implementation commit ba46ad3,
+and [frozen multimodal inputs and validation](stage1_multimodal_results/multimodal_v1/)
+(publication commit 8e109a6). These are repository records, not a fresh
+independent run of the verifier or trainer.
+
+| Population | Polar conditions | Parent families | Multifamily conditions |
+| --- | ---: | ---: | ---: |
+| Parent database, verified parent available | 596 | 701 | 86 |
+| Model eligible before leakage exclusions | 589 | 691 | 84 |
+| Frozen development population | 571 | 672 | 83 |
+| Outer fold 1 | 189 | 224 | 27 |
+| Outer fold 2 | 192 | 224 | 28 |
+| Outer fold 3 | 190 | 224 | 28 |
+
+The eligibility manifest records 880 verified parent records, 866 eligible
+records and 853 eligible geometry variants before leakage exclusions.
+Geometry and model strain-cap safeguards exclude 14 verified records
+(reported breakdown: 5 geometry-invalid, 9 strain-cap). Historical test
+group exclusion reduces the eligible population by 18 conditions and 19
+families. Reduced composition, material ID and known alias overlap
+between folds is reported as zero; historical Smidt assignments are
+preserved and Zhang & Zhu is not read. These counts refer to conditions,
+not independent materials. Source labels remain separate: BCS and
+unrelaxed candidates are crystallographic supervision, not DFT ground
+truth or measured physical parent probabilities.
+
+For condition c with F_c verified eligible families, use one frozen
+representative per family. Prefer Smidt / Ricci relaxed references, then
+Ricci unrelaxed, then BCS, with immutable source-record ID tie-breaking.
+M0 selects one representative by the same rule, never by model performance
+or local family ID. The experimental target is
+
+~~~math
+q_{\rm DB}^c=\frac{1}{F_c}\sum_{f=1}^{F_c}\delta_{X_{cf}},
+\qquad X=(U,E).
+~~~
+
+| Arm | Target supervision | Source | Mode information |
+| --- | --- | --- | --- |
+| M0 | One fixed reference per condition | Coordinate noise, zero strain noise | None |
+| M1 | Uniform family within uniform condition | Coordinate noise, zero strain noise | None |
+| M2 | Same as M1 | Coordinate and symmetric strain noise | None |
+| M3 | Same as M1 | Coordinate noise, zero strain noise | Oracle descriptor |
+
+All arms retain endpoint-linear paths, V1 velocity regression, shared
+CSPNet architecture family and centered-coordinate / symmetric-strain
+constraints. Use a common independent frozen fold-specific polar-only
+magnitude estimator, alpha=0.25 and the existing 0.01 Å floor convention.
+M2 uses orthonormal Sym(3) Gaussian noise with a training-only
+condition/family-weighted RMS scale and no strain floor. No extra
+direction, reconstruction or adversarial loss, learned gate, partition
+coupling or SDE is part of this experiment.
+
+The [descriptor audit](stage1_multimodal_results/multimodal_v1/inputs/mode_descriptor_audit.json)
+reports 318 global and two site features, 90 flagged families, one
+within-condition descriptor collision (mp-2542, parent SG 194), and
+70/75/82 unseen transferable descriptors counted by held-out family
+(out of 224 families per fold). The exact descriptor is unseen for every
+held-out family; the transferable and transition-level audits are distinct.
+These limitations motivate stratified evaluation, not automatic removal
+or target-derived feature enrichment. M3 uses oracle parent operations;
+it is conditional deformation diagnostics, not deployable discovery.
+
+The [two-mode toy](stage1_multimodal_results/multimodal_v1/validation/toy_benchmark.json)
+reports all four analytical 1D/3D tests within four binomial standard
+errors of their 50:50 or 70:30 target weight. Learned MLP runs pass the
+balanced tests but yield 0.6681 and 0.7391 for the intended 0.7 mode
+probability in 1D and 3D respectively (outside four standard errors).
+Analytical RK4 integration stops at 1-epsilon; learned Euler integration
+uses t=1. These results do not isolate field approximation from solver
+error or establish real-material competence.
+
+**Current stop gate:** complete and review Phase A–D, including frozen
+magnitude-estimator results, mathematical/software checks, small-subset
+overfit and full inference smoke tests. Researcher reports local execution
+in progress; actual runtime status and unpublished outputs have not been
+independently checked. No production fitting or new architecture is
+authorized by this documentation. Full Phase E requires explicit review:
+matched grouped folds, seeds 42/43/44, optimizer updates, exposure
+accounting, common Gaussian draws and candidate budgets (proposed K=12,
+N0 separate; balanced oracle allocation only for M3). Include cached BCS
+and matched-information direct endpoint regression. Report both
+candidate-to-reference and reference-to-candidate distances, family
+coverage, geometry-valid nonpolar and parent embedding recovery,
+coordinate/strain skill, reference-distinct verified candidates and
+source/single-versus-multifamily strata. Do not claim independent discovery
+from reproducing BCS supervision.
+
+### 5.2 Literature-grounded multimodal research directions — not yet adopted
+
+The following six studies provide specific mathematical and empirical
+precedents. They motivate targeted diagnostics and subsequent ablations;
+they are not evidence that a proposed extension works in our crystal
+domain. No claim of novelty or exhaustive literature coverage follows.
+
+| Reference | Research role | Adoption condition |
+| --- | --- | --- |
+| [Khayatkhoei et al., Disconnected Manifold Learning for GANs (NeurIPS 2018)](https://proceedings.neurips.cc/paper/2018/hash/2b346a0aa375a07f5a90a344a61416c4-Abstract.html) | Discrete-continuous mixture and learned prior | Consider shared mode-conditioned generator/flow after oracle diagnostics; no independent network per transition |
+| [Tanielian et al., Learning disconnected manifolds: a no GAN's land (ICML 2020)](https://proceedings.mlr.press/v119/tanielian20a.html) | Precision/coverage trade-off and Jacobian sensitivity | Diagnose before rejection; validate any threshold on training-only validation |
+| [Issenhuth et al., Unveiling the Latent Space Geometry of Push-Forward Generative Models (ICML 2023)](https://proceedings.mlr.press/v202/issenhuth23a.html) | Latent partition geometry and separation | Check separation and target geometry before adopting simplex/partition assumptions |
+| [Chemseddine et al., Conditional Wasserstein Distances with Applications in Bayesian OT Flow Matching (JMLR 2025)](https://www.jmlr.org/beta/papers/v26/24-0586.html) | Conditional transport, conditional WGAN duality and random vs OT FM | Primary mathematical precedent for a conditional OT ablation and common distribution evaluation |
+| [Chen et al., Crystal Structure Prediction Using GAN with Data-Driven Latent Space Fusion Strategy (JCTC 2024)](https://doi.org/10.1021/acs.jctc.4c01096) | Data-informed source distribution | Optional polar-only prior ablation; never use held-out target features |
+| [Zhao et al., Physics guided deep learning for generative design of crystal materials with symmetry constraints (npj Comput Mater 2023)](https://doi.org/10.1038/s41524-023-00987-9) | Symmetry-aware GAN and physics-loss ablation | Preserve atom identity/count and composition; do not import atom merging or auxiliary losses by default |
+
+**Topology and diagnostics.** Distinct empirical endpoints have discrete
+support, but crystallographic family identity does not establish
+disconnected physical parent manifolds or a positive separation between
+all admissible structures. Quantify gauge-aware and noise-normalized
+separation first. A continuous map from a connected Gaussian source has
+connected image; regular invertible ODE flows also preserve dimension
+and cannot exactly collapse a non-atomic source onto finitely many points
+in finite regular time. Distinguish terminal singular limits, numerical
+projections, finite-step approximation and crystallographic acceptance
+tolerances. Full-support Gaussian mixtures alone do not create
+disconnected support. For fixed checkpoints, compare family coverage
+with validity, off-reference structure classification and solver
+convergence; estimate terminal-map Jacobian sensitivity by perturbing
+standardized source coordinates in a declared dimensionless metric.
+High sensitivity alone does not establish invalidity. Do not reject
+novel valid candidates merely for differing from incomplete references.
+
+**Conditional OT candidate (provisional M4).** Keep the source, target,
+backbone, loss, update budget and evaluation protocol of a selected
+unconditioned comparator fixed; change only the training coupling.
+If M2 is used as comparator, keep its joint noise unchanged. For a
+fixed condition define
+
+~~~math
+\gamma_c^{\rm ind}=p_0^c\otimes q_{\rm DB}^c,\qquad
+\gamma_c^{\rm OT}\in
+\arg\min_{\gamma\in\Pi(p_0^c,q_{\rm DB}^c)}
+\int d_c(x_0,x_1)^2\,d\gamma.
+~~~
+
+The endpoint-linear tangent remains X_1-X_0 and the V1 regression
+objective is unchanged. A within-condition semi-discrete coupling is a
+candidate because the targets are finite family representatives.
+Preserve both marginals, including family weights; nearest-reference
+assignment without mass balancing is not OT with the specified target.
+For one-family conditions the coupling is unique, so no coupling benefit
+is expected there in isolation. Training-time target geometry is permitted
+for constructing couplings, never as held-out inference input.
+
+Use fixed aligned charts for linear interpolation; define and validate
+the dimensionless deformation metric, gauge treatment and compatibility
+between cost and path before claiming Wasserstein geodesics. A
+gauge-minimized quotient cost does not automatically make arbitrary
+aligned linear paths geodesics. Condition-specific atom counts do not
+require cross-condition transport. On the finite evaluation population,
+a candidate common distance is
+
+~~~math
+\mathcal W_p(P,Q)^p=
+\frac{1}{|\mathcal C|}\sum_{c\in\mathcal C}
+W_{p,d_c}(P_c,Q_c)^p.
+~~~
+
+This is a finite-condition formulation proposal, not a proof of the
+paper's general theorem on our variable-dimensional, gauge-dependent
+space. Review relevant assumptions, conditional Wasserstein duality,
+geodesic/velocity regularity and appendix proofs before implementation.
+The family-balanced empirical law is not a Bayesian posterior without
+a justified physical prior and likelihood.
+
+The [authors' official code](https://github.com/JChemseddine/Conditional_Wasserstein_Distances/tree/263a276e65390986f004aa28a89830e0410f2674)
+implements Section 8. The reviewed random_mixtures.py and cOT_mixtures.py
+share an MLP but the latter uses an EMD assignment with joint cost
+||z-x||² + beta² ||y-y'||². Finite beta relaxes exact condition equality;
+we can avoid this by matching within exact polar conditions. The scripts
+learn the negative tangent and subtract it at inference; our sign
+convention is the opposite. Their default outer iteration budgets differ
+(40000 vs 4000); do not assume the defaults reproduce the paper or copy
+them into a controlled comparison. The repository has no visible LICENSE
+file; reference and independently implement the method, not copy source.
+No external code was run. Extend the existing toy with matched solvers,
+seeds, budgets and balanced/unbalanced weights before a real-material
+OT ablation. CIFAR reproduction is not required.
+
+**Adversarial track (provisional G1/G2).** Compare a direct polar-conditioned
+WGAN with the same empirical target, condition information and candidate
+budget as unconditioned CFM before evaluating adversarial refinement.
+For fixed c, the critic should be Lipschitz in the declared deformation
+metric. The ideal conditional W1 dual objective is
+
+~~~math
+\min_\theta\sup_D
+\mathbb E_{c,X\sim q_{\rm DB}^c}D(c,X)
+-\mathbb E_{c,Z}D(c,G_\theta(c,Z)).
+~~~
+
+The Lipschitz constraint and integrability/duality assumptions must be
+specified; sampled gradient penalties are approximations, not proofs
+of a global Lipschitz bound. Start with adversarial distribution matching,
+not independently paired endpoint MSE that can favor conditional means.
+A physics-regularized GAN or a supervised CFM residual refiner with an
+adversarial term is a distinct experimental arm and objective. Compare
+oracle-conditioned GAN separately from oracle-conditioned CFM when useful;
+do not compare oracle information to deployable polar-only generation
+as if matched. Report model/critic capacity, optimizer updates, training
+cost and inference cost. Preserve the historical Stage 2 residual
+refinement proposal as a separate, unvalidated research track.
+
+If M3 demonstrates useful mode information and independent generation
+fails to cover families, investigate a shared discrete-continuous model,
+
+~~~math
+p_\theta(X\mid c)=\sum_m\pi_\psi(m\mid c)p_\theta(X\mid c,m).
+~~~
+
+A transferable descriptor, inference-available mode proposal, calibrated
+prior and held-out coverage are prerequisites for a deployable learned
+gate. Local family IDs are not global labels, and balanced supervision
+does not establish thermodynamic mode probabilities.
+
+### 5.3 Decision protocol after the current run
+
+| Observed result (hypothesis, not causal diagnosis) | Next controlled check |
+| --- | --- |
+| Smoke/overfit failure or unequal-weight toy error | Separate implementation, approximation, convergence and integration error before production fitting |
+| M1 low family coverage | Check exposure, separation and mode collapse; use M3 oracle results to assess mode information |
+| M1/M2 bridge-like invalid candidates | Gauge-aware separation and Jacobian/latent interpolation diagnostics; do not presume every off-reference candidate is invalid |
+| M2 improvement over M1 | Quantify strain noise effect with matched source statistics and evaluation |
+| Strong step sensitivity or complex learned paths | Same-field converged solver check, then consider conditional OT ablation |
+| M3 weak or ambiguous | Audit descriptor coverage/collisions and field fitting before a learned gate |
+| Poor geometry validity across arms | Isolate geometry/symmetry failures; only then consider explicit constraints or a physics-regularized ablation |
+
+The immediate priority is the existing experiment, not simultaneous
+implementation of every literature idea. Preserve the current code,
+data, checkpoints and negative results; record evidence before changing
+one mathematical element at a time. Review only the proofs, supporting
+information and code relevant to the next adopted method; comprehensive
+reproduction of unrelated image/crystal tasks is not required. Subsequent
+physical validation must distinguish a high-symmetry parent with an
+unstable polar mode from an invalid geometry. Nonpolar symmetry alone
+is not evidence of ferroelectric switching or thermodynamic stability.
+
 
 ## 6. Adopted mathematical foundation
 
