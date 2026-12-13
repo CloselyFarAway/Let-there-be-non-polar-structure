@@ -1,6 +1,6 @@
 # Let there be non-polar structure
 
-**Research project | current status: 2026-12-12 — Stage 1 final campaign completed; scientific review before Stage 2**
+**Research project | current status: 2026-12-13 — single-reference direction extension completed; conditional multimodal design next**
 
 Discover plausible nonpolar reference structures from known polar crystals
 using scientifically informed stochastic generation and low-cost
@@ -311,7 +311,80 @@ Sources: [integrity report](stage1_final_validation_results/INTEGRITY_REPORT.jso
 [training matrix](stage1_final_validation_results/training_matrix.csv),
 [provenance](stage1_final_validation_results/provenance/).
 
-## 4. How we get there — final Stage 1 campaign
+### 3.6 Direction extension — controlled data, training noise and path comparison
+
+Completed 2026-12-13. [Training records](stage1_extension_results/direction_campaign/training/)
+and [held-out results](stage1_extension_results/direction_campaign/evaluation/)
+are published at commits a118f130 and
+[9df8aee](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/tree/9df8aee89751be7b8149390953b0827ced0ca423/stage1_extension_results/direction_campaign/evaluation).
+Execution training source 42693861; generation analysis source e27fa332.
+Offline Ricci verification accepted 164 relaxed reference pairs from 179
+role-resolved records; 171 unrelaxed candidates are separate, not training
+references or proven distinct modes. The [verification and membership records](stage1_extension_results/)
+show identical 164-member expansion sets across the three folds, no
+composition/alias overlap with Smidt, and zero same-composition structure
+pairs requiring matcher comparison. ISODISTORT mode analysis is deferred.
+
+Six arms, three grouped folds, seeds 42/43/44, V1 Uniform-1, fixed
+11,800/11,900/11,900 optimizer updates, last.pt only. Training-only Ricci
+expansion gives 282/283/283 paths versus 118/119/119; approximately 42
+exposures per path versus 100. Equal updates do not imply equal convergence.
+The frozen generation protocol used seed 42, Euler64, cap 5, strain limit
+0.30, noise floor 0.01 Å, N0 for all arms and N1/N2 only for noise-trained
+arms. No historical-test or in-sample generation. All 54 fits and 35,244
+draws (3,204 N0; 32,040 N1/N2) completed; all reported integrity checks
+passed. C2 seed 42 reproduced old Model D tensors, histories, initial
+noise, endpoints and 64-step histories exactly across 3,738 draws.
+The server recomputed vector metrics and verified common Gaussian draws;
+this documentation summarizes published records, not a new server rerun.
+
+N0 held-out results (178 paths, 125 groups, three seeds):
+
+| Arm | Data | Path | Training alpha | Mean cosine | RMSD (Å) | RoS skill | Magnitude oracle RoS |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| I1 | Smidt | linear | 0 | 0.133 | 0.386 | -0.449 | 0.058 |
+| I2 | Smidt + Ricci | linear | 0 | 0.139 | 0.354 | -0.258 | 0.056 |
+| I3 | Smidt | linear | 0.25 | 0.223 | 0.319 | -0.105 | 0.106 |
+| I4 | Smidt + Ricci | linear | 0.25 | 0.260 | 0.299 | -0.023 | 0.102 |
+| C1 | Smidt | archive | 0 | 0.119 | 0.372 | -0.368 | 0.049 |
+| C2 | Smidt | archive | 0.25 | 0.219 | 0.317 | -0.091 | 0.104 |
+
+Paired direction effects (95% group bootstrap intervals conditional on
+fitted models): training noise +0.089 [0.052, 0.123] in Smidt and +0.121
+[0.080, 0.159] with Ricci; expansion +0.006 [-0.024, 0.039] without noise
+and +0.037 [0.001, 0.080] with noise. Interaction +0.032 [-0.007, 0.070]
+is inconclusive. Archive versus linear has no clear direction advantage.
+I4 has the highest mean cosine for each seed, but negative pooled skill
+for every seed. Noise training helps in this controlled setup; neither
+a regularization mechanism nor superiority of species-specific covariance
+over matched-power uniform noise is established.
+
+I4 N0 low/medium/high distortion magnitude ratios are 4.656/1.387/0.471,
+with skills -9.952/-0.602/+0.006. The aggregate ratio 1.14 hides
+systematic over- and under-deformation. Its mean strain error 0.0742
+exceeds I3's 0.0684. Given fixed predicted direction and nonnegative
+scalar rescaling, maximum per-draw skill is max(0, cosine)^2 (zero for
+stationary predictions); reference-RMS-squared weighted oracle skill is
+0.1023 for I4 overall, 0.298/0.362/0.095 by band. This reference-aware
+upper bound is not deployable; direction-changing refinement is needed.
+
+For I4, inference N0/N1/N2 (alpha 0/0.125/0.25, K=1/10/10) gives
+cosine 0.260/0.214/0.150, mean RMSD 0.299/0.329/0.405 Å, and best-of-K
+skill -0.023/-0.006/-0.279. Coordinate bias squared is
+0.14197/0.14257/0.14818 Å²; dispersion squared 0/0.01641/0.07355 Å².
+Higher inference noise increases dispersion without removing bias.
+All 35,244 draws have zero valid nonpolar and full recovery at the
+primary symprec 0.01 Å; looser tolerance results are sensitivity only.
+No distinct valid parent discovery has been demonstrated. Ricci is
+training-only, and the new in-sample gap is not measured. Three seeds
+and overlapping folds limit inference; draws are not independent materials.
+
+Decision: close iterative single-reference tuning at this baseline,
+retain training-time noise as an empirically supported intervention,
+and investigate explicitly multi-reference terminal distributions.
+No model is selected for deployment; no claim of successful discovery.
+
+## 4. How we get there — final Stage 1 campaign (historical protocol)
 
 **Status: Job A/B completed and compact results published; see section 3.5.
 The following records the frozen experimental protocol, not a new run request.** No new architecture, loss, noise schedule,
@@ -383,10 +456,12 @@ out-of-sample CFM input shift. Nested cross-fitting is a later option,
 not part of this campaign. Reference states are targets/diagnostics,
 never inference features.
 
-## 5. Where next — GAN and Ricci, without endless Stage 1 changes
+## 5. Where next — conditional multimodal generation, then refinement
 
-The final campaign has now been reviewed. Pause automatic CFM
-hyperparameter sweeps and do not select a final model. The scientific
+The final campaign and controlled direction extension have been reviewed.
+Pause single-reference CFM hyperparameter sweeps and do not select a final model.
+The proposed next experiment changes terminal supervision, not the existing
+checkpoints or V1 objective. The scientific
 question is unchanged: discover plausible nonpolar parents from polar
 structures. Reassess the information delivered by each stage before
 adding architectural complexity.
@@ -399,7 +474,7 @@ space group and tests candidate parent relations. An assigned label
 alone cannot make a geometry satisfy that space group. Nonpolar
 classification is not sufficient evidence for a valid parent.
 
-**Immediate decision gate (proposed, not executed):** determine whether
+**Historical decision gate (direction extension completed; remaining diagnostics open):** determine whether
 the existing CFM provides transferable information beyond polar-only
 conditioning, using saved states and diagnostic reference paths. Separate
 teacher-forced velocity, generated displacement direction and magnitude,
@@ -432,7 +507,28 @@ If CFM conditioning does not improve over polar-only conditioning,
 reconsider its role rather than assuming a GAN will recover missing
 information. No new training or architecture is approved by this note.
 
-Two connected research tracks remain:
+**Immediate multimodal design gate (proposed, not implemented):** For each
+polar condition c, construct a deduplicated, verified set of parent states
+X_ref,nu in one aligned gauge. Sample c uniformly, then a parent with declared
+weights, then a polar-only noise draw. The terminal law is a finite mixture
+of point masses, not an inferred thermodynamic population. Use a common
+endpoint-linear path and compare single versus multiple references on the
+same grouped polar population and update/candidate budgets. Relaxed and
+unrelaxed versions of one parent are not automatically separate modes;
+BCS-generated candidates require independent parent embedding verification
+and are not DFT ground truth. Keep BCS and direct polar-to-endpoint
+regression as controls. A deterministic zero-noise start cannot yield
+multiple endpoints under one deterministic flow; use nonzero source noise
+or an inference-available sampled latent. Do not pass reference identity
+or target-derived magnitude into deployed generation. Verify synthetic
+two-mode recovery before fitting real materials. Evaluate per-parent
+coverage, unique valid parent count, precision against verified reference
+sets (incomplete labels), nonpolar geometry and parent embedding at fixed
+candidate budgets. If unconditioned mixture transport fails, a separately
+ablated learned discrete mode-conditioned flow is a possible extension,
+not a demonstrated solution. Stage 2 is deferred until this gate.
+
+Two connected longer-term research tracks remain:
 
 **Stage 2:** design the conditional residual generator and structural
 discriminator; compare polar-only, CFM endpoint, and (if useful) CFM
@@ -445,9 +541,10 @@ evaluation-feedback mechanism remain open.
 
 **Data expansion:** Ricci's verified source roles are polar structure,
 relaxed nonpolar structure and unrelaxed nonpolar structure; the third
-component is not an opposite-polar domain. Extend aligned polar-to-relaxed
-nonpolar pairs after source-role, mapping, overlap, symmetry and strain
-review. Retrieve original interpolation records if available; otherwise
+component is not an opposite-polar domain. 164 aligned polar-to-relaxed nonpolar pairs have passed the offline
+verification and were used in the direction extension (section 3.6).
+Further expansion requires source-role, mapping, overlap, symmetry and
+strain review. Retrieve original interpolation records if available; otherwise
 build explicit geometric paths from aligned endpoints. ISODISTORT mode
 decomposition can support symmetry-aware alignment and domain analysis;
 uniform scaling of fixed mode amplitudes is an endpoint-linear path,
@@ -536,7 +633,7 @@ Target-consistency tests and population numerical controls are now recorded belo
 | Source | Curated rows | Role |
 | --- | ---: | --- |
 | Smidt (2020) | 203 | Curated index; full original source and 200 verified smooth paths for current fitting |
-| Ricci (2024) | 447 | Curated index; reviewed endpoint development benchmark; future expansion |
+| Ricci (2024) | 447 | Curated index; 164 verified relaxed training pairs; 171 separate unrelaxed candidates |
 | Zhang & Zhu (2025) | 164 | Intended independent external evaluation, not fitting/tolerance tuning |
 | Total | 814 | Curated workbook rows, not independent training samples |
 
@@ -562,6 +659,7 @@ ID replacements. See [DATA_POLICY.md](docs/DATA_POLICY.md).
 | [grouped_3fold](trajectory_audit_results/grouped_3fold/README.md) | Frozen current comparison membership |
 | [noise_study.py](models/stage1/noise_study.py) | Noise calibration and frozen-checkpoint intervention |
 | [Final campaign analysis](docs/STAGE1_FINAL_CAMPAIGN_ANALYSIS.md) / [published results](stage1_final_validation_results/) | Completed campaign protocol, metrics and provenance |
+| [Direction extension](stage1_extension_results/direction_campaign/evaluation/README.md) | 54 fits, 35,244 held-out draws; training-noise, expansion and path controls |
 | [BCS.md](docs/BCS.md) | Conventional pseudosymmetry baseline |
 | [STAGE1_TRAINING.md](docs/STAGE1_TRAINING.md) / [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Legacy endpoint baseline and shared backbone |
 | [PROVENANCE.md](docs/PROVENANCE.md) / [DATASET.md](docs/DATASET.md) | Literature/code attribution and source acquisition |
