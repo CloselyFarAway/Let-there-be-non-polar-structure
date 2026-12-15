@@ -638,6 +638,11 @@ probability in 1D and 3D respectively (outside four standard errors).
 Analytical RK4 integration stops at 1-epsilon; learned Euler integration
 uses t=1. These results do not isolate field approximation from solver
 error or establish real-material competence.
+*Audit update (2026-12-15):* the published learned fields were reproduced
+exactly and evaluated on identical samples. The unequal-weight error is a
+learned-field approximation error (converged learned 0.6676 / 0.7383 vs
+analytical 0.7006 / 0.7011); the solver contributes at most 0.0008 at 200
+Euler steps. It is not resolved by uniform family weights.
 
 **Current stop gate:** complete and review Phase A–D, including frozen
 magnitude-estimator results, mathematical/software checks, small-subset
@@ -655,12 +660,38 @@ coordinate/strain skill, reference-distinct verified candidates and
 source/single-versus-multifamily strata. Do not claim independent discovery
 from reproducing BCS supervision.
 
+**Phase A–D execution status (verified 2026-12-15).** See the
+[Phase A–D final audit](stage1_multimodal_results/multimodal_v1/PHASE_AD_FINAL_AUDIT.md)
+and its [machine-readable summary](stage1_multimodal_results/multimodal_v1/audit/audit_summary.json).
+The paragraph above records the state before this audit.
+- **Runs:** the frozen magnitude estimators (one per fold, seed 42, 10000 updates;
+  selected updates 2250/2500/2500) and the 400-update M0–M3 smoke flows ran on
+  the execution server from commit 8e109a6. The audit ran from commit 96f2180.
+- **Reproducibility:** re-execution was bit-identical, and 156/156 unit tests
+  pass. The population, leakage, representative, M0 and exposure checks were
+  reproduced independently.
+- **Small-subset overfit:** after 400 updates no arm reproduces its 6-condition
+  training subset. Most of the remaining teacher-forced error is reducible
+  approximation error.
+- **Crystallography:** no candidate is nonpolar at any symprec from 0.001 to
+  0.1 Å, and nearly all are P1.
+- **M3:** oracle conditioning is weakly used.
+- **Bug found:** a pre-existing strain-frame bug in the gauge utility
+  (`parent_verifier.apply_gauge`) invalidates gauge-minimized distances for 102
+  conditions. It affects variant deduplication and duplicate diagnostics, not
+  training or the frozen population. It must be fixed, with approval, before
+  any Phase E metric relies on those distances.
+- **Next steps:** these results are smoke-scale and do not rank the arms.
+  Phase E remains unapproved.
+
 ### 5.2 Literature-grounded multimodal research directions — not yet adopted
 
 The following six studies provide specific mathematical and empirical
 precedents. They motivate targeted diagnostics and subsequent ablations;
 they are not evidence that a proposed extension works in our crystal
 domain. No claim of novelty or exhaustive literature coverage follows.
+As of the Phase A–D audit (2026-12-15), none of these directions has been
+implemented, run or used in the audit.
 
 | Reference | Research role | Adoption condition |
 | --- | --- | --- |
@@ -792,6 +823,17 @@ does not establish thermodynamic mode probabilities.
 | Strong step sensitivity or complex learned paths | Same-field converged solver check, then consider conditional OT ablation |
 | M3 weak or ambiguous | Audit descriptor coverage/collisions and field fitting before a learned gate |
 | Poor geometry validity across arms | Isolate geometry/symmetry failures; only then consider explicit constraints or a physics-regularized ablation |
+
+**Observed in the Phase A–D audit (2026-12-15; smoke scale, not a ranking):**
+
+| Observation | Proposed controlled check (needs approval) |
+| --- | --- |
+| Unequal-weight toy error is a learned-field error (solver negligible) | Toy capacity/budget sweep with v* error localized by t |
+| Overfit subset not reproduced at 400 updates; error mostly reducible | Same subset at fixed longer budgets (e.g. 2000, 8000) |
+| Zero strain noise makes the family decision an early-time event (M0/M1/M3) | Report early-t teacher-forced posterior and error in Phase E |
+| 0 nonpolar, nearly all P1 candidates; endpoints keep source noise | N0 / alpha→0 inference and reference-endpoint symmetry through the same reconstruction path |
+| M3 oracle descriptor weakly used | Re-check after the longer-budget overfit before any learned gate |
+| Gauge utility strain-frame bug (gauge-minimized distances) | Fix with a gauge-identity test; recompute DB variant grouping as a new version |
 
 The immediate priority is the existing experiment, not simultaneous
 implementation of every literature idea. Preserve the current code,

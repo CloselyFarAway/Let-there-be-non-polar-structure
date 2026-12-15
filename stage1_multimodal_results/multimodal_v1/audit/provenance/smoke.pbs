@@ -1,0 +1,29 @@
+#!/bin/bash
+#PBS -N mm_smoke
+#PBS -l select=1:ncpus=6:mem=8gb
+#PBS -j oe
+# Stage 1 multimodal flow smoke (Phase D): M0-M3, fold_1, overfit subset, 400 updates each (identical budget), seed 42,
+# delta estimator fold_1 (job 1627). Then infer on outer smoke conditions, K=12, Euler 64. Smoke only, no ranking.
+# Submit from ~/AI_TOMS/gnn_try/stage1_multimodal:  qsub smoke.pbs
+set -euo pipefail
+BASE=~/AI_TOMS/gnn_try/stage1_multimodal
+cd $BASE/code
+source ~/venvs/ltb/bin/activate
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6
+IN=stage1_multimodal_results/multimodal_v1/inputs/conditions.json
+SM=stage1_multimodal_results/multimodal_v1/smoke
+EST=$BASE/runs/estimators/fold_1/estimator.pt
+OUT=$BASE/runs/smoke
+[ -e "$OUT" ] && { echo "refusing: $OUT exists"; exit 3; }
+mkdir -p $OUT/logs
+for ARM in M0 M1 M2 M3; do
+  /usr/bin/time -v -o $OUT/logs/flow_$ARM.time python -m models.stage1.train_multimodal flow \
+    --inputs $IN --fold fold_1 --arm $ARM --estimator $EST --seed 42 \
+    --subset $SM/overfit_subset_fold_1.json --max-updates 400 --threads 6 \
+    --out $OUT/flow_$ARM > $OUT/logs/flow_$ARM.log 2>&1
+done
+/usr/bin/time -v -o $OUT/logs/infer.time python -m models.stage1.train_multimodal infer \
+  --inputs $IN --runs $OUT/flow_M0 $OUT/flow_M1 $OUT/flow_M2 $OUT/flow_M3 \
+  --estimator $EST --conditions $SM/outer_smoke_conditions_fold_1.json --k 12 --steps 64 --threads 6 \
+  --out $OUT/infer_outer_smoke_fold_1.json > $OUT/logs/infer.log 2>&1
+echo done

@@ -1,0 +1,23 @@
+#!/bin/bash
+#PBS -N mm_est
+#PBS -l select=1:ncpus=6:mem=8gb
+#PBS -j oe
+# Stage 1 multimodal magnitude estimators (frozen decisions): one per fold, seed 42, internal grouped val selection,
+# 10000 updates, eval every 250. Code = 8e109a60. Rerun of all 3 folds on delta for consistency.
+# Submit from ~/AI_TOMS/gnn_try/stage1_multimodal:  qsub -J 1-3 estimator.pbs
+set -euo pipefail
+BASE=~/AI_TOMS/gnn_try/stage1_multimodal
+cd $BASE/code
+source ~/venvs/ltb/bin/activate
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6
+I=${IDX:-$PBS_ARRAY_INDEX}
+[ "$I" -ge 1 ] && [ "$I" -le 3 ] || { echo "bad index $I"; exit 2; }
+FOLD=fold_$I
+OUT=$BASE/runs/estimators/$FOLD
+LOG=$BASE/runs/estimators/logs; mkdir -p $LOG
+[ -e "$OUT" ] && { echo "refusing: $OUT exists"; exit 3; }
+/usr/bin/time -v -o $LOG/$FOLD.time python -m models.stage1.train_multimodal estimator \
+  --inputs stage1_multimodal_results/multimodal_v1/inputs/conditions.json \
+  --fold $FOLD --out $OUT --threads 6 \
+  --hidden 128 --layers 4 --frequencies 16 --lr 0.001 \
+  --max-updates 10000 --eval-every 250 > $LOG/$FOLD.log 2>&1

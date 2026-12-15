@@ -1,0 +1,1766 @@
+{
+ "note": "Two-mode toy audit: separate analytical-integration, learned-field and solver errors.\n\nThe original benchmark (models.stage1.multimodal_toy) did not save its learned MLPs. This audit\nre-executes the *identical* learned-field code path (same seeds, budgets, optimizer and data\nstream; reproduced verbatim in `fit`) and accepts a reproduced field only if its Euler-200\nmode proportion and median distance equal the published toy_benchmark.json values exactly. It is\na declared deterministic reproduction, not a new or modified benchmark. With the field in hand:\n\n  * solver dependence: learned field with Euler / Heun / RK4 over 25..1600 steps on the published\n    initial samples (generator seed 1, n = 20000) to t = 1;\n  * analytical field with the same initial samples: Euler N steps to t = 1 (evaluations at t < 1)\n    and RK4 400 steps to 1 - eps (published reference);\n  * velocity error E|v_theta(x_t,t) - v*(x_t,t)|^2 over flow time on the true marginal\n    (x_t = (1-t) x0 + t x1, x1 drawn from the target mixture), plus the V1 decomposition;\n  * 1D split point: the source quantile x0* separating the two modes for each field\n    (analytical: Phi^-1(w0) for the monotone 1D flow);\n  * probability mass between modes: endpoints farther than 0.1 / 0.5 / 1.0 from both targets.\n",
+ "torch": "2.15.0+cpu",
+ "results": [
+  {
+   "dimension": 1,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "published": {
+    "dimension": 1,
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "n_eval": 20000,
+    "binomial_se": 0.0035355339059327377,
+    "analytical": {
+     "proportion_mode0": 0.502,
+     "z": 0.5656854249492386,
+     "within_4se": true,
+     "max_endpoint_error": 0.0038846944075783263,
+     "eps": 0.001,
+     "rk4_steps": 400
+    },
+    "learned": {
+     "first_loss": 3.2271699142456054,
+     "last_loss": 2.0831383991241457,
+     "proportion_mode0": 0.5037,
+     "median_distance_to_nearest_mode": 0.025132417678833008,
+     "z": 1.0465180361561006,
+     "within_4se": true
+    }
+   },
+   "reproduced_exactly": true,
+   "final_loss_mean_last100": 2.0831383991241457,
+   "learned_solver": {
+    "euler_25": {
+     "proportion_mode0": 0.50415,
+     "error": 0.004149999999999987,
+     "z": 1.1737972567696653,
+     "median_distance": 0.02124565839767456,
+     "mean_distance": 0.03357282518092543,
+     "max_distance": 1.996384423226118,
+     "between_gt_0p1": 0.04105,
+     "between_gt_0p5": 0.0026,
+     "between_gt_1": 0.00105
+    },
+    "euler_50": {
+     "proportion_mode0": 0.50385,
+     "error": 0.00385000000000002,
+     "z": 1.0889444430272888,
+     "median_distance": 0.023639321327209473,
+     "mean_distance": 0.03412403002008796,
+     "max_distance": 1.7905183285474777,
+     "between_gt_0p1": 0.04315,
+     "between_gt_0p5": 0.0012,
+     "between_gt_1": 0.00035
+    },
+    "euler_100": {
+     "proportion_mode0": 0.50375,
+     "error": 0.003750000000000031,
+     "z": 1.06066017177983,
+     "median_distance": 0.024626195430755615,
+     "mean_distance": 0.03465141861438751,
+     "max_distance": 1.5825021266937256,
+     "between_gt_0p1": 0.04465,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00015
+    },
+    "euler_200": {
+     "proportion_mode0": 0.5037,
+     "error": 0.0037000000000000366,
+     "z": 1.0465180361561006,
+     "median_distance": 0.025132417678833008,
+     "mean_distance": 0.034935330682992934,
+     "max_distance": 1.4321914315223694,
+     "between_gt_0p1": 0.0455,
+     "between_gt_0p5": 0.00055,
+     "between_gt_1": 0.0001
+    },
+    "euler_400": {
+     "proportion_mode0": 0.5037,
+     "error": 0.0037000000000000366,
+     "z": 1.0465180361561006,
+     "median_distance": 0.025381922721862793,
+     "mean_distance": 0.03511356300413609,
+     "max_distance": 1.5646491646766663,
+     "between_gt_0p1": 0.04555,
+     "between_gt_0p5": 0.0005,
+     "between_gt_1": 0.00015
+    },
+    "euler_800": {
+     "proportion_mode0": 0.5037,
+     "error": 0.0037000000000000366,
+     "z": 1.0465180361561006,
+     "median_distance": 0.02551180124282837,
+     "mean_distance": 0.03522579582668841,
+     "max_distance": 1.9407136514782906,
+     "between_gt_0p1": 0.04595,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.00015
+    },
+    "euler_1600": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025570034980773926,
+     "mean_distance": 0.03527282816544175,
+     "max_distance": 1.850691631436348,
+     "between_gt_0p1": 0.04595,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.00015
+    },
+    "heun_25": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.026894807815551758,
+     "mean_distance": 0.03687617741022259,
+     "max_distance": 1.9699146337807178,
+     "between_gt_0p1": 0.05005,
+     "between_gt_0p5": 0.0006,
+     "between_gt_1": 0.0002
+    },
+    "heun_50": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025916099548339844,
+     "mean_distance": 0.03567833295762539,
+     "max_distance": 1.73336660861969,
+     "between_gt_0p1": 0.04705,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "heun_100": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025707125663757324,
+     "mean_distance": 0.035405835215747354,
+     "max_distance": 1.6702952086925507,
+     "between_gt_0p1": 0.0464,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "heun_200": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.02565634250640869,
+     "mean_distance": 0.0353401818856597,
+     "max_distance": 1.6544834077358246,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "heun_400": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025646209716796875,
+     "mean_distance": 0.0353240079253912,
+     "max_distance": 1.6505448818206787,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "heun_800": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.02564382553100586,
+     "mean_distance": 0.03531999247521162,
+     "max_distance": 1.6496149003505707,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "heun_1600": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025642991065979004,
+     "mean_distance": 0.03531899759173393,
+     "max_distance": 1.64939945936203,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "rk4_25": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025650620460510254,
+     "mean_distance": 0.03533110853731632,
+     "max_distance": 1.650214970111847,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "rk4_50": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025643467903137207,
+     "mean_distance": 0.03531941810548306,
+     "max_distance": 1.6493319272994995,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "rk4_100": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025643110275268555,
+     "mean_distance": 0.03531871054768562,
+     "max_distance": 1.6492193937301636,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "rk4_200": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025642752647399902,
+     "mean_distance": 0.03531866148561239,
+     "max_distance": 1.6492687165737152,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "rk4_400": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025642871856689453,
+     "mean_distance": 0.035318667836487294,
+     "max_distance": 1.6493856012821198,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "rk4_800": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025643110275268555,
+     "mean_distance": 0.0353186695843935,
+     "max_distance": 1.6492946147918701,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    },
+    "rk4_1600": {
+     "proportion_mode0": 0.50365,
+     "error": 0.003650000000000042,
+     "z": 1.0323759005323714,
+     "median_distance": 0.025642752647399902,
+     "mean_distance": 0.03531867137849331,
+     "max_distance": 1.6493245959281921,
+     "between_gt_0p1": 0.0461,
+     "between_gt_0p5": 0.00045,
+     "between_gt_1": 0.0002
+    }
+   },
+   "analytic_solver": {
+    "euler_25": {
+     "proportion_mode0": 0.5012,
+     "error": 0.0011999999999999789,
+     "z": 0.33941125496953684,
+     "median_distance": 0.0,
+     "mean_distance": 1.957323192414151e-17,
+     "max_distance": 4.440892098500626e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_50": {
+     "proportion_mode0": 0.5012,
+     "error": 0.0011999999999999789,
+     "z": 0.33941125496953684,
+     "median_distance": 0.0,
+     "mean_distance": 1.1102230246251566e-20,
+     "max_distance": 2.220446049250313e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_100": {
+     "proportion_mode0": 0.5012,
+     "error": 0.0011999999999999789,
+     "z": 0.33941125496953684,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_200": {
+     "proportion_mode0": 0.5012,
+     "error": 0.0011999999999999789,
+     "z": 0.33941125496953684,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_400": {
+     "proportion_mode0": 0.5012,
+     "error": 0.0011999999999999789,
+     "z": 0.33941125496953684,
+     "median_distance": 0.0,
+     "mean_distance": 7.460698725481051e-18,
+     "max_distance": 4.440892098500626e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_800": {
+     "proportion_mode0": 0.5012,
+     "error": 0.0011999999999999789,
+     "z": 0.33941125496953684,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_1600": {
+     "proportion_mode0": 0.5012,
+     "error": 0.0011999999999999789,
+     "z": 0.33941125496953684,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "rk4_400_to_1-eps": {
+     "proportion_mode0": 0.5012,
+     "error": 0.0011999999999999789,
+     "z": 0.33941125496953684,
+     "median_distance": 0.0006798615029709465,
+     "mean_distance": 0.0008054235964431243,
+     "max_distance": 0.004294661886006246,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    }
+   },
+   "velocity_error_over_time": [
+    {
+     "t": 0.0,
+     "approx": 0.011964299279313749,
+     "irreducible": 4.0,
+     "raw": 4.011227007130706,
+     "optimal_sq": 0.9849548145095327
+    },
+    {
+     "t": 0.05,
+     "approx": 0.009291450614121337,
+     "irreducible": 4.376137860988415,
+     "raw": 4.381861686749657,
+     "optimal_sq": 0.6183898152621534
+    },
+    {
+     "t": 0.1,
+     "approx": 0.007011557572297877,
+     "irreducible": 4.705688139817956,
+     "raw": 4.710607586580238,
+     "optimal_sq": 0.2907184077612539
+    },
+    {
+     "t": 0.25,
+     "approx": 0.020578054995028523,
+     "irreducible": 4.8049563989710125,
+     "raw": 4.824184650756448,
+     "optimal_sq": 0.17130203422372664
+    },
+    {
+     "t": 0.5,
+     "approx": 0.05804113622211593,
+     "irreducible": 1.070769923568234,
+     "raw": 1.1306183879326648,
+     "optimal_sq": 3.9239893530415686
+    },
+    {
+     "t": 0.75,
+     "approx": 0.037412378560114985,
+     "irreducible": 3.139925804897167e-27,
+     "raw": 0.03741237856011538,
+     "optimal_sq": 4.983275028575304
+    },
+    {
+     "t": 0.9,
+     "approx": 0.04393878812986201,
+     "irreducible": 4.6521933312997954e-31,
+     "raw": 0.043938788129862,
+     "optimal_sq": 5.055370750749177
+    },
+    {
+     "t": 0.95,
+     "approx": 0.28576256074157536,
+     "irreducible": 1.7768605546084066e-30,
+     "raw": 0.28576256074157536,
+     "optimal_sq": 4.988675495993006
+    },
+    {
+     "t": 0.99,
+     "approx": 0.8489499096533345,
+     "irreducible": 4.3915985645329265e-29,
+     "raw": 0.8489499096533345,
+     "optimal_sq": 5.009644595896719
+    }
+   ],
+   "split_point": {
+    "learned_euler200": [
+     0.006500000000000172
+    ],
+    "analytic_rk4": [
+     0.0004999999999999449
+    ],
+    "gaussian_quantile_of_w0": 0.0,
+    "note": "mode 0 is at -2 n; in 1D the analytical flow is monotone so x0 < Phi^-1(w0) -> mode 0. In dD the split along the n axis through the origin equals Phi^-1(w0) because the flow only couples the n component."
+   },
+   "error_attribution": {
+    "total_learned_euler200_minus_target": 0.0037000000000000366,
+    "numerical_learned_euler200_minus_learned_rk4_1600": 4.999999999999449e-05,
+    "field_learned_rk4_1600_minus_analytic_rk4": 0.0024500000000000632,
+    "analytic_rk4_minus_target": 0.0011999999999999789,
+    "analytic_euler200_minus_analytic_rk4": 0.0,
+    "note": "same initial samples throughout; the binomial SE of each proportion is ~0.0032-0.0035, but differences on identical samples are paired and much less noisy"
+   }
+  },
+  {
+   "dimension": 1,
+   "weights": [
+    0.7,
+    0.3
+   ],
+   "published": {
+    "dimension": 1,
+    "weights": [
+     0.7,
+     0.3
+    ],
+    "n_eval": 20000,
+    "binomial_se": 0.0032403703492039303,
+    "analytical": {
+     "proportion_mode0": 0.6943,
+     "z": -1.7590581895678252,
+     "within_4se": true,
+     "max_endpoint_error": 0.0041915390301949795,
+     "eps": 0.001,
+     "rk4_steps": 400
+    },
+    "learned": {
+     "first_loss": 2.9186763441562653,
+     "last_loss": 1.820749989748001,
+     "proportion_mode0": 0.6681,
+     "median_distance_to_nearest_mode": 0.02637660503387451,
+     "z": -9.844553727581442,
+     "within_4se": false
+    }
+   },
+   "reproduced_exactly": true,
+   "final_loss_mean_last100": 1.820749989748001,
+   "learned_solver": {
+    "euler_25": {
+     "proportion_mode0": 0.67165,
+     "error": -0.028349999999999986,
+     "z": -8.748999942850606,
+     "median_distance": 0.022848963737487793,
+     "mean_distance": 0.03451923949886113,
+     "max_distance": 1.9494508244097233,
+     "between_gt_0p1": 0.0431,
+     "between_gt_0p5": 0.00305,
+     "between_gt_1": 0.00115
+    },
+    "euler_50": {
+     "proportion_mode0": 0.66965,
+     "error": -0.030349999999999988,
+     "z": -9.366213342698975,
+     "median_distance": 0.02499634027481079,
+     "mean_distance": 0.03506333872228861,
+     "max_distance": 1.861943244934082,
+     "between_gt_0p1": 0.0462,
+     "between_gt_0p5": 0.0015,
+     "between_gt_1": 0.0006
+    },
+    "euler_100": {
+     "proportion_mode0": 0.66875,
+     "error": -0.03125,
+     "z": -9.643959372630745,
+     "median_distance": 0.025909781455993652,
+     "mean_distance": 0.03533813017029315,
+     "max_distance": 1.9528340138494968,
+     "between_gt_0p1": 0.0477,
+     "between_gt_0p5": 0.0011,
+     "between_gt_1": 0.0002
+    },
+    "euler_200": {
+     "proportion_mode0": 0.6681,
+     "error": -0.03189999999999993,
+     "z": -9.844553727581442,
+     "median_distance": 0.02637660503387451,
+     "mean_distance": 0.03587808255180717,
+     "max_distance": 1.9069250226020813,
+     "between_gt_0p1": 0.04835,
+     "between_gt_0p5": 0.0009,
+     "between_gt_1": 0.00035
+    },
+    "euler_400": {
+     "proportion_mode0": 0.6679,
+     "error": -0.032099999999999906,
+     "z": -9.906275067566272,
+     "median_distance": 0.026565849781036377,
+     "mean_distance": 0.03589409412201494,
+     "max_distance": 1.9438746683299541,
+     "between_gt_0p1": 0.04875,
+     "between_gt_0p5": 0.0009,
+     "between_gt_1": 0.0002
+    },
+    "euler_800": {
+     "proportion_mode0": 0.66775,
+     "error": -0.03225,
+     "z": -9.952566072554928,
+     "median_distance": 0.02664196491241455,
+     "mean_distance": 0.03594659838154912,
+     "max_distance": 1.824354127049446,
+     "between_gt_0p1": 0.049,
+     "between_gt_0p5": 0.00085,
+     "between_gt_1": 0.00015
+    },
+    "euler_1600": {
+     "proportion_mode0": 0.6677,
+     "error": -0.032299999999999995,
+     "z": -9.967996407551135,
+     "median_distance": 0.026717424392700195,
+     "mean_distance": 0.03597424195557833,
+     "max_distance": 1.5095763504505157,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0002
+    },
+    "heun_25": {
+     "proportion_mode0": 0.6678,
+     "error": -0.032200000000000006,
+     "z": -9.93713573755872,
+     "median_distance": 0.027847647666931152,
+     "mean_distance": 0.0373924194470048,
+     "max_distance": 1.6392043828964233,
+     "between_gt_0p1": 0.0531,
+     "between_gt_0p5": 0.00095,
+     "between_gt_1": 0.00025
+    },
+    "heun_50": {
+     "proportion_mode0": 0.6677,
+     "error": -0.032299999999999995,
+     "z": -9.967996407551135,
+     "median_distance": 0.026963651180267334,
+     "mean_distance": 0.03635983050316572,
+     "max_distance": 1.6798449754714966,
+     "between_gt_0p1": 0.04995,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.0002
+    },
+    "heun_100": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.026800096035003662,
+     "mean_distance": 0.03614802856836468,
+     "max_distance": 1.973964486271143,
+     "between_gt_0p1": 0.04925,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.0002
+    },
+    "heun_200": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.02676767110824585,
+     "mean_distance": 0.03608116033524275,
+     "max_distance": 1.85164013504982,
+     "between_gt_0p1": 0.04915,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    },
+    "heun_400": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.0267600417137146,
+     "mean_distance": 0.036064976666122676,
+     "max_distance": 1.8237958699464798,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    },
+    "heun_800": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.026758015155792236,
+     "mean_distance": 0.0360610389277339,
+     "max_distance": 1.8171048164367676,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    },
+    "heun_1600": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.02675783634185791,
+     "mean_distance": 0.03605997812524438,
+     "max_distance": 1.8152135759592056,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    },
+    "rk4_25": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.026762962341308594,
+     "mean_distance": 0.03606950429826975,
+     "max_distance": 1.8137442767620087,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    },
+    "rk4_50": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.026757776737213135,
+     "mean_distance": 0.0360603130094707,
+     "max_distance": 1.8142394870519638,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    },
+    "rk4_100": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.026757478713989258,
+     "mean_distance": 0.03605972271561623,
+     "max_distance": 1.8136729300022125,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    },
+    "rk4_200": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.026757657527923584,
+     "mean_distance": 0.03605971153303981,
+     "max_distance": 1.8145780116319656,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    },
+    "rk4_400": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.02675759792327881,
+     "mean_distance": 0.036059648426622154,
+     "max_distance": 1.814715638756752,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    },
+    "rk4_800": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.026757359504699707,
+     "mean_distance": 0.03605971633642912,
+     "max_distance": 1.8142013251781464,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    },
+    "rk4_1600": {
+     "proportion_mode0": 0.6676,
+     "error": -0.032399999999999984,
+     "z": -9.99885707754355,
+     "median_distance": 0.026757657527923584,
+     "mean_distance": 0.03605969932675362,
+     "max_distance": 1.8148970901966095,
+     "between_gt_0p1": 0.0491,
+     "between_gt_0p5": 0.0007,
+     "between_gt_1": 0.00025
+    }
+   },
+   "analytic_solver": {
+    "euler_25": {
+     "proportion_mode0": 0.70645,
+     "error": 0.006450000000000067,
+     "z": 1.990513214511006,
+     "median_distance": 0.0,
+     "mean_distance": 1.7918999617450025e-17,
+     "max_distance": 2.220446049250313e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_50": {
+     "proportion_mode0": 0.70365,
+     "error": 0.003650000000000042,
+     "z": 1.126414454723284,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_100": {
+     "proportion_mode0": 0.70245,
+     "error": 0.0024500000000000632,
+     "z": 0.7560864148142699,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_200": {
+     "proportion_mode0": 0.7011,
+     "error": 0.0010999999999999899,
+     "z": 0.33946736991659904,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_400": {
+     "proportion_mode0": 0.7008,
+     "error": 0.0008000000000000229,
+     "z": 0.24688535993935412,
+     "median_distance": 0.0,
+     "mean_distance": 6.272760089132135e-18,
+     "max_distance": 4.440892098500626e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_800": {
+     "proportion_mode0": 0.7006,
+     "error": 0.0006000000000000449,
+     "z": 0.18516401995452414,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_1600": {
+     "proportion_mode0": 0.7006,
+     "error": 0.0006000000000000449,
+     "z": 0.18516401995452414,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "rk4_400_to_1-eps": {
+     "proportion_mode0": 0.70055,
+     "error": 0.0005500000000000504,
+     "z": 0.16973368495831667,
+     "median_distance": 0.0006731167554061557,
+     "mean_distance": 0.0007982970419636795,
+     "max_distance": 0.004102362325692388,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    }
+   },
+   "velocity_error_over_time": [
+    {
+     "t": 0.0,
+     "approx": 0.037283879102280315,
+     "irreducible": 3.3744,
+     "raw": 3.411270102430093,
+     "optimal_sq": 1.6146465358044122
+    },
+    {
+     "t": 0.05,
+     "approx": 0.041348760559430556,
+     "irreducible": 3.664008491925675,
+     "raw": 3.706710026394658,
+     "optimal_sq": 1.3164316932475695
+    },
+    {
+     "t": 0.1,
+     "approx": 0.047323110436504806,
+     "irreducible": 3.96781531281286,
+     "raw": 4.009613101280107,
+     "optimal_sq": 1.0113410701032737
+    },
+    {
+     "t": 0.25,
+     "approx": 0.05091696362691172,
+     "irreducible": 4.197815640193301,
+     "raw": 4.243279519489489,
+     "optimal_sq": 0.7940388984993889
+    },
+    {
+     "t": 0.5,
+     "approx": 0.06574979876115822,
+     "irreducible": 0.9708314665315873,
+     "raw": 1.0364913726817346,
+     "optimal_sq": 4.033381686682254
+    },
+    {
+     "t": 0.75,
+     "approx": 0.033936114681618466,
+     "irreducible": 1.436391191150916e-26,
+     "raw": 0.03393611468161858,
+     "optimal_sq": 5.0027493678922434
+    },
+    {
+     "t": 0.9,
+     "approx": 0.055347876356512095,
+     "irreducible": 4.6553993318262744e-31,
+     "raw": 0.055347876356512095,
+     "optimal_sq": 5.0396105438478855
+    },
+    {
+     "t": 0.95,
+     "approx": 0.3073041619230684,
+     "irreducible": 1.770846315965017e-30,
+     "raw": 0.3073041619230684,
+     "optimal_sq": 4.985070270660463
+    },
+    {
+     "t": 0.99,
+     "approx": 0.8433419670097344,
+     "irreducible": 4.380653997968579e-29,
+     "raw": 0.8433419670097344,
+     "optimal_sq": 4.975261440854144
+    }
+   ],
+   "split_point": {
+    "learned_euler200": [
+     0.4315
+    ],
+    "analytic_rk4": [
+     0.5245
+    ],
+    "gaussian_quantile_of_w0": 0.5244005127080407,
+    "note": "mode 0 is at -2 n; in 1D the analytical flow is monotone so x0 < Phi^-1(w0) -> mode 0. In dD the split along the n axis through the origin equals Phi^-1(w0) because the flow only couples the n component."
+   },
+   "error_attribution": {
+    "total_learned_euler200_minus_target": -0.03189999999999993,
+    "numerical_learned_euler200_minus_learned_rk4_1600": 0.000500000000000056,
+    "field_learned_rk4_1600_minus_analytic_rk4": -0.032950000000000035,
+    "analytic_rk4_minus_target": 0.0005500000000000504,
+    "analytic_euler200_minus_analytic_rk4": 0.0005499999999999394,
+    "note": "same initial samples throughout; the binomial SE of each proportion is ~0.0032-0.0035, but differences on identical samples are paired and much less noisy"
+   }
+  },
+  {
+   "dimension": 3,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "published": {
+    "dimension": 3,
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "n_eval": 20000,
+    "binomial_se": 0.0035355339059327377,
+    "analytical": {
+     "proportion_mode0": 0.50145,
+     "z": 0.4101219330881838,
+     "within_4se": true,
+     "max_endpoint_error": 0.005047365522218095,
+     "eps": 0.001,
+     "rk4_steps": 400
+    },
+    "learned": {
+     "first_loss": 4.162380871772766,
+     "last_loss": 2.111183750629425,
+     "proportion_mode0": 0.5056,
+     "median_distance_to_nearest_mode": 0.03800472672169854,
+     "z": 1.5839191898578804,
+     "within_4se": true
+    }
+   },
+   "reproduced_exactly": true,
+   "final_loss_mean_last100": 2.111183750629425,
+   "learned_solver": {
+    "euler_25": {
+     "proportion_mode0": 0.506,
+     "error": 0.006000000000000005,
+     "z": 1.6970562748477156,
+     "median_distance": 0.031195902614043473,
+     "mean_distance": 0.03677108828688691,
+     "max_distance": 1.8992405871014861,
+     "between_gt_0p1": 0.01405,
+     "between_gt_0p5": 0.002,
+     "between_gt_1": 0.0012
+    },
+    "euler_50": {
+     "proportion_mode0": 0.50585,
+     "error": 0.005850000000000022,
+     "z": 1.6546298679765274,
+     "median_distance": 0.03536725187858685,
+     "mean_distance": 0.03967434279745163,
+     "max_distance": 1.8519369906227714,
+     "between_gt_0p1": 0.0136,
+     "between_gt_0p5": 0.0011,
+     "between_gt_1": 0.00055
+    },
+    "euler_100": {
+     "proportion_mode0": 0.5057,
+     "error": 0.005700000000000038,
+     "z": 1.612203461105339,
+     "median_distance": 0.0371355362023474,
+     "mean_distance": 0.04113960583201878,
+     "max_distance": 1.9514388030820269,
+     "between_gt_0p1": 0.0139,
+     "between_gt_0p5": 0.0009,
+     "between_gt_1": 0.00045
+    },
+    "euler_200": {
+     "proportion_mode0": 0.5056,
+     "error": 0.005600000000000049,
+     "z": 1.5839191898578804,
+     "median_distance": 0.03800472672169854,
+     "mean_distance": 0.04179288947933273,
+     "max_distance": 1.9133656893413542,
+     "between_gt_0p1": 0.0147,
+     "between_gt_0p5": 0.0008,
+     "between_gt_1": 0.0003
+    },
+    "euler_400": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.0384288909018223,
+     "mean_distance": 0.04212067535263068,
+     "max_distance": 1.7896406259900342,
+     "between_gt_0p1": 0.0148,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0002
+    },
+    "euler_800": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03866893224767992,
+     "mean_distance": 0.042289407269230125,
+     "max_distance": 1.8294547574180837,
+     "between_gt_0p1": 0.015,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "euler_1600": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.0387703950476109,
+     "mean_distance": 0.0423756399724076,
+     "max_distance": 1.8560980703580434,
+     "between_gt_0p1": 0.01505,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "heun_25": {
+     "proportion_mode0": 0.5056,
+     "error": 0.005600000000000049,
+     "z": 1.5839191898578804,
+     "median_distance": 0.044161250877212156,
+     "mean_distance": 0.04805729944818346,
+     "max_distance": 1.8712997958263564,
+     "between_gt_0p1": 0.02345,
+     "between_gt_0p5": 0.00085,
+     "between_gt_1": 0.0003
+    },
+    "heun_50": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.039902051666901084,
+     "mean_distance": 0.043571374452062446,
+     "max_distance": 1.7439699334084326,
+     "between_gt_0p1": 0.0163,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "heun_100": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.039101757922514094,
+     "mean_distance": 0.04271116037878637,
+     "max_distance": 1.8528656841481514,
+     "between_gt_0p1": 0.01535,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "heun_200": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03892541831127695,
+     "mean_distance": 0.04252339787495306,
+     "max_distance": 1.908604270967116,
+     "between_gt_0p1": 0.0151,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "heun_400": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03888510818362911,
+     "mean_distance": 0.04247917644541389,
+     "max_distance": 1.9196353682867993,
+     "between_gt_0p1": 0.0151,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "heun_800": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03887375865871264,
+     "mean_distance": 0.04246870824960735,
+     "max_distance": 1.9271466645747077,
+     "between_gt_0p1": 0.0151,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "heun_1600": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03887142102348489,
+     "mean_distance": 0.042465898391925785,
+     "max_distance": 1.9288743636907864,
+     "between_gt_0p1": 0.0151,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "rk4_25": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.039023534574251756,
+     "mean_distance": 0.04261452266583858,
+     "max_distance": 1.9192098904913868,
+     "between_gt_0p1": 0.01525,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "rk4_50": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03888065976046477,
+     "mean_distance": 0.04247293643176472,
+     "max_distance": 1.9255204347118473,
+     "between_gt_0p1": 0.0151,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "rk4_100": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03887138154420508,
+     "mean_distance": 0.04246537124218195,
+     "max_distance": 1.9260478399149792,
+     "between_gt_0p1": 0.0151,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "rk4_200": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03887080956324142,
+     "mean_distance": 0.042465155350061776,
+     "max_distance": 1.9290306002203033,
+     "between_gt_0p1": 0.0151,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "rk4_400": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03887076962079877,
+     "mean_distance": 0.042464955706508704,
+     "max_distance": 1.9239632975522558,
+     "between_gt_0p1": 0.0151,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "rk4_800": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03887092925689228,
+     "mean_distance": 0.042465230922079766,
+     "max_distance": 1.9287272496952705,
+     "between_gt_0p1": 0.0151,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    },
+    "rk4_1600": {
+     "proportion_mode0": 0.50555,
+     "error": 0.005550000000000055,
+     "z": 1.569777054234151,
+     "median_distance": 0.03887093559790342,
+     "mean_distance": 0.0424649732945792,
+     "max_distance": 1.9290658245061643,
+     "between_gt_0p1": 0.0151,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.00025
+    }
+   },
+   "analytic_solver": {
+    "euler_25": {
+     "proportion_mode0": 0.49665,
+     "error": -0.0033500000000000196,
+     "z": -0.9475230867899792,
+     "median_distance": 0.0,
+     "mean_distance": 3.222756325042357e-17,
+     "max_distance": 3.8459253727671276e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_50": {
+     "proportion_mode0": 0.49665,
+     "error": -0.0033500000000000196,
+     "z": -0.9475230867899792,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_100": {
+     "proportion_mode0": 0.49665,
+     "error": -0.0033500000000000196,
+     "z": -0.9475230867899792,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_200": {
+     "proportion_mode0": 0.49665,
+     "error": -0.0033500000000000196,
+     "z": -0.9475230867899792,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_400": {
+     "proportion_mode0": 0.49665,
+     "error": -0.0033500000000000196,
+     "z": -0.9475230867899792,
+     "median_distance": 0.0,
+     "mean_distance": 1.0962094945644632e-16,
+     "max_distance": 3.8459253727671276e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_800": {
+     "proportion_mode0": 0.49665,
+     "error": -0.0033500000000000196,
+     "z": -0.9475230867899792,
+     "median_distance": 0.0,
+     "mean_distance": 8.43769498715119e-19,
+     "max_distance": 2.220446049250313e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_1600": {
+     "proportion_mode0": 0.49665,
+     "error": -0.0033500000000000196,
+     "z": -0.9475230867899792,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "rk4_400_to_1-eps": {
+     "proportion_mode0": 0.49665,
+     "error": -0.0033500000000000196,
+     "z": -0.9475230867899792,
+     "median_distance": 0.0015385651400174033,
+     "mean_distance": 0.0015996761934283586,
+     "max_distance": 0.004678852380636109,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    }
+   },
+   "velocity_error_over_time": [
+    {
+     "t": 0.0,
+     "approx": 0.024106785662110383,
+     "irreducible": 4.0,
+     "raw": 4.020523865255117,
+     "optimal_sq": 2.982710579642181
+    },
+    {
+     "t": 0.05,
+     "approx": 0.01756423469980739,
+     "irreducible": 4.394193122064056,
+     "raw": 4.4108299201722145,
+     "optimal_sq": 2.6100301734067433
+    },
+    {
+     "t": 0.1,
+     "approx": 0.016113377631855202,
+     "irreducible": 4.701747433668473,
+     "raw": 4.7209296531393985,
+     "optimal_sq": 2.3021043436474735
+    },
+    {
+     "t": 0.25,
+     "approx": 0.020667754158403287,
+     "irreducible": 4.8473665021676275,
+     "raw": 4.869319589772268,
+     "optimal_sq": 2.180932322674469
+    },
+    {
+     "t": 0.5,
+     "approx": 0.041160340955299614,
+     "irreducible": 1.1906591323214555,
+     "raw": 1.2285918874774684,
+     "optimal_sq": 5.889455681395995
+    },
+    {
+     "t": 0.75,
+     "approx": 0.04494004223512854,
+     "irreducible": 3.693881288402854e-23,
+     "raw": 0.044940042235215104,
+     "optimal_sq": 6.984477713916459
+    },
+    {
+     "t": 0.9,
+     "approx": 0.07487927073521368,
+     "irreducible": 1.6565523911388472e-30,
+     "raw": 0.07487927073521358,
+     "optimal_sq": 7.025379342510641
+    },
+    {
+     "t": 0.95,
+     "approx": 0.2993910803234679,
+     "irreducible": 1.0980200057097055e-29,
+     "raw": 0.2993910803234677,
+     "optimal_sq": 6.946737149456364
+    },
+    {
+     "t": 0.99,
+     "approx": 2.0672830139796905,
+     "irreducible": 1.5073739503263023e-28,
+     "raw": 2.0672830139796905,
+     "optimal_sq": 7.037885261837344
+    }
+   ],
+   "split_point": {
+    "learned_euler200": [
+     0.03750000000000009
+    ],
+    "analytic_rk4": [
+     0.0004999999999999449
+    ],
+    "gaussian_quantile_of_w0": 0.0,
+    "note": "mode 0 is at -2 n; in 1D the analytical flow is monotone so x0 < Phi^-1(w0) -> mode 0. In dD the split along the n axis through the origin equals Phi^-1(w0) because the flow only couples the n component."
+   },
+   "error_attribution": {
+    "total_learned_euler200_minus_target": 0.005600000000000049,
+    "numerical_learned_euler200_minus_learned_rk4_1600": 4.999999999999449e-05,
+    "field_learned_rk4_1600_minus_analytic_rk4": 0.008900000000000075,
+    "analytic_rk4_minus_target": -0.0033500000000000196,
+    "analytic_euler200_minus_analytic_rk4": 0.0,
+    "note": "same initial samples throughout; the binomial SE of each proportion is ~0.0032-0.0035, but differences on identical samples are paired and much less noisy"
+   }
+  },
+  {
+   "dimension": 3,
+   "weights": [
+    0.7,
+    0.3
+   ],
+   "published": {
+    "dimension": 3,
+    "weights": [
+     0.7,
+     0.3
+    ],
+    "n_eval": 20000,
+    "binomial_se": 0.0032403703492039303,
+    "analytical": {
+     "proportion_mode0": 0.6977,
+     "z": -0.7097954098256131,
+     "within_4se": true,
+     "max_endpoint_error": 0.004955368519402349,
+     "eps": 0.001,
+     "rk4_steps": 400
+    },
+    "learned": {
+     "first_loss": 3.788264448642731,
+     "last_loss": 1.8296043360233307,
+     "proportion_mode0": 0.7391,
+     "median_distance_to_nearest_mode": 0.03262307533190355,
+     "z": 12.066521967035595,
+     "within_4se": false
+    }
+   },
+   "reproduced_exactly": true,
+   "final_loss_mean_last100": 1.8296043360233307,
+   "learned_solver": {
+    "euler_25": {
+     "proportion_mode0": 0.74615,
+     "error": 0.046150000000000024,
+     "z": 14.24219920150109,
+     "median_distance": 0.023783864724731478,
+     "mean_distance": 0.03240771006640446,
+     "max_distance": 1.9401774950096538,
+     "between_gt_0p1": 0.02415,
+     "between_gt_0p5": 0.0028,
+     "between_gt_1": 0.0012
+    },
+    "euler_50": {
+     "proportion_mode0": 0.7424,
+     "error": 0.04239999999999999,
+     "z": 13.084924076785391,
+     "median_distance": 0.02921495898849935,
+     "mean_distance": 0.035786141861631135,
+     "max_distance": 1.9287317099007204,
+     "between_gt_0p1": 0.02345,
+     "between_gt_0p5": 0.0014,
+     "between_gt_1": 0.0006
+    },
+    "euler_100": {
+     "proportion_mode0": 0.7407,
+     "error": 0.04070000000000007,
+     "z": 12.560292686914302,
+     "median_distance": 0.03152642265100911,
+     "mean_distance": 0.037115533267334015,
+     "max_distance": 1.3031543954214506,
+     "between_gt_0p1": 0.0231,
+     "between_gt_0p5": 0.001,
+     "between_gt_1": 0.0004
+    },
+    "euler_200": {
+     "proportion_mode0": 0.7391,
+     "error": 0.039100000000000024,
+     "z": 12.066521967035595,
+     "median_distance": 0.03262307533190355,
+     "mean_distance": 0.03826551811221388,
+     "max_distance": 1.710475200592379,
+     "between_gt_0p1": 0.02305,
+     "between_gt_0p5": 0.00145,
+     "between_gt_1": 0.0005
+    },
+    "euler_400": {
+     "proportion_mode0": 0.7388,
+     "error": 0.03880000000000006,
+     "z": 11.973939957058349,
+     "median_distance": 0.033098487731341567,
+     "mean_distance": 0.03810995431431347,
+     "max_distance": 1.2574504187741895,
+     "between_gt_0p1": 0.02355,
+     "between_gt_0p5": 0.0005,
+     "between_gt_1": 0.0001
+    },
+    "euler_800": {
+     "proportion_mode0": 0.7386,
+     "error": 0.03860000000000008,
+     "z": 11.912218617073519,
+     "median_distance": 0.03337586287030465,
+     "mean_distance": 0.03848932054582902,
+     "max_distance": 1.9418470338607245,
+     "between_gt_0p1": 0.02355,
+     "between_gt_0p5": 0.0005,
+     "between_gt_1": 0.00025
+    },
+    "euler_1600": {
+     "proportion_mode0": 0.73845,
+     "error": 0.038450000000000095,
+     "z": 11.865927612084896,
+     "median_distance": 0.03349647851447282,
+     "mean_distance": 0.038494334197007686,
+     "max_distance": 1.5827903895423008,
+     "between_gt_0p1": 0.02365,
+     "between_gt_0p5": 0.00055,
+     "between_gt_1": 0.00025
+    },
+    "heun_25": {
+     "proportion_mode0": 0.73875,
+     "error": 0.03875000000000006,
+     "z": 11.958509622062142,
+     "median_distance": 0.040246349417764074,
+     "mean_distance": 0.044968250586701244,
+     "max_distance": 1.8119037759730692,
+     "between_gt_0p1": 0.0287,
+     "between_gt_0p5": 0.00055,
+     "between_gt_1": 0.00025
+    },
+    "heun_50": {
+     "proportion_mode0": 0.7384,
+     "error": 0.03839999999999999,
+     "z": 11.850497277088655,
+     "median_distance": 0.03492730188348726,
+     "mean_distance": 0.03981395246149149,
+     "max_distance": 1.7641146322515393,
+     "between_gt_0p1": 0.0247,
+     "between_gt_0p5": 0.0006,
+     "between_gt_1": 0.00015
+    },
+    "heun_100": {
+     "proportion_mode0": 0.7384,
+     "error": 0.03839999999999999,
+     "z": 11.850497277088655,
+     "median_distance": 0.03391676695081474,
+     "mean_distance": 0.03883945109957934,
+     "max_distance": 1.8187848119738255,
+     "between_gt_0p1": 0.02395,
+     "between_gt_0p5": 0.0006,
+     "between_gt_1": 0.00015
+    },
+    "heun_200": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.033694794758872555,
+     "mean_distance": 0.03863269992767954,
+     "max_distance": 1.9431782933433854,
+     "between_gt_0p1": 0.0238,
+     "between_gt_0p5": 0.0006,
+     "between_gt_1": 0.0001
+    },
+    "heun_400": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.033639383737793425,
+     "mean_distance": 0.03858060720015498,
+     "max_distance": 1.886785565153407,
+     "between_gt_0p1": 0.0238,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0001
+    },
+    "heun_800": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.033627166087619675,
+     "mean_distance": 0.038568183396810375,
+     "max_distance": 1.8745169519743596,
+     "between_gt_0p1": 0.0238,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0001
+    },
+    "heun_1600": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.03362356948253407,
+     "mean_distance": 0.03856512404484133,
+     "max_distance": 1.8704321488038864,
+     "between_gt_0p1": 0.0238,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0001
+    },
+    "rk4_25": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.03386593633376461,
+     "mean_distance": 0.0387578650019189,
+     "max_distance": 1.8825392911187595,
+     "between_gt_0p1": 0.02385,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0001
+    },
+    "rk4_50": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.033634334235294716,
+     "mean_distance": 0.038574137649587115,
+     "max_distance": 1.8710547860963218,
+     "between_gt_0p1": 0.0238,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0001
+    },
+    "rk4_100": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.03362319001850385,
+     "mean_distance": 0.038564639466473864,
+     "max_distance": 1.8710877078838075,
+     "between_gt_0p1": 0.0238,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0001
+    },
+    "rk4_200": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.0336224334107781,
+     "mean_distance": 0.03856413017823409,
+     "max_distance": 1.8702762063546168,
+     "between_gt_0p1": 0.0238,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0001
+    },
+    "rk4_400": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.03362234908668249,
+     "mean_distance": 0.03856392690381411,
+     "max_distance": 1.8693055485538965,
+     "between_gt_0p1": 0.0238,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0001
+    },
+    "rk4_800": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.03362242016488266,
+     "mean_distance": 0.03856409391113059,
+     "max_distance": 1.8704727723400414,
+     "between_gt_0p1": 0.0238,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0001
+    },
+    "rk4_1600": {
+     "proportion_mode0": 0.73835,
+     "error": 0.038349999999999995,
+     "z": 11.835066942092448,
+     "median_distance": 0.033622323700896004,
+     "mean_distance": 0.038564124580192705,
+     "max_distance": 1.870098394903374,
+     "between_gt_0p1": 0.0238,
+     "between_gt_0p5": 0.00065,
+     "between_gt_1": 0.0001
+    }
+   },
+   "analytic_solver": {
+    "euler_25": {
+     "proportion_mode0": 0.708,
+     "error": 0.008000000000000007,
+     "z": 2.468853599393473,
+     "median_distance": 0.0,
+     "mean_distance": 3.226990825585322e-17,
+     "max_distance": 3.8459253727671276e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_50": {
+     "proportion_mode0": 0.705,
+     "error": 0.0050000000000000044,
+     "z": 1.5430334996209203,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_100": {
+     "proportion_mode0": 0.7028,
+     "error": 0.0028000000000000247,
+     "z": 0.8640987597877222,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_200": {
+     "proportion_mode0": 0.70175,
+     "error": 0.0017500000000000293,
+     "z": 0.5400617248673307,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_400": {
+     "proportion_mode0": 0.70125,
+     "error": 0.0012500000000000844,
+     "z": 0.3857583749052558,
+     "median_distance": 0.0,
+     "mean_distance": 1.0874663832633169e-16,
+     "max_distance": 3.8459253727671276e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_800": {
+     "proportion_mode0": 0.7012,
+     "error": 0.0012000000000000899,
+     "z": 0.3703280399090483,
+     "median_distance": 0.0,
+     "mean_distance": 1.099120794378905e-18,
+     "max_distance": 2.220446049250313e-16,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "euler_1600": {
+     "proportion_mode0": 0.7012,
+     "error": 0.0012000000000000899,
+     "z": 0.3703280399090483,
+     "median_distance": 0.0,
+     "mean_distance": 0.0,
+     "max_distance": 0.0,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    },
+    "rk4_400_to_1-eps": {
+     "proportion_mode0": 0.7011,
+     "error": 0.0010999999999999899,
+     "z": 0.33946736991659904,
+     "median_distance": 0.0015463820663283358,
+     "mean_distance": 0.0016039999220209033,
+     "max_distance": 0.004689004826303486,
+     "between_gt_0p1": 0.0,
+     "between_gt_0p5": 0.0,
+     "between_gt_1": 0.0
+    }
+   },
+   "velocity_error_over_time": [
+    {
+     "t": 0.0,
+     "approx": 0.027912932923665864,
+     "irreducible": 3.3459200000000013,
+     "raw": 3.3739575542492397,
+     "optimal_sq": 3.610233940441176
+    },
+    {
+     "t": 0.05,
+     "approx": 0.021217575264912778,
+     "irreducible": 3.7218917053896585,
+     "raw": 3.7405984510486485,
+     "optimal_sq": 3.3094067213828624
+    },
+    {
+     "t": 0.1,
+     "approx": 0.022210274628663075,
+     "irreducible": 3.9873491345766974,
+     "raw": 4.010951901741003,
+     "optimal_sq": 3.0271492585553643
+    },
+    {
+     "t": 0.25,
+     "approx": 0.035848605026148235,
+     "irreducible": 4.181351664343037,
+     "raw": 4.228818358399279,
+     "optimal_sq": 2.814803015608284
+    },
+    {
+     "t": 0.5,
+     "approx": 0.050215610637509706,
+     "irreducible": 1.0810090328374757,
+     "raw": 1.1227552549978208,
+     "optimal_sq": 6.00044326028265
+    },
+    {
+     "t": 0.75,
+     "approx": 0.02497443541058019,
+     "irreducible": 2.685399783747979e-22,
+     "raw": 0.024974435410835022,
+     "optimal_sq": 7.002042936445686
+    },
+    {
+     "t": 0.9,
+     "approx": 0.06275638172312548,
+     "irreducible": 1.653624081244036e-30,
+     "raw": 0.06275638172312527,
+     "optimal_sq": 7.040809175153855
+    },
+    {
+     "t": 0.95,
+     "approx": 0.21753698385635267,
+     "irreducible": 1.1024497082154278e-29,
+     "raw": 0.21753698385635203,
+     "optimal_sq": 6.968980776605874
+    },
+    {
+     "t": 0.99,
+     "approx": 1.90529111341307,
+     "irreducible": 1.513454950736971e-28,
+     "raw": 1.9052911134130708,
+     "optimal_sq": 7.030623683256875
+    }
+   ],
+   "split_point": {
+    "learned_euler200": [
+     0.6495
+    ],
+    "analytic_rk4": [
+     0.5245
+    ],
+    "gaussian_quantile_of_w0": 0.5244005127080407,
+    "note": "mode 0 is at -2 n; in 1D the analytical flow is monotone so x0 < Phi^-1(w0) -> mode 0. In dD the split along the n axis through the origin equals Phi^-1(w0) because the flow only couples the n component."
+   },
+   "error_attribution": {
+    "total_learned_euler200_minus_target": 0.039100000000000024,
+    "numerical_learned_euler200_minus_learned_rk4_1600": 0.0007500000000000284,
+    "field_learned_rk4_1600_minus_analytic_rk4": 0.037250000000000005,
+    "analytic_rk4_minus_target": 0.0010999999999999899,
+    "analytic_euler200_minus_analytic_rk4": 0.0006500000000000394,
+    "note": "same initial samples throughout; the binomial SE of each proportion is ~0.0032-0.0035, but differences on identical samples are paired and much less noisy"
+   }
+  }
+ ]
+}

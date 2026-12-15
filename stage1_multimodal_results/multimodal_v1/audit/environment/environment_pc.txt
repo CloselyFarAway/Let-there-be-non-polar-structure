@@ -1,0 +1,8 @@
+PC (toy reproduction / toy audit, gauge-frame scope, unit tests; estimator fold_2 superseded run of 2026-12-13)
+Python 3.14.7 (main, Sep  1 2026, 14:17:30) [MSC v.1944 64 bit (AMD64)]
+Windows-11-10.0.26300-SP0, Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz (6 cores)
+torch 2.15.0+cpu (cuda None), default threads 6
+numpy 2.5.3, scipy 1.18.1, pymatgen 2026.8.30, spglib 2.7.0
+venv D:\venvs\data
+Toy audit: default 6 threads reproduces the published toy exactly; OMP_NUM_THREADS=4 changes the
+float32 training losses at ~1e-8 (not bit-identical) -> the published toy depends on thread count.

@@ -1,0 +1,23 @@
+	Command being timed: "python -m models.stage1.train_multimodal infer --inputs stage1_multimodal_results/multimodal_v1/inputs/conditions.json --runs /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/runs/smoke/flow_M0 /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/runs/smoke/flow_M1 /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/runs/smoke/flow_M2 /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/runs/smoke/flow_M3 --estimator /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/runs/estimators/fold_1/estimator.pt --conditions stage1_multimodal_results/multimodal_v1/smoke/outer_smoke_conditions_fold_1.json --k 12 --steps 64 --threads 6 --out /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/runs/smoke/infer_outer_smoke_fold_1.json"
+	User time (seconds): 181.83
+	System time (seconds): 0.77
+	Percent of CPU this job got: 546%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 333456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 20
+	Minor (reclaiming a frame) page faults: 152404
+	Voluntary context switches: 3334
+	Involuntary context switches: 3707
+	Swaps: 0
+	File system inputs: 16168
+	File system outputs: 240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

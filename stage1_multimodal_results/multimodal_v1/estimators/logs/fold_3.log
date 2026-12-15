@@ -1,0 +1,61 @@
+/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/code/models/stage1/train_multimodal.py:91: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  run.append(float(loss))
+{'update': 250, 'train_loss_running': 0.2014044348625466, 'internal_val_loss': 0.14681600473755807, 'wall_seconds': 2.9}
+{'update': 500, 'train_loss_running': 0.17668857141956687, 'internal_val_loss': 0.14202033636045822, 'wall_seconds': 8.2}
+{'update': 750, 'train_loss_running': 0.17858350856835023, 'internal_val_loss': 0.14374325899897436, 'wall_seconds': 12.2}
+{'update': 1000, 'train_loss_running': 0.20160212646564468, 'internal_val_loss': 0.12779974442367492, 'wall_seconds': 17.7}
+{'update': 1250, 'train_loss_running': 0.1730311650405638, 'internal_val_loss': 0.12736218438990282, 'wall_seconds': 22.8}
+{'update': 1500, 'train_loss_running': 0.16831251890864224, 'internal_val_loss': 0.13494094415453442, 'wall_seconds': 28.4}
+{'update': 1750, 'train_loss_running': 0.15589034760976211, 'internal_val_loss': 0.12021205155178905, 'wall_seconds': 35.3}
+{'update': 2000, 'train_loss_running': 0.16599794790241867, 'internal_val_loss': 0.1344623537162286, 'wall_seconds': 39.7}
+{'update': 2250, 'train_loss_running': 0.1520594201212516, 'internal_val_loss': 0.118889018631818, 'wall_seconds': 44.5}
+{'update': 2500, 'train_loss_running': 0.14032337903091685, 'internal_val_loss': 0.11365707416348812, 'wall_seconds': 48.6}
+{'update': 2750, 'train_loss_running': 0.1253782685403712, 'internal_val_loss': 0.12661746725962872, 'wall_seconds': 53.6}
+{'update': 3000, 'train_loss_running': 0.12867355791758747, 'internal_val_loss': 0.14477676944807172, 'wall_seconds': 59.0}
+{'update': 3250, 'train_loss_running': 0.13953363058471588, 'internal_val_loss': 0.12588334662774414, 'wall_seconds': 62.6}
+{'update': 3500, 'train_loss_running': 0.12274222487752559, 'internal_val_loss': 0.11389723001864918, 'wall_seconds': 66.2}
+{'update': 3750, 'train_loss_running': 0.11360672289645299, 'internal_val_loss': 0.1194390962635608, 'wall_seconds': 69.7}
+{'update': 4000, 'train_loss_running': 0.1064331972047221, 'internal_val_loss': 0.11958975450487055, 'wall_seconds': 73.8}
+{'update': 4250, 'train_loss_running': 0.09856680955656338, 'internal_val_loss': 0.1375855893047788, 'wall_seconds': 79.7}
+{'update': 4500, 'train_loss_running': 0.09020139484107495, 'internal_val_loss': 0.13445815800591127, 'wall_seconds': 83.1}
+{'update': 4750, 'train_loss_running': 0.09065475443046307, 'internal_val_loss': 0.1669117854581329, 'wall_seconds': 87.0}
+{'update': 5000, 'train_loss_running': 0.08021268970542587, 'internal_val_loss': 0.14537988299822532, 'wall_seconds': 90.1}
+{'update': 5250, 'train_loss_running': 0.07061311462754384, 'internal_val_loss': 0.15032652981595643, 'wall_seconds': 93.4}
+{'update': 5500, 'train_loss_running': 0.07868139692931436, 'internal_val_loss': 0.15526123726822175, 'wall_seconds': 97.6}
+{'update': 5750, 'train_loss_running': 0.07936716146406252, 'internal_val_loss': 0.15898554415948557, 'wall_seconds': 101.6}
+{'update': 6000, 'train_loss_running': 0.06011654067202471, 'internal_val_loss': 0.1538792948857391, 'wall_seconds': 109.5}
+{'update': 6250, 'train_loss_running': 0.06540764016285538, 'internal_val_loss': 0.18184672006030092, 'wall_seconds': 113.1}
+{'update': 6500, 'train_loss_running': 0.060742070116568354, 'internal_val_loss': 0.1722521859858381, 'wall_seconds': 125.9}
+{'update': 6750, 'train_loss_running': 0.05919121877127327, 'internal_val_loss': 0.16880957527380241, 'wall_seconds': 132.5}
+{'update': 7000, 'train_loss_running': 0.06407335254491772, 'internal_val_loss': 0.1586037263837888, 'wall_seconds': 141.9}
+{'update': 7250, 'train_loss_running': 0.0510386098268209, 'internal_val_loss': 0.18419986850533046, 'wall_seconds': 146.5}
+{'update': 7500, 'train_loss_running': 0.05115139189327601, 'internal_val_loss': 0.15211962384024733, 'wall_seconds': 153.8}
+{'update': 7750, 'train_loss_running': 0.051331881266785784, 'internal_val_loss': 0.15068206155934094, 'wall_seconds': 157.8}
+{'update': 8000, 'train_loss_running': 0.04028139964945149, 'internal_val_loss': 0.1753267491840872, 'wall_seconds': 162.1}
+{'update': 8250, 'train_loss_running': 0.03969633302290458, 'internal_val_loss': 0.19646343364167893, 'wall_seconds': 169.1}
+{'update': 8500, 'train_loss_running': 0.050099808791361285, 'internal_val_loss': 0.14398988509518013, 'wall_seconds': 176.3}
+{'update': 8750, 'train_loss_running': 0.0347128477311926, 'internal_val_loss': 0.14406728463884638, 'wall_seconds': 185.3}
+{'update': 9000, 'train_loss_running': 0.03517008964726119, 'internal_val_loss': 0.13370622735033466, 'wall_seconds': 189.9}
+{'update': 9250, 'train_loss_running': 0.03740848815569189, 'internal_val_loss': 0.1342119888153352, 'wall_seconds': 196.0}
+{'update': 9500, 'train_loss_running': 0.040020456711528825, 'internal_val_loss': 0.15219463812791856, 'wall_seconds': 199.9}
+{'update': 9750, 'train_loss_running': 0.03178428084857296, 'internal_val_loss': 0.14903113408537025, 'wall_seconds': 207.2}
+{'update': 10000, 'train_loss_running': 0.027594348414277194, 'internal_val_loss': 0.1374476677983215, 'wall_seconds': 215.5}
+{
+ "fold": "fold_3",
+ "seed": 42,
+ "inputs_sha256": "ed1da94c2c82388e81f00ae6efef8960811b39048c297b5041920a0c12d77097",
+ "max_updates": 10000,
+ "eval_every": 250,
+ "lr": 0.001,
+ "fit_conditions": 324,
+ "internal_val_conditions": 57,
+ "internal_val_rule": "sha256(group) % 6 == 0 among training-fold groups",
+ "selected_update": 2500,
+ "selected_internal_val_loss": 0.11365707416348812,
+ "final_internal_val_loss": 0.1374476677983215,
+ "best_in_last_quarter": false,
+ "outer_fold_used": false,
+ "checkpoint_sha256": "d41e6580c3eae3768d6bfc151649e2ac7219b18b895f6148b0cae391b2a4b220",
+ "targets": "species RMS: sqrt(mean_f rms_f^2); species max: max_f max_f (one representative per family)"
+}

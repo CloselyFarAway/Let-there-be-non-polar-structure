@@ -1,0 +1,797 @@
+test_every_record_accounted_and_loader_accepts (test_audit_ricci_membership.RicciMembershipAudit.test_every_record_accounted_and_loader_accepts) ... ok
+test_per_fold_membership (test_audit_ricci_membership.RicciMembershipAudit.test_per_fold_membership) ... ok
+test_reasons (test_audit_ricci_membership.RicciMembershipAudit.test_reasons) ... ok
+test_duplicate_conflicts (test_audit_source_overlap.SourceOverlapTests.test_duplicate_conflicts) ... ok
+test_normalization (test_audit_source_overlap.SourceOverlapTests.test_normalization) ... ok
+test_overlap_policy (test_audit_source_overlap.SourceOverlapTests.test_overlap_policy) ... ok
+test_candidates (test_bcs.BCSTests.test_candidates) ... ok
+test_ideal (test_bcs.BCSTests.test_ideal) ... ok
+test_mysuper_payload (test_bcs.BCSTests.test_mysuper_payload) ... ok
+test_numeric_matrix_fields (test_bcs.BCSTests.test_numeric_matrix_fields) ... ok
+test_transform_free_origin (test_bcs.BCSTests.test_transform_free_origin) ... ok
+test_unknown_page (test_bcs.BCSTests.test_unknown_page) ... ok
+test_hexagonal_metric_and_orbit_counts (test_bcs_geometry.GeometryTests.test_hexagonal_metric_and_orbit_counts) ... ok
+test_overlap_is_not_repaired_by_deletion (test_bcs_geometry.GeometryTests.test_overlap_is_not_repaired_by_deletion) ... ok
+test_evaluate_validity_recovery_and_keys (test_campaign_metrics.CrystalTests.test_evaluate_validity_recovery_and_keys) ... D:\venvs\data\Lib\site-packages\spglib\spg.py:438: DeprecationWarning: Set OLD_ERROR_HANDLING to false and catch the errors directly.
+  _set_no_error(_throw)
+ok
+test_geometry_overlap_and_uniqueness (test_campaign_metrics.CrystalTests.test_geometry_overlap_and_uniqueness) ... ok
+test_nonpolar_is_not_centrosymmetric (test_campaign_metrics.CrystalTests.test_nonpolar_is_not_centrosymmetric) ... ok
+test_continuity_and_bootstrap (test_campaign_metrics.SkillTests.test_continuity_and_bootstrap) ... ok
+test_definitions_and_identity (test_campaign_metrics.SkillTests.test_definitions_and_identity) ... ok
+test_failed_candidates_are_reported_not_scored (test_campaign_metrics.SkillTests.test_failed_candidates_are_reported_not_scored) ... ok
+test_scale_duplication_and_near_zero (test_campaign_metrics.SkillTests.test_scale_duplication_and_near_zero) ... ok
+test_states_do_not_change_draws_and_n0_is_single (test_campaign_metrics.StateCaptureTests.test_states_do_not_change_draws_and_n0_is_single) ... ok
+test_historical_alias_and_external_partition (test_data_index.IndexTests.test_historical_alias_and_external_partition) ... ok
+test_merged_parent_id_keeps_archive_match (test_data_index.IndexTests.test_merged_parent_id_keeps_archive_match) ... ok
+test_parent_aliases_and_row_specific_records (test_data_index.IndexTests.test_parent_aliases_and_row_specific_records) ... ok
+test_row_specific_alias_applies_to_that_row_only (test_data_index.IndexTests.test_row_specific_alias_applies_to_that_row_only) ... ok
+test_missing_structure_is_reported_not_written (test_data_index.StoreTests.test_missing_structure_is_reported_not_written) ... ok
+test_diagnostics (test_direction_flow.DirectionFlowTests.test_diagnostics) ... ok
+test_direction_loss (test_direction_flow.DirectionFlowTests.test_direction_loss) ... D:\workspace\Let-there-be-non-polar-structure\tests\test_direction_flow.py:24: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  self.assertAlmostEqual(float(loss),1.,places=6)
+ok
+test_rollout_matches_sample_and_backpropagates (test_direction_flow.DirectionFlowTests.test_rollout_matches_sample_and_backpropagates) ... ok
+test_zero_weights_preserve_baseline (test_direction_flow.DirectionFlowTests.test_zero_weights_preserve_baseline) ... ok
+test_contrast_weights_sum_to_zero (test_extension_direction_analysis.ContrastTest.test_contrast_weights_sum_to_zero) ... ok
+test_group_mismatch_raises (test_extension_direction_analysis.ContrastTest.test_group_mismatch_raises) ... ok
+test_mean_metric_and_interaction (test_extension_direction_analysis.ContrastTest.test_mean_metric_and_interaction) ... ok
+test_ratio_metric_recomputed_per_arm (test_extension_direction_analysis.ContrastTest.test_ratio_metric_recomputed_per_arm) ... ok
+test_unmatched_or_missing_units_are_dropped (test_extension_direction_analysis.ContrastTest.test_unmatched_or_missing_units_are_dropped) ... ok
+test_expected_generation_counts (test_extension_direction_analysis.NamesTest.test_expected_generation_counts) ... ok
+test_parse_run_dir (test_extension_direction_analysis.NamesTest.test_parse_run_dir) ... ok
+test_bias_dispersion_decomposition (test_extension_direction_analysis.OracleTest.test_bias_dispersion_decomposition) ... ok
+test_oracle_bounds_actual_skill (test_extension_direction_analysis.OracleTest.test_oracle_bounds_actual_skill) ... ok
+test_oracle_definition (test_extension_direction_analysis.OracleTest.test_oracle_definition) ... ok
+test_ratio_value_supports (test_extension_direction_analysis.RatioTest.test_ratio_value_supports) ... ok
+test_epoch_shuffle_exposure (test_extension_training_analysis.ExposureTest.test_epoch_shuffle_exposure) ... ok
+test_budget_and_component_errors (test_extension_training_analysis.HistoryTest.test_budget_and_component_errors) ... ok
+test_exact_and_partial_epochs (test_extension_training_analysis.HistoryTest.test_exact_and_partial_epochs) ... ok
+test_float32_rounding_tolerated (test_extension_training_analysis.HistoryTest.test_float32_rounding_tolerated) ... ok
+test_54_conditions_and_pbs_index (test_extension_training_analysis.MatrixTest.test_54_conditions_and_pbs_index) ... ok
+test_config_mismatch_detected (test_extension_training_analysis.MatrixTest.test_config_mismatch_detected) ... ok
+test_expected_config_by_arm (test_extension_training_analysis.MatrixTest.test_expected_config_by_arm) ... ok
+test_band (test_extension_training_analysis.SchedulerTest.test_band) ... ok
+test_parse_qstat_wrapped_lines (test_extension_training_analysis.SchedulerTest.test_parse_qstat_wrapped_lines) ... ok
+test_parse_time (test_extension_training_analysis.SchedulerTest.test_parse_time) ... ok
+test_endpoint_identity (test_final_campaign_analysis.FinalCampaignAnalysis.test_endpoint_identity) ... ok
+test_flags (test_final_campaign_analysis.FinalCampaignAnalysis.test_flags) ... ok
+test_lattice_roundtrip (test_final_campaign_analysis.FinalCampaignAnalysis.test_lattice_roundtrip) ... ok
+test_paired_clusters (test_final_campaign_analysis.FinalCampaignAnalysis.test_paired_clusters) ... ok
+test_ros_distinct_support (test_final_campaign_analysis.FinalCampaignAnalysis.test_ros_distinct_support) ... ok
+test_run_identity (test_final_campaign_analysis.FinalCampaignAnalysis.test_run_identity) ... ok
+test_audit_partition_selection (test_flow_specification.SpecificationTests.test_audit_partition_selection) ... ok
+test_audit_smoke_and_no_parameter_update (test_flow_specification.SpecificationTests.test_audit_smoke_and_no_parameter_update) ... ok
+test_covariance_and_conditional_derivative (test_flow_specification.SpecificationTests.test_covariance_and_conditional_derivative) ... ok
+test_instantaneous_euler_partition (test_flow_specification.SpecificationTests.test_instantaneous_euler_partition) ... ok
+test_legacy_euler_exact (test_flow_specification.SpecificationTests.test_legacy_euler_exact) ... ok
+test_metric_basis_and_lattice (test_flow_specification.SpecificationTests.test_metric_basis_and_lattice) ... ok
+test_nonlinear_attribution_initial_and_projection (test_flow_specification.SpecificationTests.test_nonlinear_attribution_initial_and_projection) ... ok
+test_oracle_contraction_and_solver_order (test_flow_specification.SpecificationTests.test_oracle_contraction_and_solver_order) ... ok
+test_representation_translation_permutation_rotation (test_flow_specification.SpecificationTests.test_representation_translation_permutation_rotation) ... ok
+test_velocity_decomposition (test_flow_specification.SpecificationTests.test_velocity_decomposition) ... ok
+test_diagnostics_do_not_change_baseline_loss (test_generation_selection.GenerationSelectionTests.test_diagnostics_do_not_change_baseline_loss) ... ok
+test_fixed_seeds_and_no_parameter_update (test_generation_selection.GenerationSelectionTests.test_fixed_seeds_and_no_parameter_update) ... ok
+test_guardrails_and_ties (test_generation_selection.GenerationSelectionTests.test_guardrails_and_ties) ... ok
+test_stationary_and_negligible_reference (test_generation_selection.GenerationSelectionTests.test_stationary_and_negligible_reference) ... ok
+test_argument_exclusivity (test_grouped_folds.GroupedFoldTests.test_argument_exclusivity) ... usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: --fold-manifest, --fold and --fold-model must be supplied together
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: fixed-budget mode excludes --split/--cohort/--overfit and generation selection
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: fixed-budget mode is restricted to the V1 Uniform-1 objective
+ok
+test_bounds_lower_inclusive_upper_exclusive (test_grouped_folds.GroupedFoldTests.test_bounds_lower_inclusive_upper_exclusive) ... ok
+test_cohorts_exclude_outer_and_historical_test (test_grouped_folds.GroupedFoldTests.test_cohorts_exclude_outer_and_historical_test) ... ok
+test_fixed_budget_equals_plain_training_loop (test_grouped_folds.GroupedFoldTests.test_fixed_budget_equals_plain_training_loop) ... ok
+test_fixed_budget_never_touches_outer_or_test (test_grouped_folds.GroupedFoldTests.test_fixed_budget_never_touches_outer_or_test) ... ok
+test_fixture_dmax (test_grouped_folds.GroupedFoldTests.test_fixture_dmax) ... ok
+test_invalid_membership_is_rejected (test_grouped_folds.GroupedFoldTests.test_invalid_membership_is_rejected) ... ok
+test_1d_two_modes (test_multimodal.AnalyticalToyTest.test_1d_two_modes) ... ok
+test_3d_coordinates (test_multimodal.AnalyticalToyTest.test_3d_coordinates) ... ok
+test_6d_symmetric_strain (test_multimodal.AnalyticalToyTest.test_6d_symmetric_strain) ... ok
+test_exact_conditional_tangent (test_multimodal.AnalyticalToyTest.test_exact_conditional_tangent) ... ok
+test_monotone_transport_quantile (test_multimodal.AnalyticalToyTest.test_monotone_transport_quantile)
+1D deterministic flow is monotone: mode boundary = source quantile at the weight. ... ok
+test_posterior_velocity_is_conditional_mean (test_multimodal.AnalyticalToyTest.test_posterior_velocity_is_conditional_mean)
+v*(x,t) equals the Monte-Carlo mean of the conditional tangent near x. ... ok
+test_solver_convergence (test_multimodal.AnalyticalToyTest.test_solver_convergence) ... ok
+test_descriptor_uses_no_reference_geometry (test_multimodal.DescriptorTest.test_descriptor_uses_no_reference_geometry)
+Same polar input + same H -> identical descriptor for different parent geometries. ... ok
+test_losses_and_rollout_all_arms (test_multimodal.ModelTest.test_losses_and_rollout_all_arms) ... ok
+test_m3_requires_descriptor (test_multimodal.ModelTest.test_m3_requires_descriptor) ... ok
+test_magnitude_targets (test_multimodal.ModelTest.test_magnitude_targets) ... ok
+test_target_reconstruction (test_multimodal.ModelTest.test_target_reconstruction)
+polar + U and deform(lattice, E) reproduce the endpoint used to build (U, E). ... ok
+test_empirical_sampler (test_multimodal.SamplerTest.test_empirical_sampler) ... ok
+test_probabilities (test_multimodal.SamplerTest.test_probabilities) ... ok
+test_basis_orthonormal_symmetric (test_multimodal.StrainAndNoiseTest.test_basis_orthonormal_symmetric) ... ok
+test_coordinate_noise_covariance_and_independence (test_multimodal.StrainAndNoiseTest.test_coordinate_noise_covariance_and_independence) ... ok
+test_strain_noise_covariance (test_multimodal.StrainAndNoiseTest.test_strain_noise_covariance) ... ok
+test_strain_scale_uniform_condition_then_family (test_multimodal.StrainAndNoiseTest.test_strain_scale_uniform_condition_then_family) ... ok
+test_decomposition_matches_monte_carlo (test_multimodal_audit.AnalyticVelocity.test_decomposition_matches_monte_carlo) ... ok
+test_deterministic_strain_reveals_family (test_multimodal_audit.AnalyticVelocity.test_deterministic_strain_reveals_family) ... ok
+test_equal_strain_families_mix_by_coordinates (test_multimodal_audit.AnalyticVelocity.test_equal_strain_families_mix_by_coordinates) ... ok
+test_m2_strain_noise_makes_early_time_ambiguous (test_multimodal_audit.AnalyticVelocity.test_m2_strain_noise_makes_early_time_ambiguous) ... ok
+test_m3_restricts_to_conditioned_descriptor (test_multimodal_audit.AnalyticVelocity.test_m3_restricts_to_conditioned_descriptor) ... ok
+test_single_reference_optimal_equals_tangent (test_multimodal_audit.AnalyticVelocity.test_single_reference_optimal_equals_tangent) ... ok
+test_conditions_share_standard_normal_draw (test_noise_study.NoiseStudyTests.test_conditions_share_standard_normal_draw) ... ok
+test_endpoint_metrics_identity_and_invariance (test_noise_study.NoiseStudyTests.test_endpoint_metrics_identity_and_invariance) ... ok
+test_moments_closed_form_and_monte_carlo (test_noise_study.NoiseStudyTests.test_moments_closed_form_and_monte_carlo) ... ok
+test_n2_reproduces_generation_selection (test_noise_study.NoiseStudyTests.test_n2_reproduces_generation_selection) ... ok
+test_cubic_parent_verified (test_parent_verifier.ParentVerifierTest.test_cubic_parent_verified) ... ok
+test_failures (test_parent_verifier.ParentVerifierTest.test_failures) ... ok
+test_families_variants_and_subgroup (test_parent_verifier.ParentVerifierTest.test_families_variants_and_subgroup) ... ok
+test_gauge_images (test_parent_verifier.ParentVerifierTest.test_gauge_images) ... ok
+test_noise_rms_matches_centered_covariance (test_parent_verifier.ParentVerifierTest.test_noise_rms_matches_centered_covariance) ... ok
+test_parent_ops_not_lost_in_hexagonal_supercell (test_parent_verifier.ParentVerifierTest.test_parent_ops_not_lost_in_hexagonal_supercell) ... ok
+test_relate_shift_along_polar_axis (test_parent_verifier.ParentVerifierTest.test_relate_shift_along_polar_axis) ... ok
+test_source_correspondence_keeps_unwrapped_frames (test_parent_verifier.ParentVerifierTest.test_source_correspondence_keeps_unwrapped_frames) ... ok
+test_structure_hash_order_sensitive (test_parent_verifier.ParentVerifierTest.test_structure_hash_order_sensitive) ... ok
+test_unique_operations_modulo_lattice (test_parent_verifier.ParentVerifierTest.test_unique_operations_modulo_lattice) ... ok
+test_original_order_and_dedup (test_prepare_trajectories.PrepareTrajectoriesTests.test_original_order_and_dedup) ... ok
+test_exact_name_mapping_no_order_assumption (test_ricci_roles.RicciRoleTests.test_exact_name_mapping_no_order_assumption) ... ok
+test_metric_orientation (test_ricci_roles.RicciRoleTests.test_metric_orientation) ... ok
+test_verified_ricci_labels (test_ricci_roles.RicciRoleTests.test_verified_ricci_labels) ... ok
+test_expected_sg (test_smidt_audit.SmidtAuditTests.test_expected_sg) ... ok
+test_read_only_audit (test_smidt_audit.SmidtAuditTests.test_read_only_audit) ... ok
+test_forward_backward (test_stage1.Stage1Tests.test_forward_backward) ... ok
+test_invariances (test_stage1.Stage1Tests.test_invariances) ... ok
+test_multihead_assignment (test_stage1.Stage1Tests.test_multihead_assignment) ... ok
+test_noise (test_stage1.Stage1Tests.test_noise) ... ok
+test_strain_cap (test_stage1.Stage1Tests.test_strain_cap) ... ok
+test_validation (test_stage1.Stage1Tests.test_validation) ... ok
+test_frame_and_derivative (test_stage1_flow.FlowTests.test_frame_and_derivative) ... ok
+test_noise_target_and_loss (test_stage1_flow.FlowTests.test_noise_target_and_loss) ... ok
+test_sample_constraints (test_stage1_flow.FlowTests.test_sample_constraints) ... ok
+test_distortion_matches_model_metric (test_stage1_pilot.PilotTests.test_distortion_matches_model_metric) ... ok
+test_eval_metrics_keep_failed_denominator (test_stage1_pilot.PilotTests.test_eval_metrics_keep_failed_denominator) ... ok
+test_source_join (test_stage1_pilot.PilotTests.test_source_join) ... ok
+test_split_no_formula_or_alias_leakage (test_stage1_pilot.PilotTests.test_split_no_formula_or_alias_leakage) ... ok
+test_argument_rules (test_training_expansion.ExpansionTests.test_argument_rules) ... usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: --max-updates replaces --epochs
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: invalid count
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: --max-updates and expansion membership require fixed-budget mode
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: --expansion-membership and --expansion-paths must be supplied together
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: expansion membership extends the full cohort D only
+ok
+test_expanded_training_and_matched_initialisation (test_training_expansion.ExpansionTests.test_expanded_training_and_matched_initialisation) ... ok
+test_invalid_expansion_is_rejected (test_training_expansion.ExpansionTests.test_invalid_expansion_is_rejected) ... usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: expansion membership extra_paths_sha256 does not match
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: expansion membership fold_manifest_sha256 does not match
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: expansion membership is not valid for path kind linear
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: expansion membership does not account for every extra record
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: every exclusion needs a unique path ID and a reason
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: expansion training membership is duplicated or also excluded
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: expansion path r3 overlaps the outer fold or historical test
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: expansion membership has no entry for fold_2
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: unknown expansion membership schema
+ok
+test_linear_path_is_used (test_training_expansion.ExpansionTests.test_linear_path_is_used) ... ok
+test_partial_final_epoch (test_training_expansion.ExpansionTests.test_partial_final_epoch) ... ok
+test_polar_id_overlap_and_id_collision_are_rejected (test_training_expansion.ExpansionTests.test_polar_id_overlap_and_id_collision_are_rejected) ... usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: expansion path r4 overlaps the outer fold or historical test
+usage: train_flow [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                  [--time-sampling {uniform,stratified}]
+                  [--time-samples TIME_SAMPLES] [--split SPLIT]
+                  [--cohort {dmax_010,dmax_030,smooth_all}]
+                  [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                  [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                  [--layers LAYERS] [--frequencies FREQUENCIES]
+                  [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                  [--sigma-min SIGMA_MIN] [--path-kind {archive,linear}]
+                  [--prior-kind {species,uniform}]
+                  [--lattice-weight LATTICE_WEIGHT]
+                  [--magnitude-weight MAGNITUDE_WEIGHT]
+                  [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                  [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                  [--direction-weight DIRECTION_WEIGHT]
+                  [--rollout-steps ROLLOUT_STEPS]
+                  [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                  [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                  [--generation-every GENERATION_EVERY]
+                  [--generation-baseline GENERATION_BASELINE]
+                  [--generation-candidates GENERATION_CANDIDATES]
+                  [--generation-steps GENERATION_STEPS]
+                  [--generation-seed GENERATION_SEED]
+                  [--generation-cap-factor GENERATION_CAP_FACTOR]
+                  [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                  [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                  [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                  [--fold-manifest FOLD_MANIFEST]
+                  [--fold {fold_1,fold_2,fold_3}] [--fold-model {A,B,C,D}]
+                  [--max-updates MAX_UPDATES]
+                  [--expansion-membership EXPANSION_MEMBERSHIP]
+                  [--expansion-paths EXPANSION_PATHS]
+train_flow: error: extra path IDs collide with base path IDs
+ok
+test_whole_epoch_budget_equals_epoch_mode (test_training_expansion.ExpansionTests.test_whole_epoch_budget_equals_epoch_mode) ... ok
+test_average_gradient_one_update (test_trajectory_update.TrajectoryUpdateTests.test_average_gradient_one_update) ... ok
+test_sampling_and_legacy_rng (test_trajectory_update.TrajectoryUpdateTests.test_sampling_and_legacy_rng) ... ok
+test_split_and_distortion_boundaries (test_trajectory_update.TrajectoryUpdateTests.test_split_and_distortion_boundaries) ... ok
+test_target_consistency_at_all_knots (test_trajectory_update.TrajectoryUpdateTests.test_target_consistency_at_all_knots) ... ok
+test_alpha_zero_gives_zero_noise (test_verify_generation_draws.StandardNormalTest.test_alpha_zero_gives_zero_noise) ... ok
+test_block_is_the_one_noise_draw_scales (test_verify_generation_draws.StandardNormalTest.test_block_is_the_one_noise_draw_scales) ... ok
+test_same_block_for_every_condition_and_model (test_verify_generation_draws.StandardNormalTest.test_same_block_for_every_condition_and_model) ... ok
+test_embedding_detects_site_violation (test_verify_ricci_pairs.VerifyRicciPairs.test_embedding_detects_site_violation) ... ok
+test_reference_without_polar_symmetry_is_held (test_verify_ricci_pairs.VerifyRicciPairs.test_reference_without_polar_symmetry_is_held) ... ok
+test_strain_cap_and_polarity (test_verify_ricci_pairs.VerifyRicciPairs.test_strain_cap_and_polarity) ... ok
+test_strain_roundtrip (test_verify_ricci_pairs.VerifyRicciPairs.test_strain_roundtrip) ... ok
+test_trajectory_record_loads_as_linear_path (test_verify_ricci_pairs.VerifyRicciPairs.test_trajectory_record_loads_as_linear_path) ... ok
+test_valid_pair_passes_all_checks (test_verify_ricci_pairs.VerifyRicciPairs.test_valid_pair_passes_all_checks) ... ok
+
+----------------------------------------------------------------------
+Ran 156 tests in 55.299s
+
+OK
