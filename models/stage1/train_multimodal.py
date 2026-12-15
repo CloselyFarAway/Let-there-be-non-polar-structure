@@ -159,6 +159,36 @@ def train_flow(a):
     gen = torch.Generator().manual_seed(a.seed)
     a.out.mkdir(parents=True, exist_ok=False)
     exposure, hist, run = {}, [], []
+    marks = sorted(set(a.checkpoint_at or ()))
+    if marks and (marks[0] < 1 or marks[-1] >= a.max_updates):
+        raise SystemExit('--checkpoint-at must lie in [1, max_updates)')
+
+    def write(out, step, extra=None):
+        out.mkdir(parents=True, exist_ok=True)
+        torch.save(dict(model=model.state_dict(), arm=a.arm, config=dict(hidden=a.hidden, layers=a.layers,
+                                                                          frequencies=a.frequencies, descriptor_dim=d_g,
+                                                                          site_dim=d_s),
+                        sigma_e=sigma_e, estimator_sha256=sha(a.estimator), seed=a.seed, fold=a.fold), out / 'last.pt')
+        with (out / 'history.csv').open('w', newline='') as fh:
+            w = csv.DictWriter(fh, fieldnames=list(hist[0]), lineterminator='\n')
+            w.writeheader()
+            w.writerows(hist)
+        per_cond = {}
+        for k, v in exposure.items():
+            cid = k.split('|')[0]
+            per_cond[cid] = per_cond.get(cid, 0) + v
+        cfg = dict(arm=a.arm, fold=a.fold, seed=a.seed, max_updates=step, lr=a.lr, train_conditions=len(train),
+                   train_families=sum(len(c['families']) for c in train), subset=str(a.subset) if a.subset else None,
+                   estimator_sha256=sha(a.estimator), inputs_sha256=sha(a.inputs), sigma_e=sigma_e,
+                   alpha=mm.ALPHA, floor=mm.FLOOR, initial_parameters_sha256=init,
+                   objective='V1 velocity regression, uniform t, endpoint-linear, independent coupling; no extra losses',
+                   sampling='uniform condition, then uniform family' if a.arm != 'M0' else 'uniform condition, frozen M0 reference',
+                   outer_fold_used=False, **(extra or {}))
+        (out / 'run_config.json').write_text(json.dumps(cfg, indent=1), encoding='utf-8')
+        (out / 'exposure.json').write_text(json.dumps(dict(per_condition=dict(sorted(per_cond.items())),
+                                                           per_family=dict(sorted(exposure.items()))), indent=1),
+                                           encoding='utf-8')
+        return cfg
     start = time.time()
     for step in range(1, a.max_updates + 1):
         c = rng.choice(train)
@@ -179,29 +209,11 @@ def train_flow(a):
             m = np.mean(run, axis=0)
             hist.append(dict(update=step, loss=m[0], coordinate=m[1], strain=m[2], wall_seconds=round(time.time() - start, 1)))
             run = []
-    torch.save(dict(model=model.state_dict(), arm=a.arm, config=dict(hidden=a.hidden, layers=a.layers,
-                                                                      frequencies=a.frequencies, descriptor_dim=d_g,
-                                                                      site_dim=d_s),
-                    sigma_e=sigma_e, estimator_sha256=sha(a.estimator), seed=a.seed, fold=a.fold), a.out / 'last.pt')
-    with (a.out / 'history.csv').open('w', newline='') as fh:
-        w = csv.DictWriter(fh, fieldnames=list(hist[0]), lineterminator='\n')
-        w.writeheader()
-        w.writerows(hist)
-    per_cond = {}
-    for k, v in exposure.items():
-        cid = k.split('|')[0]
-        per_cond[cid] = per_cond.get(cid, 0) + v
-    cfg = dict(arm=a.arm, fold=a.fold, seed=a.seed, max_updates=a.max_updates, lr=a.lr, train_conditions=len(train),
-               train_families=sum(len(c['families']) for c in train), subset=str(a.subset) if a.subset else None,
-               estimator_sha256=sha(a.estimator), inputs_sha256=sha(a.inputs), sigma_e=sigma_e,
-               alpha=mm.ALPHA, floor=mm.FLOOR, initial_parameters_sha256=init,
-               objective='V1 velocity regression, uniform t, endpoint-linear, independent coupling; no extra losses',
-               sampling='uniform condition, then uniform family' if a.arm != 'M0' else 'uniform condition, frozen M0 reference',
-               outer_fold_used=False)
-    (a.out / 'run_config.json').write_text(json.dumps(cfg, indent=1), encoding='utf-8')
-    (a.out / 'exposure.json').write_text(json.dumps(dict(per_condition=dict(sorted(per_cond.items())),
-                                                         per_family=dict(sorted(exposure.items()))), indent=1),
-                                         encoding='utf-8')
+        if step in marks:
+            # snapshot of the same run (no optimizer state; training continues unchanged)
+            write(a.out / 'checkpoints' / f'update_{step:05d}', step,
+                  dict(checkpoint_of_run=str(a.out), run_max_updates=a.max_updates))
+    cfg = write(a.out, a.max_updates)
     print(json.dumps(dict(cfg, first=hist[0], last=hist[-1]), indent=1))
 
 
@@ -313,6 +325,8 @@ def main():
     f.add_argument('--seed', type=int, default=42)
     f.add_argument('--subset', type=Path)
     f.add_argument('--log-every', type=int, default=25)
+    f.add_argument('--checkpoint-at', type=int, nargs='+',
+                   help='opt-in: also write checkpoints/update_NNNNN/ snapshots at these updates (< max-updates)')
     i = sub.choices['infer']
     i.add_argument('--runs', type=Path, nargs='+', required=True)
     i.add_argument('--estimator', type=Path, required=True)

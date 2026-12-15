@@ -35,10 +35,14 @@ def main():
         gauges = pv.polar_permutations(pv.cell_operations(ps, pv.PRIMARY), species, frac, L)
         ch = np.linalg.cholesky(L @ L.T)
         Q = np.linalg.solve(ch, L)
+        # since the 2026-12-15 fix, polar_permutations returns the strain-frame rotation; the legacy lab-frame
+        # rotation L^-1 W^T L is rebuilt here so 'residual_current' keeps meaning the pre-fix formula
+        labs = [np.linalg.inv(L) @ w.T @ L for _, w, _ in gauges]
         for f in c['families']:
             e = np.asarray(f['e'], float)
-            cur = max((np.linalg.norm(rot.T @ e @ rot - e) for _, _, rot in gauges), default=0.)
-            fix = max((np.linalg.norm((Q @ rot @ Q.T).T @ e @ (Q @ rot @ Q.T) - e) for _, _, rot in gauges), default=0.)
+            cur = max((np.linalg.norm(r.T @ e @ r - e) for r in labs), default=0.)
+            u = np.asarray(f['u'], float)
+            fix = max((np.linalg.norm(pv.apply_gauge(u, e, p, w, rot)[1] - e) for p, w, rot in gauges), default=0.)
             rows.append(dict(condition=c['polar_condition_id'], family=f['family_id'], category=f['category'],
                              fold=c['fold'], gauges=len(gauges), lattice_is_cholesky_oriented=bool(np.allclose(Q, np.eye(3), atol=1e-8)),
                              strain_norm=float(np.linalg.norm(e)), residual_current=float(cur), residual_frame_consistent=float(fix)))

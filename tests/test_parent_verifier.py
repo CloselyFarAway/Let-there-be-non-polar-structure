@@ -113,6 +113,32 @@ class ParentVerifierTest(unittest.TestCase):
         self.assertLess(best['joint_gamma_1'], 1e-12)
         self.assertGreaterEqual(raw['joint_gamma_1'], best['joint_gamma_1'])
 
+    def test_gauge_identity_non_cholesky_lattice(self):
+        """A verified reference is its own gauge image when the polar lattice is not Cholesky-oriented (audit D7)."""
+        th = .7
+        r = np.array([[np.cos(th), -np.sin(th), 0], [np.sin(th), np.cos(th), 0], [0, 0, 1.]]) @ \
+            np.array([[1, 0, 0], [0, np.cos(.4), -np.sin(.4)], [0, np.sin(.4), np.cos(.4)]])
+
+        def rotated(s):
+            return Structure(Lattice(s.lattice.matrix @ r), s.species, s.frac_coords)
+        rec = {}
+        arr = pv.verify_pair(rotated(self.polar), rotated(perovskite(4.02, 4.02)), rec)
+        lat0, frac0 = np.asarray(arr['lattice'][0]), np.asarray(arr['frac'][0])
+        q = np.linalg.solve(np.linalg.cholesky(lat0 @ lat0.T), lat0)
+        self.assertGreater(np.abs(q - np.eye(3)).max(), .1)               # really non-Cholesky
+        gauges = pv.polar_permutations(arr['polar_ops'], arr['species'], frac0, lat0)
+        self.assertEqual(len(gauges), 8)
+        u, e = np.asarray(arr['u']), np.asarray(arr['e'])
+        self.assertGreater(np.linalg.norm(e), 1e-3)
+        lab_fail = 0.
+        for perm, w_rot, rot in gauges:
+            gu, ge = pv.apply_gauge(u, e, perm, w_rot, rot)
+            self.assertLess(np.abs(pv._wrap(gu - u)).max(), 1e-9)
+            self.assertLess(np.linalg.norm(ge - e), 1e-9)
+            lab = np.linalg.inv(lat0) @ w_rot.T @ lat0                       # legacy lab-frame rotation
+            lab_fail = max(lab_fail, float(np.linalg.norm(lab.T @ e @ lab - e)))
+        self.assertGreater(lab_fail, 1e-4)                                  # the old formula fails here
+
     def test_noise_rms_matches_centered_covariance(self):
         import torch
         from models.stage1.deformation_metric import centered_covariance

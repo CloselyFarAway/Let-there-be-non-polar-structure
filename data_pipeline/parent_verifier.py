@@ -422,9 +422,15 @@ def relate(h1, h2, polar_ops, relation='equal'):
 
 
 def polar_permutations(polar_ops, species, frac0, lat0, tol=PERM_TOL):
-    """Site permutation and Cartesian rotation induced by each polar op on the polar input."""
+    """Site permutation and strain-frame rotation induced by each polar op on the polar input.
+
+    The third element is the rotation in the Cholesky frame of the polar metric, the frame
+    in which strain E is defined (lattice.deform: L = c Q, deformed = c expm(E) Q). With
+    c = chol(L L^T) it is R_c = c^-1 W^T c = Q (L^-1 W^T L) Q^T, Q = c^-1 L; before the
+    2026-12-15 fix this was the lab-frame rotation L^-1 W^T L (wrong for Q != I, audit D7).
+    """
     out = []
-    lat_inv = np.linalg.inv(lat0)
+    chol = np.linalg.cholesky(lat0 @ lat0.T)
     for w_rot, w_tr in polar_ops:
         image = frac0 @ w_rot.T + w_tr
         perm = np.full(len(frac0), -1)
@@ -439,15 +445,28 @@ def polar_permutations(polar_ops, species, frac0, lat0, tol=PERM_TOL):
             perm[i] = j
         if perm is None or len(set(perm.tolist())) != len(perm):
             continue
-        rot = lat_inv @ w_rot.T @ lat0   # row-vector Cartesian: x_cart' = x_cart @ rot
+        rot = np.linalg.solve(chol, w_rot.T @ chol)   # row-vector rotation in the Cholesky (strain) frame
         out.append((perm, w_rot, rot))
     return out
 
 
+def _sym_fn(m, fn):
+    values, vectors = np.linalg.eigh((m + m.T) / 2)
+    return (vectors * fn(values)) @ vectors.T
+
+
 def apply_gauge(u, e, perm, w_rot, rot):
+    """Gauge image of (u, e) under a polar operation (W, w) with strain-frame rot = c^-1 W^T c.
+
+    Coordinates: U_perm(i) = W U_i (fractional, row vectors). Strain: the relabelled parent
+    metric W^-T G1 W^-1 expressed as a log strain of the polar Cholesky frame,
+    E' = 1/2 log(rot^-1 exp(2E) rot^-T). This is exact for any W (also when the polar input
+    is only approximately W-symmetric) and equals rot^T E rot when rot is orthogonal.
+    """
     new = np.empty_like(u)
     new[perm] = u @ w_rot.T
-    return new, rot.T @ e @ rot
+    a = np.linalg.inv(rot)
+    return new, _sym_fn(a @ _sym_fn(2 * e, np.exp) @ a.T, np.log) / 2
 
 
 def distances(a, b, lat0, gammas=(.1, 1., 10.), ell=1.):
