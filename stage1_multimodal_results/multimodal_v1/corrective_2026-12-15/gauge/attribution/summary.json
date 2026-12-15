@@ -1,0 +1,29 @@
+{
+ "note": "Attribution of residual gauge-identity failures after the strain-frame correction (diagnostic; changes nothing).\n\nFor every family of the frozen multimodal conditions, and every polar gauge g = (W, w),\nthe gauge image of the reference (u, E) should equal the reference (g is a parent\nsymmetry).  The residual ||E' - E|| of parent_verifier.apply_gauge (R_c = c^-1 W^T c, Cholesky frame;\nE' = 1/2 log(R_c^-1 exp(2E) R_c^-T)) is decomposed with frame-free quantities in the\npolar fractional basis:\n\n  polar_metric     ||W^T G0 W - G0|| / ||G0||   G0 = L0 L0^T  (polar input only approximately g-symmetric)\n  parent_metric    ||W^T G1 W - G1|| / ||G1||   G1 = parent metric in the polar basis\n  rot_orthogonality ||R_c R_c^T - I||            (nonzero iff polar_metric != 0)\n  frame_free       ||E_img - E||, E_img the log strain of the relabelled parent metric W^-T G1 W^-1:\n                   the residual a perfect implementation must give (parent not exactly g-symmetric)\n  consistency      ||E_img - R_c^T E R_c||: deformation-space action vs reconstructed crystal geometry\n  conjugation      residual of the orthogonal-conjugation form R_c^T E R_c (exact only if polar_metric = 0)\n  orthogonalized   conjugation residual with R_c replaced by its nearest orthogonal matrix\n\nArrays are reconstructed from the original source structures in float64 with\nparent_verifier.verify_pair (no float32 cast) and compared with the stored arrays.\nSymmetry of the reconstructed parent and of the polar input is re-measured at\ntighter symprec (spglib) to separate approximate symmetry from implementation error.\n",
+ "summary": {
+  "tolerance": 0.0001,
+  "families": 672,
+  "conditions": 571,
+  "families_failing": 7,
+  "conditions_failing": 7,
+  "failing_by_category": {
+   "bcs_generated_candidate": 0,
+   "ricci_relaxed_reference": 7,
+   "ricci_unrelaxed_candidate": 0,
+   "smidt_reference": 0
+  },
+  "attribution": {
+   "parent lattice not exactly g-symmetric (approximate symmetry within symprec)": 7
+  },
+  "max_residual": 0.001226962511073588,
+  "max_consistency": 1.7249568357596035e-15,
+  "max_rot_orthogonality": 0.0026199800836074903,
+  "max_coordinate_residual_angstrom": 0.007461661994051612,
+  "recomputed_from_sources": 672,
+  "recomputed_failed": 0,
+  "recomputed_max_e_diff": 0.0,
+  "recomputed_max_u_diff": 0.0,
+  "recomputed_failing": 7,
+  "families_failing_secondary_tolerance_2e_3": 0
+ }
+}

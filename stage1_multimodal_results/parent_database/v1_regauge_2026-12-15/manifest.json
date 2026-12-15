@@ -1,0 +1,86 @@
+{
+ "schema": "stage1_parent_database_regauge/v1",
+ "version": "v1_regauge_2026-12-15",
+ "source_version": "v1_2026-12-13",
+ "git_head": "73b6167dcb649757768c03f27b4d9fc92a9cd1a0",
+ "command": "D:\\workspace\\Let-there-be-non-polar-structure\\data_pipeline\\regauge_parent_database.py --database stage1_multimodal_results/parent_database/v1_2026-12-13 --conditions stage1_multimodal_results/multimodal_v1/inputs/conditions.json --out stage1_multimodal_results/parent_database/v1_regauge_2026-12-15",
+ "source_sha256": {
+  "mode_index.json": "00a81e3da3bf1de0f80bbe9766caa3e856213ebf6ae17b0e52beb1d35cabb9ad",
+  "polar_index.json": "d93694c276932088710519475062144a4d3b3fa69812c3692102b3c76a2fc1a2",
+  "parent_index.json": "89f89b7b3ef08c053d432bc2c9d4976781d4dd2d0e113b6730d3aa507c4e2797",
+  "mode_statistics.csv": "ed8db0db242d2b3b50064a3b0f15863667b6ea2686814bd5529862a0979f5fa2",
+  "SHA256SUMS.txt": "360c4fc3379b8a7ec9790583fd7fc9ad87b06a7d8a2b6fa84d3a503b15c48fdc"
+ },
+ "conditions_sha256": "ed1da94c2c82388e81f00ae6efef8960811b39048c297b5041920a0c12d77097",
+ "code_sha256": {
+  "regauge_parent_database.py": "d93ba07ef86d0c3b697614f21052ca97ff588a3c10ca54093388628d9383c1df",
+  "parent_verifier.py": "ef2ded96a97a5ae38d358315559552d3d48e6f5d53d6fed57da12ce14588cda0",
+  "build_parent_database.py": "25bc80d02852f239e044fbbfac1a4acb8db91eef38cffed5a4c9a5ae6be464fa"
+ },
+ "dedup": {
+  "coordinate_rms_angstrom": 0.01,
+  "strain_frobenius": 0.001
+ },
+ "gauge_action": "parent_verifier.apply_gauge 2026-12-15: U -> W U (perm); E -> 1/2 log(R^-1 exp(2E) R^-T), R = c^-1 W^T c (Cholesky frame of the polar metric)",
+ "summary": {
+  "conditions": 596,
+  "pairs": 306,
+  "legacy_action_reproduction": {
+   "pairs": 306,
+   "max_abs_gauge_min_difference": 0.0,
+   "op_index_mismatches": 0,
+   "reproduces_v1": true
+  },
+  "gauge_count_matches_v1": true,
+  "family_ids_unchanged": true,
+  "pairs_with_changed_gauge_min": 36,
+  "pairs_identical_geometry_v1": 0,
+  "identical_geometry_flips": {
+   "became_identical": 0,
+   "became_distinct": 0
+  },
+  "max_abs_change": {
+   "gauge_min_coordinate_rms_angstrom": 0.0,
+   "gauge_min_strain_frobenius": 0.004062049299699694,
+   "gauge_min_joint_gamma_1": 0.001211508208395655
+  },
+  "counts": {
+   "v1": {
+    "families": 701,
+    "geometry_variants": 867,
+    "families_with_multiple_variants": 166,
+    "duplicates": 13
+   },
+   "componentwise": {
+    "families": 701,
+    "geometry_variants": 867,
+    "families_with_multiple_variants": 166,
+    "duplicates": 13
+   },
+   "same_gauge": {
+    "families": 701,
+    "geometry_variants": 867,
+    "families_with_multiple_variants": 166,
+    "duplicates": 13
+   }
+  },
+  "variant_changes": {
+   "componentwise": 0,
+   "same_gauge": 0
+  },
+  "eligibility": {
+   "conditions": 571,
+   "families": 672,
+   "multi_family_conditions": 83,
+   "representative_variant_label_changed": {
+    "componentwise": 0,
+    "same_gauge": 0
+   },
+   "representative_became_duplicate": {
+    "componentwise": 0,
+    "same_gauge": 0
+   },
+   "note": "representatives are chosen per family by source priority and parent_id (build_multimodal_inputs.rep_key); variants do not enter the choice"
+  }
+ }
+}
