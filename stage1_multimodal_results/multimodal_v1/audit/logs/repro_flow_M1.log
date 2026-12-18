@@ -1,0 +1,36 @@
+/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/code/models/stage1/train_multimodal.py:177: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  run.append([float(loss), float(parts['coordinate']), float(parts['strain'])])
+{
+ "arm": "M1",
+ "fold": "fold_1",
+ "seed": 42,
+ "max_updates": 400,
+ "lr": 0.001,
+ "train_conditions": 6,
+ "train_families": 12,
+ "subset": "stage1_multimodal_results/multimodal_v1/smoke/overfit_subset_fold_1.json",
+ "estimator_sha256": "774d4a80291832d5584ea2b187e38492362c546fb2adadab449b0e25cdcea0a3",
+ "inputs_sha256": "ed1da94c2c82388e81f00ae6efef8960811b39048c297b5041920a0c12d77097",
+ "sigma_e": 0.007197795998262938,
+ "alpha": 0.25,
+ "floor": 0.01,
+ "initial_parameters_sha256": "31b7fad3026e4025354d218ba4a3ad5f718fa9f8a0c49aa03afe925208da1745",
+ "objective": "V1 velocity regression, uniform t, endpoint-linear, independent coupling; no extra losses",
+ "sampling": "uniform condition, then uniform family",
+ "outer_fold_used": false,
+ "first": {
+  "update": 25,
+  "loss": 7.7827663683891295,
+  "coordinate": 7.7696882915496825,
+  "strain": 0.013078163780655787,
+  "wall_seconds": 0.3
+ },
+ "last": {
+  "update": 400,
+  "loss": 0.15365798316895962,
+  "coordinate": 0.15234779603779317,
+  "strain": 0.00131018964049872,
+  "wall_seconds": 4.6
+ }
+}

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_ZnGeN2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.43530000
+_cell_length_b   2.72640000
+_cell_length_c   5.19330000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnGeN2
+_chemical_formula_sum   'Zn2 Ge2 N4'
+_cell_volume   91.11749713
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.50000000  0.16666600  0.49931500  1
+  Zn  Zn1  1  0.00000000  0.83333400  0.99931500  1
+  Ge  Ge2  1  0.00000000  0.15359400  0.50025600  1
+  Ge  Ge3  1  0.50000000  0.84640600  0.00025600  1
+  N  N4  1  0.73477600  0.16382000  0.87571500  1
+  N  N5  1  0.26522400  0.16382000  0.87571500  1
+  N  N6  1  0.76522400  0.83618000  0.37571500  1
+  N  N7  1  0.23477600  0.83618000  0.37571500  1

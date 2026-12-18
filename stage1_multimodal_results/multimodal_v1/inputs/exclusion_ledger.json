@@ -1,0 +1,2086 @@
+{
+ "schema": "stage1_multimodal_inputs/v1",
+ "note": "DB held/rejected records remain in the parent database verification_ledger.json",
+ "records": [
+  {
+   "parent_id": "smidt:wfid_1562345081.78625138",
+   "polar_condition_id": "mp-626885@482287573f6a",
+   "category": "smidt_reference",
+   "family_id": "mp-626885@482287573f6a#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "exceeds_model_strain_cap"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345109.75844212",
+   "polar_condition_id": "mp-550320@be13d86fc127",
+   "category": "smidt_reference",
+   "family_id": "mp-550320@be13d86fc127#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "exceeds_model_strain_cap"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345111.91150344",
+   "polar_condition_id": "mp-551690@23d2449608a9",
+   "category": "smidt_reference",
+   "family_id": "mp-551690@23d2449608a9#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "exceeds_model_strain_cap"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345114.85602856",
+   "polar_condition_id": "mp-551561@dbe2261cd756",
+   "category": "smidt_reference",
+   "family_id": "mp-551561@dbe2261cd756#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "exceeds_model_strain_cap"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345115.59588544",
+   "polar_condition_id": "mp-551176@71dd50df14a3",
+   "category": "smidt_reference",
+   "family_id": "mp-551176@71dd50df14a3#F2",
+   "stage": "eligibility",
+   "reasons": [
+    "exceeds_model_strain_cap"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345116.34885480",
+   "polar_condition_id": "mp-684609@f593d675bad1",
+   "category": "smidt_reference",
+   "family_id": "mp-684609@f593d675bad1#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "exceeds_model_strain_cap"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345116.92380413",
+   "polar_condition_id": "mp-13274@a8b1a7866bf9",
+   "category": "smidt_reference",
+   "family_id": "mp-13274@a8b1a7866bf9#F2",
+   "stage": "eligibility",
+   "reasons": [
+    "exceeds_model_strain_cap"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345118.41939438",
+   "polar_condition_id": "mp-632403@2027b3724e4a",
+   "category": "smidt_reference",
+   "family_id": "mp-632403@2027b3724e4a#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "exceeds_model_strain_cap"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ee0b66c0740a59407d6:relaxed",
+   "polar_condition_id": "mp-755663@c4cd811b6b41",
+   "category": "ricci_relaxed_reference",
+   "family_id": "mp-755663@c4cd811b6b41#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "geometry_safeguard_failed"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ee0b66c0740a59407d6:unrelaxed",
+   "polar_condition_id": "mp-755663@c4cd811b6b41",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-755663@c4cd811b6b41#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "geometry_safeguard_failed"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef4b66c0740a59407f6:relaxed",
+   "polar_condition_id": "mp-755436@dc2b41c98046",
+   "category": "ricci_relaxed_reference",
+   "family_id": "mp-755436@dc2b41c98046#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "exceeds_model_strain_cap"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0eb66c0740a5940ad2:relaxed",
+   "polar_condition_id": "mp-3870@f3f528dcf015",
+   "category": "ricci_relaxed_reference",
+   "family_id": "mp-3870@f3f528dcf015#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "geometry_safeguard_failed"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0eb66c0740a5940ad2:unrelaxed",
+   "polar_condition_id": "mp-3870@f3f528dcf015",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-3870@f3f528dcf015#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "geometry_safeguard_failed"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-24610:candidate_007_sg052",
+   "polar_condition_id": "mp-24610@299109bb3cd9",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-24610@299109bb3cd9#F1",
+   "stage": "eligibility",
+   "reasons": [
+    "geometry_safeguard_failed"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562199295.62978167",
+   "polar_condition_id": "mp-625600@45ebf015f33b",
+   "category": "smidt_reference",
+   "family_id": "mp-625600@45ebf015f33b#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562199295.77439317",
+   "polar_condition_id": "mp-626586@28776228a55d",
+   "category": "smidt_reference",
+   "family_id": "mp-626586@28776228a55d#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562199296.07296394",
+   "polar_condition_id": "mp-626582@f4af98e9e37e",
+   "category": "smidt_reference",
+   "family_id": "mp-626582@f4af98e9e37e#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345060.28720726",
+   "polar_condition_id": "mp-561022@6a1a39c2b4c6",
+   "category": "smidt_reference",
+   "family_id": "mp-561022@6a1a39c2b4c6#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345064.64947472",
+   "polar_condition_id": "mp-550320@ffc37a044bbb",
+   "category": "smidt_reference",
+   "family_id": "mp-550320@ffc37a044bbb#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345066.70855532",
+   "polar_condition_id": "mp-27181@b7e2787d7e1b",
+   "category": "smidt_reference",
+   "family_id": "mp-27181@b7e2787d7e1b#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345071.55443872",
+   "polar_condition_id": "mp-550714@827f6f2aa2ff",
+   "category": "smidt_reference",
+   "family_id": "mp-550714@827f6f2aa2ff#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345076.06485889",
+   "polar_condition_id": "mp-765022@386c60ffa370",
+   "category": "smidt_reference",
+   "family_id": "mp-765022@386c60ffa370#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345076.84195890",
+   "polar_condition_id": "mp-625175@b8656e6b49c7",
+   "category": "smidt_reference",
+   "family_id": "mp-625175@b8656e6b49c7#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345083.57628883",
+   "polar_condition_id": "mp-558134@cd5ba16a78c0",
+   "category": "smidt_reference",
+   "family_id": "mp-558134@cd5ba16a78c0#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345085.42724040",
+   "polar_condition_id": "mp-13108@ddadac9bb8e8",
+   "category": "smidt_reference",
+   "family_id": "mp-13108@ddadac9bb8e8#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345085.70573284",
+   "polar_condition_id": "mp-559112@8751ddcde7df",
+   "category": "smidt_reference",
+   "family_id": "mp-559112@8751ddcde7df#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345085.94165367",
+   "polar_condition_id": "mp-22995@15be4cb02de5",
+   "category": "smidt_reference",
+   "family_id": "mp-22995@15be4cb02de5#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345089.24703674",
+   "polar_condition_id": "mp-675879@55891b58136b",
+   "category": "smidt_reference",
+   "family_id": "mp-675879@55891b58136b#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345093.97216898",
+   "polar_condition_id": "mp-550593@587b0842aa88",
+   "category": "smidt_reference",
+   "family_id": "mp-550593@587b0842aa88#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345095.95394592",
+   "polar_condition_id": "mp-550498@9b8d12861fcb",
+   "category": "smidt_reference",
+   "family_id": "mp-550498@9b8d12861fcb#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345097.63538177",
+   "polar_condition_id": "mp-675879@55891b58136b",
+   "category": "smidt_reference",
+   "family_id": "mp-675879@55891b58136b#F2",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345112.71860945",
+   "polar_condition_id": "mp-770427@9c96f22fcae2",
+   "category": "smidt_reference",
+   "family_id": "mp-770427@9c96f22fcae2#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345113.37855627",
+   "polar_condition_id": "mp-24614@f1dffe2a5171",
+   "category": "smidt_reference",
+   "family_id": "mp-24614@f1dffe2a5171#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345114.26291952",
+   "polar_condition_id": "mp-24614@f1dffe2a5171",
+   "category": "smidt_reference",
+   "family_id": "mp-24614@f1dffe2a5171#F1",
+   "stage": "leakage",
+   "reasons": [
+    "grouped_with_historical_smidt_test"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562199295.87807235",
+   "polar_condition_id": "mp-626114@23ff5a2fe9bd",
+   "category": "smidt_reference",
+   "family_id": "mp-626114@23ff5a2fe9bd#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345062.67599870",
+   "polar_condition_id": "mp-557082@5ea25728462a",
+   "category": "smidt_reference",
+   "family_id": "mp-557082@5ea25728462a#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345066.26534577",
+   "polar_condition_id": "mp-626450@b6f51d64346b",
+   "category": "smidt_reference",
+   "family_id": "mp-626450@b6f51d64346b#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345070.86402364",
+   "polar_condition_id": "mp-625184@0759619d79ed",
+   "category": "smidt_reference",
+   "family_id": "mp-625184@0759619d79ed#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345090.28098999",
+   "polar_condition_id": "mp-32662@b799511f92ce",
+   "category": "smidt_reference",
+   "family_id": "mp-32662@b799511f92ce#F2",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "smidt:wfid_1562345097.68976538",
+   "polar_condition_id": "mp-4202@f4fdc2bc754b",
+   "category": "smidt_reference",
+   "family_id": "mp-4202@f4fdc2bc754b#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338edeb66c0740a594078e:unrelaxed",
+   "polar_condition_id": "mp-13979@6827ab13fc91",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-13979@6827ab13fc91#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338edfb66c0740a59407a6:unrelaxed",
+   "polar_condition_id": "mp-27384@29fbbff1420c",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-27384@29fbbff1420c#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338edfb66c0740a59407ae:unrelaxed",
+   "polar_condition_id": "mp-558930@bffffd53fb46",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-558930@bffffd53fb46#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ee0b66c0740a59407c6:unrelaxed",
+   "polar_condition_id": "mp-556697@3bd2093e69ea",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-556697@3bd2093e69ea#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ee0b66c0740a59407da:unrelaxed",
+   "polar_condition_id": "mp-570370@6f71a77e3994",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-570370@6f71a77e3994#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ee1b66c0740a59407de:unrelaxed",
+   "polar_condition_id": "mp-13923@41e3edc526fa",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-13923@41e3edc526fa#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef3b66c0740a59407ee:unrelaxed",
+   "polar_condition_id": "mp-20546@5925962884e0",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-20546@5925962884e0#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef4b66c0740a59407f2:unrelaxed",
+   "polar_condition_id": "mp-756316@dc62d239f255",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-756316@dc62d239f255#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef4b66c0740a59407fa:unrelaxed",
+   "polar_condition_id": "mp-752676@788fc4bd87bb",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-752676@788fc4bd87bb#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef4b66c0740a59407fe:unrelaxed",
+   "polar_condition_id": "mp-5854@7872993d6e0a",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-5854@7872993d6e0a#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef5b66c0740a5940826:unrelaxed",
+   "polar_condition_id": "mp-1101327@a42b1fd00692",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1101327@a42b1fd00692#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef5b66c0740a594082a:unrelaxed",
+   "polar_condition_id": "mp-625150@dacd2d9f6d9e",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-625150@dacd2d9f6d9e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef6b66c0740a594083e:unrelaxed",
+   "polar_condition_id": "mp-570935@f90e9f302aaa",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-570935@f90e9f302aaa#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef6b66c0740a5940846:unrelaxed",
+   "polar_condition_id": "mp-1039@a4614225b275",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1039@a4614225b275#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef6b66c0740a5940856:unrelaxed",
+   "polar_condition_id": "mp-29825@376d2c533d79",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-29825@376d2c533d79#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef7b66c0740a594085a:unrelaxed",
+   "polar_condition_id": "mp-556117@0f0a7d91c18a",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-556117@0f0a7d91c18a#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef7b66c0740a5940866:unrelaxed",
+   "polar_condition_id": "mp-540995@325a8fc2de06",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-540995@325a8fc2de06#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef8b66c0740a594086e:unrelaxed",
+   "polar_condition_id": "mp-17864@ba8283a7f863",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-17864@ba8283a7f863#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef8b66c0740a594087a:unrelaxed",
+   "polar_condition_id": "mp-645375@289ba679d3cd",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-645375@289ba679d3cd#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338ef8b66c0740a594087e:unrelaxed",
+   "polar_condition_id": "mp-1181782@514b3ec4d72b",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1181782@514b3ec4d72b#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efab66c0740a594089a:unrelaxed",
+   "polar_condition_id": "mp-1020106@738b3b50fa73",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1020106@738b3b50fa73#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efab66c0740a594089e:unrelaxed",
+   "polar_condition_id": "mp-557836@b78a99ff47c7",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-557836@b78a99ff47c7#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efab66c0740a59408a2:unrelaxed",
+   "polar_condition_id": "mp-27229@7fa03c5c59d3",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-27229@7fa03c5c59d3#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efbb66c0740a59408ba:unrelaxed",
+   "polar_condition_id": "mp-1218554@528ec1163f75",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1218554@528ec1163f75#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efbb66c0740a59408c2:unrelaxed",
+   "polar_condition_id": "mp-1196950@d2afebcbdd69",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1196950@d2afebcbdd69#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efbb66c0740a59408c6:unrelaxed",
+   "polar_condition_id": "mp-662547@ce5bf241576e",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-662547@ce5bf241576e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efbb66c0740a59408ca:unrelaxed",
+   "polar_condition_id": "mp-560407@25672e435dcf",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-560407@25672e435dcf#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efcb66c0740a59408d2:unrelaxed",
+   "polar_condition_id": "mp-23544@a0be8e2b9f6d",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-23544@a0be8e2b9f6d#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efdb66c0740a59408f2:unrelaxed",
+   "polar_condition_id": "mp-1214215@a8f24d272d1a",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1214215@a8f24d272d1a#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efdb66c0740a59408fe:unrelaxed",
+   "polar_condition_id": "mp-17685@1ae906c9510f",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-17685@1ae906c9510f#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efeb66c0740a594090e:unrelaxed",
+   "polar_condition_id": "mp-1020023@f2b4b106f899",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1020023@f2b4b106f899#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338efeb66c0740a5940916:unrelaxed",
+   "polar_condition_id": "mp-16996@ce49b0c0f2a9",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-16996@ce49b0c0f2a9#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338effb66c0740a5940926:unrelaxed",
+   "polar_condition_id": "mp-6765@75f6ced33106",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-6765@75f6ced33106#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f00b66c0740a594094a:unrelaxed",
+   "polar_condition_id": "mp-558215@a52b74a154e0",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-558215@a52b74a154e0#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f01b66c0740a594094e:unrelaxed",
+   "polar_condition_id": "mp-14280@b64e72e4fb99",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-14280@b64e72e4fb99#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f01b66c0740a594095e:unrelaxed",
+   "polar_condition_id": "mp-554787@d94877c0f278",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-554787@d94877c0f278#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f01b66c0740a5940966:unrelaxed",
+   "polar_condition_id": "mp-17885@8e939e59730e",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-17885@8e939e59730e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f02b66c0740a5940972:unrelaxed",
+   "polar_condition_id": "mp-23480@7b6b801a45a5",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-23480@7b6b801a45a5#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f02b66c0740a594097a:unrelaxed",
+   "polar_condition_id": "mp-1220763@4e92c273aa1e",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1220763@4e92c273aa1e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f02b66c0740a594097e:unrelaxed",
+   "polar_condition_id": "mp-1216943@2723c1dbc8f7",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1216943@2723c1dbc8f7#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f03b66c0740a594098a:unrelaxed",
+   "polar_condition_id": "mp-1244815@864d965f8e5f",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1244815@864d965f8e5f#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f03b66c0740a594098e:unrelaxed",
+   "polar_condition_id": "mp-1239394@05213c90223e",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1239394@05213c90223e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f03b66c0740a5940992:unrelaxed",
+   "polar_condition_id": "mp-775198@3d991221d969",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-775198@3d991221d969#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f03b66c0740a594099a:unrelaxed",
+   "polar_condition_id": "mp-775149@83ca4377fd4e",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-775149@83ca4377fd4e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f04b66c0740a59409aa:unrelaxed",
+   "polar_condition_id": "mp-23334@858364b7a1fc",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-23334@858364b7a1fc#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f05b66c0740a59409be:unrelaxed",
+   "polar_condition_id": "mp-639714@2b2555c4eeeb",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-639714@2b2555c4eeeb#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f07b66c0740a59409f2:unrelaxed",
+   "polar_condition_id": "mp-18115@d3cd606ef675",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-18115@d3cd606ef675#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f07b66c0740a59409f6:unrelaxed",
+   "polar_condition_id": "mp-1192393@8bf96c959da3",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1192393@8bf96c959da3#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f07b66c0740a59409fa:unrelaxed",
+   "polar_condition_id": "mp-6057@5bd76df55e5f",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-6057@5bd76df55e5f#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f08b66c0740a5940a1a:unrelaxed",
+   "polar_condition_id": "mp-27573@e30830116c98",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-27573@e30830116c98#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f09b66c0740a5940a32:unrelaxed",
+   "polar_condition_id": "mp-23614@d812378f19b8",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-23614@d812378f19b8#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0ab66c0740a5940a5a:unrelaxed",
+   "polar_condition_id": "mp-1227524@84f4cbcd80d0",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1227524@84f4cbcd80d0#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0bb66c0740a5940a76:unrelaxed",
+   "polar_condition_id": "mp-558085@e8430e3c5791",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-558085@e8430e3c5791#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0cb66c0740a5940a7e:unrelaxed",
+   "polar_condition_id": "mp-8258@d2667b0b3f3d",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-8258@d2667b0b3f3d#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0cb66c0740a5940a8e:unrelaxed",
+   "polar_condition_id": "mp-4309@86b0a115bdf1",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-4309@86b0a115bdf1#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0cb66c0740a5940a9a:unrelaxed",
+   "polar_condition_id": "mp-1191266@5576474ad68a",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1191266@5576474ad68a#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0db66c0740a5940a9e:unrelaxed",
+   "polar_condition_id": "mp-675101@d900744b4d86",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-675101@d900744b4d86#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0db66c0740a5940aae:unrelaxed",
+   "polar_condition_id": "mp-1224198@880c1c153c7a",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1224198@880c1c153c7a#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0eb66c0740a5940ad6:unrelaxed",
+   "polar_condition_id": "mp-1224063@d0880ed23c2f",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1224063@d0880ed23c2f#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f0fb66c0740a5940ade:unrelaxed",
+   "polar_condition_id": "mp-1213982@f2c873be0fba",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1213982@f2c873be0fba#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f10b66c0740a5940b0a:unrelaxed",
+   "polar_condition_id": "mp-1224100@b6a35a1fc2eb",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1224100@b6a35a1fc2eb#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f12b66c0740a5940b3e:unrelaxed",
+   "polar_condition_id": "mp-1190450@6e4b3d9927a7",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1190450@6e4b3d9927a7#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f12b66c0740a5940b5a:unrelaxed",
+   "polar_condition_id": "mp-28558@1aae31ce39a3",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-28558@1aae31ce39a3#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f13b66c0740a5940b6a:unrelaxed",
+   "polar_condition_id": "mp-1105136@dbec9ad11cfe",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1105136@dbec9ad11cfe#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f13b66c0740a5940b72:unrelaxed",
+   "polar_condition_id": "mp-1205304@ca3c3b215148",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1205304@ca3c3b215148#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1c5e0d7b8300877ed0:unrelaxed",
+   "polar_condition_id": "mp-23407@6608ac67fe97",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-23407@6608ac67fe97#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1c5e0d7b8300877ed8:unrelaxed",
+   "polar_condition_id": "mp-1214020@e52315c77dfe",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1214020@e52315c77dfe#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1d5e0d7b8300877ee4:unrelaxed",
+   "polar_condition_id": "mp-1105202@e206546d084e",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1105202@e206546d084e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1d5e0d7b8300877ee8:unrelaxed",
+   "polar_condition_id": "mp-864638@4e9e1bccbf89",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-864638@4e9e1bccbf89#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1d5e0d7b8300877eec:unrelaxed",
+   "polar_condition_id": "mp-685991@defbca4449d8",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-685991@defbca4449d8#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1d5e0d7b8300877ef0:unrelaxed",
+   "polar_condition_id": "mp-557441@c34c2a0ce6e4",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-557441@c34c2a0ce6e4#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1d5e0d7b8300877ef4:unrelaxed",
+   "polar_condition_id": "mp-4117@2bcd4e4a7084",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-4117@2bcd4e4a7084#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1e5e0d7b8300877f04:unrelaxed",
+   "polar_condition_id": "mp-1219606@71a69c23ff93",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1219606@71a69c23ff93#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1e5e0d7b8300877f0c:unrelaxed",
+   "polar_condition_id": "mp-675779@d57b4d9f51fe",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-675779@d57b4d9f51fe#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1f5e0d7b8300877f20:unrelaxed",
+   "polar_condition_id": "mp-1223396@92065d23c3c1",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1223396@92065d23c3c1#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1f5e0d7b8300877f24:unrelaxed",
+   "polar_condition_id": "mp-1217830@6773c1c3ced5",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1217830@6773c1c3ced5#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1f5e0d7b8300877f28:unrelaxed",
+   "polar_condition_id": "mp-1216623@6b2d1d01736e",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1216623@6b2d1d01736e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1f5e0d7b8300877f38:unrelaxed",
+   "polar_condition_id": "mp-1220473@14c57aa82c24",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1220473@14c57aa82c24#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f1f5e0d7b8300877f3c:unrelaxed",
+   "polar_condition_id": "mp-1189339@d2f12077921f",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1189339@d2f12077921f#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f205e0d7b8300877f40:unrelaxed",
+   "polar_condition_id": "mp-9212@d0bdefe31122",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-9212@d0bdefe31122#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f205e0d7b8300877f44:unrelaxed",
+   "polar_condition_id": "mp-9066@bd563c14b235",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-9066@bd563c14b235#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f205e0d7b8300877f64:unrelaxed",
+   "polar_condition_id": "mp-27367@72526f6a47fa",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-27367@72526f6a47fa#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f215e0d7b8300877f68:unrelaxed",
+   "polar_condition_id": "mp-22869@b58bfdde3a49",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-22869@b58bfdde3a49#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f215e0d7b8300877f74:unrelaxed",
+   "polar_condition_id": "mp-1210797@b424c07d97ff",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1210797@b424c07d97ff#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f215e0d7b8300877f78:unrelaxed",
+   "polar_condition_id": "mp-1210002@4fa1ceb1b1dd",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1210002@4fa1ceb1b1dd#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f215e0d7b8300877f84:unrelaxed",
+   "polar_condition_id": "mp-7688@76495934473d",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-7688@76495934473d#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f225e0d7b8300877f90:unrelaxed",
+   "polar_condition_id": "mp-6015@4874e2476456",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-6015@4874e2476456#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f225e0d7b8300877f94:unrelaxed",
+   "polar_condition_id": "mp-542136@2129245f3102",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-542136@2129245f3102#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f225e0d7b8300877f98:unrelaxed",
+   "polar_condition_id": "mp-3647@9a96a8f247f7",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-3647@9a96a8f247f7#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f225e0d7b8300877f9c:unrelaxed",
+   "polar_condition_id": "mp-1210804@8eb0f6f0577c",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1210804@8eb0f6f0577c#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f225e0d7b8300877fa4:unrelaxed",
+   "polar_condition_id": "mp-1188784@c702f608b543",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1188784@c702f608b543#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f225e0d7b8300877fa8:unrelaxed",
+   "polar_condition_id": "mp-1016108@9f36f35f70f0",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1016108@9f36f35f70f0#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f225e0d7b8300877fac:unrelaxed",
+   "polar_condition_id": "mp-9197@a721e6ac1587",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-9197@a721e6ac1587#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f235e0d7b8300877fb0:unrelaxed",
+   "polar_condition_id": "mp-7798@e784b3798b16",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-7798@e784b3798b16#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f235e0d7b8300877fb4:unrelaxed",
+   "polar_condition_id": "mp-753401@966a7abf274c",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-753401@966a7abf274c#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f235e0d7b8300877fbc:unrelaxed",
+   "polar_condition_id": "mp-6356@7c409bf8a05d",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-6356@7c409bf8a05d#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f235e0d7b8300877fc0:unrelaxed",
+   "polar_condition_id": "mp-558063@8083df49ad8e",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-558063@8083df49ad8e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f235e0d7b8300877fcc:unrelaxed",
+   "polar_condition_id": "mp-19219@f02413bcbf89",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-19219@f02413bcbf89#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f245e0d7b8300877fe0:unrelaxed",
+   "polar_condition_id": "mp-7117@449925ddc821",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-7117@449925ddc821#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f245e0d7b8300877fec:unrelaxed",
+   "polar_condition_id": "mp-3338@da9963fb66f8",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-3338@da9963fb66f8#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f245e0d7b8300877ff4:unrelaxed",
+   "polar_condition_id": "mp-28027@c8e253190e42",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-28027@c8e253190e42#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f255e0d7b8300877ffc:unrelaxed",
+   "polar_condition_id": "mp-1189383@09892578cfde",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1189383@09892578cfde#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f255e0d7b8300878004:unrelaxed",
+   "polar_condition_id": "mp-1188392@1c79046bbc6c",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1188392@1c79046bbc6c#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f255e0d7b8300878008:unrelaxed",
+   "polar_condition_id": "mp-11582@b1d24596c75a",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-11582@b1d24596c75a#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f255e0d7b830087800c:unrelaxed",
+   "polar_condition_id": "mp-1106183@eb75185856ba",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1106183@eb75185856ba#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f255e0d7b8300878010:unrelaxed",
+   "polar_condition_id": "mp-1029932@29b7a5bb852d",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1029932@29b7a5bb852d#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f255e0d7b8300878014:unrelaxed",
+   "polar_condition_id": "mp-1029633@6817ea130ccc",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1029633@6817ea130ccc#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f265e0d7b8300878028:unrelaxed",
+   "polar_condition_id": "mp-30294@4bcc0de2d047",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-30294@4bcc0de2d047#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f265e0d7b830087802c:unrelaxed",
+   "polar_condition_id": "mp-1220802@407ac8b58107",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1220802@407ac8b58107#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f275e0d7b8300878040:unrelaxed",
+   "polar_condition_id": "mp-1103709@7a73adad2905",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1103709@7a73adad2905#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f275e0d7b8300878048:unrelaxed",
+   "polar_condition_id": "mp-867334@ea573f072273",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-867334@ea573f072273#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f275e0d7b830087804c:unrelaxed",
+   "polar_condition_id": "mp-561446@cca2b6949d26",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-561446@cca2b6949d26#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f275e0d7b8300878054:unrelaxed",
+   "polar_condition_id": "mp-867328@bc3f86531de4",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-867328@bc3f86531de4#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f275e0d7b8300878058:unrelaxed",
+   "polar_condition_id": "mp-38487@671e6a49d6e9",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-38487@671e6a49d6e9#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f285e0d7b8300878070:unrelaxed",
+   "polar_condition_id": "mp-556866@9d775a0b5eb1",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-556866@9d775a0b5eb1#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f285e0d7b830087807c:unrelaxed",
+   "polar_condition_id": "mp-1219595@9e5296b2c85c",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1219595@9e5296b2c85c#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f285e0d7b8300878080:unrelaxed",
+   "polar_condition_id": "mp-1212662@49fec5090569",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1212662@49fec5090569#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f285e0d7b8300878088:unrelaxed",
+   "polar_condition_id": "mp-1029378@4009ee60d59d",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1029378@4009ee60d59d#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f295e0d7b830087808c:unrelaxed",
+   "polar_condition_id": "mp-9900@d1af4573b332",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-9900@d1af4573b332#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f295e0d7b8300878090:unrelaxed",
+   "polar_condition_id": "mp-867336@0bce1e642a72",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-867336@0bce1e642a72#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f295e0d7b8300878094:unrelaxed",
+   "polar_condition_id": "mp-5707@c2f092ba10f0",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-5707@c2f092ba10f0#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f295e0d7b830087809c:unrelaxed",
+   "polar_condition_id": "mp-5012@c31c15d9f52f",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-5012@c31c15d9f52f#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f295e0d7b83008780a4:unrelaxed",
+   "polar_condition_id": "mp-1213763@94d2e7e996ba",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1213763@94d2e7e996ba#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f295e0d7b83008780a8:unrelaxed",
+   "polar_condition_id": "mp-28264@1cc483a231e0",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-28264@1cc483a231e0#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f295e0d7b83008780ac:unrelaxed",
+   "polar_condition_id": "mp-15349@8673748d731a",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-15349@8673748d731a#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f295e0d7b83008780b0:unrelaxed",
+   "polar_condition_id": "mp-1029422@8cdf7c36cf44",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1029422@8cdf7c36cf44#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2a5e0d7b83008780b8:unrelaxed",
+   "polar_condition_id": "mp-3933@9dd38b15d85c",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-3933@9dd38b15d85c#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2a5e0d7b83008780bc:unrelaxed",
+   "polar_condition_id": "mp-3881@15366a943395",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-3881@15366a943395#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2a5e0d7b83008780c0:unrelaxed",
+   "polar_condition_id": "mp-27987@59679b0a9421",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-27987@59679b0a9421#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2b5e0d7b83008780d8:unrelaxed",
+   "polar_condition_id": "mp-643009@69fd163f6379",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-643009@69fd163f6379#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2b5e0d7b83008780ec:unrelaxed",
+   "polar_condition_id": "mp-1029387@7cc5313fb60b",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1029387@7cc5313fb60b#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2b5e0d7b83008780f0:unrelaxed",
+   "polar_condition_id": "mp-1029368@88b8e4a9e205",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1029368@88b8e4a9e205#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2b5e0d7b83008780f4:unrelaxed",
+   "polar_condition_id": "mp-1029262@d68127f47211",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1029262@d68127f47211#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2c5e0d7b8300878100:unrelaxed",
+   "polar_condition_id": "mp-34579@4b868b8a140c",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-34579@4b868b8a140c#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2c5e0d7b8300878114:unrelaxed",
+   "polar_condition_id": "mp-755478@1b5187a3b310",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-755478@1b5187a3b310#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2c5e0d7b8300878118:unrelaxed",
+   "polar_condition_id": "mp-7449@31c1737b3ccc",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-7449@31c1737b3ccc#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2c5e0d7b8300878120:unrelaxed",
+   "polar_condition_id": "mp-505634@e691e715be2a",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-505634@e691e715be2a#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2d5e0d7b8300878124:unrelaxed",
+   "polar_condition_id": "mp-1079666@b1fafc0023ad",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1079666@b1fafc0023ad#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2d5e0d7b830087812c:unrelaxed",
+   "polar_condition_id": "mp-539@f1956d07dfe8",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-539@f1956d07dfe8#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2d5e0d7b8300878130:unrelaxed",
+   "polar_condition_id": "mp-1095180@7b6651e95284",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1095180@7b6651e95284#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2d5e0d7b8300878140:unrelaxed",
+   "polar_condition_id": "mp-7447@f1250532e06d",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-7447@f1250532e06d#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2e5e0d7b830087814c:unrelaxed",
+   "polar_condition_id": "mp-11674@f464eaa7d18c",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-11674@f464eaa7d18c#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2e5e0d7b8300878150:unrelaxed",
+   "polar_condition_id": "mp-7670@a67a90df70c5",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-7670@a67a90df70c5#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2e5e0d7b8300878154:unrelaxed",
+   "polar_condition_id": "mp-3666@d2c5d0ffc3eb",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-3666@d2c5d0ffc3eb#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2e5e0d7b8300878160:unrelaxed",
+   "polar_condition_id": "mp-1078908@11f0d667f4f5",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1078908@11f0d667f4f5#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2e5e0d7b8300878168:unrelaxed",
+   "polar_condition_id": "mp-625054@c3786fb43b1e",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-625054@c3786fb43b1e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2f5e0d7b8300878170:unrelaxed",
+   "polar_condition_id": "mp-550070@fa775cf3b70a",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-550070@fa775cf3b70a#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2f5e0d7b8300878174:unrelaxed",
+   "polar_condition_id": "mp-549720@1ef05d4a41bf",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-549720@1ef05d4a41bf#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2f5e0d7b8300878180:unrelaxed",
+   "polar_condition_id": "mp-23297@d1e2adec606d",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-23297@d1e2adec606d#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2f5e0d7b8300878184:unrelaxed",
+   "polar_condition_id": "mp-696736@08fd89cd876f",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-696736@08fd89cd876f#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2f5e0d7b830087818c:unrelaxed",
+   "polar_condition_id": "mp-1025567@8a6483c4a541",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-1025567@8a6483c4a541#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f2f5e0d7b8300878190:unrelaxed",
+   "polar_condition_id": "mp-551826@7460f54de05f",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-551826@7460f54de05f#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f305e0d7b8300878198:unrelaxed",
+   "polar_condition_id": "mp-545359@8163d4b62383",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-545359@8163d4b62383#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f305e0d7b83008781b4:unrelaxed",
+   "polar_condition_id": "mp-980057@2d69fee4e7ee",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-980057@2d69fee4e7ee#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f315e0d7b83008781bc:unrelaxed",
+   "polar_condition_id": "mp-979137@66364d5c1f36",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-979137@66364d5c1f36#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "ricci:66338f315e0d7b83008781c8:unrelaxed",
+   "polar_condition_id": "mp-672@0a03a65465ac",
+   "category": "ricci_unrelaxed_candidate",
+   "family_id": "mp-672@0a03a65465ac#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-1106089:candidate_004_sg074",
+   "polar_condition_id": "mp-1106089@7e2e5c4474b0",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-1106089@7e2e5c4474b0#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-1216623:candidate_004_sg074",
+   "polar_condition_id": "mp-1216623@693df20f16dd",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-1216623@693df20f16dd#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-1217830:candidate_004_sg074",
+   "polar_condition_id": "mp-1217830@42882aa36b53",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-1217830@42882aa36b53#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-1219606:candidate_004_sg074",
+   "polar_condition_id": "mp-1219606@a0e7c09f8de5",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-1219606@a0e7c09f8de5#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-1220473:candidate_004_sg074",
+   "polar_condition_id": "mp-1220473@7c66461f9e29",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-1220473@7c66461f9e29#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-1223039:candidate_004_sg074",
+   "polar_condition_id": "mp-1223039@0acc0a40dc57",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-1223039@0acc0a40dc57#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-1223347:candidate_004_sg074",
+   "polar_condition_id": "mp-1223347@d76b8bbd872b",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-1223347@d76b8bbd872b#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-1223396:candidate_004_sg074",
+   "polar_condition_id": "mp-1223396@df53953bf9d0",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-1223396@df53953bf9d0#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-1539101:candidate_005_sg074",
+   "polar_condition_id": "mp-1539101@cf314317f951",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-1539101@cf314317f951#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-20546:candidate_004_sg074",
+   "polar_condition_id": "mp-20546@29105fd125c3",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-20546@29105fd125c3#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-662547:candidate_006_sg074",
+   "polar_condition_id": "mp-662547@c1577b0700cd",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-662547@c1577b0700cd#F2",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  },
+  {
+   "parent_id": "bcs:mp-675801:candidate_013_sg020",
+   "polar_condition_id": "mp-675801@0bdfb037288e",
+   "category": "bcs_generated_candidate",
+   "family_id": "mp-675801@0bdfb037288e#F1",
+   "stage": "representative",
+   "reasons": [
+    "not_family_representative_in_initial_experiment"
+   ]
+  }
+ ]
+}

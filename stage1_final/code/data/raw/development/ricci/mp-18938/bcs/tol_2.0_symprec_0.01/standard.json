@@ -1,0 +1,7 @@
+{
+  "SG_number": "5",
+  "BCS": "5\n10.46059501 6.48134937 8.02228574 90.00000000 91.34290003 90.00000000\n8\nTl\t1\t2b\t0.000000\t0.049461\t0.500000\nTl\t1\t2b\t0.000000\t0.049461\t0.500000\nTl\t2\t2a\t0.000000\t0.998346\t0.000000\nMo\t3\t4c\t0.160007\t0.523882\t0.308223\nO\t4\t4c\t0.052598\t0.734430\t0.300265\nO\t5\t4c\t0.081890\t0.320498\t0.197695\nO\t6\t4c\t0.194072\t0.442296\t0.514615\nO\t7\t4c\t0.196524\t0.092636\t0.792002",
+  "SG_symbol": "C2",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   10.46059501 \n_cell_length_b                   6.48134937 \n_cell_length_c                   8.02228574 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 91.34290003 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'C2' \n_symmetry_Int_Tables_number      5 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,y,-z'\n3    'x+1/2,y+1/2,z'\n4    '-x+1/2,y+1/2,-z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nTl1   Tl 2 b    0.00000  0.04946  0.50000\nTl1   Tl 2 b    0.00000  0.04946  0.50000\nTl2   Tl 2 a    0.00000  0.99835  0.00000\nMo3   Mo 4 c    0.16001  0.52388  0.30822\nO4     O 4 c    0.05260  0.73443  0.30027\nO5     O 4 c    0.08189  0.32050  0.19770\nO6     O 4 c    0.19407  0.44230  0.51462\nO7     O 4 c    0.19652  0.09264  0.79200\n"
+}

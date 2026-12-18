@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiGaSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.96640000
+_cell_length_b   8.36310000
+_cell_length_c   6.66230000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGaSe2
+_chemical_formula_sum   'Li4 Ga4 Se8'
+_cell_volume   388.15026054
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.91120000  0.62160000  0.25000000  1
+  Li  Li1  1  0.08880000  0.37840000  0.75000000  1
+  Li  Li2  1  0.41120000  0.87840000  0.25000000  1
+  Li  Li3  1  0.58880000  0.12160000  0.75000000  1
+  Ga  Ga4  1  0.57330000  0.62610000  0.75000000  1
+  Ga  Ga5  1  0.42670000  0.37390000  0.25000000  1
+  Ga  Ga6  1  0.07330000  0.87390000  0.75000000  1
+  Ga  Ga7  1  0.92670000  0.12610000  0.25000000  1
+  Se  Se8  1  0.90690000  0.63370000  0.75000000  1
+  Se  Se9  1  0.09310000  0.36630000  0.25000000  1
+  Se  Se10  1  0.40690000  0.86630000  0.75000000  1
+  Se  Se11  1  0.59310000  0.13370000  0.25000000  1
+  Se  Se12  1  0.06640000  0.88080000  0.25000000  1
+  Se  Se13  1  0.93360000  0.11920000  0.75000000  1
+  Se  Se14  1  0.56640000  0.61920000  0.25000000  1
+  Se  Se15  1  0.43360000  0.38080000  0.75000000  1

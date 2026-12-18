@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Rb2Se3
+_symmetry_space_group_name_H-M   Cmc2_1
+_cell_length_a   7.81777042
+_cell_length_b   11.03740603
+_cell_length_c   7.98200732
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   36
+_chemical_formula_structural   Rb2Se3
+_chemical_formula_sum   'Rb8 Se12'
+_cell_volume   688.75070082
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z+1/2'
+  3  '-x, y, z'
+  4  'x, -y, z+1/2'
+  5  'x+1/2, y+1/2, z'
+  6  '-x+1/2, -y+1/2, z+1/2'
+  7  '-x+1/2, y+1/2, z'
+  8  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  4  0.00000000  0.09822222  0.04876876  1.0
+  Rb  Rb1  4  0.00000000  0.41604951  0.82556978  1.0
+  Se  Se2  8  0.24076088  0.16161289  0.67391099  1.0
+  Se  Se3  4  0.00000000  0.20786860  0.50092051  1.0

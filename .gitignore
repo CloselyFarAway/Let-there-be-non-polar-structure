@@ -39,3 +39,4 @@ wandb/
 
 # Immutable upstream source cache (download locally)
 data/source_archives/
+*.zip

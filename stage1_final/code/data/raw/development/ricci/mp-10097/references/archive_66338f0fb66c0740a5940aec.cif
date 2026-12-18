@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Na3Sr3GaAs4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.64858405
+_cell_length_b   9.64858359
+_cell_length_c   7.97545000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.98782596
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3Sr3GaAs4
+_chemical_formula_sum   'Na6 Sr6 Ga2 As8'
+_cell_volume   643.08183140
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.85775700  0.71554800  0.25000000  1
+  Na  Na1  1  0.28445200  0.14224300  0.25000000  1
+  Na  Na2  1  0.85785200  0.14214800  0.25000000  1
+  Na  Na3  1  0.14224300  0.28445200  0.75000000  1
+  Na  Na4  1  0.71554800  0.85775700  0.75000000  1
+  Na  Na5  1  0.14214800  0.85785200  0.75000000  1
+  Sr  Sr6  1  0.50000000  0.50000000  0.00000000  1
+  Sr  Sr7  1  0.50000000  0.00000000  0.00000000  1
+  Sr  Sr8  1  0.00000000  0.50000000  0.00000000  1
+  Sr  Sr9  1  0.50000000  0.50000000  0.50000000  1
+  Sr  Sr10  1  0.50000000  0.00000000  0.50000000  1
+  Sr  Sr11  1  0.00000000  0.50000000  0.50000000  1
+  Ga  Ga12  1  0.33340500  0.66659500  0.25000000  1
+  Ga  Ga13  1  0.66659500  0.33340500  0.75000000  1
+  As  As14  1  0.18841700  0.37684700  0.25000000  1
+  As  As15  1  0.62315300  0.81158300  0.25000000  1
+  As  As16  1  0.18839300  0.81160700  0.25000000  1
+  As  As17  1  0.81158300  0.62315300  0.75000000  1
+  As  As18  1  0.37684700  0.18841700  0.75000000  1
+  As  As19  1  0.81160700  0.18839300  0.75000000  1
+  As  As20  1  0.33331300  0.66668700  0.75000000  1
+  As  As21  1  0.66668700  0.33331300  0.25000000  1

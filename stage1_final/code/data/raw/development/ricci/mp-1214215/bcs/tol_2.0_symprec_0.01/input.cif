@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Ca11AlSb9
+_symmetry_space_group_name_H-M   Iba2
+_cell_length_a   11.83783772
+_cell_length_b   12.55173158
+_cell_length_c   16.81793565
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   45
+_chemical_formula_structural   Ca11AlSb9
+_chemical_formula_sum   'Ca44 Al4 Sb36'
+_cell_volume   2498.89904760
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z'
+  3  '-x, y, z+1/2'
+  4  'x, -y, z+1/2'
+  5  'x+1/2, y+1/2, z+1/2'
+  6  '-x+1/2, -y+1/2, z+1/2'
+  7  '-x+1/2, y+1/2, z'
+  8  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  8  0.07339537  0.27620859  0.01392996  1.0
+  Ca  Ca1  8  0.09296647  0.27409182  0.33323982  1.0
+  Ca  Ca2  8  0.16076644  0.17489096  0.67363619  1.0
+  Ca  Ca3  8  0.18277666  0.44732888  0.54570692  1.0
+  Ca  Ca4  8  0.18311548  0.44337618  0.80161193  1.0
+  Ca  Ca5  4  0.00000000  0.00000000  0.49507802  1.0
+  Al  Al6  4  0.00000000  0.00000000  0.27559376  1.0
+  Sb  Sb7  8  0.03515925  0.39074184  0.17608652  1.0
+  Sb  Sb8  8  0.13070668  0.11423487  0.17138265  1.0
+  Sb  Sb9  8  0.14170473  0.13475219  0.85975537  1.0
+  Sb  Sb10  8  0.17578537  0.17830364  0.49251797  1.0
+  Sb  Sb11  4  0.00000000  0.50000000  0.42247727  1.0

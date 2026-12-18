@@ -1,0 +1,101 @@
+[
+  {
+    "case": "1",
+    "symbol": "P 31 c",
+    "sg": 159,
+    "index": "3",
+    "ik": "3",
+    "transform": "a-b,a+2b,3c ; 0,0,3t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "2",
+    "symbol": "R 3 m",
+    "sg": 160,
+    "index": "2",
+    "ik": "2",
+    "transform": "-b,a+b,2c ; 0,0,2t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "3",
+    "symbol": "R 3 c",
+    "sg": 161,
+    "index": "4",
+    "ik": "4",
+    "transform": "-2b,2a+2b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "4",
+    "symbol": "R 3 c",
+    "sg": 161,
+    "index": "5",
+    "ik": "5",
+    "transform": "-b,a+b,5c ; 0,0,5t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "5",
+    "symbol": "R 3 c",
+    "sg": 161,
+    "index": "7",
+    "ik": "7",
+    "transform": "a,b,7c ; 0,0,7t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "6",
+    "symbol": "R -3 c",
+    "sg": 167,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "7",
+    "symbol": "P -43 n",
+    "sg": 218,
+    "index": "4",
+    "ik": "1",
+    "transform": "a-b,b-c,a+b+c ; t,t,t",
+    "lattice_valid": false,
+    "wyckoff_valid": true,
+    "checked": false
+  },
+  {
+    "case": "8",
+    "symbol": "F -43 c",
+    "sg": 219,
+    "index": "4",
+    "ik": "1",
+    "transform": "-1/2a+1/2b,-1/2b+1/2c,a+b+c ; t,t,t",
+    "lattice_valid": false,
+    "wyckoff_valid": true,
+    "checked": false
+  },
+  {
+    "case": "9",
+    "symbol": "I -43 d",
+    "sg": 220,
+    "index": "4",
+    "ik": "1",
+    "transform": "-a+b,-b+c,1/2a+1/2b+1/2c ; 1/2t,1/2t,1/2t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  }
+]

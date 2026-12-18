@@ -1,0 +1,48 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   12.70032356 
+_cell_length_b                   12.70032356 
+_cell_length_c                   14.44204169 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 90.00000000 
+_cell_angle_gamma                120.00000000        
+_symmetry_space_group_name_H-M   'R3' 
+_symmetry_Int_Tables_number      146 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-y,x-y,z'
+3    '-x+y,-x,z'
+4    'x+2/3,y+1/3,z+1/3'
+5    '-y+2/3,x-y+1/3,z+1/3'
+6    '-x+y+2/3,-x+1/3,z+1/3'
+7    'x+1/3,y+2/3,z+2/3'
+8    '-y+1/3,x-y+2/3,z+2/3'
+9    '-x+y+1/3,-x+2/3,z+2/3'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Nb1   Nb 3 a    0.00000  0.00000  0.40472
+Nb1   Nb 3 a    0.00000  0.00000  0.40472
+Se2   Se 9 b    0.03161  0.27554  0.21310
+Se3   Se 3 a    0.00000  0.00000  0.87591
+F4     F 9 b    0.01101  0.29120  0.47381
+F5     F 9 b    0.01375  0.12939  0.31962
+F6     F 9 b    0.01739  0.11996  0.81061
+F7     F 9 b    0.02493  0.41060  0.61257
+F8     F 9 b    0.06218  0.57128  0.77761
+F9     F 9 b    0.07790  0.57015  0.29991
+F10    F 9 b    0.07839  0.68956  0.95764
+F11    F 9 b    0.09131  0.70986  0.45064
+F12    F 9 b    0.13422  0.11593  0.47281
+F13    F 9 b    0.14635  0.37778  0.28213
+F14    F 9 b    0.16635  0.14225  0.96125
+F15    F 9 b    0.18625  0.39117  0.78407

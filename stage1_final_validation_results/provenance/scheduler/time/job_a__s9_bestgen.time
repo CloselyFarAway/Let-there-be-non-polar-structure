@@ -1,0 +1,23 @@
+	Command being timed: "python -m models.stage1.generation_audit --population development --paths data/generated/stage1/smidt_full/trajectories.json --split data/generated/stage1/cohorts/splits.json --cohort dmax_030 --path-table trajectory_audit_results/path_table.csv --checkpoint /home/CMCL/jinhyeon/AI_TOMS/gnn_try/Let-there-be-non-polar-structure/outputs/stage1/trajectory_update/dmax_030_v1_gs_s9/best_generation.pt --label s9_bestgen --conditions N0,N1,N2,N3,N4 --candidates 10 --steps 64 --seed 42 --cap-factor 5.0 --strain-limit 0.3 --previous-draws /home/CMCL/jinhyeon/AI_TOMS/gnn_try/Let-there-be-non-polar-structure/outputs/stage1/noise_study/s9_bestgen/draws.jsonl --threads 6 --out /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_a/s9_bestgen"
+	User time (seconds): 9428.29
+	System time (seconds): 880.02
+	Percent of CPU this job got: 572%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 30:01.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 800224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 450
+	Minor (reclaiming a frame) page faults: 76129851
+	Voluntary context switches: 27712
+	Involuntary context switches: 37180
+	Swaps: 0
+	File system inputs: 26808
+	File system outputs: 32016
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

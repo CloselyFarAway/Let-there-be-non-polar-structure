@@ -1,0 +1,18 @@
+{
+  "available": true,
+  "check": {
+    "compared": 7298,
+    "missing": 0,
+    "previous_draws": 7298,
+    "finite_mismatch": 0,
+    "none_mismatch": 0,
+    "max_abs_difference": {
+      "rmsd": 0.0,
+      "strain_error": 0.0,
+      "cosine": 0.0,
+      "projection": 0.0,
+      "transverse": 0.0,
+      "initial_centered_rms": 0.0
+    }
+  }
+}

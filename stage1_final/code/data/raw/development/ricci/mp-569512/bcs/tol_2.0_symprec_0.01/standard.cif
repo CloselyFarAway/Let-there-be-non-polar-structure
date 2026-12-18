@@ -1,0 +1,37 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   7.13340617 
+_cell_length_b                   7.13340617 
+_cell_length_c                   24.26681464 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 90.00000000 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'P4_1' 
+_symmetry_Int_Tables_number      76 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-x,-y,z+1/2'
+3    '-y,x,z+1/4'
+4    'y,-x,z+3/4'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Sb1   Sb 4 a    0.00323  0.23282  0.25132
+I1     I 4 a    0.14288  0.75995  0.37154
+Cl2   Cl 4 a    0.04985  0.80875  0.94260
+Cl3   Cl 4 a    0.06577  0.89684  0.54460
+Cl4   Cl 4 a    0.08248  0.50933  0.20421
+Cl5   Cl 4 a    0.17866  0.26694  0.93645
+Cl6   Cl 4 a    0.22020  0.61026  0.80619
+Cl7   Cl 4 a    0.22391  0.40067  0.56189
+Cl8   Cl 4 a    0.24062  0.26344  0.31771
+Cl9   Cl 4 a    0.30534  0.58661  0.43800

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_KLiSi2O5
+_symmetry_space_group_name_H-M   P2_1
+_cell_length_a   6.08470000
+_cell_length_b   4.87450900
+_cell_length_c   8.30369295
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   93.43806684
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   4
+_chemical_formula_structural   KLiSi2O5
+_chemical_formula_sum   'K2 Li2 Si4 O10'
+_cell_volume   245.84364330
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  2  0.02942400  0.31346000  0.68622000  1.0
+  Li  Li1  2  0.12959700  0.29922800  0.09438300  1.0
+  Si  Si2  2  0.36988900  0.77981600  0.93578000  1.0
+  Si  Si3  2  0.44085100  0.36452900  0.39383000  1.0
+  O  O4  2  0.14647800  0.65259500  0.99171400  1.0
+  O  O5  2  0.19271300  0.30853300  0.32864200  1.0
+  O  O6  2  0.37002300  0.79341900  0.73712600  1.0
+  O  O7  2  0.40637100  0.10216100  0.00099700  1.0
+  O  O8  2  0.48142600  0.69295700  0.44031100  1.0

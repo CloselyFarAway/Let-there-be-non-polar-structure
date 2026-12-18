@@ -1,0 +1,43 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   6.87140211 
+_cell_length_b                   22.67392368 
+_cell_length_c                   6.87198756 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 116.20197418 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Pc' 
+_symmetry_Int_Tables_number      7 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    'x,-y,z+1/2'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Ge1   Ge 2 a    0.24730  0.23763  0.25140
+Ge1   Ge 2 a    0.24730  0.23763  0.25140
+Ge2   Ge 2 a    0.37172  0.37506  0.11879
+Ge3   Ge 2 a    0.50787  0.48774  0.49695
+Ge4   Ge 2 a    0.74759  0.26203  0.25198
+Ge5   Ge 2 a    0.86735  0.12510  0.11344
+S6     S 2 a    0.09938  0.25313  0.47680
+S7     S 2 a    0.13400  0.30173  0.97694
+S8     S 2 a    0.18250  0.14745  0.11104
+S9     S 2 a    0.22690  0.00351  0.84203
+S10    S 2 a    0.23162  0.44874  0.88228
+S11    S 2 a    0.37024  0.39724  0.43442
+S12    S 2 a    0.59926  0.24582  0.47664
+S13    S 2 a    0.63120  0.19890  0.97455
+S14    S 2 a    0.68672  0.35270  0.11641
+S15    S 2 a    0.72633  0.05183  0.87527
+S16    S 2 a    0.73293  0.49637  0.84883
+S17    S 2 a    0.86268  0.10231  0.42711

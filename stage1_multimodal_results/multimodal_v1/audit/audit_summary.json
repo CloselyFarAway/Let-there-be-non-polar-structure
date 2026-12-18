@@ -1,0 +1,75 @@
+{
+ "schema": "stage1_multimodal_phase_ad_audit/v1",
+ "date": "2026-12-15",
+ "scope": "Phase A-D readiness audit; evaluation only. No production fitting, no Phase E, no code/data/checkpoint changes.",
+ "execution": {
+  "run_code_commit": "8e109a60 (estimators PBS 1627[], smoke PBS 1628; delta tar of the commit, no local modifications)",
+  "audit_code_commit": "96f21805 (PBS 1629 on delta; tar of the commit)",
+  "gauge_scope_script": "models/stage1/multimodal_gauge_scope.py (PC; committed with the results)",
+  "server": "delta node01, Rocky Linux 9.5, 2x Xeon 6740P (96 cores, 6 threads/job), no GPU",
+  "server_python": "3.14.6, torch 2.15.0+cpu (CUDA none), numpy 2.5.3, scipy 1.18.1, pymatgen 2026.12.3, spglib 2.7.0",
+  "pc_python": "3.14.7, torch 2.15.0+cpu, numpy 2.5.3, scipy 1.18.1, pymatgen 2026.8.30, spglib 2.7.0",
+  "inputs_sha256": "ed1da94c2c82388e81f00ae6efef8960811b39048c297b5041920a0c12d77097",
+  "estimator_checkpoints_sha256": {
+   "fold_1": "774d4a80291832d5584ea2b187e38492362c546fb2adadab449b0e25cdcea0a3",
+   "fold_2": "2f3d7aff52e374901fae35250559f7f6a6bd454daf3a004551201afea226f8d3",
+   "fold_3": "d41e6580c3eae3768d6bfc151649e2ac7219b18b895f6148b0cae391b2a4b220"
+  },
+  "smoke_flow_checkpoints_sha256": {
+   "M0": "bccb609cbde41b50e3fe64b6d04b49d0648705f6a68bbc44475a4dbdd0291591",
+   "M1": "dfb9298eae6376b8c3fbfc279e85d443c575244b4d958ad2d2a7225d1b59164e",
+   "M2": "62f6c7c9426b85abd8d009fa210af2e89125bdee98f257d34d9ad64da7bb20b2",
+   "M3": "19740fd0c9b351198706b03af429af07eddafd3c27b8fbcbdb4cbe15b721c2e0"
+  },
+  "server_paths": {
+   "base": "~/AI_TOMS/gnn_try/stage1_multimodal",
+   "estimators": "runs/estimators/fold_{1,2,3}/estimator.pt",
+   "smoke_flows": "runs/smoke/flow_M{0..3}/last.pt",
+   "audit_raw_states": "runs/audit/{overfit,outer_smoke}/raw_states.json.gz",
+   "determinism_reruns": "runs/audit/repro/"
+  },
+  "runs": {
+   "completed": ["estimator fold_1/2/3 (delta, 10000 updates each)", "flow smoke M0-M3 (400 updates each)",
+                 "infer smoke (5 outer conditions, K=12)", "audit PBS 1629 (all steps exit 0)"],
+   "failed": [],
+   "incomplete_or_superseded": ["PC estimators 2026-12-13: fold_1/fold_3 killed at ~7000 updates (no outputs; empty dirs deleted)",
+                                "PC estimator fold_2 completed (sel 2500, val 0.14652) - superseded by the delta rerun, kept as record"],
+   "skipped": ["Phase E (not authorized)"]
+  },
+  "tests": {"pc": "156 tests OK", "delta": "156 tests OK"},
+  "determinism": "4 smoke flows and fold_2 estimator re-executed on delta: tensors, histories and checkpoint sha256 identical",
+  "smoke_inference_reproduced": true
+ },
+ "findings": [
+  {"id": "A1", "section": "A", "status": "PASS", "finding": "Source commits, hashes, environment, commands, seeds, budgets and runtimes recorded; no failed runs."},
+  {"id": "A2", "section": "A", "status": "PASS", "finding": "Bitwise deterministic re-execution on delta (4 flows, fold_2 estimator); smoke inference reproduced draw-by-draw."},
+  {"id": "A3", "section": "A", "status": "WARNING", "finding": "Cross-machine numerics differ: PC fold_2 estimator val 0.14652 vs delta 0.14514 (same selected update 2500); the published toy is reproducible only with 6 threads. pymatgen differs (PC 2026.8.30, delta 2026.12.3; inputs were built on PC). Fix one execution environment for Phase E."},
+  {"id": "A4", "section": "A", "status": "PASS", "finding": "156/156 unit tests on PC and delta; all candidates, losses and parameters finite; all checkpoints load."},
+  {"id": "B1", "section": "B", "status": "PASS", "finding": "Frozen population 571 conditions / 672 families / 83 multifamily; 224 families per fold."},
+  {"id": "B2", "section": "B", "status": "PASS", "finding": "Zero formula/material/alias overlap between folds (independent recomputation); no group split; 20 historical-test conditions absent and no condition shares a key with them; 174 Smidt paths keep historical folds; no Zhang & Zhu source."},
+  {"id": "B3", "section": "B", "status": "PASS", "finding": "Family representatives and M0 references reproduced from the parent index (0 mismatches)."},
+  {"id": "B4", "section": "B", "status": "PASS", "finding": "Smoke exposure: totals equal budgets, no ineligible exposure, no zero-exposure eligible family; chi2 consistent with uniform condition then uniform family (p=0.33, M1-M3; M0 p=0.97)."},
+  {"id": "B5", "section": "B", "status": "NOT TESTED", "finding": "Full-population exposure (only the 6-condition smoke subset has been trained)."},
+  {"id": "B6", "section": "B", "status": "WARNING", "finding": "M1-M3 share one RNG stream, so their (condition, family, t) sequences are identical (common random numbers by construction). State this in Phase E or decouple deliberately."},
+  {"id": "C1", "section": "C", "status": "PASS", "finding": "Estimator: polar-only signature (z, polar, lattice); selection = internal-val argmin; checkpoint hashes match reports; targets reproduced independently; fit/val group overlap 0; all arms share the fold-specific checkpoint and flow training never writes it."},
+  {"id": "C2", "section": "C", "status": "WARNING", "finding": "Calibration: species RMS overestimated for small distortions (median ratio 5-11 for dmax<0.1 A, 1.6-3.5 for 0.1-0.3 A), ~1 for >=0.3 A; Smidt conditions overestimated (median 1.4-2.1); multifamily underestimated (0.73-0.87; fold_1 internal val 1.01); best update 2250-2500 then internal-val rises (early overfit)."},
+  {"id": "C3", "section": "C", "status": "PASS", "finding": "Noise: centered MC/analytic RMS median 0.995; centering reduces RMS by ~3%; initial cap projection never active (0 of 32 draws for every condition); median noise/reference RMS 0.42-0.45."},
+  {"id": "D1", "section": "D", "status": "PASS", "finding": "Source, endpoint-linear path, tangent X1-X0 and +v integration consistent: for M0 the analytic optimal velocity equals the tangent (irreducible error 1e-16)."},
+  {"id": "D2", "section": "D", "status": "PASS", "finding": "Loss = mean_i |dv_i L|^2 (A^2) + |dE|_F^2, unit weights; centered coordinates (|mean u| <= 1e-9), symmetric strain head; training and inference states identical; deform == lattice_from_strain (Gram residual <= 1e-15); caps never activated in smoke."},
+  {"id": "D3", "section": "D", "status": "PASS", "finding": "M2: Frobenius-orthonormal Sym(3) basis, sigma_e = 0.0072 from the full training fold only (not the subset), coordinate and strain draws independent."},
+  {"id": "D4", "section": "D", "status": "WARNING", "finding": "M0/M1/M3 have zero strain noise, so for t>0 the strain state t*E_f labels the family whenever strains differ; the analytic irreducible variance is nonzero only near t=0 (0.04-0.065 A^2 at t=0.05, ~0 by t=0.25). The family decision is concentrated at early time and the optimal field is discontinuous at t=0; many BCS candidates have E=0 and are separated only by coordinates."},
+  {"id": "D5", "section": "D", "status": "PASS", "finding": "M3 descriptor uses the polar structure and the oracle operation set H only; no family id, u, E or reference geometry enters directly. H (including its origin) is derived from the reference parent: oracle by design, not deployable."},
+  {"id": "D6", "section": "D", "status": "WARNING", "finding": "90 flagged families and the mp-2542 within-condition collision are kept and reported, not stratified; only one flagged family (near-degenerate) appears in the smoke sets."},
+  {"id": "D7", "section": "D", "status": "FAIL", "finding": "Pre-existing bug in data_pipeline.parent_verifier.apply_gauge: strain is rotated in the lab Cartesian frame, but E is defined in the Cholesky frame of the polar metric. Gauge identity of verified references fails for 110 families in 102 conditions (max 0.35 Frobenius); the frame-consistent rotation Q R Q^T gives <=1.3e-3. Affects gauge-minimized distances (parent-DB geometry-variant deduplication and pair diagnostics, audit duplicate counts); training, sampling, the frozen population and all M0-M3 runs do not call it. Blocking for any Phase E metric that uses gauge-minimized distances; fix needs researcher approval."},
+  {"id": "E1", "section": "E", "status": "PASS", "finding": "Published learned toy fields reproduced exactly (same code path, seeds, 6 threads)."},
+  {"id": "E2", "section": "E", "status": "WARNING", "finding": "Unequal-weight error is learned-field approximation: converged learned proportion 0.6676 (1D) / 0.7383 (3D) vs analytic 0.7006 / 0.7011 on identical samples; Euler-200 vs RK4-1600 contributes 0.0005 / 0.0008; analytic integration within SE. 1D split point 0.43 vs Phi^-1(0.7)=0.524 (3D 0.65). Not resolved."},
+  {"id": "F1", "section": "F", "status": "PASS", "finding": "Training stable for all arms (loss 7.6-7.8 -> 0.09-0.16 at 400 updates, finite)."},
+  {"id": "F2", "section": "F", "status": "WARNING", "finding": "Small-subset competence not demonstrated at 400 updates: raw teacher-forced error 0.08-0.24 A^2 vs |T|^2 ~0.26, almost all reducible (approximation) error; generated nearest coordinate skill median 0.34-0.58, mean negative (small-reference families); multifamily coverage 0.50 (M0) / 0.67 (M1-M3); 0 nonpolar."},
+  {"id": "G1", "section": "G", "status": "PASS", "finding": "Inference pipeline: 528 stochastic + N0 candidates finite, 0 cap/strain-cap activations, 0 geometry-invalid, common Gaussian draws and K=12 matched across arms, N0 reported separately, failure records preserved."},
+  {"id": "G2", "section": "G", "status": "WARNING", "finding": "Crystallography: 0 nonpolar candidates at symprec 0.001-0.1 for every arm and set; 317/318 (overfit) and 242/264 (outer) candidates incl. N0 are P1 even at 0.1 A (all are P1 at 0.01 and 0.05 A), i.e. the generated endpoints keep the isotropic source noise and lose the polar symmetry too. No verified embedding, no recovered family by operation set."},
+  {"id": "G3", "section": "G", "status": "WARNING", "finding": "M3 oracle conditioning weakly used after 400 updates: conditioned family is nearest for 16/36 (outer) and 22/48 (overfit) multifamily candidates; N0 outputs for different conditioned families are nearly identical. Conditional diagnostics only."}
+ ],
+ "production_blocking": ["D7 (for evaluation metrics using gauge-minimized distances)"],
+ "phase_e_questions": ["G2 symmetry loss of generated endpoints", "F2 small-subset competence at a longer budget", "E2 learned-field mode-weight error", "D4 early-time family decision", "C2 estimator calibration"],
+ "no_ranking": "Short smoke runs are not used to rank M0-M3."
+}

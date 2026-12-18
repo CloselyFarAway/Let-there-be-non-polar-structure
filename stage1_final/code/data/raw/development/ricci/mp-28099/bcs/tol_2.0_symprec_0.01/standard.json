@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   13.93579439 \n_cell_length_b                   6.90021143 \n_cell_length_c                   5.26504561 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Aea2' \n_symmetry_Int_Tables_number      41 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z'\n3    'x+1/2,-y+1/2,z'\n4    '-x+1/2,y+1/2,z'\n5    'x,y+1/2,z+1/2'\n6    '-x,-y+1/2,z+1/2'\n7    'x+1/2,-y,z+1/2'\n8    '-x+1/2,y,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nS1     S 8 b    0.04517  0.39502  0.20177\nBr1   Br 8 b    0.16193  0.44205  0.49873\n",
+  "SG_symbol": "Aea2",
+  "SG_number": "41",
+  "trmat": "a,b,c;0,0,0",
+  "BCS": "41\n13.93579439 6.90021143 5.26504561 90.00000000 90.00000000 90.00000000\n2\nS\t1\t8b\t0.045168\t0.395019\t0.201768\nBr\t1\t8b\t0.161925\t0.442051\t0.498732"
+}

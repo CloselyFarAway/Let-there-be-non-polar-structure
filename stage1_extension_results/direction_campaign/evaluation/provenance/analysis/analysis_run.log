@@ -1,0 +1,78 @@
+host node01 start 2026-12-13T12:25:09+09:00
+python -m models.stage1.extension_direction_analysis --gen-root /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen --fits-root /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/fits --verify /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/verify_full --out /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/analysis_e27fa332/results
+I1_fold_1_s42 60
+I1_fold_1_s43 60
+I1_fold_1_s44 60
+I1_fold_2_s42 59
+I1_fold_2_s43 59
+I1_fold_2_s44 59
+I1_fold_3_s42 59
+I1_fold_3_s43 59
+I1_fold_3_s44 59
+I2_fold_1_s42 60
+I2_fold_1_s43 60
+I2_fold_1_s44 60
+I2_fold_2_s42 59
+I2_fold_2_s43 59
+I2_fold_2_s44 59
+I2_fold_3_s42 59
+I2_fold_3_s43 59
+I2_fold_3_s44 59
+I3_fold_1_s42 1260
+I3_fold_1_s43 1260
+I3_fold_1_s44 1260
+I3_fold_2_s42 1239
+I3_fold_2_s43 1239
+I3_fold_2_s44 1239
+I3_fold_3_s42 1239
+I3_fold_3_s43 1239
+I3_fold_3_s44 1239
+I4_fold_1_s42 1260
+I4_fold_1_s43 1260
+I4_fold_1_s44 1260
+I4_fold_2_s42 1239
+I4_fold_2_s43 1239
+I4_fold_2_s44 1239
+I4_fold_3_s42 1239
+I4_fold_3_s43 1239
+I4_fold_3_s44 1239
+C1_fold_1_s42 60
+C1_fold_1_s43 60
+C1_fold_1_s44 60
+C1_fold_2_s42 59
+C1_fold_2_s43 59
+C1_fold_2_s44 59
+C1_fold_3_s42 59
+C1_fold_3_s43 59
+C1_fold_3_s44 59
+C2_fold_1_s42 1260
+C2_fold_1_s43 1260
+C2_fold_1_s44 1260
+C2_fold_2_s42 1239
+C2_fold_2_s43 1239
+C2_fold_2_s44 1239
+C2_fold_3_s42 1239
+C2_fold_3_s43 1239
+C2_fold_3_s44 1239
+{
+ "passed": true,
+ "checks": {
+  "runs": true,
+  "n0_generations": true,
+  "n1_n2_generations": true,
+  "oof_coverage_each_arm_seed_condition": true,
+  "oof_groups": true,
+  "draw_verification_passed": true,
+  "common_random_numbers": true,
+  "verified_runs": true
+ },
+ "counts": {
+  "N0": 3204,
+  "N1_plus_N2": 32040,
+  "total": 35244,
+  "finite": 35244,
+  "path_rows": 6408,
+  "states": 3204
+ }
+}
+exit 0 end 2026-12-13T12:26:22+09:00

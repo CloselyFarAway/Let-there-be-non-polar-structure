@@ -1,0 +1,37 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   10.06368682 
+_cell_length_b                   10.42581376 
+_cell_length_c                   7.30501275 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 90.00000000 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Ama2' 
+_symmetry_Int_Tables_number      40 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-x,-y,z'
+3    'x+1/2,-y,z'
+4    '-x+1/2,y,z'
+5    'x,y+1/2,z+1/2'
+6    '-x,-y+1/2,z+1/2'
+7    'x+1/2,-y+1/2,z+1/2'
+8    '-x+1/2,y+1/2,z+1/2'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Sr1   Sr 4 b    0.25000  0.31033  0.83170
+Sr1   Sr 4 b    0.25000  0.31033  0.83170
+Sn2   Sn 4 b    0.25000  0.22402  0.31996
+S3     S 8 c    0.05660  0.22756  0.12792
+S4     S 4 b    0.25000  0.06286  0.55342
+S5     S 4 b    0.25000  0.42908  0.47649

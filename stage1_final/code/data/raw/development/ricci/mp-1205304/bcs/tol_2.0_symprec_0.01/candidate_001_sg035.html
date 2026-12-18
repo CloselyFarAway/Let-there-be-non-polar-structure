@@ -1,0 +1,149 @@
+<!DOCTYPE html
+	PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+	 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US">
+<head>
+<title>Pseudosymmetry search in crystal structures</title>
+<link rev="made" href="mailto:cesar%40zylk.net" />
+<link rel="stylesheet" type="text/css" href="/html/css/bcs_style.css" />
+<script type="text/javascript">//<![CDATA[
+function selectall(){
+  t=document.forms[0].length;
+  for(i=1; i<t; i++) document.forms[0][i].checked=document.forms[0][0].checked;
+}
+    
+function checkAll(field){
+   for (i = 0; i < field.length; i++)
+      field[i].checked = true ;
+}
+
+function uncheckAll(field){
+    for (i = 0; i < field.length; i++)
+      field[i].checked = false ;
+}
+   
+function muestra() {
+   var elemento = document.getElementById("adicional");
+   elemento.style.display = "inline";
+
+   var enlace = document.getElementById("enlace");
+   enlace.style.display = "none";
+}
+
+function oculta() {
+   var elemento = document.getElementById("adicional");
+   elemento.style.display = "none";
+
+   var enlace = document.getElementById("enlace");
+   enlace.style.display = "inline";
+}
+
+
+//]]></script>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+</head>
+<body bgcolor="#ffffff">
+<table width="100%">
+  <tr>
+    <td bgcolor="#dddddd">
+      <small>
+        <a href="/">Bilbao Crystallographic Server</a> <img src="/html/gif/a.gif" alt="arrow"> Pseudosymmetry search
+      </small>
+    </td>
+    <td bgcolor="#dddddd">
+      <small> 
+        <a href="Help">Help</a> 
+      </small>
+   </td>
+  </tr>
+</table>
+<br>
+<h2>Result for pseudosymmetry search</h2><h3>Formulae</h3><br/><h3>Input of the program</h3><b>Initial structure:</b><pre>36
+10.25121924 8.10004866 7.20102523 90.00000000 90.00000000 90.00000000
+6
+Ti	1	4a	0.000000	0.004603	0.446014
+I	1	8b	0.243691	0.305415	0.209384
+O	2	8b	0.136774	0.167803	0.900749
+O	3	8b	0.137458	0.169997	0.517345
+O	4	8b	0.171418	0.494404	0.708223
+O	5	4a	0.000000	0.073404	0.210178
+</pre><b>Maximum tolerance:</b> 2.0<br/><br/><b>Grid:</b> 0.4 Angstroms<br/><br/><h3>Summary search results</h3>Pseudosymmetry search for a user-defined supergroup transformation.<br/><br/><table border=1 cellpadding=3 cellspacing=1><tr bgcolor='#dddddd'>
+  <th>Case #</th>
+  <th>Supergroup G</th>
+  <th>Index i</th>
+  <th>Index i<sub>k</sub></th>
+  <th>(P,p)</th>
+  <th>Tr. Matrix</th>
+  <th>&Delta;<sub>max</sub></th>  <th>u<sub>max</sub></th></tr><tr><td align=center bgcolor="#efefef">1</td><td align=center bgcolor="#efefef"><i>C</i><i>m</i><i>m</i>2 (35)</td><td align=center>2</td><td align=center>2</td><td><b>a,b,2c</b> ; 0,0,0</td><td><pre>[     1     0     0 ] [      0]
+[     0     1     0 ] [      0]
+[     0     0     2 ] [      0]</pre></td><td align=center bgcolor="#efefef">1.1892</td><td align=center bgcolor="#efefef">0.5946</td></tr></table><h3>Idealized structures</h3><h4>1# Supergroup <i>C</i><i>m</i><i>m</i>2 (35): <b>a,b,2c</b> ; 0,0,0 and index 2 </h4><b>Displacements:</b><br/><br/><table border="1" cellspacing="1" cellpadding="3"><tbody><th bgcolor=#dddddd>Atom</th><th bgcolor=#dddddd>Idealized Coordinates</th><th bgcolor=#dddddd>u<sub>x</sub></th><th bgcolor=#dddddd>u<sub>y</sub></th><th bgcolor=#dddddd>u<sub>z</sub></th><th bgcolor=#dddddd>|u|</th> <tr><td>Ti1</td><td>(0.0000, 0.0000, 0.4460)</td><td>0.000000</td><td>0.004603</td><td>0.000000</td><td>0.0373</td></tr><tr><td>I1</td><td>(0.2500, 0.2500, 0.2094)</td><td>-0.006309</td><td>0.055415</td><td>0.000000</td><td>0.4535</td></tr><tr><td>O2</td><td>(0.1371, 0.1689, 0.9590)</td><td>-0.000342</td><td>-0.001097</td><td>-0.058298</td><td>0.4199</td></tr><tr><td>O3</td><td>(0.1371, 0.1689, 0.4590)</td><td>0.000342</td><td>0.001097</td><td>0.058298</td><td>0.4199</td></tr><tr><td>O4</td><td>(0.1714, 0.5000, 0.7082)</td><td>0.000000</td><td>-0.005596</td><td>0.000000</td><td>0.0453</td></tr><tr><td>O5</td><td>(0.0000, 0.0000, 0.2102)</td><td>0.000000</td><td>0.073404</td><td>0.000000</td><td>0.5946</td></tr></tbody></table><br/><br/>
+NOTE: u<sub>x</sub>, u<sub>y</sub> and u<sub>z</sub> are given in relative units. |u| is the absolute displacement given in &Aring;<br/><br/><b>Idealized structure (subgroup setting):</b><br/><pre>36
+10.2512 8.1000 7.2010 90.00 90.00 90.00
+6
+Ti	1	4a	0.000000	0.000000	0.446014
+I	1	8b	0.250000	0.250000	0.209384
+O	2	8b	0.137116	0.168900	0.959047
+O	3	8b	0.137116	0.168900	0.459047
+O	4	8b	0.171418	0.500000	0.708223
+O	5	4a	0.000000	0.000000	0.210178
+</pre><b>Idealized structure (supergroup setting):</b><br/><pre>35
+10.2512 8.1000 3.6005 90.00 90.00 90.00
+5
+Ti	1	2a	0.000000	0.000000	0.892028
+I	1	4c	0.250000	0.250000	0.418768
+O	2	8f	0.137116	0.168900	0.918094
+O	4	4d	0.171418	0.500000	0.416446
+O	5	2a	0.000000	0.000000	0.420356
+</pre>Notes:<br/><ul><li>Idealized structure with space group 35 related with the given by the transformation <b>a,b,2c</b> ; 0,0,0 and index 2</li><li>Cell parameters have not been symmetrized. They may include in general some symmetry breaking strain, to be removed by hand.</li><li>Some problems might be present in the assignment of Wyckoff positions of the idealized orbits due to the decimal point errors.</li></ul><pre><table><tr><td><form name="pursuit1" action="nph-pseudosym"  target=_blank method=POST><input type=hidden name=stru value="35
+10.2512 8.1000 3.6005 90.00 90.00 90.00
+5
+Ti    1   -  0.00000  0.00000  0.89203
+I     1   -  0.25000  0.25000  0.41877
+O     2   -  0.13712  0.16890  0.91809
+#O     3   -  0.13712  0.16890  0.91809
+O     4   -  0.17142  0.50000  0.41645
+O     5   -  0.00000  0.00000  0.42036
+"><input type=hidden name=maxik value="checked"><input type=submit name="pursuit" value="Continue to search for pseudosymmetry with this structure (#35)"><input type=hidden name=what value=minsup><input type=hidden name=tr_history value="<i>C</i><i>m</i><i>c</i>2<sub>1</sub> (#36) -- <i>C</i><i>m</i><i>m</i>2 (#35): <b>a,b,2c</b> ; 0,0,0 [2]
+"><input type=hidden name=formulae value=""><input type=hidden name=FORK_TAG value="2567523_S01E035_a_b_2c_0_0_0_0dot5946"><input type=hidden name=SOURCE_TAG value=""><input type=hidden name=automate value=""><input type=hidden name=maxdelta value="2.0"></form></td><td><form name="pursuit1" action="/cgi-bin/cryst/programs/nph-jmol"  target=_blank method=POST><input type=hidden name=stru value="35
+10.2512 8.1000 3.6005 90.00 90.00 90.00
+5
+Ti    1   -  0.00000  0.00000  0.89203
+I     1   -  0.25000  0.25000  0.41877
+O     2   -  0.13712  0.16890  0.91809
+#O     3   -  0.13712  0.16890  0.91809
+O     4   -  0.17142  0.50000  0.41645
+O     5   -  0.00000  0.00000  0.42036
+"><input type=submit name="submit" value="Visualize this structure"><input type=hidden name=from value=visualize></form></td><td><form name="tocif1" action="/cgi-bin/cryst/programs/stru2cif.pl" method=POST><input type=hidden name=stru value="35
+10.2512 8.1000 3.6005 90.00 90.00 90.00
+5
+Ti    1   -  0.00000  0.00000  0.89203
+I     1   -  0.25000  0.25000  0.41877
+O     2   -  0.13712  0.16890  0.91809
+#O     3   -  0.13712  0.16890  0.91809
+O     4   -  0.17142  0.50000  0.41645
+O     5   -  0.00000  0.00000  0.42036
+"><input type=submit name="submit" value="CIF File"></form></td></tr></table></pre><span id="adicional" style="display:none"><a id="enlace2" href="#" onclick="oculta(); return false;">[ Click here to hide full report ]</a><h2>Pseudosymmetry search full report</h2><h4>1# Supergroup <i>C</i><i>m</i><i>m</i>2 (35): <b>a,b,2c</b> ; 0,0,0 and index 2 </h4><b>Transformation matrix:</b> <b>a,b,2c</b> ; 0,0,0 (index = 2)<br/><pre>[     1     0     0 ] [      0]
+[     0     1     0 ] [      0]
+[     0     0     2 ] [      0]</pre><b>Coset representative:</b> -x,-y,z<br/><br/><b>Maximum distance:</b> 1.1892<br/><br/><b>Pairings and distances:</b><br/><br/><table border="1" cellspacing="1" cellpadding="3"><tbody><tr><th bgcolor=#dddddd>Atom in S</th><th bgcolor=#dddddd>Coordinates in S</th><th bgcolor=#dddddd>Atom in gS</th><th bgcolor=#dddddd>&Delta;<sub>x</sub></th><th bgcolor=#dddddd>&Delta;<sub>y</sub></th><th bgcolor=#dddddd>&Delta;<sub>z</sub></th><th bgcolor=#dddddd>|&Delta;|</th><tr><td bgcolor=#ffffff align=center>Ti1[1]</td><td bgcolor=#ffffff align=center>(0.000000,0.004603,0.446014)</td><td bgcolor=#ffffff align=center>Ti1[1]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> 0.0092 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>0.0746</td></tr><tr><td bgcolor=#eeeeee align=center>Ti1[2]</td><td bgcolor=#eeeeee align=center>(0.000000,0.995397,0.946014)</td><td bgcolor=#eeeeee align=center>Ti1[2]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> -0.0092 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>0.0746</td></tr><tr><td bgcolor=#ffffff align=center>Ti1[3]</td><td bgcolor=#ffffff align=center>(0.500000,0.504603,0.446014)</td><td bgcolor=#ffffff align=center>Ti1[3]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> 0.0092 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>0.0746</td></tr><tr><td bgcolor=#eeeeee align=center>Ti1[4]</td><td bgcolor=#eeeeee align=center>(0.500000,0.495397,0.946014)</td><td bgcolor=#eeeeee align=center>Ti1[4]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> -0.0092 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>0.0746</td></tr><tr><td bgcolor=#ffffff align=center>I1[1]</td><td bgcolor=#ffffff align=center>(0.243691,0.305415,0.209384)</td><td bgcolor=#ffffff align=center>I1[1]</td><td bgcolor=#ffffff align=center> -0.0126 </td><td bgcolor=#ffffff align=center> 0.1108 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>0.9070</td></tr><tr><td bgcolor=#eeeeee align=center>I1[2]</td><td bgcolor=#eeeeee align=center>(0.756309,0.694585,0.709384)</td><td bgcolor=#eeeeee align=center>I1[2]</td><td bgcolor=#eeeeee align=center> 0.0126 </td><td bgcolor=#eeeeee align=center> -0.1108 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>0.9070</td></tr><tr><td bgcolor=#ffffff align=center>I1[3]</td><td bgcolor=#ffffff align=center>(0.243691,0.694585,0.709384)</td><td bgcolor=#ffffff align=center>I1[3]</td><td bgcolor=#ffffff align=center> -0.0126 </td><td bgcolor=#ffffff align=center> -0.1108 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>0.9070</td></tr><tr><td bgcolor=#eeeeee align=center>I1[4]</td><td bgcolor=#eeeeee align=center>(0.756309,0.305415,0.209384)</td><td bgcolor=#eeeeee align=center>I1[4]</td><td bgcolor=#eeeeee align=center> 0.0126 </td><td bgcolor=#eeeeee align=center> 0.1108 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>0.9070</td></tr><tr><td bgcolor=#ffffff align=center>I1[5]</td><td bgcolor=#ffffff align=center>(0.743691,0.805415,0.209384)</td><td bgcolor=#ffffff align=center>I1[5]</td><td bgcolor=#ffffff align=center> -0.0126 </td><td bgcolor=#ffffff align=center> 0.1108 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>0.9070</td></tr><tr><td bgcolor=#eeeeee align=center>I1[6]</td><td bgcolor=#eeeeee align=center>(0.256309,0.194585,0.709384)</td><td bgcolor=#eeeeee align=center>I1[6]</td><td bgcolor=#eeeeee align=center> 0.0126 </td><td bgcolor=#eeeeee align=center> -0.1108 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>0.9070</td></tr><tr><td bgcolor=#ffffff align=center>I1[7]</td><td bgcolor=#ffffff align=center>(0.743691,0.194585,0.709384)</td><td bgcolor=#ffffff align=center>I1[7]</td><td bgcolor=#ffffff align=center> -0.0126 </td><td bgcolor=#ffffff align=center> -0.1108 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>0.9070</td></tr><tr><td bgcolor=#eeeeee align=center>I1[8]</td><td bgcolor=#eeeeee align=center>(0.256309,0.805415,0.209384)</td><td bgcolor=#eeeeee align=center>I1[8]</td><td bgcolor=#eeeeee align=center> 0.0126 </td><td bgcolor=#eeeeee align=center> 0.1108 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>0.9070</td></tr><tr><td bgcolor=#ffffff align=center>O2[1]</td><td bgcolor=#ffffff align=center>(0.136774,0.167803,0.900749)</td><td bgcolor=#ffffff align=center>O3[2]</td><td bgcolor=#ffffff align=center> -0.0007 </td><td bgcolor=#ffffff align=center> -0.0022 </td><td bgcolor=#ffffff align=center> -0.1166 </td><td bgcolor=#ffffff align=center>0.8398</td></tr><tr><td bgcolor=#eeeeee align=center>O2[2]</td><td bgcolor=#eeeeee align=center>(0.863226,0.832197,0.400749)</td><td bgcolor=#eeeeee align=center>O3[1]</td><td bgcolor=#eeeeee align=center> 0.0007 </td><td bgcolor=#eeeeee align=center> 0.0022 </td><td bgcolor=#eeeeee align=center> -0.1166 </td><td bgcolor=#eeeeee align=center>0.8398</td></tr><tr><td bgcolor=#ffffff align=center>O2[3]</td><td bgcolor=#ffffff align=center>(0.136774,0.832197,0.400749)</td><td bgcolor=#ffffff align=center>O3[4]</td><td bgcolor=#ffffff align=center> -0.0007 </td><td bgcolor=#ffffff align=center> 0.0022 </td><td bgcolor=#ffffff align=center> -0.1166 </td><td bgcolor=#ffffff align=center>0.8398</td></tr><tr><td bgcolor=#eeeeee align=center>O2[4]</td><td bgcolor=#eeeeee align=center>(0.863226,0.167803,0.900749)</td><td bgcolor=#eeeeee align=center>O3[3]</td><td bgcolor=#eeeeee align=center> 0.0007 </td><td bgcolor=#eeeeee align=center> -0.0022 </td><td bgcolor=#eeeeee align=center> -0.1166 </td><td bgcolor=#eeeeee align=center>0.8398</td></tr><tr><td bgcolor=#ffffff align=center>O2[5]</td><td bgcolor=#ffffff align=center>(0.636774,0.667803,0.900749)</td><td bgcolor=#ffffff align=center>O3[6]</td><td bgcolor=#ffffff align=center> -0.0007 </td><td bgcolor=#ffffff align=center> -0.0022 </td><td bgcolor=#ffffff align=center> -0.1166 </td><td bgcolor=#ffffff align=center>0.8398</td></tr><tr><td bgcolor=#eeeeee align=center>O2[6]</td><td bgcolor=#eeeeee align=center>(0.363226,0.332197,0.400749)</td><td bgcolor=#eeeeee align=center>O3[5]</td><td bgcolor=#eeeeee align=center> 0.0007 </td><td bgcolor=#eeeeee align=center> 0.0022 </td><td bgcolor=#eeeeee align=center> -0.1166 </td><td bgcolor=#eeeeee align=center>0.8398</td></tr><tr><td bgcolor=#ffffff align=center>O2[7]</td><td bgcolor=#ffffff align=center>(0.636774,0.332197,0.400749)</td><td bgcolor=#ffffff align=center>O3[8]</td><td bgcolor=#ffffff align=center> -0.0007 </td><td bgcolor=#ffffff align=center> 0.0022 </td><td bgcolor=#ffffff align=center> -0.1166 </td><td bgcolor=#ffffff align=center>0.8398</td></tr><tr><td bgcolor=#eeeeee align=center>O2[8]</td><td bgcolor=#eeeeee align=center>(0.363226,0.667803,0.900749)</td><td bgcolor=#eeeeee align=center>O3[7]</td><td bgcolor=#eeeeee align=center> 0.0007 </td><td bgcolor=#eeeeee align=center> -0.0022 </td><td bgcolor=#eeeeee align=center> -0.1166 </td><td bgcolor=#eeeeee align=center>0.8398</td></tr><tr><td bgcolor=#ffffff align=center>O3[1]</td><td bgcolor=#ffffff align=center>(0.137458,0.169997,0.517345)</td><td bgcolor=#ffffff align=center>O2[2]</td><td bgcolor=#ffffff align=center> 0.0007 </td><td bgcolor=#ffffff align=center> 0.0022 </td><td bgcolor=#ffffff align=center> 0.1166 </td><td bgcolor=#ffffff align=center>0.8398</td></tr><tr><td bgcolor=#eeeeee align=center>O3[2]</td><td bgcolor=#eeeeee align=center>(0.862542,0.830003,0.017345)</td><td bgcolor=#eeeeee align=center>O2[1]</td><td bgcolor=#eeeeee align=center> -0.0007 </td><td bgcolor=#eeeeee align=center> -0.0022 </td><td bgcolor=#eeeeee align=center> 0.1166 </td><td bgcolor=#eeeeee align=center>0.8398</td></tr><tr><td bgcolor=#ffffff align=center>O3[3]</td><td bgcolor=#ffffff align=center>(0.137458,0.830003,0.017345)</td><td bgcolor=#ffffff align=center>O2[4]</td><td bgcolor=#ffffff align=center> 0.0007 </td><td bgcolor=#ffffff align=center> -0.0022 </td><td bgcolor=#ffffff align=center> 0.1166 </td><td bgcolor=#ffffff align=center>0.8398</td></tr><tr><td bgcolor=#eeeeee align=center>O3[4]</td><td bgcolor=#eeeeee align=center>(0.862542,0.169997,0.517345)</td><td bgcolor=#eeeeee align=center>O2[3]</td><td bgcolor=#eeeeee align=center> -0.0007 </td><td bgcolor=#eeeeee align=center> 0.0022 </td><td bgcolor=#eeeeee align=center> 0.1166 </td><td bgcolor=#eeeeee align=center>0.8398</td></tr><tr><td bgcolor=#ffffff align=center>O3[5]</td><td bgcolor=#ffffff align=center>(0.637458,0.669997,0.517345)</td><td bgcolor=#ffffff align=center>O2[6]</td><td bgcolor=#ffffff align=center> 0.0007 </td><td bgcolor=#ffffff align=center> 0.0022 </td><td bgcolor=#ffffff align=center> 0.1166 </td><td bgcolor=#ffffff align=center>0.8398</td></tr><tr><td bgcolor=#eeeeee align=center>O3[6]</td><td bgcolor=#eeeeee align=center>(0.362542,0.330003,0.017345)</td><td bgcolor=#eeeeee align=center>O2[5]</td><td bgcolor=#eeeeee align=center> -0.0007 </td><td bgcolor=#eeeeee align=center> -0.0022 </td><td bgcolor=#eeeeee align=center> 0.1166 </td><td bgcolor=#eeeeee align=center>0.8398</td></tr><tr><td bgcolor=#ffffff align=center>O3[7]</td><td bgcolor=#ffffff align=center>(0.637458,0.330003,0.017345)</td><td bgcolor=#ffffff align=center>O2[8]</td><td bgcolor=#ffffff align=center> 0.0007 </td><td bgcolor=#ffffff align=center> -0.0022 </td><td bgcolor=#ffffff align=center> 0.1166 </td><td bgcolor=#ffffff align=center>0.8398</td></tr><tr><td bgcolor=#eeeeee align=center>O3[8]</td><td bgcolor=#eeeeee align=center>(0.362542,0.669997,0.517345)</td><td bgcolor=#eeeeee align=center>O2[7]</td><td bgcolor=#eeeeee align=center> -0.0007 </td><td bgcolor=#eeeeee align=center> 0.0022 </td><td bgcolor=#eeeeee align=center> 0.1166 </td><td bgcolor=#eeeeee align=center>0.8398</td></tr><tr><td bgcolor=#ffffff align=center>O4[1]</td><td bgcolor=#ffffff align=center>(0.171418,0.494404,0.708223)</td><td bgcolor=#ffffff align=center>O4[4]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> -0.0112 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>0.0907</td></tr><tr><td bgcolor=#eeeeee align=center>O4[2]</td><td bgcolor=#eeeeee align=center>(0.828582,0.505596,0.208223)</td><td bgcolor=#eeeeee align=center>O4[3]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> 0.0112 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>0.0907</td></tr><tr><td bgcolor=#ffffff align=center>O4[3]</td><td bgcolor=#ffffff align=center>(0.171418,0.505596,0.208223)</td><td bgcolor=#ffffff align=center>O4[2]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> 0.0112 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>0.0907</td></tr><tr><td bgcolor=#eeeeee align=center>O4[4]</td><td bgcolor=#eeeeee align=center>(0.828582,0.494404,0.708223)</td><td bgcolor=#eeeeee align=center>O4[1]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> -0.0112 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>0.0907</td></tr><tr><td bgcolor=#ffffff align=center>O4[5]</td><td bgcolor=#ffffff align=center>(0.671418,0.994404,0.708223)</td><td bgcolor=#ffffff align=center>O4[8]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> -0.0112 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>0.0907</td></tr><tr><td bgcolor=#eeeeee align=center>O4[6]</td><td bgcolor=#eeeeee align=center>(0.328582,0.005596,0.208223)</td><td bgcolor=#eeeeee align=center>O4[7]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> 0.0112 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>0.0907</td></tr><tr><td bgcolor=#ffffff align=center>O4[7]</td><td bgcolor=#ffffff align=center>(0.671418,0.005596,0.208223)</td><td bgcolor=#ffffff align=center>O4[6]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> 0.0112 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>0.0907</td></tr><tr><td bgcolor=#eeeeee align=center>O4[8]</td><td bgcolor=#eeeeee align=center>(0.328582,0.994404,0.708223)</td><td bgcolor=#eeeeee align=center>O4[5]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> -0.0112 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>0.0907</td></tr><tr><td bgcolor=#ffffff align=center>O5[1]</td><td bgcolor=#ffffff align=center>(0.000000,0.073404,0.210178)</td><td bgcolor=#ffffff align=center>O5[1]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> 0.1468 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>1.1892</td></tr><tr><td bgcolor=#eeeeee align=center>O5[2]</td><td bgcolor=#eeeeee align=center>(0.000000,0.926596,0.710178)</td><td bgcolor=#eeeeee align=center>O5[2]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> -0.1468 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>1.1892</td></tr><tr><td bgcolor=#ffffff align=center>O5[3]</td><td bgcolor=#ffffff align=center>(0.500000,0.573404,0.210178)</td><td bgcolor=#ffffff align=center>O5[3]</td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center> 0.1468 </td><td bgcolor=#ffffff align=center> 0.0000 </td><td bgcolor=#ffffff align=center>1.1892</td></tr><tr><td bgcolor=#eeeeee align=center>O5[4]</td><td bgcolor=#eeeeee align=center>(0.500000,0.426596,0.710178)</td><td bgcolor=#eeeeee align=center>O5[4]</td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center> -0.1468 </td><td bgcolor=#eeeeee align=center> 0.0000 </td><td bgcolor=#eeeeee align=center>1.1892</td></tr></tbody></table><br/>
+NOTE: &Delta;<sub>x</sub>, &Delta;<sub>y</sub> and &Delta<sub>z</sub> are given in relative units. |&Delta;| is the absolute distance given in &Aring;<br/><br/><b>Displacements:</b><br/><br/><table border="1" cellspacing="1" cellpadding="3"><tbody><th bgcolor=#dddddd>Atom</th><th bgcolor=#dddddd>Idealized Coordinates</th><th bgcolor=#dddddd>u<sub>x</sub></th><th bgcolor=#dddddd>u<sub>y</sub></th><th bgcolor=#dddddd>u<sub>z</sub></th><th bgcolor=#dddddd>|u|</th> <tr><td>Ti1[1]</td><td>(0.0000, 0.0000, 0.4460)</td><td>0.000000</td><td>0.004603</td><td>0.000000</td><td>0.0373</td></tr><tr><td>Ti1[2]</td><td>(0.0000, 0.0000, 0.9460)</td><td>0.000000</td><td>-0.004603</td><td>0.000000</td><td>0.0373</td></tr><tr><td>Ti1[3]</td><td>(0.5000, 0.5000, 0.4460)</td><td>0.000000</td><td>0.004603</td><td>0.000000</td><td>0.0373</td></tr><tr><td>Ti1[4]</td><td>(0.5000, 0.5000, 0.9460)</td><td>0.000000</td><td>-0.004603</td><td>0.000000</td><td>0.0373</td></tr><tr><td>I1[1]</td><td>(0.2500, 0.2500, 0.2094)</td><td>-0.006309</td><td>0.055415</td><td>0.000000</td><td>0.4535</td></tr><tr><td>I1[2]</td><td>(0.7500, 0.7500, 0.7094)</td><td>0.006309</td><td>-0.055415</td><td>0.000000</td><td>0.4535</td></tr><tr><td>I1[3]</td><td>(0.2500, 0.7500, 0.7094)</td><td>-0.006309</td><td>-0.055415</td><td>0.000000</td><td>0.4535</td></tr><tr><td>I1[4]</td><td>(0.7500, 0.2500, 0.2094)</td><td>0.006309</td><td>0.055415</td><td>0.000000</td><td>0.4535</td></tr><tr><td>I1[5]</td><td>(0.7500, 0.7500, 0.2094)</td><td>-0.006309</td><td>0.055415</td><td>0.000000</td><td>0.4535</td></tr><tr><td>I1[6]</td><td>(0.2500, 0.2500, 0.7094)</td><td>0.006309</td><td>-0.055415</td><td>0.000000</td><td>0.4535</td></tr><tr><td>I1[7]</td><td>(0.7500, 0.2500, 0.7094)</td><td>-0.006309</td><td>-0.055415</td><td>0.000000</td><td>0.4535</td></tr><tr><td>I1[8]</td><td>(0.2500, 0.7500, 0.2094)</td><td>0.006309</td><td>0.055415</td><td>0.000000</td><td>0.4535</td></tr><tr><td>O2[1]</td><td>(0.1371, 0.1689, 0.9590)</td><td>-0.000342</td><td>-0.001097</td><td>-0.058298</td><td>0.4199</td></tr><tr><td>O2[2]</td><td>(0.8629, 0.8311, 0.4590)</td><td>0.000342</td><td>0.001097</td><td>-0.058298</td><td>0.4199</td></tr><tr><td>O2[3]</td><td>(0.1371, 0.8311, 0.4590)</td><td>-0.000342</td><td>0.001097</td><td>-0.058298</td><td>0.4199</td></tr><tr><td>O2[4]</td><td>(0.8629, 0.1689, 0.9590)</td><td>0.000342</td><td>-0.001097</td><td>-0.058298</td><td>0.4199</td></tr><tr><td>O2[5]</td><td>(0.6371, 0.6689, 0.9590)</td><td>-0.000342</td><td>-0.001097</td><td>-0.058298</td><td>0.4199</td></tr><tr><td>O2[6]</td><td>(0.3629, 0.3311, 0.4590)</td><td>0.000342</td><td>0.001097</td><td>-0.058298</td><td>0.4199</td></tr><tr><td>O2[7]</td><td>(0.6371, 0.3311, 0.4590)</td><td>-0.000342</td><td>0.001097</td><td>-0.058298</td><td>0.4199</td></tr><tr><td>O2[8]</td><td>(0.3629, 0.6689, 0.9590)</td><td>0.000342</td><td>-0.001097</td><td>-0.058298</td><td>0.4199</td></tr><tr><td>O3[1]</td><td>(0.1371, 0.1689, 0.4590)</td><td>0.000342</td><td>0.001097</td><td>0.058298</td><td>0.4199</td></tr><tr><td>O3[2]</td><td>(0.8629, 0.8311, 0.9590)</td><td>-0.000342</td><td>-0.001097</td><td>0.058298</td><td>0.4199</td></tr><tr><td>O3[3]</td><td>(0.1371, 0.8311, 0.9590)</td><td>0.000342</td><td>-0.001097</td><td>0.058298</td><td>0.4199</td></tr><tr><td>O3[4]</td><td>(0.8629, 0.1689, 0.4590)</td><td>-0.000342</td><td>0.001097</td><td>0.058298</td><td>0.4199</td></tr><tr><td>O3[5]</td><td>(0.6371, 0.6689, 0.4590)</td><td>0.000342</td><td>0.001097</td><td>0.058298</td><td>0.4199</td></tr><tr><td>O3[6]</td><td>(0.3629, 0.3311, 0.9590)</td><td>-0.000342</td><td>-0.001097</td><td>0.058298</td><td>0.4199</td></tr><tr><td>O3[7]</td><td>(0.6371, 0.3311, 0.9590)</td><td>0.000342</td><td>-0.001097</td><td>0.058298</td><td>0.4199</td></tr><tr><td>O3[8]</td><td>(0.3629, 0.6689, 0.4590)</td><td>-0.000342</td><td>0.001097</td><td>0.058298</td><td>0.4199</td></tr><tr><td>O4[1]</td><td>(0.1714, 0.5000, 0.7082)</td><td>0.000000</td><td>-0.005596</td><td>0.000000</td><td>0.0453</td></tr><tr><td>O4[2]</td><td>(0.8286, 0.5000, 0.2082)</td><td>0.000000</td><td>0.005596</td><td>0.000000</td><td>0.0453</td></tr><tr><td>O4[3]</td><td>(0.1714, 0.5000, 0.2082)</td><td>0.000000</td><td>0.005596</td><td>0.000000</td><td>0.0453</td></tr><tr><td>O4[4]</td><td>(0.8286, 0.5000, 0.7082)</td><td>0.000000</td><td>-0.005596</td><td>0.000000</td><td>0.0453</td></tr><tr><td>O4[5]</td><td>(0.6714, 0.0000, 0.7082)</td><td>0.000000</td><td>-0.005596</td><td>0.000000</td><td>0.0453</td></tr><tr><td>O4[6]</td><td>(0.3286, 0.0000, 0.2082)</td><td>0.000000</td><td>0.005596</td><td>0.000000</td><td>0.0453</td></tr><tr><td>O4[7]</td><td>(0.6714, 0.0000, 0.2082)</td><td>0.000000</td><td>0.005596</td><td>0.000000</td><td>0.0453</td></tr><tr><td>O4[8]</td><td>(0.3286, 0.0000, 0.7082)</td><td>0.000000</td><td>-0.005596</td><td>0.000000</td><td>0.0453</td></tr><tr><td>O5[1]</td><td>(0.0000, 0.0000, 0.2102)</td><td>0.000000</td><td>0.073404</td><td>0.000000</td><td>0.5946</td></tr><tr><td>O5[2]</td><td>(0.0000, 0.0000, 0.7102)</td><td>0.000000</td><td>-0.073404</td><td>0.000000</td><td>0.5946</td></tr><tr><td>O5[3]</td><td>(0.5000, 0.5000, 0.2102)</td><td>0.000000</td><td>0.073404</td><td>0.000000</td><td>0.5946</td></tr><tr><td>O5[4]</td><td>(0.5000, 0.5000, 0.7102)</td><td>0.000000</td><td>-0.073404</td><td>0.000000</td><td>0.5946</td></tr></tbody></table><br/><br/>
+NOTE: u<sub>x</sub>, u<sub>y</sub> and u<sub>z</sub> are given in relative units. |u| is the absolute displacement given in &Aring;<br/><br/><b>Wyckoff Position Splittings:</b><br/><br/><table border="1" cellspacing="1" cellpadding="3"><tbody><th bgcolor=#dddddd>Atom in G</th><th bgcolor=#dddddd>Atom(s) in H</th><tr><td>I1     </td><td> I1</td></tr><tr><td>O2     </td><td> O3</td></tr><tr><td>O3     </td><td> O2</td></tr><tr><td>O4     </td><td> O4</td></tr><tr><td>O5     </td><td> O5</td></tr><tr><td>Ti1    </td><td> Ti1</td></tr></tbody></table><br/><br/><a id="enlace2" href="#" onclick="oculta(); return false;">[ Click here to hide full report ]</a></span><a id="enlace" href="#" onclick="muestra(); return false;">[ Click here to see full report ]</a><br>
+<br>
+<table bgcolor="#dddddd" width="100%">
+  <tr>
+    <td align="left">
+      <small>
+       <a href="https://cryst.ehu.es">Bilbao Crystallographic Server</a><br>
+           https://cryst.ehu.es
+      </small>
+    </td>
+    <td align="right" rowspan="2"> 
+      <small>
+        For comments, please mail to<br>
+        <a href="mailto:administrador.bcs@ehu.eus">administrador.bcs@ehu.eus</a>
+      </small>
+    </td>
+  </tr>
+</table>
+<body onload='document.getElementById("loading").style.display="none";'>
+</body>
+</html>

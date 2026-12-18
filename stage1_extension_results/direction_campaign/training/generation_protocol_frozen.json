@@ -1,0 +1,23 @@
+{
+ "schema": "stage1_extension_generation_protocol/v1",
+ "frozen": "2026-12-13, by the researcher, before any generation and independent of the training results below",
+ "status": "not yet run; no generation or held-out evaluation exists for the 54 extension fits",
+ "checkpoint": "last.pt of each of the 54 fits (no checkpoint selection, no replacement based on training loss)",
+ "population": "frozen Smidt grouped 3-fold outer evaluation paths (trajectory_audit_results/grouped_3fold/grouped_3fold_splits.json, sha256 6ca45db6...): 178 paths, 125 groups; each fit evaluated on its own fold's outer paths",
+ "historical_test": "excluded (22 paths)",
+ "in_sample_generation": "omitted",
+ "generation_seed": 42,
+ "common_random_numbers": "the same standard Gaussian draws for the same material/candidate across arms and training seeds; the actual (scaled) initial noise is recorded separately",
+ "conditions": {
+  "N0": {"arms": ["I1", "I2", "I3", "I4", "C1", "C2"], "inference_alpha": 0.0, "noise_floor_angstrom": 0.01, "candidates_per_path": 1},
+  "N1": {"arms": ["I3", "I4", "C2"], "inference_alpha": 0.125, "noise_floor_angstrom": 0.01, "candidates_per_path": 10},
+  "N2": {"arms": ["I3", "I4", "C2"], "inference_alpha": 0.25, "noise_floor_angstrom": 0.01, "candidates_per_path": 10}
+ },
+ "integrator": {"method": "Euler", "steps": 64},
+ "safeguards": {"cap_factor": 5.0, "strain_limit": 0.30},
+ "crystallographic_evaluation": "existing final-campaign evaluation; symprec primary 0.01 A, sensitivity 0.001, 0.05, 0.1 A",
+ "expected_generations": {"N0": 3204, "N1_plus_N2": 32040, "total": 35244,
+  "arithmetic": "N0 = 178 paths x 6 arms x 3 seeds; N1+N2 = 178 x 3 arms x 3 seeds x 10 candidates x 2 conditions"},
+ "c2_seed42": "regenerated (not reused) and compared with final-campaign Model D held-out generation; checkpoint identity and training/generation reproducibility reported separately",
+ "kept_on_calculation_server": ["raw U/E histories (64 steps)", "initial noise", "endpoint structures", "checkpoints"]
+}

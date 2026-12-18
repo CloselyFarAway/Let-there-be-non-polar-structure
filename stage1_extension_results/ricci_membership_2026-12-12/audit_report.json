@@ -1,0 +1,64 @@
+{
+  "ricci_records": 164,
+  "smidt_records": 200,
+  "structure_pairs_compared_ricci_smidt": 0,
+  "structure_pairs_compared_ricci_ricci": 0,
+  "ricci_smidt_structure_matches": {},
+  "ricci_internal_duplicates": {},
+  "ricci_internal_partial_matches": [],
+  "folds": {
+    "fold_1": {
+      "train": 164,
+      "excluded": 0,
+      "membership_sha256": "fb009a82f2bca8405205026e2220b65fede39a238a96487c9608b91379d95784",
+      "reason_counts": {}
+    },
+    "fold_2": {
+      "train": 164,
+      "excluded": 0,
+      "membership_sha256": "fb009a82f2bca8405205026e2220b65fede39a238a96487c9608b91379d95784",
+      "reason_counts": {}
+    },
+    "fold_3": {
+      "train": 164,
+      "excluded": 0,
+      "membership_sha256": "fb009a82f2bca8405205026e2220b65fede39a238a96487c9608b91379d95784",
+      "reason_counts": {}
+    }
+  },
+  "fold_differences_vs_fold_1": {
+    "fold_2": {
+      "only_here": [],
+      "missing_here": []
+    },
+    "fold_3": {
+      "only_here": [],
+      "missing_here": []
+    }
+  },
+  "identical_membership_all_folds": true,
+  "matcher": {
+    "ltol": 0.2,
+    "stol": 0.3,
+    "angle_tol": 5.0,
+    "primitive_cell": true,
+    "scale": true,
+    "attempt_supercell": false
+  },
+  "rules": {
+    "held_out": "composition, polar ID, known alias (polar/parent, raw manifest), composition+alias union-find group, structure (polar or nonpolar endpoint)",
+    "smidt_training": "same material: polar ID or known alias, or structure match (same-composition polymorphs kept)",
+    "ricci_internal": "both endpoints structure-match an earlier (sorted path_id) Ricci record",
+    "structure_note": "StructureMatcher compares species, so only equal reduced compositions can match; the count of compared pairs is reported"
+  },
+  "provenance": {
+    "base_paths_sha256": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+    "fold_manifest_sha256": "6ca45db6328b312b316520ea63cfd751566b12c0b89cb0cda0b4dfdf0697747b",
+    "extra_paths_sha256": "ffb610cbf68f382dcd5066800cd3e754c2381b8cc4ebd90eb4b9347f30359da0",
+    "raw_manifest_sha256": "1eb79f4c01877da1b0d78e20274bcf369fa86b50786708249669dde28d4a1e02",
+    "smidt_paths": "data\\generated\\stage1\\smidt_full\\trajectories.json",
+    "folds": "trajectory_audit_results\\grouped_3fold\\grouped_3fold_splits.json",
+    "manifest": "data\\raw\\manifest.json",
+    "ricci_paths": "D:\\workspace\\stage1_extension_work\\ricci_verify_2026-12-12\\relaxed_reference_paths.json"
+  }
+}

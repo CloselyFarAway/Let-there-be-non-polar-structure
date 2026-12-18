@@ -1,0 +1,33 @@
+host node01 start 2026-12-12T15:58:01+09:00
+python -m models.stage1.final_campaign_analysis --root /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs --out /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/stage1_final_validation_results --manifest /home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/inputs/manifest_windows_crlf.json
+A_epoch_0019 7298
+A_epoch_0030 7298
+A_epoch_0024 7298
+A_epoch_0085 7298
+A_epoch_0047 7298
+A_epoch_0070 7298
+B_fold_1_A_held_out 1260
+B_fold_1_A_in_sample 231
+B_fold_1_B_held_out 1260
+B_fold_1_B_in_sample 714
+B_fold_1_C_held_out 1260
+B_fold_1_C_in_sample 1533
+B_fold_1_D_held_out 1260
+B_fold_1_D_in_sample 2478
+B_fold_2_A_held_out 1239
+B_fold_2_A_in_sample 252
+B_fold_2_B_held_out 1239
+B_fold_2_B_in_sample 735
+B_fold_2_C_held_out 1239
+B_fold_2_C_in_sample 1512
+B_fold_2_D_held_out 1239
+B_fold_2_D_in_sample 2499
+B_fold_3_A_held_out 1239
+B_fold_3_A_in_sample 231
+B_fold_3_B_held_out 1239
+B_fold_3_B_in_sample 735
+B_fold_3_C_held_out 1239
+B_fold_3_C_in_sample 1533
+B_fold_3_D_held_out 1239
+B_fold_3_D_in_sample 2499
+exit 0 end 2026-12-12T15:59:02+09:00

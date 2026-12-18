@@ -1,0 +1,896 @@
+[
+  {
+    "run": "A_epoch_0019",
+    "original_label": "s9_best",
+    "job": "A",
+    "fold": "",
+    "model": "",
+    "role": "development",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_a/s9_best",
+    "checkpoint_sha256": "3548650e870c97901ee294196a710f3af28200222ac73d2a6f9d35361a754b8c",
+    "epoch": 19,
+    "checkpoint_file_verified": true,
+    "paths": 178,
+    "draws": 7298,
+    "finite": 7298,
+    "reproduction": {
+      "available": true,
+      "check": {
+        "compared": 7298,
+        "missing": 0,
+        "previous_draws": 7298,
+        "finite_mismatch": 0,
+        "none_mismatch": 0,
+        "max_abs_difference": {
+          "rmsd": 0.0,
+          "strain_error": 0.0,
+          "cosine": 0.0,
+          "projection": 0.0,
+          "transverse": 0.0,
+          "initial_centered_rms": 0.0
+        }
+      }
+    },
+    "source_hashes": {
+      "protocol.json": "20ac1a878cf91c75faf5f3566b94832ca3df79e6a5db196217885846912f017f",
+      "draws.csv": "32e77dd508b3d7d89d6b926cc56ed52fd518d28865c237063d5761895ecedec9",
+      "references.csv": "3b51412b9937ab345fcb7737287224642b8a4bc652f53c8634c1b568a25434f8",
+      "uniqueness.csv": "57efe709dd6c79f528dd5a0193a5d0c9bdf75f7686497c652038cb215183625e",
+      "run_summary.json": "6168876503adb5d10d7651bdf5de7979e8feb3c393fdc17128737aa1b88a82d5",
+      "reproduction.json": "62d86f70229ce293227d08fa498b68940adf654d379e0f99e73d6dbd5e82f61c"
+    }
+  },
+  {
+    "run": "A_epoch_0030",
+    "original_label": "s9_bestgen",
+    "job": "A",
+    "fold": "",
+    "model": "",
+    "role": "development",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_a/s9_bestgen",
+    "checkpoint_sha256": "63942f437df7982adf9749dad691a244a2d36995cc4a5ec118ef8689d4b0908b",
+    "epoch": 30,
+    "checkpoint_file_verified": true,
+    "paths": 178,
+    "draws": 7298,
+    "finite": 7298,
+    "reproduction": {
+      "available": true,
+      "check": {
+        "compared": 7298,
+        "missing": 0,
+        "previous_draws": 7298,
+        "finite_mismatch": 0,
+        "none_mismatch": 0,
+        "max_abs_difference": {
+          "rmsd": 0.0,
+          "strain_error": 0.0,
+          "cosine": 0.0,
+          "projection": 0.0,
+          "transverse": 0.0,
+          "initial_centered_rms": 0.0
+        }
+      }
+    },
+    "source_hashes": {
+      "protocol.json": "19b543d0c0e69e6ad5c91b2de1dbdc72bf3e3c24fbb8d9c69d344b6d68ed6005",
+      "draws.csv": "ace86d482fd3f60be9df28873af724195fc0658c8dc2caf0fc9bdd5ebc2db600",
+      "references.csv": "f54017fe336ed04755103291fd4741353305b9a04c2d146b238ece585aa7c43c",
+      "uniqueness.csv": "c246c9dfea7235c1e70d464401b12b922c979d30e29007257a3b246d497dad66",
+      "run_summary.json": "fcdf3318bf14f7dcd609c02d0ef45c56d46805ff2b821b7ee41d7030db71bf93",
+      "reproduction.json": "62d86f70229ce293227d08fa498b68940adf654d379e0f99e73d6dbd5e82f61c"
+    }
+  },
+  {
+    "run": "A_epoch_0024",
+    "original_label": "u9_best",
+    "job": "A",
+    "fold": "",
+    "model": "",
+    "role": "development",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_a/u9_best",
+    "checkpoint_sha256": "091f01a02f705f0bd4254f9a20688a783c32d48b4af4973c0f764b9a0d964208",
+    "epoch": 24,
+    "checkpoint_file_verified": true,
+    "paths": 178,
+    "draws": 7298,
+    "finite": 7298,
+    "reproduction": {
+      "available": true,
+      "check": {
+        "compared": 7298,
+        "missing": 0,
+        "previous_draws": 7298,
+        "finite_mismatch": 0,
+        "none_mismatch": 0,
+        "max_abs_difference": {
+          "rmsd": 0.0,
+          "strain_error": 0.0,
+          "cosine": 0.0,
+          "projection": 0.0,
+          "transverse": 0.0,
+          "initial_centered_rms": 0.0
+        }
+      }
+    },
+    "source_hashes": {
+      "protocol.json": "24edc969f99426211f888737aa6c3479e71ef3531b1756a5098c9d00269e1646",
+      "draws.csv": "6e38fc5278957bad41ffd26df42bf39dee3a7ee3a7fc53bfe41501d9464feaa7",
+      "references.csv": "6674f937737411f18b1d9fc8041b07b9f2a2fc24b7a146004afcd25f16fc9d6d",
+      "uniqueness.csv": "c8682d5fe1b8e5e323e5ecdd250b13b4d1a0dccc5e0570055f0a4cfded26acc2",
+      "run_summary.json": "deacf3081ed7af8de6df1df8acd4c23c0a28a9ef66f0d4aff928180bea73b1ed",
+      "reproduction.json": "62d86f70229ce293227d08fa498b68940adf654d379e0f99e73d6dbd5e82f61c"
+    }
+  },
+  {
+    "run": "A_epoch_0085",
+    "original_label": "u9_bestgen",
+    "job": "A",
+    "fold": "",
+    "model": "",
+    "role": "development",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_a/u9_bestgen",
+    "checkpoint_sha256": "86a1b3d8b59f94d145d95b1c1c896556d9823d296e0fe887988011c821ca7d3c",
+    "epoch": 85,
+    "checkpoint_file_verified": true,
+    "paths": 178,
+    "draws": 7298,
+    "finite": 7298,
+    "reproduction": {
+      "available": true,
+      "check": {
+        "compared": 7298,
+        "missing": 0,
+        "previous_draws": 7298,
+        "finite_mismatch": 0,
+        "none_mismatch": 0,
+        "max_abs_difference": {
+          "rmsd": 0.0,
+          "strain_error": 0.0,
+          "cosine": 0.0,
+          "projection": 0.0,
+          "transverse": 0.0,
+          "initial_centered_rms": 0.0
+        }
+      }
+    },
+    "source_hashes": {
+      "protocol.json": "c67d7bcbecef79801a7a705139db37907436b237abb24abfcccc92c94f4ea268",
+      "draws.csv": "6e1e06fb8ffd286622fee76982399443ec016266dc422b477143d41daf79908c",
+      "references.csv": "baf159a440aca6cfa3df3e0538d496e6708f29702b315e05e804ade5ee7e6823",
+      "uniqueness.csv": "8b2c3fd17dda5fa5a422a5013b31c18927656ccf9b9d903e341aa1abbafcc248",
+      "run_summary.json": "4de7b7e4bfdbf273d68389c92e67db2710f35ddfaa60fed1cf5135fa130f2bbe",
+      "reproduction.json": "62d86f70229ce293227d08fa498b68940adf654d379e0f99e73d6dbd5e82f61c"
+    }
+  },
+  {
+    "run": "A_epoch_0047",
+    "original_label": "v1gs_best",
+    "job": "A",
+    "fold": "",
+    "model": "",
+    "role": "development",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_a/v1gs_best",
+    "checkpoint_sha256": "717c8ec95441841d5f597991e49ce0e7d7c38ac60afea81f2e7376396d69d36c",
+    "epoch": 47,
+    "checkpoint_file_verified": true,
+    "paths": 178,
+    "draws": 7298,
+    "finite": 7298,
+    "reproduction": {
+      "available": true,
+      "check": {
+        "compared": 7298,
+        "missing": 0,
+        "previous_draws": 7298,
+        "finite_mismatch": 0,
+        "none_mismatch": 0,
+        "max_abs_difference": {
+          "rmsd": 0.0,
+          "strain_error": 0.0,
+          "cosine": 0.0,
+          "projection": 0.0,
+          "transverse": 0.0,
+          "initial_centered_rms": 0.0
+        }
+      }
+    },
+    "source_hashes": {
+      "protocol.json": "67742d09a4bd98feb890806f0e68160c37c11afda4c777be046f60ce36857e81",
+      "draws.csv": "9ce82b574d14cd43676ffc935e27c6531c3c813de5a856dbb87ddf512b2374dc",
+      "references.csv": "82634549677cadb24cae13b65be364b19caa2fee90ede00788327122827d2934",
+      "uniqueness.csv": "a0587bd5ad438c840a795b65ddc5293a52cafb99302e5d02751707ef1d9b0696",
+      "run_summary.json": "ee48b3985ea39e69a0f9440ba6cdc1ccc139fe531214af9d7e7fe2165358f6f9",
+      "reproduction.json": "62d86f70229ce293227d08fa498b68940adf654d379e0f99e73d6dbd5e82f61c"
+    }
+  },
+  {
+    "run": "A_epoch_0070",
+    "original_label": "v1gs_bestgen",
+    "job": "A",
+    "fold": "",
+    "model": "",
+    "role": "development",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_a/v1gs_bestgen",
+    "checkpoint_sha256": "74b7c5a2548d15c3a2a3e0ed0a583f51f7469b2b59ec89dd07ce4fb9719bdbc1",
+    "epoch": 70,
+    "checkpoint_file_verified": true,
+    "paths": 178,
+    "draws": 7298,
+    "finite": 7298,
+    "reproduction": {
+      "available": true,
+      "check": {
+        "compared": 7298,
+        "missing": 0,
+        "previous_draws": 7298,
+        "finite_mismatch": 0,
+        "none_mismatch": 0,
+        "max_abs_difference": {
+          "rmsd": 0.0,
+          "strain_error": 0.0,
+          "cosine": 0.0,
+          "projection": 0.0,
+          "transverse": 0.0,
+          "initial_centered_rms": 0.0
+        }
+      }
+    },
+    "source_hashes": {
+      "protocol.json": "1ad0e1ff6524415d3dded2f6c765a6a4f44b4a7d523526ef73816dcbc85d7894",
+      "draws.csv": "47740c7a99cfef866298ae0498e0d6e2d0e447a892892660b5ba59046682964a",
+      "references.csv": "f1f2444e09180d3cb0f54109d4e295a94bfe78df3f03542f0570e1d40e72869d",
+      "uniqueness.csv": "abd9e7b1de05d4f1e6eea717a6169a05dc8762b02d4c2a93806fe5e81abee2ba",
+      "run_summary.json": "f4bc0affd90e0951b6fba84f65ae981f3f4640a2f60fd917d583de36d80dc154",
+      "reproduction.json": "62d86f70229ce293227d08fa498b68940adf654d379e0f99e73d6dbd5e82f61c"
+    }
+  },
+  {
+    "run": "B_fold_1_A_held_out",
+    "original_label": "fold_1_A_held_out",
+    "job": "B",
+    "fold": "fold_1",
+    "model": "A",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_1_A_held_out",
+    "checkpoint_sha256": "072080f41c573f0819779bf681c6e6c2c725d67ff572d70e1a49f50e020f5ebe",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 60,
+    "draws": 1260,
+    "finite": 1260,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "0caaa170bac8eab7c351e8aba4734cd13389cca7a9d18c965b5bfb60a43b292c",
+      "draws.csv": "24963c83498a4ae2c3e78e6fd5e17bf49640f01bb3d1ab68c79f0b49b9dd7afa",
+      "references.csv": "e40fc65c5e519432744cb984300d64ea55ec308a88c48b6b396b461bd5be1c5b",
+      "uniqueness.csv": "9bc31aef344f6e6ba119c15c511ec48e03a2de066e910eb5e811d0ac271b84c9",
+      "run_summary.json": "dffa6428e8aa99ac4c1607ada0cc48698ecef0444ed9e39e76a77e3c38311a2e",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_1_A_in_sample",
+    "original_label": "fold_1_A_in_sample",
+    "job": "B",
+    "fold": "fold_1",
+    "model": "A",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_1_A_in_sample",
+    "checkpoint_sha256": "072080f41c573f0819779bf681c6e6c2c725d67ff572d70e1a49f50e020f5ebe",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 11,
+    "draws": 231,
+    "finite": 231,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "ca77208794aacb5b9a8c55696f58756a3577889fb6b4a2921c85ef8229bcd856",
+      "draws.csv": "45c7376f149ee18d90e5758dc222deee586892cf7157d8bf1fc38f63ff8c765e",
+      "references.csv": "5fd5c02eba4c62efc234f7e601a6a0c9f8177465bf98ad9a2524257e5d8a26cb",
+      "uniqueness.csv": "c1e095578d095f44c93171e53fb7d0bcd2d5967af64f48128bee81dcc970fe82",
+      "run_summary.json": "aff3c9f34948120cafb6d4144c44f371232ba6811538a457d648f0b671d2eb10",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_1_B_held_out",
+    "original_label": "fold_1_B_held_out",
+    "job": "B",
+    "fold": "fold_1",
+    "model": "B",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_1_B_held_out",
+    "checkpoint_sha256": "53b3c85085fa7daa2bad00236ebee987bd8c2c766d5a1d5f03d3a27331391464",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 60,
+    "draws": 1260,
+    "finite": 1260,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "d9be50069eb535d95907c38242d481431808794201ea86bcda74fa429ae8c30c",
+      "draws.csv": "4a9cfe1c7a3d8bfcf5d142d3cdcc4040301b9bff18945cbfa3fad9a9b19cff0c",
+      "references.csv": "3bbfdaadc18e730cd7f73b5608819d96924f45d82a52926dbbf4f1655b841add",
+      "uniqueness.csv": "937e1b33528d35fac0a03ca725078a3ce34599dc54fe3596f648320647b80e6a",
+      "run_summary.json": "3cf3ca2bdab342f116d2423695a63a7eca269482506b9cad1c67ade1399d53df",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_1_B_in_sample",
+    "original_label": "fold_1_B_in_sample",
+    "job": "B",
+    "fold": "fold_1",
+    "model": "B",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_1_B_in_sample",
+    "checkpoint_sha256": "53b3c85085fa7daa2bad00236ebee987bd8c2c766d5a1d5f03d3a27331391464",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 34,
+    "draws": 714,
+    "finite": 714,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "6ed38a32630d6f3e2fe8215d9eb0afcb69eaac37c5ec05db303c785f6e719877",
+      "draws.csv": "0d6093c21123977d76cac9d01e8b6a1d9f205bcae2ec4f7df7acb7ec7db93381",
+      "references.csv": "dba0e874ba2df4feb642e168e3512b6f8fdfc5ae79538e378d14e64e70944ba8",
+      "uniqueness.csv": "82b1c6d1288791bd525cb1e0dd0c18d1a27fd1c9a388090ac1562637dd407465",
+      "run_summary.json": "88c7f8ae9783f5272d59883c10ca0353d26c872d4d1f2c7eef632399fd495649",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_1_C_held_out",
+    "original_label": "fold_1_C_held_out",
+    "job": "B",
+    "fold": "fold_1",
+    "model": "C",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_1_C_held_out",
+    "checkpoint_sha256": "e451bb8ede8b2f460b38255c473df8c9dce529e50d38fc8ccefc3ef214e01287",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 60,
+    "draws": 1260,
+    "finite": 1260,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "022da0fb3023102d9521ab464bef9fbe813a081d0471f071921821587feef5ee",
+      "draws.csv": "c2e5d02abfeffa6d5e043f5ca3e46fc1b721f5d1e46d89e1c6f7d347271956eb",
+      "references.csv": "649d63c71785750190cc37bf98d54a18adb2e99d56a95f91e514227168f16139",
+      "uniqueness.csv": "ebf0da00613b6f45a1aac3685730d3e83e2f6cada957dd728ea361f9a9fcc22c",
+      "run_summary.json": "be21cfa954d1a9249720dfc2a52bac493f224686cd3f97a6f9f8badea4a017a6",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_1_C_in_sample",
+    "original_label": "fold_1_C_in_sample",
+    "job": "B",
+    "fold": "fold_1",
+    "model": "C",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_1_C_in_sample",
+    "checkpoint_sha256": "e451bb8ede8b2f460b38255c473df8c9dce529e50d38fc8ccefc3ef214e01287",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 73,
+    "draws": 1533,
+    "finite": 1533,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "a89bd63aab18bbf56c4a7e3c47eb34ebaf11fb4bec34d152542b7e816c3202ab",
+      "draws.csv": "00cc6180c58b0c5ac9e287104bd8008ff45aa22c908b3461cc4d05f9f970744f",
+      "references.csv": "7735475c1053d9f8165bf9f4768ac20a6dad4e689c56d5278da1083325ba44fd",
+      "uniqueness.csv": "43f0de028a28315f5be58e1124e1ec10255afc4d5cc7b3c35e6a41ba356e1c7e",
+      "run_summary.json": "9fa35ed7c6544de6c3a39bb5938ff2adcb625318edfcb0131961b4ebcbd75d26",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_1_D_held_out",
+    "original_label": "fold_1_D_held_out",
+    "job": "B",
+    "fold": "fold_1",
+    "model": "D",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_1_D_held_out",
+    "checkpoint_sha256": "f49a6bd24fd427b003da6e3782204205961c7eadddd222a0dc437021c65daa2e",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 60,
+    "draws": 1260,
+    "finite": 1260,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "24d8dd3d76c6ed37d87be79d0c5beeeb07792e29a7e00acef73a9a7a27c84c98",
+      "draws.csv": "ec0aff703b81811af5218be3b580190d4dc55bb726a73ec4abe080ca91cdaf5b",
+      "references.csv": "9b157c089c1948a77fe953dadaa32534f651128d8e5eea170f046df46d78f03b",
+      "uniqueness.csv": "ad30dcedaf485ddfe51aaff600ae4a2aa4ff53f5e0c0017aa6fe4de9bb626e3b",
+      "run_summary.json": "a4f88b0301b0c55ef5045566a63a1690af945f8336322bc2d3928ce23b6be029",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_1_D_in_sample",
+    "original_label": "fold_1_D_in_sample",
+    "job": "B",
+    "fold": "fold_1",
+    "model": "D",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_1_D_in_sample",
+    "checkpoint_sha256": "f49a6bd24fd427b003da6e3782204205961c7eadddd222a0dc437021c65daa2e",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 118,
+    "draws": 2478,
+    "finite": 2478,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "875cadd6c05b3c976d3cc985b1c90ec24beff9776130a4910f0f319a30cd720c",
+      "draws.csv": "836d932d8db4a180ffaa0a5366dbc436a4cecc643cab816d7ab1d2bf782c186b",
+      "references.csv": "02afef39755746830e9c93bc1cc1d52a7f881cb5c32c0d2e32502013546928a5",
+      "uniqueness.csv": "b717349f19f50ddf5c4a4600864f350de2e7e6e9c851415496f75170ad8099ed",
+      "run_summary.json": "a32f4b0728110f11d66bde9fbdaa698c2250291e8c83841efb400d352be15d81",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_2_A_held_out",
+    "original_label": "fold_2_A_held_out",
+    "job": "B",
+    "fold": "fold_2",
+    "model": "A",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_A_held_out",
+    "checkpoint_sha256": "ff961ce717223d16b486dfbfb084eee9a51fe68066329be70913a930b363f817",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 59,
+    "draws": 1239,
+    "finite": 1239,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "e603b9011441ef7526040fcc4a9d4804748a70076e13291329ed719624bf1294",
+      "draws.csv": "44730dec11925b037199ac4a6b1be0557b974360755f5f7b5b989929103a764d",
+      "references.csv": "423bead0c8361543ef82340581d0b675f75035eaffcd2dc01f3ae2ebff0f2f9a",
+      "uniqueness.csv": "7d9cb619250ceed0279a8dffc9c9468949df566499059b0596ef6e186bd12580",
+      "run_summary.json": "42ae88a88d1871b5c78d7624312a978c1763f448e43ec5863174626756443097",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_2_A_in_sample",
+    "original_label": "fold_2_A_in_sample",
+    "job": "B",
+    "fold": "fold_2",
+    "model": "A",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_A_in_sample",
+    "checkpoint_sha256": "ff961ce717223d16b486dfbfb084eee9a51fe68066329be70913a930b363f817",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 12,
+    "draws": 252,
+    "finite": 252,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "5c29e7dfe356ccbdfa95b37da4c6c1c2fdc20f57b7991a69eae9d4e37b82e53d",
+      "draws.csv": "30b782f4a8e9f5f29d50e4a9c58c740626e0600fa823a8c974980236b848d1b3",
+      "references.csv": "d67795f2bab9086873335b891dfbf19236e39c4a94cb523863be04a466b32a6e",
+      "uniqueness.csv": "ca650fb7f12dfffb410cdc5f052002d3f88b81dcb3cf3a837aa894c841b30c5f",
+      "run_summary.json": "b639ea10e3f1afeb9f8d0850f528bee3fa6679e5a3cb771824780e4b8b727a1f",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_2_B_held_out",
+    "original_label": "fold_2_B_held_out",
+    "job": "B",
+    "fold": "fold_2",
+    "model": "B",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_B_held_out",
+    "checkpoint_sha256": "32230506de86f815ccb5d2208a670f141d12f9a0c158d8f11648794b46b716c9",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 59,
+    "draws": 1239,
+    "finite": 1239,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "d468493f84c90b85e31c8cb07809bdae447714a8af92bb17a6d0ab9076a79492",
+      "draws.csv": "de6ab40a78f0248debfcd22a29be6421e926ec6384bbbe4657e571ff2bfb6542",
+      "references.csv": "31372b0472c07da742ded733f3d81e55a51f69c009737c4a00a062cb8d1e85de",
+      "uniqueness.csv": "8b05c8a5d27a15ab184d10b86211808903675a7dc10c3276ee78f3a708f7ee80",
+      "run_summary.json": "ccf44804ef8a4fe33cc6a5d79a17d2f7f3115f04607bed8fb5eb1e7b2a75c6c7",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_2_B_in_sample",
+    "original_label": "fold_2_B_in_sample",
+    "job": "B",
+    "fold": "fold_2",
+    "model": "B",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_B_in_sample",
+    "checkpoint_sha256": "32230506de86f815ccb5d2208a670f141d12f9a0c158d8f11648794b46b716c9",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 35,
+    "draws": 735,
+    "finite": 735,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "6d7c2f1383363811a7568adb4f31c01d61727439a6d8e05513fac6b3ef7024d6",
+      "draws.csv": "14d206d5397e7b452b74fee75f95100df5777b6ce1723dd29ca681ea8b737aa5",
+      "references.csv": "06bbac1d70bfa995985b83b6cd264c9327e953a864bd5922c11f17efc0ed00bb",
+      "uniqueness.csv": "0e88d99f363dc332d41fff7c5927590b231a1c376468b1e1e9a153e88364d174",
+      "run_summary.json": "867846ba39d356267a640848e8441d24f6340c04234d3ab4f19237067a100fba",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_2_C_held_out",
+    "original_label": "fold_2_C_held_out",
+    "job": "B",
+    "fold": "fold_2",
+    "model": "C",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_C_held_out",
+    "checkpoint_sha256": "c4c5e6ec61a8be5f647b97ed6d6f32a240d59d24ab439918eb1d26bd88e88e22",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 59,
+    "draws": 1239,
+    "finite": 1239,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "d17f209f6b49639820867612b853ab1b35c02f39677660eb12fc6505688e35aa",
+      "draws.csv": "d294ae373245a0b5d91e0b9b94df72c0586b9af9aacee06e25287fb240d9856c",
+      "references.csv": "bc30e3731dfa8e0c921eb05ca95b5497f1a4fe74e85902dbde013ba67583813c",
+      "uniqueness.csv": "97c5d25897e9e4c93d4a1b6f0d1b70cf56d36da0ab274f0e73cf7bf0a0d5a54c",
+      "run_summary.json": "24e4cb4bdfed3b635caed25291d9111acfeedf888d011d987c76425428881b5d",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_2_C_in_sample",
+    "original_label": "fold_2_C_in_sample",
+    "job": "B",
+    "fold": "fold_2",
+    "model": "C",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_C_in_sample",
+    "checkpoint_sha256": "c4c5e6ec61a8be5f647b97ed6d6f32a240d59d24ab439918eb1d26bd88e88e22",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 72,
+    "draws": 1512,
+    "finite": 1512,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "9d160f1de8468286377fa2b7786b99213c8cc1a4059bfccd6377efe07d41ea59",
+      "draws.csv": "186d80aaf60245d4184a5cecc5d7634c99425e02e119bc2201ea872c41e91a37",
+      "references.csv": "0c6bea7cdefe124b0fb886758e08f3fee4697771ce875eb0f10c6ede01383ef0",
+      "uniqueness.csv": "b6a9be913c7f36dd52da037a11121ecf8661e3e43e5af82c6347a9b61540e870",
+      "run_summary.json": "60dba922ddb98308e413fc293b3373b0c15c3f58bede96473dead13b10b7442d",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_2_D_held_out",
+    "original_label": "fold_2_D_held_out",
+    "job": "B",
+    "fold": "fold_2",
+    "model": "D",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_D_held_out",
+    "checkpoint_sha256": "7f4ce4c051292ab12bb68cce7f8aa4b8b95454760a8204d7d64df730b8d70e37",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 59,
+    "draws": 1239,
+    "finite": 1239,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "35b08a586341a664f6b3c13434d367cf7f2b7c77a9148ccbc372e04f910b495f",
+      "draws.csv": "af893aeda701ce436820937096e178b713bb9ce59d067cbddda5df3ad4be49bc",
+      "references.csv": "e7f8fb3f36dcca4fb710af1e11b789f53fdbffa3965a0985afc02be574f557df",
+      "uniqueness.csv": "6a4321e28a9749118963739c460af16ae8ca1c3e03e96e332de6ecc8ceaf10a5",
+      "run_summary.json": "5b846ea18fcb76cfdc6be4a90f13e7fd10ed2b41d7852dec6b6337c6ee0a6a46",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_2_D_in_sample",
+    "original_label": "fold_2_D_in_sample",
+    "job": "B",
+    "fold": "fold_2",
+    "model": "D",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_D_in_sample",
+    "checkpoint_sha256": "7f4ce4c051292ab12bb68cce7f8aa4b8b95454760a8204d7d64df730b8d70e37",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 119,
+    "draws": 2499,
+    "finite": 2499,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "2b451004ac0057b2f3bf8a500ef4f9f9b52378a1b7e4537ab6f6d9cdb64314c8",
+      "draws.csv": "defdfaae32f000b621ec26f7531264df0bb9cbb23b4cc199bfad8d8b10be81ea",
+      "references.csv": "78bcb00c0a1d8c80b4b39995f5178ec587c4ef7286b7bae53c0dddb1a9e4a30e",
+      "uniqueness.csv": "db63077c7deeebd8251352ae3a61e1025427751829433a20b52227bdd2d1c880",
+      "run_summary.json": "8e3f2afe6db79620844f105d3984f468e65fa011dd9f56d0d91f18ead4352212",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_3_A_held_out",
+    "original_label": "fold_3_A_held_out",
+    "job": "B",
+    "fold": "fold_3",
+    "model": "A",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_3_A_held_out",
+    "checkpoint_sha256": "223a6334c4855187d7aaa2bd22d02408f68fe6492e1debda7531c9b3df7ddec1",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 59,
+    "draws": 1239,
+    "finite": 1239,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "ee8675b3448ed6d05969e5b0090e1ed6c5ecbae2e45132aea9d357c39f7cf7f6",
+      "draws.csv": "10a29202f3af230e170d6d670acb2be4f85a6f66a16b1197d4d359152765ea34",
+      "references.csv": "a8f93a7a76e4fab62b2947c8b943a56f41cfdec33603f9762b5895831050599a",
+      "uniqueness.csv": "d2fa74ed3b179f5c4d336a4d7c152be2b0fb79b625ca27750274994bc0bc622a",
+      "run_summary.json": "dd711cd6eb111b9b30291150cfc3713c6665afaca9ae5a4fdc831e8b560aaee3",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_3_A_in_sample",
+    "original_label": "fold_3_A_in_sample",
+    "job": "B",
+    "fold": "fold_3",
+    "model": "A",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_3_A_in_sample",
+    "checkpoint_sha256": "223a6334c4855187d7aaa2bd22d02408f68fe6492e1debda7531c9b3df7ddec1",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 11,
+    "draws": 231,
+    "finite": 231,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "555b14c2e59f9fe8abda5843f56fd204941baec17cd03c5a5df8e4b730039641",
+      "draws.csv": "efa58992191bb07e2b5aaf933a2cb4f95f9e4ffc772e318969a60510b2008b83",
+      "references.csv": "3eafbedd76b94c19152ec5b53d10f0e74242a855a28e4275b2c3b47bd6635fc6",
+      "uniqueness.csv": "e7218f05af878f69ffb3bef1293e421ff732b12b3c61b24bafdc491965f4c513",
+      "run_summary.json": "ce478b729fb22791a90a013781e61ea91be2d3c3a219fa045245b76b5da99d20",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_3_B_held_out",
+    "original_label": "fold_3_B_held_out",
+    "job": "B",
+    "fold": "fold_3",
+    "model": "B",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_3_B_held_out",
+    "checkpoint_sha256": "ee7d4eb7999ae7783b3ef2c9af604097a606617d847a5bc9cd9fd109146a4a74",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 59,
+    "draws": 1239,
+    "finite": 1239,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "432c903f4e484a9661eea3b50a171dc2ebad03ff024be7d2fdc4e8dc6c5053f7",
+      "draws.csv": "0040fc56a930e9a56bc27a04304411f74571aeced830e03ef109cfd58f0adadd",
+      "references.csv": "a458637d6524484ba50ab3a9bc9122fa493d865ece6711b8443ce60713125a2f",
+      "uniqueness.csv": "157f641d3529e43ccd1fd89c617ca9064563cd87399a7f55b60488888ca1d82b",
+      "run_summary.json": "76525ca4c4aedaa876aeca498d5a1d6c45adad9a23df5221cef3d3171e7b9a72",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_3_B_in_sample",
+    "original_label": "fold_3_B_in_sample",
+    "job": "B",
+    "fold": "fold_3",
+    "model": "B",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_3_B_in_sample",
+    "checkpoint_sha256": "ee7d4eb7999ae7783b3ef2c9af604097a606617d847a5bc9cd9fd109146a4a74",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 35,
+    "draws": 735,
+    "finite": 735,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "adff983b848ed877b5eab28808faee46d6bdd1c1df40efde5ed6018dde1e6019",
+      "draws.csv": "577a71632a2912b3f96194f35528b1941e31e55a71a639b0c8f3c972b095b920",
+      "references.csv": "78fb7925ccef86b53dd400bff0f8174fc95f866a82021548fe7fe43972a4ff21",
+      "uniqueness.csv": "89269bec3166c1172134eb4c13af0fce50e7e6e74f7f0309d2b3fb12b7f5914f",
+      "run_summary.json": "52c71f14cf2720d91b70b6b35d87271d48ccd4e46e0cacfc5c5a6639e8c121b2",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_3_C_held_out",
+    "original_label": "fold_3_C_held_out",
+    "job": "B",
+    "fold": "fold_3",
+    "model": "C",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_3_C_held_out",
+    "checkpoint_sha256": "0d407836e30282ad58f43c2fb2b483b289529f47e4551d7236fee12933319347",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 59,
+    "draws": 1239,
+    "finite": 1239,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "53696541db2556c30b622f67120ff6293f09f211a014ac56c980df7e4f0e2e8b",
+      "draws.csv": "93e96c5e410f2de1d94e26182b960ac08ad36c34722fbb960bb5b4a391cdb3ba",
+      "references.csv": "1c316ae52633137f31da3691e7d10527ba5fb2ab89a8e522af7a6ae52eed52cb",
+      "uniqueness.csv": "f4ee7e4ecb0b08714dcfd356f3ff48f1c96ed6425d851323be091be0fc7a02fc",
+      "run_summary.json": "e66d24e5086a14687db4a82172c4a6e6943448fa97b26cb9a138867d64297c09",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_3_C_in_sample",
+    "original_label": "fold_3_C_in_sample",
+    "job": "B",
+    "fold": "fold_3",
+    "model": "C",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_3_C_in_sample",
+    "checkpoint_sha256": "0d407836e30282ad58f43c2fb2b483b289529f47e4551d7236fee12933319347",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 73,
+    "draws": 1533,
+    "finite": 1533,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "3913acf96634cd7717234449458a45e350a529667314bcd960cc380538b5aefc",
+      "draws.csv": "22622cb8a2ea3a681c3cb19d4481ab75d2f7179b0b62e2e47e670bc3f804167f",
+      "references.csv": "409d43b35a211eaed31bea5c3237f985f0270873ba89face6d04b9bee1ff1c58",
+      "uniqueness.csv": "89410df529a1ee7e7d042fcd346751f018ee9a568996e5c416516f6b6bbd92ac",
+      "run_summary.json": "6768e5c318de00a209c9a4dbee8d99053c2bc0abe8a7025f406fe91911b542be",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_3_D_held_out",
+    "original_label": "fold_3_D_held_out",
+    "job": "B",
+    "fold": "fold_3",
+    "model": "D",
+    "role": "held_out",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_3_D_held_out",
+    "checkpoint_sha256": "a3f344b85c83c590d36e34a624dc485de7c87d4bba3fa5f9d496c3fca9a0249b",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 59,
+    "draws": 1239,
+    "finite": 1239,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "a31a703f01a4069feea4d75bf07f6334e711b90cb285ea2e45afa9f2008fc1d6",
+      "draws.csv": "8a6552c357a4fb637c0251bb5840d20c90111e8f1cab678085d31e1991112783",
+      "references.csv": "647ac15ce26c99b19ab6de4f974a95f234f8969bd7a6e10a99b4c19cc6f0e4db",
+      "uniqueness.csv": "7088c15d79cbf53a52573fd3e915ac5a62a1e6c284457039eec2a13260cc0a15",
+      "run_summary.json": "7abeb0b59219cc4fd69b4b6d13b1ee980811eed79779ccbeb088ae5c5b7ca472",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  },
+  {
+    "run": "B_fold_3_D_in_sample",
+    "original_label": "fold_3_D_in_sample",
+    "job": "B",
+    "fold": "fold_3",
+    "model": "D",
+    "role": "in_sample",
+    "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_3_D_in_sample",
+    "checkpoint_sha256": "a3f344b85c83c590d36e34a624dc485de7c87d4bba3fa5f9d496c3fca9a0249b",
+    "epoch": 100,
+    "checkpoint_file_verified": true,
+    "paths": 119,
+    "draws": 2499,
+    "finite": 2499,
+    "reproduction": {
+      "available": false,
+      "check": null
+    },
+    "source_hashes": {
+      "protocol.json": "707e0cb99857df3933f3c1968e22058ee68775e7d8839575368e19ad62a8d576",
+      "draws.csv": "6643f3d014b5853598361a57f494f29add5b59fa4d8f8934d8bb64ae3ded1aba",
+      "references.csv": "0a984097020737af6f7e6de7b21edffd0dcd62ccbc02177c8dba7ae9a612eed1",
+      "uniqueness.csv": "a58db4f9d901cc426ee354fe85a4a659721858fd4af5762be285d779996f78e3",
+      "run_summary.json": "5909ef2885e8cd653501abcfe019c55fe0ecbd71459a55b6cba1ac39d033d3fe",
+      "reproduction.json": "3231a6559d31f01f49ae0b03eb8d9512ca5bd2e81446973deead0cb894dd81ae"
+    }
+  }
+]

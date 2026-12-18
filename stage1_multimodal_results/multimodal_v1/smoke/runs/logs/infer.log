@@ -1,0 +1,42 @@
+{
+ "flow_M0": {
+  "arm": "M0",
+  "candidates": 60,
+  "finite": 60,
+  "mean_family_coverage": 0.7666666666666667,
+  "mean_top_family_share": 0.9166666666666667,
+  "mean_candidate_to_nearest_reference": 0.4411565506098101,
+  "nonpolar_at_0p01": 0,
+  "m3_conditioned_is_nearest": null
+ },
+ "flow_M1": {
+  "arm": "M1",
+  "candidates": 60,
+  "finite": 60,
+  "mean_family_coverage": 0.8666666666666666,
+  "mean_top_family_share": 0.9,
+  "mean_candidate_to_nearest_reference": 0.4070058194819559,
+  "nonpolar_at_0p01": 0,
+  "m3_conditioned_is_nearest": null
+ },
+ "flow_M2": {
+  "arm": "M2",
+  "candidates": 60,
+  "finite": 60,
+  "mean_family_coverage": 0.8666666666666666,
+  "mean_top_family_share": 0.9,
+  "mean_candidate_to_nearest_reference": 0.3621757643880954,
+  "nonpolar_at_0p01": 0,
+  "m3_conditioned_is_nearest": null
+ },
+ "flow_M3": {
+  "arm": "M3",
+  "candidates": 60,
+  "finite": 60,
+  "mean_family_coverage": 0.8666666666666666,
+  "mean_top_family_share": 0.9,
+  "mean_candidate_to_nearest_reference": 0.40496276024064404,
+  "nonpolar_at_0p01": 0,
+  "m3_conditioned_is_nearest": 40
+ }
+}

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_NaGaO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.61648600
+_cell_length_b   7.24093100
+_cell_length_c   5.39201900
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaGaO2
+_chemical_formula_sum   'Na4 Ga4 O8'
+_cell_volume   219.28579698
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.07032200  0.62255000  0.16698500  1
+  Na  Na1  1  0.92967800  0.37745000  0.66698500  1
+  Na  Na2  1  0.57032200  0.87745000  0.16698500  1
+  Na  Na3  1  0.42967800  0.12255000  0.66698500  1
+  Ga  Ga4  1  0.06294000  0.12612800  0.15343300  1
+  Ga  Ga5  1  0.93706000  0.87387200  0.65343300  1
+  Ga  Ga6  1  0.56294000  0.37387200  0.15343300  1
+  Ga  Ga7  1  0.43706000  0.62612800  0.65343300  1
+  O  O8  1  0.45943100  0.58884300  0.30993500  1
+  O  O9  1  0.54056900  0.41115700  0.80993500  1
+  O  O10  1  0.95943100  0.91115700  0.30993500  1
+  O  O11  1  0.04056900  0.08884300  0.80993500  1
+  O  O12  1  0.88513400  0.33697400  0.23453200  1
+  O  O13  1  0.11486600  0.66302600  0.73453200  1
+  O  O14  1  0.38513400  0.16302600  0.23453200  1
+  O  O15  1  0.61486600  0.83697400  0.73453200  1

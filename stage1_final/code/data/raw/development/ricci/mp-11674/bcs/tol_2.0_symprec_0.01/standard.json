@@ -1,0 +1,7 @@
+{
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   11.78371227 \n_cell_length_b                   6.77603462 \n_cell_length_c                   7.38078142 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 121.00930380 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Cc' \n_symmetry_Int_Tables_number      9 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    'x,-y,z+1/2'\n3    'x+1/2,y+1/2,z'\n4    'x+1/2,-y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nAl1   Al 4 a    0.45820  0.09536  0.37127\nAl1   Al 4 a    0.45820  0.09536  0.37127\nSe2   Se 4 a    0.00210  0.08967  0.01142\nSe3   Se 4 a    0.16213  0.40942  0.49777\nSe4   Se 4 a    0.32801  0.08642  0.98686\n",
+  "SG_number": "9",
+  "SG_symbol": "Cc",
+  "BCS": "9\n11.78371227 6.77603462 7.38078142 90.00000000 121.00930380 90.00000000\n5\nAl\t1\t4a\t0.458196\t0.095357\t0.371273\nAl\t1\t4a\t0.458196\t0.095357\t0.371273\nSe\t2\t4a\t0.002104\t0.089670\t0.011421\nSe\t3\t4a\t0.162126\t0.409425\t0.497769\nSe\t4\t4a\t0.328012\t0.086416\t0.986862"
+}

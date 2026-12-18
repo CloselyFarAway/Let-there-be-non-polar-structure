@@ -1,0 +1,560 @@
+{
+ "counts": {
+  "conditions": 571,
+  "families": 672,
+  "multi_family_conditions": 83,
+  "per_fold": {
+   "fold_1": {
+    "conditions": 189,
+    "families": 224,
+    "multi": 27,
+    "by_category": {
+     "ricci_relaxed_reference": 54,
+     "bcs_generated_candidate": 111,
+     "ricci_unrelaxed_candidate": 4,
+     "smidt_reference": 55
+    }
+   },
+   "fold_2": {
+    "conditions": 192,
+    "families": 224,
+    "multi": 28,
+    "by_category": {
+     "bcs_generated_candidate": 109,
+     "ricci_relaxed_reference": 54,
+     "smidt_reference": 57,
+     "ricci_unrelaxed_candidate": 4
+    }
+   },
+   "fold_3": {
+    "conditions": 190,
+    "families": 224,
+    "multi": 28,
+    "by_category": {
+     "bcs_generated_candidate": 112,
+     "ricci_relaxed_reference": 54,
+     "smidt_reference": 53,
+     "ricci_unrelaxed_candidate": 5
+    }
+   }
+  },
+  "by_category": {
+   "bcs_generated_candidate": 332,
+   "ricci_relaxed_reference": 162,
+   "ricci_unrelaxed_candidate": 13,
+   "smidt_reference": 165
+  },
+  "family_count_histogram": {
+   "1": 488,
+   "3": 16,
+   "2": 66,
+   "4": 1
+  }
+ },
+ "grouped_separation": {
+  "per_fold": {
+   "fold_1": {
+    "shared_formula": 0,
+    "shared_mpid": 0,
+    "shared_alias": 0,
+    "groups_split_across_folds": 0
+   },
+   "fold_2": {
+    "shared_formula": 0,
+    "shared_mpid": 0,
+    "shared_alias": 0,
+    "groups_split_across_folds": 0
+   },
+   "fold_3": {
+    "shared_formula": 0,
+    "shared_mpid": 0,
+    "shared_alias": 0,
+    "groups_split_across_folds": 0
+   }
+  },
+  "groups": 429,
+  "groups_split_across_folds": []
+ },
+ "historical": {
+  "historical_test_paths": 22,
+  "historical_test_conditions": 20,
+  "historical_test_conditions_present": [],
+  "conditions_sharing_key_with_historical_test": [],
+  "smidt_paths_in_population": 174,
+  "historical_fold_mismatches": [],
+  "excluded_conditions_in_manifest": 21,
+  "manifest_conflicts": []
+ },
+ "zhang_zhu": {
+  "manifest_statement": "not read",
+  "source_lines_mentioning": {
+   "data_pipeline/build_multimodal_inputs.py": [
+    5,
+    293
+   ],
+   "models/stage1/multimodal.py": [],
+   "models/stage1/train_multimodal.py": [],
+   "models/stage1/mode_descriptor.py": [],
+   "data_pipeline/parent_verifier.py": [],
+   "data_pipeline/build_parent_database.py": [
+    15,
+    520
+   ]
+  },
+  "note": "mentions are documentation strings only if listed lines are docstrings; population categories contain no Zhang & Zhu source"
+ },
+ "representatives": {
+  "recomputed_families": 672,
+  "mismatches": [],
+  "m0_mismatches": [],
+  "m0_category": {
+   "bcs_generated_candidate": 242,
+   "ricci_relaxed_reference": 162,
+   "ricci_unrelaxed_candidate": 10,
+   "smidt_reference": 157
+  },
+  "families_with_multiple_eligible_records": 174
+ },
+ "exposure": {
+  "M0": {
+   "run": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/runs/smoke/flow_M0",
+   "updates": 400,
+   "train_conditions": 6,
+   "eligible_families": 6,
+   "zero_exposure_eligible_families": [],
+   "nonzero_exposure_ineligible": [],
+   "total_observed": 400,
+   "chi2": 0.8900000000000001,
+   "dof": 5,
+   "p_value": 0.9709413785055462,
+   "per_condition": {
+    "mp-10096@a4fe43334697": 70,
+    "mp-10097@9261f1446ac3": 68,
+    "mp-1019509@1d50a0646eaf": 64,
+    "mp-1020712@e3b9340ecaa3": 69,
+    "mp-1025567@ca5c3d60a6dd": 61,
+    "mp-1029418@4e60ecb09937": 68
+   },
+   "per_family": [
+    {
+     "condition": "mp-10096@a4fe43334697",
+     "family": "mp-10096@a4fe43334697#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 70
+    },
+    {
+     "condition": "mp-10097@9261f1446ac3",
+     "family": "mp-10097@9261f1446ac3#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 68
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 64
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F2",
+     "expected_probability": 0.0,
+     "expected": 0.0,
+     "observed": 0
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F3",
+     "expected_probability": 0.0,
+     "expected": 0.0,
+     "observed": 0
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 69
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F2",
+     "expected_probability": 0.0,
+     "expected": 0.0,
+     "observed": 0
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F3",
+     "expected_probability": 0.0,
+     "expected": 0.0,
+     "observed": 0
+    },
+    {
+     "condition": "mp-1025567@ca5c3d60a6dd",
+     "family": "mp-1025567@ca5c3d60a6dd#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 61
+    },
+    {
+     "condition": "mp-1025567@ca5c3d60a6dd",
+     "family": "mp-1025567@ca5c3d60a6dd#F2",
+     "expected_probability": 0.0,
+     "expected": 0.0,
+     "observed": 0
+    },
+    {
+     "condition": "mp-1029418@4e60ecb09937",
+     "family": "mp-1029418@4e60ecb09937#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 68
+    },
+    {
+     "condition": "mp-1029418@4e60ecb09937",
+     "family": "mp-1029418@4e60ecb09937#F2",
+     "expected_probability": 0.0,
+     "expected": 0.0,
+     "observed": 0
+    }
+   ]
+  },
+  "M1": {
+   "run": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/runs/smoke/flow_M1",
+   "updates": 400,
+   "train_conditions": 6,
+   "eligible_families": 12,
+   "zero_exposure_eligible_families": [],
+   "nonzero_exposure_ineligible": [],
+   "total_observed": 400,
+   "chi2": 12.454999999999997,
+   "dof": 11,
+   "p_value": 0.33043131881546917,
+   "per_condition": {
+    "mp-10096@a4fe43334697": 55,
+    "mp-10097@9261f1446ac3": 71,
+    "mp-1019509@1d50a0646eaf": 62,
+    "mp-1020712@e3b9340ecaa3": 85,
+    "mp-1025567@ca5c3d60a6dd": 67,
+    "mp-1029418@4e60ecb09937": 60
+   },
+   "per_family": [
+    {
+     "condition": "mp-10096@a4fe43334697",
+     "family": "mp-10096@a4fe43334697#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 55
+    },
+    {
+     "condition": "mp-10097@9261f1446ac3",
+     "family": "mp-10097@9261f1446ac3#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 71
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F1",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 23
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F2",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 19
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F3",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 20
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F1",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 24
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F2",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 33
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F3",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 28
+    },
+    {
+     "condition": "mp-1025567@ca5c3d60a6dd",
+     "family": "mp-1025567@ca5c3d60a6dd#F1",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 28
+    },
+    {
+     "condition": "mp-1025567@ca5c3d60a6dd",
+     "family": "mp-1025567@ca5c3d60a6dd#F2",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 39
+    },
+    {
+     "condition": "mp-1029418@4e60ecb09937",
+     "family": "mp-1029418@4e60ecb09937#F1",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 29
+    },
+    {
+     "condition": "mp-1029418@4e60ecb09937",
+     "family": "mp-1029418@4e60ecb09937#F2",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 31
+    }
+   ]
+  },
+  "M2": {
+   "run": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/runs/smoke/flow_M2",
+   "updates": 400,
+   "train_conditions": 6,
+   "eligible_families": 12,
+   "zero_exposure_eligible_families": [],
+   "nonzero_exposure_ineligible": [],
+   "total_observed": 400,
+   "chi2": 12.454999999999997,
+   "dof": 11,
+   "p_value": 0.33043131881546917,
+   "per_condition": {
+    "mp-10096@a4fe43334697": 55,
+    "mp-10097@9261f1446ac3": 71,
+    "mp-1019509@1d50a0646eaf": 62,
+    "mp-1020712@e3b9340ecaa3": 85,
+    "mp-1025567@ca5c3d60a6dd": 67,
+    "mp-1029418@4e60ecb09937": 60
+   },
+   "per_family": [
+    {
+     "condition": "mp-10096@a4fe43334697",
+     "family": "mp-10096@a4fe43334697#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 55
+    },
+    {
+     "condition": "mp-10097@9261f1446ac3",
+     "family": "mp-10097@9261f1446ac3#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 71
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F1",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 23
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F2",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 19
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F3",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 20
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F1",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 24
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F2",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 33
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F3",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 28
+    },
+    {
+     "condition": "mp-1025567@ca5c3d60a6dd",
+     "family": "mp-1025567@ca5c3d60a6dd#F1",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 28
+    },
+    {
+     "condition": "mp-1025567@ca5c3d60a6dd",
+     "family": "mp-1025567@ca5c3d60a6dd#F2",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 39
+    },
+    {
+     "condition": "mp-1029418@4e60ecb09937",
+     "family": "mp-1029418@4e60ecb09937#F1",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 29
+    },
+    {
+     "condition": "mp-1029418@4e60ecb09937",
+     "family": "mp-1029418@4e60ecb09937#F2",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 31
+    }
+   ]
+  },
+  "M3": {
+   "run": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_multimodal/runs/smoke/flow_M3",
+   "updates": 400,
+   "train_conditions": 6,
+   "eligible_families": 12,
+   "zero_exposure_eligible_families": [],
+   "nonzero_exposure_ineligible": [],
+   "total_observed": 400,
+   "chi2": 12.454999999999997,
+   "dof": 11,
+   "p_value": 0.33043131881546917,
+   "per_condition": {
+    "mp-10096@a4fe43334697": 55,
+    "mp-10097@9261f1446ac3": 71,
+    "mp-1019509@1d50a0646eaf": 62,
+    "mp-1020712@e3b9340ecaa3": 85,
+    "mp-1025567@ca5c3d60a6dd": 67,
+    "mp-1029418@4e60ecb09937": 60
+   },
+   "per_family": [
+    {
+     "condition": "mp-10096@a4fe43334697",
+     "family": "mp-10096@a4fe43334697#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 55
+    },
+    {
+     "condition": "mp-10097@9261f1446ac3",
+     "family": "mp-10097@9261f1446ac3#F1",
+     "expected_probability": 0.16666666666666666,
+     "expected": 66.66666666666666,
+     "observed": 71
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F1",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 23
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F2",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 19
+    },
+    {
+     "condition": "mp-1019509@1d50a0646eaf",
+     "family": "mp-1019509@1d50a0646eaf#F3",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 20
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F1",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 24
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F2",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 33
+    },
+    {
+     "condition": "mp-1020712@e3b9340ecaa3",
+     "family": "mp-1020712@e3b9340ecaa3#F3",
+     "expected_probability": 0.05555555555555555,
+     "expected": 22.22222222222222,
+     "observed": 28
+    },
+    {
+     "condition": "mp-1025567@ca5c3d60a6dd",
+     "family": "mp-1025567@ca5c3d60a6dd#F1",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 28
+    },
+    {
+     "condition": "mp-1025567@ca5c3d60a6dd",
+     "family": "mp-1025567@ca5c3d60a6dd#F2",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 39
+    },
+    {
+     "condition": "mp-1029418@4e60ecb09937",
+     "family": "mp-1029418@4e60ecb09937#F1",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 29
+    },
+    {
+     "condition": "mp-1029418@4e60ecb09937",
+     "family": "mp-1029418@4e60ecb09937#F2",
+     "expected_probability": 0.08333333333333333,
+     "expected": 33.33333333333333,
+     "observed": 31
+    }
+   ]
+  }
+ },
+ "checks": {
+  "frozen_counts_571_672_83": true,
+  "224_families_per_fold": true,
+  "family_ids_unique": true,
+  "condition_ids_unique": true,
+  "categories_known": true,
+  "zero_formula_mpid_alias_overlap": true,
+  "no_group_split_across_folds": true,
+  "historical_test_absent": true,
+  "historical_smidt_folds_preserved": true,
+  "zhang_zhu_not_in_population": true,
+  "representatives_reproduced": true,
+  "m0_reproduced": true,
+  "exposure_totals_equal_budget": true,
+  "no_ineligible_exposure": true
+ }
+}

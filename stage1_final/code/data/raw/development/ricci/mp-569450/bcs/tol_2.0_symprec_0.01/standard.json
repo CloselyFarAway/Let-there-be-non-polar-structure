@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   4.69220026 \n_cell_length_b                   8.97781048 \n_cell_length_c                   5.63795054 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Amm2' \n_symmetry_Int_Tables_number      38 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z'\n3    'x,-y,z'\n4    '-x,y,z'\n5    'x,y+1/2,z+1/2'\n6    '-x,-y+1/2,z+1/2'\n7    'x,-y+1/2,z+1/2'\n8    '-x,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nLi1   Li 4 e    0.50000  0.20646  0.31986\nB1     B 8 f    0.30639  0.09794  0.00000\nB2     B 4 d    0.00000  0.16914  0.83862\nB3     B 4 d    0.00000  0.16949  0.16319\nB4     B 4 c    0.18297  0.00000  0.25784\nB5     B 4 c    0.18344  0.00000  0.74346\nC6     C 4 c    0.35378  0.00000  0.50188\n",
+  "BCS": "38\n4.69220026 8.97781048 5.63795054 90.00000000 90.00000000 90.00000000\n7\nLi\t1\t4e\t0.500000\t0.206462\t0.319856\nB\t1\t8f\t0.306389\t0.097937\t0.999928\nB\t2\t4d\t0.000000\t0.169140\t0.838624\nB\t3\t4d\t0.000000\t0.169488\t0.163188\nB\t4\t4c\t0.182966\t0.000000\t0.257838\nB\t5\t4c\t0.183439\t0.000000\t0.743462\nC\t6\t4c\t0.353781\t0.000000\t0.501876",
+  "trmat": "a,b,c;0,0,0",
+  "SG_symbol": "Amm2",
+  "SG_number": "38"
+}

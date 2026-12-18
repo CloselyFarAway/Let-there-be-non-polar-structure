@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_InSnBr3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.48300000
+_cell_length_b   8.48300000
+_cell_length_c   9.07270000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   InSnBr3
+_chemical_formula_sum   'In3 Sn3 Br9'
+_cell_volume   565.41342539
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.66666667  0.33333333  0.76831333  1
+  In  In1  1  0.33333333  0.66666667  0.10164667  1
+  In  In2  1  0.00000000  0.00000000  0.43498000  1
+  Sn  Sn3  1  0.66666667  0.33333333  0.32272133  1
+  Sn  Sn4  1  0.33333333  0.66666667  0.65605467  1
+  Sn  Sn5  1  0.00000000  0.00000000  0.98938800  1
+  Br  Br6  1  0.94131267  0.47065633  0.50621133  1
+  Br  Br7  1  0.52934367  0.47065633  0.50621133  1
+  Br  Br8  1  0.60797933  0.80398967  0.83954467  1
+  Br  Br9  1  0.86267700  0.72535400  0.17287800  1
+  Br  Br10  1  0.27464600  0.13732300  0.17287800  1
+  Br  Br11  1  0.86267700  0.13732300  0.17287800  1
+  Br  Br12  1  0.52934367  0.05868733  0.50621133  1
+  Br  Br13  1  0.19601033  0.80398967  0.83954467  1
+  Br  Br14  1  0.19601033  0.39202067  0.83954467  1

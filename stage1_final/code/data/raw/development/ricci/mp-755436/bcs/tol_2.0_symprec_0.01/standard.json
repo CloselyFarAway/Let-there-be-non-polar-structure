@@ -1,0 +1,7 @@
+{
+  "BCS": "31\n7.02123038 6.06362083 5.50013755 90.00000000 90.00000000 90.00000000\n6\nNa\t1\t2a\t0.000000\t0.156212\t0.487471\nNa\t1\t2a\t0.000000\t0.156212\t0.487471\nV\t2\t2a\t0.000000\t0.823813\t0.000584\nO\t3\t4b\t0.203090\t0.689436\t0.901065\nO\t4\t2a\t0.000000\t0.094404\t0.902294\nO\t5\t2a\t0.000000\t0.820484\t0.312436",
+  "SG_number": "31",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   7.02123038 \n_cell_length_b                   6.06362083 \n_cell_length_c                   5.50013755 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pmn2_1' \n_symmetry_Int_Tables_number      31 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x+1/2,-y,z+1/2'\n3    'x+1/2,-y,z+1/2'\n4    '-x,y,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nNa1   Na 2 a    0.00000  0.15621  0.48747\nNa1   Na 2 a    0.00000  0.15621  0.48747\nV2     V 2 a    0.00000  0.82381  0.00058\nO3     O 4 b    0.20309  0.68944  0.90107\nO4     O 2 a    0.00000  0.09440  0.90229\nO5     O 2 a    0.00000  0.82048  0.31244\n",
+  "SG_symbol": "Pmn2_1",
+  "trmat": "a,b,c;0,0,0"
+}

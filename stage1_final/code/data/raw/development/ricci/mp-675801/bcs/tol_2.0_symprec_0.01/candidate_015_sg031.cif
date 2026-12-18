@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_KNbCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.36500000
+_cell_length_b   7.33930000
+_cell_length_c   10.34920000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.03000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNbCl6
+_chemical_formula_sum   'K2 Nb2 Cl12'
+_cell_volume   559.41500574
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.50000000  0.74437500  0.21898100  1
+  K  K1  1  0.00000000  0.25562500  0.71898100  1
+  Nb  Nb2  1  0.00000000  0.75255800  0.49515600  1
+  Nb  Nb3  1  0.50000000  0.24744200  0.99515600  1
+  Cl  Cl4  1  0.76819500  0.98045500  0.49640200  1
+  Cl  Cl5  1  0.23180500  0.98045500  0.49640200  1
+  Cl  Cl6  1  0.73180500  0.01954500  0.99640200  1
+  Cl  Cl7  1  0.26819500  0.01954500  0.99640200  1
+  Cl  Cl8  1  0.00000000  0.75189000  0.26420300  1
+  Cl  Cl9  1  0.50000000  0.24811000  0.76420300  1
+  Cl  Cl10  1  0.00000000  0.74752800  0.72553800  1
+  Cl  Cl11  1  0.50000000  0.25247200  0.22553800  1
+  Cl  Cl12  1  0.23080500  0.52175700  0.49388500  1
+  Cl  Cl13  1  0.76919500  0.52175700  0.49388500  1
+  Cl  Cl14  1  0.26919500  0.47824300  0.99388500  1
+  Cl  Cl15  1  0.73080500  0.47824300  0.99388500  1

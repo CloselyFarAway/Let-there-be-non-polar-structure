@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_SbXe2F9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.65430603
+_cell_length_b   8.65430603
+_cell_length_c   10.44174860
+_cell_angle_alpha   55.64866581
+_cell_angle_beta   124.35133419
+_cell_angle_gamma   121.64237345
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SbXe2F9
+_chemical_formula_sum   'Sb2 Xe4 F18'
+_cell_volume   508.06991927
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  1  0.62787400  0.62787400  0.25000000  1
+  Sb  Sb1  1  0.37212600  0.37212600  0.75000000  1
+  Xe  Xe2  1  0.09273700  0.72163900  0.78813500  1
+  Xe  Xe3  1  0.27836100  0.90726300  0.28813500  1
+  Xe  Xe4  1  0.90726300  0.27836100  0.21186500  1
+  Xe  Xe5  1  0.72163900  0.09273700  0.71186500  1
+  F  F6  1  0.77948000  0.47906800  0.31087900  1
+  F  F7  1  0.52093200  0.22052000  0.81087900  1
+  F  F8  1  0.85626700  0.85626700  0.25000000  1
+  F  F9  1  0.14373300  0.14373300  0.75000000  1
+  F  F10  1  0.55613400  0.70296400  0.01620000  1
+  F  F11  1  0.29703600  0.44386600  0.51620000  1
+  F  F12  1  0.92396700  0.18339100  0.90113600  1
+  F  F13  1  0.81660900  0.07603300  0.40113600  1
+  F  F14  1  0.50000000  0.00000000  0.50000000  1
+  F  F15  1  0.00000000  0.50000000  0.00000000  1
+  F  F16  1  0.07603300  0.81660900  0.09886400  1
+  F  F17  1  0.18339100  0.92396700  0.59886400  1
+  F  F18  1  0.22052000  0.52093200  0.68912100  1
+  F  F19  1  0.47906800  0.77948000  0.18912100  1
+  F  F20  1  0.44386600  0.29703600  0.98380000  1
+  F  F21  1  0.70296400  0.55613400  0.48380000  1
+  F  F22  1  0.59959400  0.59959400  0.75000000  1
+  F  F23  1  0.40040600  0.40040600  0.25000000  1

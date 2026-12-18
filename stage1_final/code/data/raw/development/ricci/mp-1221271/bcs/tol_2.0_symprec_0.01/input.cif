@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Na3Be3Pb2F13
+_symmetry_space_group_name_H-M   P2_1
+_cell_length_a   9.55718400
+_cell_length_b   7.14954200
+_cell_length_c   9.64725139
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   119.54863167
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   4
+_chemical_formula_structural   Na3Be3Pb2F13
+_chemical_formula_sum   'Na6 Be6 Pb4 F26'
+_cell_volume   573.45557313
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  2  0.25948400  0.25862500  0.00337400  1.0
+  Na  Na1  2  0.33842200  0.49378900  0.67736400  1.0
+  Na  Na2  2  0.33960400  0.00711400  0.67736500  1.0
+  Be  Be3  2  0.02653400  0.75064000  0.40495200  1.0
+  Be  Be4  2  0.37390600  0.75290400  0.97000000  1.0
+  Be  Be5  2  0.40684600  0.25088600  0.37513600  1.0
+  Pb  Pb6  2  0.00782200  0.25256900  0.24010800  1.0
+  Pb  Pb7  2  0.25060100  0.75374700  0.23592600  1.0
+  F  F8  2  0.00952200  0.31353500  0.99340900  1.0
+  F  F9  2  0.08081400  0.57594900  0.34062900  1.0
+  F  F10  2  0.08852000  0.92327500  0.34783600  1.0
+  F  F11  2  0.12554700  0.74780200  0.59147300  1.0
+  F  F12  2  0.15604500  0.25322500  0.66212600  1.0
+  F  F13  2  0.25501500  0.57936300  0.92249500  1.0
+  F  F14  2  0.25669300  0.92764800  0.91656900  1.0
+  F  F15  2  0.33799300  0.07841200  0.25866100  1.0
+  F  F16  2  0.34164400  0.25161500  0.49481600  1.0
+  F  F17  2  0.34647900  0.42500900  0.26232900  1.0
+  F  F18  2  0.40567600  0.74697100  0.53660800  1.0
+  F  F19  2  0.46656400  0.74778200  0.87681700  1.0
+  F  F20  2  0.48555500  0.75414000  0.15422300  1.0

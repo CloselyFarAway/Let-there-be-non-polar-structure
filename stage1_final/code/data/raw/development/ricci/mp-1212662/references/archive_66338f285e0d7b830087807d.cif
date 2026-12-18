@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_GaClO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.78163400
+_cell_length_b   8.41418000
+_cell_length_c   5.14736700
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GaClO
+_chemical_formula_sum   'Ga4 Cl4 O4'
+_cell_volume   250.40761281
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.08566400  0.10472000  0.15459300  1
+  Ga  Ga1  1  0.91433600  0.89528000  0.65459300  1
+  Ga  Ga2  1  0.58566400  0.89528000  0.15459300  1
+  Ga  Ga3  1  0.41433600  0.10472000  0.65459300  1
+  Cl  Cl4  1  0.99437000  0.33835500  0.27125100  1
+  Cl  Cl5  1  0.00563000  0.66164500  0.77125100  1
+  Cl  Cl6  1  0.49437000  0.66164500  0.27125100  1
+  Cl  Cl7  1  0.50563000  0.33835500  0.77125100  1
+  O  O8  1  0.37756700  0.04724800  0.30315700  1
+  O  O9  1  0.62243300  0.95275200  0.80315700  1
+  O  O10  1  0.87756700  0.95275200  0.30315700  1
+  O  O11  1  0.12243300  0.04724800  0.80315700  1

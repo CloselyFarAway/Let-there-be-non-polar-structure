@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_BaCa(GaO2)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.10049118
+_cell_length_b   7.10049118
+_cell_length_c   7.10049118
+_cell_angle_alpha   145.08649152
+_cell_angle_beta   102.17716974
+_cell_angle_gamma   88.22628198
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaCa(GaO2)4
+_chemical_formula_sum   'Ba1 Ca1 Ga4 O8'
+_cell_volume   193.71870210
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.00000000  0.00000000  0.00000000  1
+  Ca  Ca1  1  0.50000000  0.00000000  0.50000000  1
+  Ga  Ga2  1  0.45344800  0.65892800  0.79452000  1
+  Ga  Ga3  1  0.54655200  0.34107200  0.20548000  1
+  Ga  Ga4  1  0.13559100  0.34107200  0.79452000  1
+  Ga  Ga5  1  0.86440900  0.65892800  0.20548000  1
+  O  O6  1  0.88778400  0.16995600  0.71782700  1
+  O  O7  1  0.11221600  0.83004400  0.28217300  1
+  O  O8  1  0.54787100  0.83004400  0.71782700  1
+  O  O9  1  0.45212900  0.16995600  0.28217300  1
+  O  O10  1  0.18686800  0.50000000  0.68686800  1
+  O  O11  1  0.81313200  0.50000000  0.31313200  1
+  O  O12  1  0.36778800  0.36778800  0.00000000  1
+  O  O13  1  0.63221200  0.63221200  0.00000000  1

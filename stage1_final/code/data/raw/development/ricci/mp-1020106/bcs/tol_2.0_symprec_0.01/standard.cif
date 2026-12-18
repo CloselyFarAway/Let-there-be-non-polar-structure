@@ -1,0 +1,49 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   7.79267100 
+_cell_length_b                   9.55410200 
+_cell_length_c                   8.58042475 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 92.32454760 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Pc' 
+_symmetry_Int_Tables_number      7 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    'x,-y,z+1/2'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Li1   Li 2 a    0.72191  0.33183  0.86888
+Li1   Li 2 a    0.72191  0.33183  0.86888
+B2     B 2 a    0.21855  0.39764  0.51738
+B3     B 2 a    0.73325  0.14662  0.39696
+S4     S 2 a    0.08438  0.16181  0.37887
+S5     S 2 a    0.12089  0.38796  0.82129
+S6     S 2 a    0.57227  0.37626  0.51405
+S7     S 2 a    0.64571  0.05843  0.09738
+O8     O 2 a    0.08993  0.01762  0.42842
+O9     O 2 a    0.09572  0.47758  0.41715
+O10    O 2 a    0.16034  0.19632  0.23365
+O11    O 2 a    0.17096  0.24799  0.51286
+O12    O 2 a    0.21337  0.44693  0.67974
+O13    O 2 a    0.23413  0.29164  0.90446
+O14    O 2 a    0.39131  0.42497  0.46025
+O15    O 2 a    0.46506  0.03411  0.06435
+O16    O 2 a    0.57457  0.32329  0.67175
+O17    O 2 a    0.59731  0.25445  0.39656
+O18    O 2 a    0.68482  0.04364  0.27436
+O19    O 2 a    0.68726  0.48935  0.48101
+O20    O 2 a    0.71778  0.18649  0.03897
+O21    O 2 a    0.75075  0.06961  0.54565
+O22    O 2 a    0.89779  0.21759  0.37089
+O23    O 2 a    0.95120  0.33894  0.77593

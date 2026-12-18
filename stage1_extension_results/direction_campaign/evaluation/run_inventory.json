@@ -1,0 +1,1301 @@
+{
+  "schema": "stage1_extension_generation_inventory/v1",
+  "runs": [
+    {
+      "run": "I1_fold_1_s42",
+      "arm": "I1",
+      "fold": "fold_1",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I1_fold_1_s42_held_out",
+      "checkpoint_sha256": "d73eda8a273b7f71ee28aa3e0b9fc751d5cd47bd84bb2cd3ea6e2cc4e009b357",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 60,
+      "finite": 60,
+      "wall_seconds": 20.354478359222412,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "9d2380b30f1fdfd4630af2849d8c09a3243ff16fe7955b9ed12577c7b0ab4be8",
+        "draws.csv": "ea7262b14c4b9dafbd1e4102f8d837401fdcae2d6216688e6f769e19ad042864",
+        "references.csv": "c717a02676a17621a8f0de8a4315d8ba077ec472827cd4d405506d243d324387",
+        "uniqueness.csv": "b935a718d18b1916a7843a99d2ff4d32a54c0f5852b609abcd6ec19009e159e3",
+        "run_summary.json": "514fbf5616f0057ab9b290c30b137fe760f24d08b858739d3043b8f8ba940ff0"
+      }
+    },
+    {
+      "run": "I1_fold_1_s43",
+      "arm": "I1",
+      "fold": "fold_1",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I1_fold_1_s43_held_out",
+      "checkpoint_sha256": "520082d56581a4ec69d934b32c80f4906d915bd09ee2bb1abe63a3e2fa72b5c8",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 60,
+      "finite": 60,
+      "wall_seconds": 19.327564001083374,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "5bbf235177e12733ee92d6d46364b4c1fb65b46e008bd4649cf83b75fd512f69",
+        "draws.csv": "301b871b7c41d18b6337d593484f479614f21b97ebc4e121b5c2b6c905804c1d",
+        "references.csv": "29319ea4caa7560a2f69bceeff2b3f862a9a7ae77dc34781b30b9ff452f76e96",
+        "uniqueness.csv": "2bb48374bd58b35b34c10082b451d4b8a1c8c22794def57032a9afb51d997127",
+        "run_summary.json": "47058322b2aed8a57815aae7ac82e431d4a623bc9968e7b5096c8aa20004230b"
+      }
+    },
+    {
+      "run": "I1_fold_1_s44",
+      "arm": "I1",
+      "fold": "fold_1",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I1_fold_1_s44_held_out",
+      "checkpoint_sha256": "b7099572874b0de9dd67b570a262d720c43096e20a843c1e99610fca2017efc8",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 60,
+      "finite": 60,
+      "wall_seconds": 15.929144382476807,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "7a9b119d65b369fba36008442f53f68566b30f9f18571061f4e2d4620bb4dd79",
+        "draws.csv": "c32dc9a992c840845e5acf48ccb661dcdd5e28f2ff8ae72b51e96458cdad7c2d",
+        "references.csv": "f890da4936465e6645ff50fbf5fca1bd0f03389c8c44dd377318d82b6beae96a",
+        "uniqueness.csv": "d73c4d5dd1bc54c4c0746a1aea02018cbe096ee4b99f65abebb113c3e30478bc",
+        "run_summary.json": "b129d926286df37ea400d66d97aaf0f213da3f8358f8383fee6ce88e946e9f66"
+      }
+    },
+    {
+      "run": "I1_fold_2_s42",
+      "arm": "I1",
+      "fold": "fold_2",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I1_fold_2_s42_held_out",
+      "checkpoint_sha256": "6aa63697474d2199daf9daffb504db8ac6b14d2fd94e2eca2e95fbad60529f8f",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 36.38067579269409,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "87a63b3bde80c2faeef33b76b5d2db2514ec4907f68ebae430ea6f49d92fcd70",
+        "draws.csv": "78b4aabe695e94962f58e6d8a9f90a007660ac10afd9b0bab87c4f7996c86689",
+        "references.csv": "cb21d6ce087bc8273403e2f42635e838102058427c071d391d127bdeb2528c9f",
+        "uniqueness.csv": "595b9a1a87ec3dbee997c81b8063ac3c3d69551ab3df90c95f8e6ef942f37b7e",
+        "run_summary.json": "4da5944dc113b8ff72891765b0e6a65063a50c6bce4c2c38e896d140f310820c"
+      }
+    },
+    {
+      "run": "I1_fold_2_s43",
+      "arm": "I1",
+      "fold": "fold_2",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I1_fold_2_s43_held_out",
+      "checkpoint_sha256": "ebdaa39185a7ece36d8c32f94439c4fa444aeb2d2839b8b7d4b937af460f6c03",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 32.232378005981445,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "3325cd6e246ea2f0cbc7c97cd8b21e1a86ca4679b2ade41acaf3f3f640146d24",
+        "draws.csv": "8fede528702a2efacc22ac9bc0334fc81d187d7d80f340265495930c48dbe4eb",
+        "references.csv": "cc6ce60735d418f4905268a86fe728c16e3ce68167c74372e10d47c3981da760",
+        "uniqueness.csv": "f70be7650a9e3d2577fc64a7edfcfb806318e150026635dea4fd90ee89bfba78",
+        "run_summary.json": "6baeed612295200f3f049f15f14b897ea8524c8e43fb8b07697766dede1c73c3"
+      }
+    },
+    {
+      "run": "I1_fold_2_s44",
+      "arm": "I1",
+      "fold": "fold_2",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I1_fold_2_s44_held_out",
+      "checkpoint_sha256": "4e13a0a400ce542d35519655a4ce771f99e174a95701d9d3b1d7ff31d6670318",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 32.308388233184814,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "a1ba6223937771b5f192ff4b7d9f8dd8418f306c36da7b94797c45c0760e029d",
+        "draws.csv": "fc8a36b23f4c6c8d213fa6f484731cd77e5cbff43899a7cade1d165631cf924f",
+        "references.csv": "4bf0c195a6152be2d36234bc2b58c364853961158531bc53f854b7b7c6411eea",
+        "uniqueness.csv": "19462bd625b0d980a3537e3c77f4f74c8fed38288bfeff80ac74e1489411affc",
+        "run_summary.json": "32032655b15c24f8b1199850e65e189c3fc0e98c7d9b82c581316feff7a75265"
+      }
+    },
+    {
+      "run": "I1_fold_3_s42",
+      "arm": "I1",
+      "fold": "fold_3",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I1_fold_3_s42_held_out",
+      "checkpoint_sha256": "6d9ddf4240b2c50ab81c25b9dabaddad7d2080064a00a438aa2cfaf1860bf9a9",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 15.348201036453247,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "ddbb5444b1faf2ab1f1137cf7ee591a1e9d9c9d74b547c34bcc9764474953c33",
+        "draws.csv": "57f0f69ce7bd0523d9cc3dae248ed90e013327a6c6d6020d69f9329ce0bb36f1",
+        "references.csv": "04610ca2dc1c4cca25fbbad07ad095435f69ad294720cff1ba06a76c9c747ca3",
+        "uniqueness.csv": "1116a3ce6de4a983da6f9e7f102657575a46da052b6037b6a95c290c8cc89c8a",
+        "run_summary.json": "410c3c9beaafc231882d94b8e08f9d6f8375b184ab33600cf17e75df29e91cb9"
+      }
+    },
+    {
+      "run": "I1_fold_3_s43",
+      "arm": "I1",
+      "fold": "fold_3",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I1_fold_3_s43_held_out",
+      "checkpoint_sha256": "6872cb734a8551b55261fd79f58ad14ecbb2953e252eb37cc2f7311a265a1077",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 13.557328462600708,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "774002887259eda71694f52c60c5773d3e212f286f98c0a8888c4bb8acc9b4ba",
+        "draws.csv": "33b435644c69e8e0eea64f416ae164224a3e1091063844a5d2665bfeabc0174f",
+        "references.csv": "f6155f1b4d63955bbe070e325753234d668b328c49a5cc6d9f70c2307193fc12",
+        "uniqueness.csv": "e190baf7c59ecc7a074c7021a8e707cf91c3746c7f3aac1c2fa51a72fc26f80e",
+        "run_summary.json": "aa03d01526b7f370a3639f4ca8422996d2e5183f0b57dd7ef8920ad0ee37dda7"
+      }
+    },
+    {
+      "run": "I1_fold_3_s44",
+      "arm": "I1",
+      "fold": "fold_3",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I1_fold_3_s44_held_out",
+      "checkpoint_sha256": "5077c2ac1257eb85ad9dd11e55257e03405c0173e0e5763b8a81730438dd0dd2",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 15.381693124771118,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "edf84cd6024f36cd47752c230a0368dfa584c4fc7652f93e1b8ee2f719df29a4",
+        "draws.csv": "6bdb137d9ce4dfc9012314f0802f76e70c85bc7782cf16baf97e339cfe44b587",
+        "references.csv": "7d8e6b7eae37aa2008d7ae1a0b2d5ed92c0176b715b3252dc2e72e2a0ba13a1d",
+        "uniqueness.csv": "d9b2d27d92e7bb6bb1e47fe56d8f3917d434af6c6642b03b6d15c5e992df702b",
+        "run_summary.json": "5d7be81d7b018acc99f430f10de2522de438d9463b904692ae0e6e0af2414813"
+      }
+    },
+    {
+      "run": "I2_fold_1_s42",
+      "arm": "I2",
+      "fold": "fold_1",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I2_fold_1_s42_held_out",
+      "checkpoint_sha256": "7f940638b487acc730739b1ea2e50d0894e095637913262a5fc93647985c5802",
+      "checkpoint_epoch": 42,
+      "paths": 60,
+      "draws": 60,
+      "finite": 60,
+      "wall_seconds": 19.29534673690796,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "a885ddcac0539a4860c286022c553b90af106cf478d754e0562a8ee5236675ab",
+        "draws.csv": "2b25c1a9069208062f981b8e06f84e912ae707f2b9fcc231b252cd7ae57ae81e",
+        "references.csv": "bdcd86b1db928b748263c116777abb123d773ad0c2075d1474f6da98661c648d",
+        "uniqueness.csv": "095d37f0a5ac6d0ac97b1aeda8b17a17473d7f34a12d4d5dec9af88ec6e23330",
+        "run_summary.json": "18fa319c12edf326d96d9f178ac47ff13cabb4f8cc59c7ac073cd817504995b0"
+      }
+    },
+    {
+      "run": "I2_fold_1_s43",
+      "arm": "I2",
+      "fold": "fold_1",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I2_fold_1_s43_held_out",
+      "checkpoint_sha256": "9b5e9ed20c69de53d7f55293ec1c3d66a2a08029e80f078b82df441e7a08cbb9",
+      "checkpoint_epoch": 42,
+      "paths": 60,
+      "draws": 60,
+      "finite": 60,
+      "wall_seconds": 17.76620841026306,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "c381a2e19ddf728febdc709ae7e8ffd3f9c862b3a5b35b5fcae934d6b96e5790",
+        "draws.csv": "0f4bf5a9d267bb4f8e015d1d2a956751afbfc339f965eee3c9eead7ae468ffdd",
+        "references.csv": "22a335310af4d59bff522d632bcc0410127e0c0568dae5785b46dd94aa48a083",
+        "uniqueness.csv": "55ec6cec695341b68dd41ea40d1cfbe49b93eb15715b1a6c7370015357d7eb6d",
+        "run_summary.json": "5a56b530ef8ff450961d2be450a2df566e55a6879b2c07b5cb290191f0e735fe"
+      }
+    },
+    {
+      "run": "I2_fold_1_s44",
+      "arm": "I2",
+      "fold": "fold_1",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I2_fold_1_s44_held_out",
+      "checkpoint_sha256": "505bebc2f01c4a98bb066be8333502aa0df1099cf6602860c30c61eda4aa0a1c",
+      "checkpoint_epoch": 42,
+      "paths": 60,
+      "draws": 60,
+      "finite": 60,
+      "wall_seconds": 17.531649589538574,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "9ca81bcca9f9523c758d55523ee6709cc829976e2311c3f780f1875b5612b277",
+        "draws.csv": "1977b25d57f8b9e644374a86bd958e628305fe521aa2befea52a8e1df8e88bcc",
+        "references.csv": "c9cb7477279d595b1a293a57b3ff51e817cb0a85b2e8807e3d2c4230f1d0207f",
+        "uniqueness.csv": "7d9865d1a6650bf407c217f3f50eee5de3d761193e7b382e20b182f2516f5a20",
+        "run_summary.json": "a00050763cac7718e6b48e7a87bb4fe548de092bc13f592cda9f41a90689e5c6"
+      }
+    },
+    {
+      "run": "I2_fold_2_s42",
+      "arm": "I2",
+      "fold": "fold_2",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I2_fold_2_s42_held_out",
+      "checkpoint_sha256": "8ab33d516197d91bfae2ac3c25b57d7fe2fcb4213a4737b1f485c155f6b56e5f",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 34.927000284194946,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "e0af92b884d537ea022e18cb57165fa96afdd0800833f42c3b38ceaec73d9ca3",
+        "draws.csv": "9e03832a367a8b0ef097498fd7e7b194a555140824c57625baf741083dc05038",
+        "references.csv": "1143faaa687a3390d22fc63bd86a0941ee4bd25785ada239185f621d5866059c",
+        "uniqueness.csv": "1c70a16082e77d0505c796952af9798ff4dd23f67e65615e8d1afba3c3243a0e",
+        "run_summary.json": "59baa1e85280ad32fc31e8b0d418b58bd85d78d58fdbaf699ef5b3cbafcfc4a5"
+      }
+    },
+    {
+      "run": "I2_fold_2_s43",
+      "arm": "I2",
+      "fold": "fold_2",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I2_fold_2_s43_held_out",
+      "checkpoint_sha256": "4bfab786659284f0cd19c3bed682fa560a726ece612f320f19ccc1a4ec8391f0",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 34.51028275489807,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "c0adf89519d65b2ea083a37718d066382499894e3672a10a433186bc5e8e3967",
+        "draws.csv": "1cf4f77a1d3b66b6db68bdb76b9cc9720bed5d152ac416d82fbb90748ab4ed97",
+        "references.csv": "939cac06a864e5b3a92dcef033a82f243bfac417c6add5004f1fd50c39ce881c",
+        "uniqueness.csv": "299e6583ff58864d154dfab543d2429d0668eed2baad0a881fd248abfc3ed63b",
+        "run_summary.json": "8ec3d15c2da597e4618cddc28b1602a92053667756f20dfe78d2b70fa9ef20f4"
+      }
+    },
+    {
+      "run": "I2_fold_2_s44",
+      "arm": "I2",
+      "fold": "fold_2",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I2_fold_2_s44_held_out",
+      "checkpoint_sha256": "24d0810956560977db67fbfebc4c2f8d8445220400a2adceb2cd76c21031d811",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 35.373618364334106,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "66afb1d59acda9a60a2af676f9a1cf8e2cb7a195a47320cc5fa12e6ebeb5a90b",
+        "draws.csv": "793ba126c821f69e4873db47c899b710f6ec9fa30bd235644c7f8b8c8146b270",
+        "references.csv": "40b1b099c452e44ef9383eb7319155630e72bdf661f48326c3455a8076959f6f",
+        "uniqueness.csv": "cc93769d2ffb84010c756e2dcb9f2c6c1b2ffd510cb0470d1c22cd546d1b47c6",
+        "run_summary.json": "c98fae3e64152afa1425a122f15ecdb90678c03f098f5de0aa375c0aa45c612a"
+      }
+    },
+    {
+      "run": "I2_fold_3_s42",
+      "arm": "I2",
+      "fold": "fold_3",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I2_fold_3_s42_held_out",
+      "checkpoint_sha256": "53aad2cf1d3172d98d6f2cf0ac498c77b4449cecc70a0aa7487de44411b26ba1",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 15.965609788894653,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "1eb17cb18b057774ff88a2335398cf274b7a26ee72c9766ae39bf9a24abc5eb9",
+        "draws.csv": "9557b1ac6dd5a1304b21d21f928388d38660779f18918efabdd38dab3f122f6d",
+        "references.csv": "103fbfbfb0adacd408f8425d07c6c0ab6c03cdc92c814e847182625b7b2ad251",
+        "uniqueness.csv": "fa3ceba77288fd5061eb9830c36004e5c4f9ad169f054158da79c542a485a206",
+        "run_summary.json": "4e21a9f148a9d72d06843a50e63d83c37eda7de83760f5cec2210591f6b71f07"
+      }
+    },
+    {
+      "run": "I2_fold_3_s43",
+      "arm": "I2",
+      "fold": "fold_3",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I2_fold_3_s43_held_out",
+      "checkpoint_sha256": "401e61c698024f02186e5a8827c3b3c03974f82b820a06d3d1f1996a2916de36",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 15.155281782150269,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "8866e5b1abbaa944f5eb2eb02ecd048069441b0bb60132ae43c49e7153dc5d96",
+        "draws.csv": "ae7aa85d4fb38965bed24197b69038ffe20213007e7bcda0a42a99aa2aa7b17f",
+        "references.csv": "b13393b4ed7e84dc89060f492b41a16669f5df019499181fbc554f6ec925c3f8",
+        "uniqueness.csv": "aed5a5690b24a81b9900cb710c9bbbec1fb3d9c0eb58e38e658aef236051f7bb",
+        "run_summary.json": "5dba5405e891079c6effc1f4b6cdb7ebaeceb6072d0af4202e22b01d91effc0c"
+      }
+    },
+    {
+      "run": "I2_fold_3_s44",
+      "arm": "I2",
+      "fold": "fold_3",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I2_fold_3_s44_held_out",
+      "checkpoint_sha256": "d4a7e7fab5a67056636eb6b208bcea22f5f1b4fd0cd01cb9f235a83f9cb5f538",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 15.91004991531372,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "111714c7d4fc92d74ec26c8525711a8796ea4cfaddb22423cfb8d3ee3aec2eec",
+        "draws.csv": "70da9182797c21e9c4600df8f728a1f24f53040013395d7a2a699b2bece0c0df",
+        "references.csv": "8b4ff33789fe9665d1f283cf363e5745f89e82a91148e489be83be3716b71e67",
+        "uniqueness.csv": "79ae8dd84b62827f0cfbea997a8b666ca918fb49aedc23135b8015feeebbfa5e",
+        "run_summary.json": "93a0746a03fa76f341484307b2f388203b713eaa9c9aaa5a4169d532d4ab4b08"
+      }
+    },
+    {
+      "run": "I3_fold_1_s42",
+      "arm": "I3",
+      "fold": "fold_1",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I3_fold_1_s42_held_out",
+      "checkpoint_sha256": "dbefd29f0c8617081411f16a31c66f0ab24a0ed0633cf787bedddfcd5627478a",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 1260,
+      "finite": 1260,
+      "wall_seconds": 335.8266589641571,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "a93dd78db52b8bc92caffc54c413afe1e1558e71ce0395a05481ce5d7b94fb2b",
+        "draws.csv": "df16a99ae79c1555cd1a9b484ec59b1ff2dc5353e4a75d45763038c08cc2ebe5",
+        "references.csv": "e5518069e779800ffcb33dba598033ee7764de5b95fc705a329f47866f436803",
+        "uniqueness.csv": "c5152a87d463f6c5516aa119f371a18ce63f7e700d914a1848d6353be74afdc6",
+        "run_summary.json": "151b467d427f3aea610633e8d3f79f4196c4caf82e4256e00a28db078e3c87d2"
+      }
+    },
+    {
+      "run": "I3_fold_1_s43",
+      "arm": "I3",
+      "fold": "fold_1",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I3_fold_1_s43_held_out",
+      "checkpoint_sha256": "1d0992403cf0838f787c29915fd5f3b5aecc6a21a8718ba2fcbdb9283372f37c",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 1260,
+      "finite": 1260,
+      "wall_seconds": 315.57171535491943,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "2f79a970a75eb62afe99b5c8b1cba42eb16a11b567d2e70b08962280a41fbf42",
+        "draws.csv": "d5a547481851f744e6fc9683a8e4b66d475bcbb7a96e9e79107aea42e2a0b928",
+        "references.csv": "f8500335b796d871f683cc6e159a95e6322c4b17ebcf8da7afbdc76a34cdb82d",
+        "uniqueness.csv": "6825147efe2bc0c0e270bacd49b659e01e52de937e21872f22070c43386cd709",
+        "run_summary.json": "4acb9044560583af68646ee074fe215fcb52ad6f2e6e13bfe14d0e3ccb7d858a"
+      }
+    },
+    {
+      "run": "I3_fold_1_s44",
+      "arm": "I3",
+      "fold": "fold_1",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I3_fold_1_s44_held_out",
+      "checkpoint_sha256": "c26b056558eed23dc2291ba7cb2f9d0293f61e953b4f3b20fa6f355bc721d2c2",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 1260,
+      "finite": 1260,
+      "wall_seconds": 345.5761125087738,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "ed43efcd4c0d30c6b971b440780c3d4b89a386ac9fa16bea2aa591c6d4802258",
+        "draws.csv": "b6160fde89bcc99635a78d94db0b2534ebc2ed32df0b08767364311a0cc7594a",
+        "references.csv": "3dde0c5c104a5fea3564a0490131e7c51f726b202b5c1751dbbc174318e8d0ab",
+        "uniqueness.csv": "eec781cef4fe6bc846d0cd5fde06a0c6ce331f9aac4e4e5c36b10a49f29658e4",
+        "run_summary.json": "3841afe59e2d4ae695761857d9bf3742abd1627b57e37a31725bd384c2ede6cd"
+      }
+    },
+    {
+      "run": "I3_fold_2_s42",
+      "arm": "I3",
+      "fold": "fold_2",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I3_fold_2_s42_held_out",
+      "checkpoint_sha256": "e5334056a43b3c9d73a92267168ca4a7e82a2a8fafba0dfe8e3273f3bd97061f",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 628.7037482261658,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "69bb291469664d7f4af04445f86128fd8fee25b691031944da93f84ffe4312e9",
+        "draws.csv": "e88af2c12630750d995d57407cd48449622b1908eb61dab21cd6de11b6398c64",
+        "references.csv": "2451f54fa5f496c9c06f852c9b529d2e963df2d7c8f4b58bef61192a5154593d",
+        "uniqueness.csv": "9ff6b103a4ad251ecd03ed036031c08fad533251b3d62d4763066bf05f16b7a1",
+        "run_summary.json": "5424bb686a9817f1cc077c3c604e60a3e6a8ce1f8b83a926c8cd72cc9fa37a81"
+      }
+    },
+    {
+      "run": "I3_fold_2_s43",
+      "arm": "I3",
+      "fold": "fold_2",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I3_fold_2_s43_held_out",
+      "checkpoint_sha256": "670602729325f38f8043575f9f637f10020e7dc7b0f977c0cfd8cfe71157e7b0",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 577.8660378456116,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "8d3bdab23abbda1d0d587fb318b99993097192b1b0396a9e1ea19213bfa0cbc1",
+        "draws.csv": "5895e09f15c9c8db3a08c2600d92980c265f20c847f9b1bbf3c3e9aa557e6965",
+        "references.csv": "fea9de817de2df4b71acd401c3cbc23b04c2272ef6c069b63d8ea9135914aba2",
+        "uniqueness.csv": "5c013bce9c9ef7cc6c18fb660dcdc67772e88e280685e85218a4be165c58f90e",
+        "run_summary.json": "3beb7b508361f7427f8e5706d2412976c0bf2d7aed7232a78b8be3225a3c8d36"
+      }
+    },
+    {
+      "run": "I3_fold_2_s44",
+      "arm": "I3",
+      "fold": "fold_2",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I3_fold_2_s44_held_out",
+      "checkpoint_sha256": "bd5e1e7cc1ef8285108c4fab5a707432c8c7fa4e025724b23195460c3d65e64e",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 531.622985124588,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "867ab0211dc8c85a8f3fb0b529d9f41fe6f80083bb26e2274beccd86ab210cff",
+        "draws.csv": "a51301fc4b20b93cc2defd8068297bc6899396e096ef1db202bb007eca981869",
+        "references.csv": "8b0970318a11336d9de5ad0d7bd2ac5f275f906fa5d292bd4eb6e8e3d6d2dfb5",
+        "uniqueness.csv": "21149ea7c1a659c8a1a477f82b2d710913f305e3e4a3463e21fa75cbe92ba67f",
+        "run_summary.json": "57e5c8c467c580b5a94acc704bc4a6f77bb787921072e5a65a81503593efa7aa"
+      }
+    },
+    {
+      "run": "I3_fold_3_s42",
+      "arm": "I3",
+      "fold": "fold_3",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I3_fold_3_s42_held_out",
+      "checkpoint_sha256": "2b64dce020779039802167e69ffcb93d4ff8b45a2401f77771398138b81dac9f",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 253.66162109375,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "7fc2aebe1c8eb9c36cdbfad0e9db0f31cd57e3154ef2576681438dfbb7724340",
+        "draws.csv": "a4e72f1d1ed16c38c7d3e4ddc6243bec3da29dd298161ac4cdd8452e0a0bedc5",
+        "references.csv": "94e1bb7c4babbe5081c4626c38893b5bd99bc7e4772200fa55e942916442ea41",
+        "uniqueness.csv": "d2cc0fe26cf55d523af0ee43ac073ee9beaa7050916298d9f3efb2ef9a407c25",
+        "run_summary.json": "a752113480d3d667f4695e776af186db98d99581f7e89c8f00b6f26c079176dd"
+      }
+    },
+    {
+      "run": "I3_fold_3_s43",
+      "arm": "I3",
+      "fold": "fold_3",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I3_fold_3_s43_held_out",
+      "checkpoint_sha256": "589747f17f005cb069b89ab35229743bc744d28ba510cbf9ce2f200d67378f76",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 249.96250867843628,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "32758f6561f8f972a43c790a54b2de1282068f65858d049b004006db26f90c19",
+        "draws.csv": "2fecf9ff598e0046c0ec49f07fe94ba5690e66cca0adcea3311be5fb834d8469",
+        "references.csv": "24f11c2867043850ee09dda412d3ffa830e646e96ba2283346faf5a8165339d3",
+        "uniqueness.csv": "c4e23f57dcfb1c89dfab24d145d04d095cf68d14a2091e72885c73537613bb4f",
+        "run_summary.json": "61c4e8a9a066670c2a7c80e433641a100ca2f28d7fea8e4d7058e7114294338e"
+      }
+    },
+    {
+      "run": "I3_fold_3_s44",
+      "arm": "I3",
+      "fold": "fold_3",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I3_fold_3_s44_held_out",
+      "checkpoint_sha256": "287d821b823d10d25db7da369b52c63659a1d6c06270a685750fd94e5bd19ee9",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 245.99158668518066,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "5aae7bf70d9f9e755261621aee573e42c4cdea7da2d2853817d45d5d36c53a80",
+        "draws.csv": "ae5ed3df33353f92a4838e01f64452bb953dfeb0205d5edbc8493907b7df750b",
+        "references.csv": "13970d78dcca49ae2d46f15060ad975ebf69ba45dd02b95bbb57138cde8e8e05",
+        "uniqueness.csv": "c6b7ac7b94b3cd5bd3e8cd4ff4add319b0710ed51d735f95d8b24b1e0396ad32",
+        "run_summary.json": "117104790acef90a9b5b832600d94087bcc35915f5a36d096db1d38b1030e45e"
+      }
+    },
+    {
+      "run": "I4_fold_1_s42",
+      "arm": "I4",
+      "fold": "fold_1",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I4_fold_1_s42_held_out",
+      "checkpoint_sha256": "124c0ce7fa27f2be2419f97156489df8d9bb528c1d385d0123607741df311b32",
+      "checkpoint_epoch": 42,
+      "paths": 60,
+      "draws": 1260,
+      "finite": 1260,
+      "wall_seconds": 317.0951735973358,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "0b9fab16e56e788c7b4df263dbd67d6c7498ce0ae40bb83e7d23297434e42de4",
+        "draws.csv": "fd4f00f4dfc38fce8e15af6d39726adb4393cd7531c49e9e795c5782d5b6d4cc",
+        "references.csv": "7544d9341b58dce71ab70c6a1ab515d5375e07c85b015992470e1be5dab13874",
+        "uniqueness.csv": "419b219bcc6608f2da8b838cea0868c608a90d9fdbc377310cab21fd3af005a6",
+        "run_summary.json": "07d1a8536c0de5524ef2965b3bc0ae8e046d9e1c37e52f270d862f5ff34f352d"
+      }
+    },
+    {
+      "run": "I4_fold_1_s43",
+      "arm": "I4",
+      "fold": "fold_1",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I4_fold_1_s43_held_out",
+      "checkpoint_sha256": "71a4429ec79a4896b2af1e61a476c13cbcdbcb6f80647de37be1aa0c68c774fe",
+      "checkpoint_epoch": 42,
+      "paths": 60,
+      "draws": 1260,
+      "finite": 1260,
+      "wall_seconds": 279.7972662448883,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "5b425d87fff0840984d7a45890211cca3e1d29122484052f8b36dc469dba6994",
+        "draws.csv": "ddb875052584c44b8b91447cb3cc2fe70090a1767224d4b13fff0c7378e39a12",
+        "references.csv": "fb759b37806454f92e9077db6b4efc797e0cfe9906d3d361b437e6e24b3a535d",
+        "uniqueness.csv": "c332a153269ce1e6457dd63f41be1eb0476c7488a962370763d46e22ce8c55b0",
+        "run_summary.json": "80dff2abc4605206535c3acfd0249bc4a9a55d6e30903b5e7cb8f5a629d61181"
+      }
+    },
+    {
+      "run": "I4_fold_1_s44",
+      "arm": "I4",
+      "fold": "fold_1",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I4_fold_1_s44_held_out",
+      "checkpoint_sha256": "79a36ac19dffa5a273dd597ec9f77e49dc68d7a8181e35da059a76a57404287e",
+      "checkpoint_epoch": 42,
+      "paths": 60,
+      "draws": 1260,
+      "finite": 1260,
+      "wall_seconds": 316.79485297203064,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "b5689feda3ac1900d2a94e77eb048b34b3ae99fa32ecbbe31a34348803a50dfc",
+        "draws.csv": "77cee6d6b18e3ac6029b8ae2bd29ee14bb307af28776f80515bc7d384de2464f",
+        "references.csv": "2fb2a749860ec9a3604c00aa4b3e8ca651c633778e76f1236197ebfa70386b43",
+        "uniqueness.csv": "135b346e360dc831e684fceb43125b65981384106967aed93966e48ff476b2d0",
+        "run_summary.json": "406f8b23fcbc435ba31357b69da2c872994513cd4e7b58e08348f22a945e2014"
+      }
+    },
+    {
+      "run": "I4_fold_2_s42",
+      "arm": "I4",
+      "fold": "fold_2",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I4_fold_2_s42_held_out",
+      "checkpoint_sha256": "4db564865d72da798fdb9b380a6489290b53a1d67af3e25670c6ab2373d6e408",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 632.40398645401,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "8e9b9f93fa34cb90e320d9b56ccef757e2f164b3b8617e7ca8acc91407c917e5",
+        "draws.csv": "a2c6846ae778bc2c17b28906f41501b0716438d7c0ed170869829f17fbb421bc",
+        "references.csv": "900186c077ba46385023816cdb9b33dffbe4cdb49d485f9d792b37292ec18462",
+        "uniqueness.csv": "bc815743f2b3837c82e4b7df80be719499c405884075c4e8d9744bc5d186d8e9",
+        "run_summary.json": "c2c195ad22ee989e96f3fb0b3f47c7167fca3ca4c74924e9ff829fe405ccd97c"
+      }
+    },
+    {
+      "run": "I4_fold_2_s43",
+      "arm": "I4",
+      "fold": "fold_2",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I4_fold_2_s43_held_out",
+      "checkpoint_sha256": "171b926e561a059ce378546a2bebcbc233ccd2b468adba267cba801a3caaf305",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 641.8738033771515,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "6c1fa091bec4f9dbf7012d119caf811be94d41f240e0418395a6aed5f7d7ec50",
+        "draws.csv": "8947c85d0cf6609fd7fe97e4893a5660dfed02fac455c04c23f3bdb709caa92d",
+        "references.csv": "cac2ebe0c744d210acfadd22995707eafba3da517fb50b6ae0072e93c4c904ed",
+        "uniqueness.csv": "95028b3116473e4c1d0a358dc6477c339c96944f616052c9e4a6281c9eba1067",
+        "run_summary.json": "8b2c5d0d98eb2f496884bb6ec564fb037012f1bc5483fed0be33a3e0ee38fa89"
+      }
+    },
+    {
+      "run": "I4_fold_2_s44",
+      "arm": "I4",
+      "fold": "fold_2",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I4_fold_2_s44_held_out",
+      "checkpoint_sha256": "9a2602d254e54e94073c01931ee852185d6487c66a72ffb9a8f4437ba7dcf563",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 628.6813108921051,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "98063fcac19651dad3075220da00613bca38aef56fa58aec0c3fc71a54fc3a20",
+        "draws.csv": "a03a62442dcaf4fa65c5937c7c6110f351a68bd54af486f591ca8fef5175f037",
+        "references.csv": "b18d7ebd6ed44bae051aa3700b11667356561749d6cf55cc35e54958a524a117",
+        "uniqueness.csv": "8dfe24af89eb34a53953dc2d58caf7e61a2e4cc8f415a720a7c2380cc03b79a9",
+        "run_summary.json": "859bf47b157a9a0343f31cbfab7e26d04177ca2e988af633b595a1892c5e2b86"
+      }
+    },
+    {
+      "run": "I4_fold_3_s42",
+      "arm": "I4",
+      "fold": "fold_3",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I4_fold_3_s42_held_out",
+      "checkpoint_sha256": "b0e31c9fc5e58aafb2215550ed58996d92596f4ec5b2361df4370b412471cf4e",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 230.35778880119324,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "e8bff61eb5e0a648818167d2f35be38a9402e4273a85c35cec687c615ec99c94",
+        "draws.csv": "5f2e11aed93e6fb79c80facb1d385f539886f5823cc7e5291352dad8ebe0edd4",
+        "references.csv": "f2afd427b44a5546c92d2fd7e77b02de285ae177b0361b842e35d419ef301b05",
+        "uniqueness.csv": "facab6eaf95ca17dcaa47178c09c49d3cc74babd40519cb598200b4821fe70be",
+        "run_summary.json": "aaaf2a9363cfef800fb9603ca155efad55d5fe02672b3e93132216d54b71ea7a"
+      }
+    },
+    {
+      "run": "I4_fold_3_s43",
+      "arm": "I4",
+      "fold": "fold_3",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I4_fold_3_s43_held_out",
+      "checkpoint_sha256": "90880bf19b32624cb9175abf6b88c9c9fdbe919ae80e84147ac65d286799618d",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 294.89859223365784,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "b25028f60aff1b1145be87b07a639065c8e3323ba1382c74b47126efd05b6ec9",
+        "draws.csv": "150a199b91f586816d595da012115251ef07b54d244114dedacadd97abb1f720",
+        "references.csv": "0f55c7742808b7da166cbe6ee3ca7f4a4cf3e1c2d137783745936b7f967ca842",
+        "uniqueness.csv": "8d0a1a4566291501a3ab910aac4e80afbd8e3e24f1fc1eef9881111269b0ad13",
+        "run_summary.json": "34c104764575a0cd0ff9eb68823d7faa5fc994943ccc11e7c78cf3aef36fe3e9"
+      }
+    },
+    {
+      "run": "I4_fold_3_s44",
+      "arm": "I4",
+      "fold": "fold_3",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/I4_fold_3_s44_held_out",
+      "checkpoint_sha256": "6ff4c52210f65cce400f17dccb23d837127545ab69164173beb4570efd40d71e",
+      "checkpoint_epoch": 43,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 265.9740378856659,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "0029345d1ccc5007ad30b63c95602f453ea359c3b9eaaabc8242978cc0eb7aa9",
+        "draws.csv": "5ac9264e1889e9c0b96e16dc9f41f55624ed7efc22d04094eb9905828713e097",
+        "references.csv": "616aada975c70b424e06227b303f5f3ea339ef6ce6ef1a8e5cb3c43553e6cea4",
+        "uniqueness.csv": "d6613a044ac321e8f9f4b388917ad34b5379e8cc6e8ead9b1705a213e517f61a",
+        "run_summary.json": "953ea337d351327b0da1c4a31c768046fda1f54a06c20cbfa3891a7d127a0341"
+      }
+    },
+    {
+      "run": "C1_fold_1_s42",
+      "arm": "C1",
+      "fold": "fold_1",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C1_fold_1_s42_held_out",
+      "checkpoint_sha256": "914a349556b32a81e5d5d503ceed67d1a95ca7754365a9427c33e5f49f2975c8",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 60,
+      "finite": 60,
+      "wall_seconds": 21.549145460128784,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "5e524e3ba9b3d6bc7a6f5f5bc8ef7882e947846caf5380ec4e44eec42677a50f",
+        "draws.csv": "5b34620c70f8636b2783c7ffb8fda35c2f4ffb7b62304e45d3af814e97aa3070",
+        "references.csv": "b9dcb4f9811aec457b6bf15d7d10ad0c99513bcf5746b255cdab74c7aae35edd",
+        "uniqueness.csv": "88437acc3ce7bce6b4bd286da6837edda8c0b74983394ca3747b53b02ba453d9",
+        "run_summary.json": "91d4297c780dfa89d842638660faacfc2d07c6ece42a61b666256c2c7be38b36"
+      }
+    },
+    {
+      "run": "C1_fold_1_s43",
+      "arm": "C1",
+      "fold": "fold_1",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C1_fold_1_s43_held_out",
+      "checkpoint_sha256": "e10c61807350ebca79e875cea5ae173e3e51c436085b67abb720421a95303b1b",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 60,
+      "finite": 60,
+      "wall_seconds": 23.38666605949402,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "58582e81a880a4dcdf52a69fab1a52e70fd17c3492f0e6c435fec92930645c2d",
+        "draws.csv": "5acdf41a53d07a4ee9aa176dc47e074ac67d2ae5225d60eb3b021d6a0f4888b0",
+        "references.csv": "fa0d3311305d90b21583571a347dcc76c4f997e6e4b231abb1f838086bcba9da",
+        "uniqueness.csv": "df66e2610901844e3f2d9805913ac84120a493151bc88085216069b1e39744f6",
+        "run_summary.json": "0f4202d6ae9dafbdf9ec364e251413eccaa4fdc21dcd09f5b8371b76a24484b1"
+      }
+    },
+    {
+      "run": "C1_fold_1_s44",
+      "arm": "C1",
+      "fold": "fold_1",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C1_fold_1_s44_held_out",
+      "checkpoint_sha256": "4ec5c361735a1ea1c34e1d77d81804b9f49cabdff7bb85bd47388d05a076cffd",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 60,
+      "finite": 60,
+      "wall_seconds": 26.08574891090393,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "0954c19af4a19accf67e4a151221472e67ed2a5bd4c38241de54c9ec3f687513",
+        "draws.csv": "fc2763b839191fa52db49e10c20e168656470b072cf7fbe9d8f2453e7e8b468b",
+        "references.csv": "2b0c6150ac0d6da15fb821623364f79fec7a871ee97d61b3433773f061f4abbe",
+        "uniqueness.csv": "efa2b11aaebf53c4a5c550629ee92efc3a0ce53c2a3d70a776c5793b2bceff55",
+        "run_summary.json": "056a57aff188dec3b8e4b91914aea805dc001cd7b744ad404cfc610b261e2aec"
+      }
+    },
+    {
+      "run": "C1_fold_2_s42",
+      "arm": "C1",
+      "fold": "fold_2",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C1_fold_2_s42_held_out",
+      "checkpoint_sha256": "fd034a0771a9fb8fab173fe5892cb1cb249c6ca5ebf54ebb1eb667ad2a9a580f",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 41.02775478363037,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "227d2fdd82983cadc389fc204db1e543e293acf6a488328152cac83a943ef031",
+        "draws.csv": "b0b1ec9876a367314c13602a7a9dad7bb9789bbf74a1f081517a58390d007f17",
+        "references.csv": "aafbb255784f786481f50928509a74e4ed75750de4183f0afab78c3a2a8beb4f",
+        "uniqueness.csv": "20a54df6d135d871a46522e597121d545fe16f88a1f3e1cfd32110094776e15f",
+        "run_summary.json": "b837bca2341c3e52fe484375ac701cb3a0f8d127c66f41b58d0c57b16777965e"
+      }
+    },
+    {
+      "run": "C1_fold_2_s43",
+      "arm": "C1",
+      "fold": "fold_2",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C1_fold_2_s43_held_out",
+      "checkpoint_sha256": "37903785befad07d954e211e9ac027dd6273c0ac2bde5581f15017a8e8d00388",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 45.81094789505005,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "cc1612d5eb7c3dbf375aa54633125f43b41885e748a1d8fa05d65f5a6b6214af",
+        "draws.csv": "32291756802c252b15a040b06bbef71866db42269416b93f52ad32eaa90abe76",
+        "references.csv": "83e568db9cabb57ab396c3cd014d9b04c2bb1934378d5f939395ec00a6e0f161",
+        "uniqueness.csv": "bd4cb4130ec22d01885b22fa6b7edf5a50c0f007fccbbf5cfd83a3e3c4a1db88",
+        "run_summary.json": "761c6f2053542aab1ddadbbd0f918dcfbb44106d2540656e86855f66d002e9c8"
+      }
+    },
+    {
+      "run": "C1_fold_2_s44",
+      "arm": "C1",
+      "fold": "fold_2",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C1_fold_2_s44_held_out",
+      "checkpoint_sha256": "9aa361d9ae33f6d3d92f5f38ca49f2fae4ce82aebc35bacd088fe1d292e383c6",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 44.70483684539795,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "492b8aab2fa64e8e73cff4e9313616e8a625fa5ce93f36e6a6263ce2711141be",
+        "draws.csv": "9f45747525605231763ba8be0d95fe08d0353adfbfb121e4570dc1ac8907e057",
+        "references.csv": "43e4a97089837387e941cc4be3cb7019d2379792cdd86981b5ec868ebaa61bbd",
+        "uniqueness.csv": "cdab9f48b65c43ab0f5e6ffea7437a8fa89571bdc4ad045fd5c8905dca75e5c0",
+        "run_summary.json": "2abc4367fb4fe541b27ee61ab1209a73d581be87181567dc914cbe6f0dcd4626"
+      }
+    },
+    {
+      "run": "C1_fold_3_s42",
+      "arm": "C1",
+      "fold": "fold_3",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C1_fold_3_s42_held_out",
+      "checkpoint_sha256": "cb3f1061fc5064536fbf01218ca9214bbcc0a4fcaf909818d04ff2a1a12c2ef3",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 18.34340238571167,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "b9d9fc5e71b9aaac3bc68822c0f9dea8147c72627b5554d174b3fcff9fec35ea",
+        "draws.csv": "a59416811f70e9900336a5c20005e76a4a866247d09db57aaf2c97bd0c7fcf33",
+        "references.csv": "60b396ae136301ff6870067fc1b8b4c9ad0edc33b4ad0a329ab8974f326ab101",
+        "uniqueness.csv": "0f0f4616ad86497adb669b6ed28be987f1ecbe42453a9d1ccc7beda45e714d41",
+        "run_summary.json": "4bd4a8ca79e338b1594b6905ec0b9866db1269a5723aa42b98cc5b895cf10350"
+      }
+    },
+    {
+      "run": "C1_fold_3_s43",
+      "arm": "C1",
+      "fold": "fold_3",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C1_fold_3_s43_held_out",
+      "checkpoint_sha256": "583567bdef2e974ec306fb4b4a5435174c58fa20784defb116dd2f1b2154c642",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 15.698904514312744,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "e6ad78110d08b59213f0c749267c37fde3445451979f6f24660c814cb2ad166f",
+        "draws.csv": "464748d9b2d15a4b08df004ab64ad661f42bab5626f897e957b29101bd11abf0",
+        "references.csv": "2efc09cc4c2bc7ef4dc5bf70fd3ba15524b530d1a4692c8054e92e2f83b2d22f",
+        "uniqueness.csv": "dff59bd2d4d28f7729c220bcb9f86e70741781acf34fcc841f9364d912090b6a",
+        "run_summary.json": "b0d4a8c61bfa880cab3b796cb88170aa616d65fe0f76b8d5a5ee15fa6fc198c5"
+      }
+    },
+    {
+      "run": "C1_fold_3_s44",
+      "arm": "C1",
+      "fold": "fold_3",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C1_fold_3_s44_held_out",
+      "checkpoint_sha256": "84dba10fbf54fc4c4893d3886beb7d358f64643cfbaf28ff02daadfdc3860e23",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 59,
+      "finite": 59,
+      "wall_seconds": 15.76726746559143,
+      "conditions": [
+        "N0"
+      ],
+      "source_hashes": {
+        "protocol.json": "7cff53e2d9af7a6d5cf195f7aaa914c44809e6ca41fd51b4919fc2df764bdc1b",
+        "draws.csv": "c03c401b646f1189da0a5972a0249a3ac0f4cd84b2586f64e7d2cb252802771a",
+        "references.csv": "3737141ff84c9cb3a684091b04cf31c7747adc0d897fcde33cbcee45d4e8ca0b",
+        "uniqueness.csv": "84e526899179dccf99e4f98034f0e0385eefd49da85cf6c54345b8320f51ce13",
+        "run_summary.json": "4c9c2b1b36bc5767e3fd00b649030e3cac776b8ef675acb91228f7ef1cf84f16"
+      }
+    },
+    {
+      "run": "C2_fold_1_s42",
+      "arm": "C2",
+      "fold": "fold_1",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_1_s42_held_out",
+      "checkpoint_sha256": "5ccb5db5175a035aceab4374c330f5dc898c621d0e8458c3eb16f46feeb34114",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 1260,
+      "finite": 1260,
+      "wall_seconds": 317.29710245132446,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "2ef67ca18fbea253c102984485031c5ef83b3ec7cf0bcd94f572b8862d565e81",
+        "draws.csv": "18deb371cf4c0b18f26370b77ae92eccc564f77155a4637fc56aa6370120703b",
+        "references.csv": "4e47d6f3d5b6088359592780e12327f772f9de5159ab4a8b41db17d422ef326b",
+        "uniqueness.csv": "86d5065f8045a286d3218c4093098f2b6543984cac16acb23106ddced88da806",
+        "run_summary.json": "711bf033c8317b05a22ee641d10970211ba4c865dd00276734e0c78f2f89c1f4"
+      }
+    },
+    {
+      "run": "C2_fold_1_s43",
+      "arm": "C2",
+      "fold": "fold_1",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_1_s43_held_out",
+      "checkpoint_sha256": "38aa39277aa05c70454c94d14683ee23ffefb955a5b57a0a09454ff764ad319c",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 1260,
+      "finite": 1260,
+      "wall_seconds": 318.69445037841797,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "a262166512eb03018956232c0c89d975cea9770e26e8d18864cc08d17d434cad",
+        "draws.csv": "2ef93f031cc4a29630a4facbbd0134b27916952a996774f3896ac0cf8919f836",
+        "references.csv": "c682de2bc24b81af2ac3cbb157c5f828d618ea3775879b01937ddb0198a3f73a",
+        "uniqueness.csv": "d5e08f73f86f1b7d3552becb2fa25d0a82640602476068f50d6f7582de58bc8d",
+        "run_summary.json": "5db0b0d9af003944e6d3e0b39a78365ee23ace58b581c320f17c07793d965686"
+      }
+    },
+    {
+      "run": "C2_fold_1_s44",
+      "arm": "C2",
+      "fold": "fold_1",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_1_s44_held_out",
+      "checkpoint_sha256": "1df2efa09c1702d2b468540d4e081f6e9e8c5e2b9d6679c1aa5f2bfe8ab6445f",
+      "checkpoint_epoch": 100,
+      "paths": 60,
+      "draws": 1260,
+      "finite": 1260,
+      "wall_seconds": 305.218875169754,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "621a32e201f8d3de320f604d6a6484d65909eed9cee9865e1fd2bdcf8c2d856d",
+        "draws.csv": "1b4b91ad3b2507270914183d26a6d704c68c88c8f18ab7adf081eb38bbcc47f7",
+        "references.csv": "a91b5791da7eab95c3f3490f28bcbf3f098c10b78a2d3fdf6e5f1d405692c2c2",
+        "uniqueness.csv": "b35006655f747c678c421a680f763e938316b41be3fb9616d7dca78d490b1b4d",
+        "run_summary.json": "8103fd11b6978b12b9725470a6f47260fda1ac57e3312a93c7a1fa374d640cd3"
+      }
+    },
+    {
+      "run": "C2_fold_2_s42",
+      "arm": "C2",
+      "fold": "fold_2",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_2_s42_held_out",
+      "checkpoint_sha256": "0274a0ca04f96f1cd1a9d6cdd6cc4208eb3b177a7af22908452bb931cd2c0e8c",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 517.4128985404968,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "0093b9e80647e75a7abfd65f6ff88441cf4b4873b4a77912125cd1226231b0d3",
+        "draws.csv": "ad2ff515001f77abea3fdd83ef3d209fb81cc18b35552e854d88855d18d28061",
+        "references.csv": "aff5ff20ecb1281243576935d97046afeb1382f3968afdb0f90a2da841848bac",
+        "uniqueness.csv": "cd9a14cf3dced592252dff7a39116617021f6f6eb282768212afadd6235373b1",
+        "run_summary.json": "d30115efeaee3278c4c74367318801e0b1dbc1422064eae51bd5c5f3ed0da822"
+      }
+    },
+    {
+      "run": "C2_fold_2_s43",
+      "arm": "C2",
+      "fold": "fold_2",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_2_s43_held_out",
+      "checkpoint_sha256": "66008a1b995003356123d0eed2395cc62f039aa5edaf58f3d7c121d2dc429ed8",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 465.4357678890228,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "ad89e352a4aca1a8910e0aef346b1fc13250b86b36277ddda22bd8c5bcd7d9b7",
+        "draws.csv": "7fe64f42316e26902a64222e4d86a9c6cd21583ef66d235caec68a18157e2af4",
+        "references.csv": "a57ddba2b056aeba4636823e3e65e9fd4dc8dc83592fe9f2da26abd88a1d1398",
+        "uniqueness.csv": "481a6685e35f6bc6c96193965e6b1db35dda6221ae40aff36be5f77a400188a5",
+        "run_summary.json": "aec40e4dd668e67ff9e8657e594b937e0994ba20a9e008617d0bc9d40b0da091"
+      }
+    },
+    {
+      "run": "C2_fold_2_s44",
+      "arm": "C2",
+      "fold": "fold_2",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_2_s44_held_out",
+      "checkpoint_sha256": "a20c4849abbac7774d13710b75e5811cb6a69516c2a6934539f8c572afe47f8d",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 496.777400970459,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "c365a47e1cbefed6c6fcc5ed6a75ef98df4e8e5df75f54ff7000d1f32848ab82",
+        "draws.csv": "c03382a96e3cd69a9440e6c138f0af613a5119a78c877e3c3408fed31e16ecce",
+        "references.csv": "238561bd52828a2dae2c26452bf2604793d81a2724f4ac2df23ba1ddeeab041b",
+        "uniqueness.csv": "84292e4abe453a6efeae7fa8af24286a0ef7260671d3bf3193e87036f01751ce",
+        "run_summary.json": "c035666bcdd0e2531dfe0a5bc50ed3e0be35f76f75a2ca41f473c8cb6038ab8b"
+      }
+    },
+    {
+      "run": "C2_fold_3_s42",
+      "arm": "C2",
+      "fold": "fold_3",
+      "seed": 42,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_3_s42_held_out",
+      "checkpoint_sha256": "cac6f6c7f1f094146e95f12e6b9843c11477a75be77feb593eb4486b0eee489f",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 252.72986030578613,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "f6425e1f97ba65afea1d1eb6bcdfc44104e018bf35bf4680576a13f09fcef0fc",
+        "draws.csv": "03d365b3cdc56022c30ea7e0ca6d3abc375ff17277704bb738c790c155aef6fa",
+        "references.csv": "1ac1d5c480bef51f88691cb2cefd6fe8c0bf75326f2e277994463ac372d57cf3",
+        "uniqueness.csv": "0e109519f508929fb7e24d932ffd735a2c6d697dab02d1bc67e8e288b009521e",
+        "run_summary.json": "5aae94fa6a294d10943854660273a4163fa0694fd7499cd2bdda82c13d982356"
+      }
+    },
+    {
+      "run": "C2_fold_3_s43",
+      "arm": "C2",
+      "fold": "fold_3",
+      "seed": 43,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_3_s43_held_out",
+      "checkpoint_sha256": "1eea2851713a3e5e1a85f62ec275aa9a874ba8dffc9b71b8275535dde7b73572",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 273.31123399734497,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "7744009320411670ac3570e92b133595a211a98110c747bc98d4a3e3ee5c1f81",
+        "draws.csv": "99d494c1708536f86e2dbac21c80e774f2649a0b516b4a552e4b2bca4f78980c",
+        "references.csv": "25cfba2224e79c60afe3e1c78b36a7011200ca31552adea394b551f3d302d0b3",
+        "uniqueness.csv": "fc4be458565b9592fcdcac871c55787e4d26d065572fbeacb4b37a72cf84d5b2",
+        "run_summary.json": "b9934ab4a47462270c8d18a93493c6e84486f3581b25f2a546ad812e4997d4c7"
+      }
+    },
+    {
+      "run": "C2_fold_3_s44",
+      "arm": "C2",
+      "fold": "fold_3",
+      "seed": 44,
+      "directory": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen/C2_fold_3_s44_held_out",
+      "checkpoint_sha256": "6ecd2246a24dae8ec065f14592395faffa1742f1998c8517f95a7038705fd598",
+      "checkpoint_epoch": 100,
+      "paths": 59,
+      "draws": 1239,
+      "finite": 1239,
+      "wall_seconds": 228.11497712135315,
+      "conditions": [
+        "N0",
+        "N1",
+        "N2"
+      ],
+      "source_hashes": {
+        "protocol.json": "1590a40fbdc02b0a8b945c47f09add2a130e6ec00aaa940cca03f2497938a4bb",
+        "draws.csv": "9de4820c845c5ef03a5bb33c625605c1af33eed74d47b86967794ad95bc68351",
+        "references.csv": "fc10bcf4b9eb35e26f448129d23a109511ccac65eee79c1d480e2d40bd9bafc3",
+        "uniqueness.csv": "b4df18626268ebc5292f95aba6e0b2770a21e86bf2e1f0be31fa110e02fed729",
+        "run_summary.json": "03f33c87a84ccb927026fdd223af6dc6058a6a1383fbc401afe47f303c327e61"
+      }
+    }
+  ]
+}

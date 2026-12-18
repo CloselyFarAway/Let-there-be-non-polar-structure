@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ca2Si5N8
+_symmetry_space_group_name_H-M   Cc
+_cell_length_a   14.35239460
+_cell_length_b   5.60342516
+_cell_length_c   9.68072662
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   112.01576373
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   9
+_chemical_formula_structural   Ca2Si5N8
+_chemical_formula_sum   'Ca8 Si20 N32'
+_cell_volume   721.77770607
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z+1/2'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  4  0.00025923  0.23602140  0.00159115  1.0
+  Ca  Ca1  4  0.11029726  0.24624996  0.69871250  1.0
+  Si  Si2  4  0.05764250  0.19367437  0.35311480  1.0
+  Si  Si3  4  0.25447054  0.00349163  0.06307356  1.0
+  Si  Si4  4  0.25576367  0.28997918  0.31809088  1.0
+  Si  Si5  4  0.35521929  0.49754254  0.12608016  1.0
+  Si  Si6  4  0.36238702  0.20818081  0.86804532  1.0
+  N  N7  4  0.12906819  0.00940027  0.49608009  1.0
+  N  N8  4  0.13123198  0.34259856  0.27323054  1.0
+  N  N9  4  0.29535002  0.25802349  0.16979309  1.0
+  N  N10  4  0.29596133  0.01705850  0.41627009  1.0
+  N  N11  4  0.30320612  0.24757654  0.67568275  1.0
+  N  N12  4  0.33336807  0.48568632  0.93486959  1.0
+  N  N13  4  0.48055010  0.49716937  0.71783727  1.0
+  N  N14  4  0.48662414  0.14030536  0.92942822  1.0

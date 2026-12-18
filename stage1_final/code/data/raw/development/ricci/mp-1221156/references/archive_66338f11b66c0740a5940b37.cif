@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Na4Sr2TiAs4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.63847327
+_cell_length_b   9.63847327
+_cell_length_c   7.61768801
+_cell_angle_alpha   89.88631352
+_cell_angle_beta   90.11368648
+_cell_angle_gamma   59.86172233
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na4Sr2TiAs4
+_chemical_formula_sum   'Na8 Sr4 Ti2 As8'
+_cell_volume   612.01215792
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.94104000  0.52820100  0.98425400  1
+  Na  Na1  1  0.47179900  0.05896000  0.48425400  1
+  Na  Na2  1  0.72868600  0.13352800  0.16000900  1
+  Na  Na3  1  0.86647200  0.27131400  0.66000900  1
+  Na  Na4  1  0.13132600  0.72327000  0.14421000  1
+  Na  Na5  1  0.27673000  0.86867400  0.64421000  1
+  Na  Na6  1  0.13363700  0.14468700  0.14930100  1
+  Na  Na7  1  0.85531300  0.86636300  0.64930100  1
+  Sr  Sr8  1  0.53231800  0.94458300  0.98043500  1
+  Sr  Sr9  1  0.05541700  0.46768200  0.48043500  1
+  Sr  Sr10  1  0.53474500  0.52255500  0.98184100  1
+  Sr  Sr11  1  0.47744500  0.46525500  0.48184100  1
+  Ti  Ti12  1  0.32711700  0.33646100  0.87064700  1
+  Ti  Ti13  1  0.66353900  0.67288300  0.37064700  1
+  As  As14  1  0.38261400  0.80622800  0.26087600  1
+  As  As15  1  0.19377200  0.61738600  0.76087600  1
+  As  As16  1  0.80708000  0.38360200  0.27273700  1
+  As  As17  1  0.61639800  0.19292000  0.77273700  1
+  As  As18  1  0.80950600  0.80699100  0.26822600  1
+  As  As19  1  0.19300900  0.19049400  0.76822600  1
+  As  As20  1  0.33674900  0.33469600  0.19779700  1
+  As  As21  1  0.66530400  0.66325100  0.69779700  1

@@ -1,0 +1,315 @@
+{
+ "schema": "stage1_generation_draw_verification/v1",
+ "runs": {
+  "C1_fold_2_s44_held_out": {
+   "label": "C1_fold_2_s44_held_out",
+   "checkpoint_sha256": "9aa361d9ae33f6d3d92f5f38ca49f2fae4ce82aebc35bacd088fe1d292e383c6",
+   "draws": 3,
+   "finite": 3,
+   "max_initial_noise_diff": 0.0
+  },
+  "C2_fold_1_s42_held_out": {
+   "label": "C2_fold_1_s42_held_out",
+   "checkpoint_sha256": "5ccb5db5175a035aceab4374c330f5dc898c621d0e8458c3eb16f46feeb34114",
+   "draws": 63,
+   "finite": 63,
+   "max_initial_noise_diff": 0.0
+  },
+  "C2_fold_2_s42_held_out": {
+   "label": "C2_fold_2_s42_held_out",
+   "checkpoint_sha256": "0274a0ca04f96f1cd1a9d6cdd6cc4208eb3b177a7af22908452bb931cd2c0e8c",
+   "draws": 63,
+   "finite": 63,
+   "max_initial_noise_diff": 0.0
+  },
+  "C2_fold_3_s42_held_out": {
+   "label": "C2_fold_3_s42_held_out",
+   "checkpoint_sha256": "cac6f6c7f1f094146e95f12e6b9843c11477a75be77feb593eb4486b0eee489f",
+   "draws": 63,
+   "finite": 63,
+   "max_initial_noise_diff": 0.0
+  },
+  "I1_fold_1_s42_held_out": {
+   "label": "I1_fold_1_s42_held_out",
+   "checkpoint_sha256": "d73eda8a273b7f71ee28aa3e0b9fc751d5cd47bd84bb2cd3ea6e2cc4e009b357",
+   "draws": 3,
+   "finite": 3,
+   "max_initial_noise_diff": 0.0
+  },
+  "I2_fold_2_s43_held_out": {
+   "label": "I2_fold_2_s43_held_out",
+   "checkpoint_sha256": "4bfab786659284f0cd19c3bed682fa560a726ece612f320f19ccc1a4ec8391f0",
+   "draws": 3,
+   "finite": 3,
+   "max_initial_noise_diff": 0.0
+  },
+  "I3_fold_3_s44_held_out": {
+   "label": "I3_fold_3_s44_held_out",
+   "checkpoint_sha256": "287d821b823d10d25db7da369b52c63659a1d6c06270a685750fd94e5bd19ee9",
+   "draws": 63,
+   "finite": 63,
+   "max_initial_noise_diff": 0.0
+  },
+  "I4_fold_1_s42_held_out": {
+   "label": "I4_fold_1_s42_held_out",
+   "checkpoint_sha256": "124c0ce7fa27f2be2419f97156489df8d9bb528c1d385d0123607741df311b32",
+   "draws": 63,
+   "finite": 63,
+   "max_initial_noise_diff": 0.0
+  }
+ },
+ "problems": {},
+ "comparisons": [
+  {
+   "new": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen_smoke/C2_fold_1_s42_held_out",
+   "old": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_1_D_held_out",
+   "draws_new": 63,
+   "missing_in_old": 0,
+   "csv_columns": {
+    "finite": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "initial_centered_rms": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "rmsd": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "strain_error": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "cosine": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "projection": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "transverse": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "predicted_rms": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "geometry_valid": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "valid_nonpolar_0p01": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "same_sg_as_reference_0p01": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    }
+   },
+   "arrays": {
+    "initial_noise": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "offset": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "strain": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "frac": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "lattice": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "history_offset": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "history_strain": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    }
+   }
+  },
+  {
+   "new": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen_smoke/C2_fold_2_s42_held_out",
+   "old": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_2_D_held_out",
+   "draws_new": 63,
+   "missing_in_old": 0,
+   "csv_columns": {
+    "finite": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "initial_centered_rms": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "rmsd": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "strain_error": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "cosine": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "projection": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "transverse": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "predicted_rms": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "geometry_valid": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "valid_nonpolar_0p01": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "same_sg_as_reference_0p01": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    }
+   },
+   "arrays": {
+    "initial_noise": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "offset": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "strain": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "frac": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "lattice": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "history_offset": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "history_strain": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    }
+   }
+  },
+  {
+   "new": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/runs/gen_smoke/C2_fold_3_s42_held_out",
+   "old": "/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen/fold_3_D_held_out",
+   "draws_new": 63,
+   "missing_in_old": 0,
+   "csv_columns": {
+    "finite": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "initial_centered_rms": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "rmsd": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "strain_error": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "cosine": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "projection": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "transverse": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "predicted_rms": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "geometry_valid": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "valid_nonpolar_0p01": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    },
+    "same_sg_as_reference_0p01": {
+     "max_abs_diff": 0.0,
+     "nonnumeric_mismatch": 0
+    }
+   },
+   "arrays": {
+    "initial_noise": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "offset": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "strain": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "frac": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "lattice": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "history_offset": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    },
+    "history_strain": {
+     "paths": 3,
+     "max_abs_diff": 0.0
+    }
+   }
+  }
+ ],
+ "common_random_numbers": {
+  "path_candidates": 90,
+  "all_identical_across_runs_and_conditions": true
+ },
+ "passed": true
+}

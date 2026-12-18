@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_TaZn2N3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.73326788
+_cell_length_b   5.73326788
+_cell_length_c   5.43740900
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.38300802
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaZn2N3
+_chemical_formula_sum   'Ta2 Zn4 N6'
+_cell_volume   155.73770464
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.33123700  0.33123700  0.20482200  1
+  Ta  Ta1  1  0.66876300  0.66876300  0.70482200  1
+  Zn  Zn2  1  0.01083200  0.66656400  0.19426800  1
+  Zn  Zn3  1  0.98916800  0.33343600  0.69426800  1
+  Zn  Zn4  1  0.33343600  0.98916800  0.69426800  1
+  Zn  Zn5  1  0.66656400  0.01083200  0.19426800  1
+  N  N6  1  0.98865900  0.67033300  0.81707700  1
+  N  N7  1  0.01134100  0.32966700  0.31707700  1
+  N  N8  1  0.32966700  0.01134100  0.31707700  1
+  N  N9  1  0.67033300  0.98865900  0.81707700  1
+  N  N10  1  0.34699700  0.34699700  0.83833700  1
+  N  N11  1  0.65300300  0.65300300  0.33833700  1

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Y3CuSiSe7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.98032003
+_cell_length_b   10.98119235
+_cell_length_c   5.44293400
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.98888062
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y3CuSiSe7
+_chemical_formula_sum   'Y6 Cu2 Si2 Se14'
+_cell_volume   568.42981228
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.35096200  0.10932800  0.25000000  1
+  Y  Y1  1  0.89072700  0.24161700  0.25000000  1
+  Y  Y2  1  0.75849400  0.64908200  0.25000000  1
+  Y  Y3  1  0.64903800  0.89067200  0.75000000  1
+  Y  Y4  1  0.10927300  0.75838300  0.75000000  1
+  Y  Y5  1  0.24150600  0.35091800  0.75000000  1
+  Cu  Cu6  1  0.00000000  0.00000000  0.50000000  1
+  Cu  Cu7  1  0.00000000  0.00000000  0.00000000  1
+  Si  Si8  1  0.33315500  0.66676200  0.25000000  1
+  Si  Si9  1  0.66684500  0.33323800  0.75000000  1
+  Se  Se10  1  0.76341400  0.93878400  0.25000000  1
+  Se  Se11  1  0.06124300  0.82462200  0.25000000  1
+  Se  Se12  1  0.17539300  0.23666200  0.25000000  1
+  Se  Se13  1  0.23658600  0.06121600  0.75000000  1
+  Se  Se14  1  0.93875700  0.17537800  0.75000000  1
+  Se  Se15  1  0.82460700  0.76333800  0.75000000  1
+  Se  Se16  1  0.89995600  0.46814900  0.75000000  1
+  Se  Se17  1  0.53167300  0.43187100  0.75000000  1
+  Se  Se18  1  0.56820300  0.10014500  0.75000000  1
+  Se  Se19  1  0.10004400  0.53185100  0.25000000  1
+  Se  Se20  1  0.46832700  0.56812900  0.25000000  1
+  Se  Se21  1  0.43179700  0.89985500  0.25000000  1
+  Se  Se22  1  0.66668700  0.33329900  0.25000000  1
+  Se  Se23  1  0.33331300  0.66670100  0.75000000  1

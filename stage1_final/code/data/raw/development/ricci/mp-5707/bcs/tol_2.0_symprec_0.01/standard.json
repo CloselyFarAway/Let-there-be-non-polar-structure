@@ -1,0 +1,7 @@
+{
+  "SG_number": "4",
+  "BCS": "4\n6.59627834 4.75925138 8.43724757 90.00000000 111.50635376 90.00000000\n6\nCs\t1\t2a\t0.099667\t0.301689\t0.783393\nAs\t1\t2a\t0.458570\t0.309047\t0.310821\nF\t2\t2a\t0.156833\t0.296214\t0.163654\nF\t3\t2a\t0.230612\t0.776196\t0.585209\nF\t4\t2a\t0.454568\t0.938429\t0.283697\nF\t5\t2a\t0.491164\t0.881226\t0.876689",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   6.59627834 \n_cell_length_b                   4.75925138 \n_cell_length_c                   8.43724757 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 111.50635376 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'P2_1' \n_symmetry_Int_Tables_number      4 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,y+1/2,-z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nCs1   Cs 2 a    0.09967  0.30169  0.78339\nAs1   As 2 a    0.45857  0.30905  0.31082\nF2     F 2 a    0.15683  0.29621  0.16365\nF3     F 2 a    0.23061  0.77620  0.58521\nF4     F 2 a    0.45457  0.93843  0.28370\nF5     F 2 a    0.49116  0.88123  0.87669\n",
+  "trmat": "a,b,c;0,0,0",
+  "SG_symbol": "P2_1"
+}

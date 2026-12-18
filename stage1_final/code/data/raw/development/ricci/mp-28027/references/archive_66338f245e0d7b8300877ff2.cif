@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_AsF3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.54222600
+_cell_length_b   5.22771600
+_cell_length_c   7.22695600
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AsF3
+_chemical_formula_sum   'As4 F12'
+_cell_volume   284.94886962
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  1  0.23834600  0.40046100  0.25000000  1
+  As  As1  1  0.76165400  0.59953900  0.75000000  1
+  As  As2  1  0.73834600  0.09953900  0.25000000  1
+  As  As3  1  0.26165400  0.90046100  0.75000000  1
+  F  F4  1  0.31313100  0.18867000  0.42701000  1
+  F  F5  1  0.68686900  0.81133000  0.92701000  1
+  F  F6  1  0.81313100  0.31133000  0.42701000  1
+  F  F7  1  0.18686900  0.68867000  0.92701000  1
+  F  F8  1  0.06130800  0.07565900  0.75000000  1
+  F  F9  1  0.93869200  0.92434100  0.25000000  1
+  F  F10  1  0.56130800  0.42434100  0.75000000  1
+  F  F11  1  0.43869200  0.57565900  0.25000000  1
+  F  F12  1  0.31313100  0.18867000  0.07299000  1
+  F  F13  1  0.68686900  0.81133000  0.57299000  1
+  F  F14  1  0.81313100  0.31133000  0.07299000  1
+  F  F15  1  0.18686900  0.68867000  0.57299000  1

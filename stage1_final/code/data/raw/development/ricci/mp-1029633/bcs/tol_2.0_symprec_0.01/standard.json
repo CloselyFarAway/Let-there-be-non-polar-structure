@@ -1,0 +1,7 @@
+{
+  "BCS": "33\n6.12365578 7.71893672 5.61892356 90.00000000 90.00000000 90.00000000\n4\nCa\t1\t4a\t0.082960\t0.622686\t0.977447\nSn\t1\t4a\t0.069413\t0.127212\t0.994218\nN\t2\t4a\t0.048053\t0.102956\t0.361611\nN\t3\t4a\t0.100329\t0.647415\t0.407725",
+  "trmat": "a,b,c;0,0,0",
+  "SG_symbol": "Pna2_1",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   6.12365578 \n_cell_length_b                   7.71893672 \n_cell_length_c                   5.61892356 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pna2_1' \n_symmetry_Int_Tables_number      33 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x+1/2,-y+1/2,z'\n4    '-x+1/2,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nCa1   Ca 4 a    0.08296  0.62269  0.97745\nSn1   Sn 4 a    0.06941  0.12721  0.99422\nN2     N 4 a    0.04805  0.10296  0.36161\nN3     N 4 a    0.10033  0.64741  0.40773\n",
+  "SG_number": "33"
+}

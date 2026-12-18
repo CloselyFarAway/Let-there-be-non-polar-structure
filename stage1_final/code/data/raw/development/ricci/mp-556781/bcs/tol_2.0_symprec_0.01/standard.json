@@ -1,0 +1,7 @@
+{
+  "BCS": "173\n9.89241407 9.89241407 5.82526600 90.00000000 90.00000000 120.00000000\n6\nY\t1\t6c\t0.133796\t0.776335\t0.751385\nCu\t1\t2a\t0.000000\t0.000000\t0.193062\nGe\t2\t2b\t0.333333\t0.666667\t0.332623\nS\t3\t6c\t0.097941\t0.520148\t0.494017\nS\t4\t6c\t0.099648\t0.840464\t0.215349\nS\t5\t2b\t0.333333\t0.666667\t0.953663",
+  "SG_number": "173",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   9.89241407 \n_cell_length_b                   9.89241407 \n_cell_length_c                   5.82526600 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'P6_3' \n_symmetry_Int_Tables_number      173 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    '-x,-y,z+1/2'\n5    'y,-x+y,z+1/2'\n6    'x-y,x,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nY1     Y 6 c    0.13380  0.77633  0.75138\nCu1   Cu 2 a    0.00000  0.00000  0.19306\nGe2   Ge 2 b    0.33333  0.66667  0.33262\nS3     S 6 c    0.09794  0.52015  0.49402\nS4     S 6 c    0.09965  0.84046  0.21535\nS5     S 2 b    0.33333  0.66667  0.95366\n",
+  "trmat": "a,b,c;0,0,0",
+  "SG_symbol": "P6_3"
+}

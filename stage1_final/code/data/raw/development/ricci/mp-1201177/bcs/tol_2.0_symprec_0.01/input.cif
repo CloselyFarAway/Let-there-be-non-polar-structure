@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_CaB4(H10N)2
+_symmetry_space_group_name_H-M   Aea2
+_cell_length_a   8.39733100
+_cell_length_b   13.67068000
+_cell_length_c   8.25584200
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   41
+_chemical_formula_structural   CaB4(H10N)2
+_chemical_formula_sum   'Ca4 B16 H80 N8'
+_cell_volume   947.74775127
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z'
+  3  '-x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z'
+  5  'x, y+1/2, z+1/2'
+  6  '-x, -y+1/2, z+1/2'
+  7  '-x+1/2, y, z+1/2'
+  8  'x+1/2, -y, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  4  0.00000000  0.00000000  0.80348100  1.0
+  B  B1  8  0.05402700  0.29031700  0.22414000  1.0
+  B  B2  8  0.22735500  0.00814800  0.07470100  1.0
+  H  H3  8  0.04587700  0.30583400  0.91461500  1.0
+  H  H4  8  0.06546800  0.16278200  0.68877100  1.0
+  H  H5  8  0.08616200  0.34605950  0.73038550  1.0
+  H  H6  8  0.09220900  0.13904950  0.30537150  1.0
+  H  H7  8  0.13341300  0.49355250  0.03702350  1.0
+  H  H8  8  0.13457800  0.33367250  0.32450950  1.0
+  H  H9  8  0.13520400  0.27458000  0.10497200  1.0
+  H  H10  8  0.14909000  0.43610250  0.53558750  1.0
+  H  H11  8  0.17949200  0.08223850  0.00544450  1.0
+  H  H12  8  0.21282200  0.01929100  0.22175800  1.0
+  N  N13  8  0.00047400  0.31186000  0.79927900  1.0

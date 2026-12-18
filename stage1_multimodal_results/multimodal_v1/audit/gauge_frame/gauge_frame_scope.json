@@ -1,0 +1,21 @@
+{
+ "note": "Scope of the parent_verifier.apply_gauge strain-frame inconsistency (audit diagnostic; changes nothing).\n\nStrain E is defined in the Cholesky frame of the polar metric (lattice.deform /\nverify_ricci_pairs.strain_from_lattices: L = c Q, deformed = c expm(E) Q), but\napply_gauge rotates E with the Cartesian rotation of the lab frame (rot^T E rot).\nFor a polar operation g in the parent group, the gauge image of a verified reference\nmust equal the reference. With Q = c^-1 L the frame-consistent rotation is Q rot Q^T.\nThis script counts, over all frozen conditions, the families whose gauge-identity\nresidual exceeds a tolerance with the current and with the frame-consistent rotation.\n",
+ "summary": {
+  "tolerance": 0.0001,
+  "conditions": 571,
+  "families": 672,
+  "conditions_not_cholesky_oriented": 309,
+  "conditions_with_nontrivial_gauges": 560,
+  "families_failing_current": 110,
+  "conditions_failing_current": 102,
+  "families_failing_frame_consistent": 21,
+  "max_residual_current": 0.3499532560851647,
+  "max_residual_frame_consistent": 0.0013099887854233186,
+  "failing_by_category": {
+   "bcs_generated_candidate": 21,
+   "ricci_relaxed_reference": 85,
+   "ricci_unrelaxed_candidate": 4,
+   "smidt_reference": 0
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+  "provenance": {
+    "paths_sha256": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+    "split_sha256": "3e00ea5bfa951b6a375e1ab048a182dd52d80c28ca6f19018c76443db1e1168d",
+    "cohort": "dmax_030",
+    "seed": 48,
+    "epochs": 100,
+    "lr": 0.001,
+    "time_sampling": "uniform",
+    "time_samples": 9,
+    "evaluation_time_sampling": "uniform",
+    "evaluation_time_samples": 1,
+    "train_paths": 59,
+    "validation_paths": 22,
+    "test_paths": 22
+  },
+  "model": {
+    "hidden": 128,
+    "layers": 4,
+    "frequencies": 16
+  },
+  "settings": {
+    "noise_scale": 0.25,
+    "floor": 0.01,
+    "lattice_weight": 1.0,
+    "magnitude_weight": 1.0
+  },
+  "generation_selection": {
+    "candidates": 10,
+    "steps": 64,
+    "seed": 42,
+    "cap_factor": 5.0,
+    "strain_limit": 0.3,
+    "reference_floor": 0.01,
+    "prediction_floor": 1e-08,
+    "every": 5,
+    "baseline_sha256": "f98d988e3e4ad85f2468e9f7c5c2d61d9d635de934d3aea02f4fe851aa0f5036",
+    "baseline_epoch": 47,
+    "rmsd_factor": 1.1,
+    "strain_factor": 1.1,
+    "guardrails": {
+      "max_mean_rmsd": 0.2890954064298421,
+      "max_mean_strain_error": 0.0624555773800239,
+      "require_full_finite": true
+    }
+  }
+}

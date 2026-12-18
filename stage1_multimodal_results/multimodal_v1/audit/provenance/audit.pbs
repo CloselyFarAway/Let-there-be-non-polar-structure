@@ -1,0 +1,60 @@
+#!/bin/bash
+#PBS -N mm_audit
+#PBS -l select=1:ncpus=6:mem=16gb
+#PBS -j oe
+# Stage 1 multimodal Phase A-D final readiness audit (evaluation only).
+# Audit code = code_audit/ (commit in code_audit/COMMIT). Original runs used code/ (8e109a60).
+# Determinism: re-executes the four 400-update smoke flows and the fold_2 estimator with the
+# original code/ and compares tensors; nothing existing is overwritten.
+# Submit from ~/AI_TOMS/gnn_try/stage1_multimodal:  qsub audit.pbs
+set -uo pipefail
+BASE=~/AI_TOMS/gnn_try/stage1_multimodal
+OUT=$BASE/runs/audit
+[ -e "$OUT" ] && { echo "refusing: $OUT exists"; exit 3; }
+mkdir -p $OUT/logs
+source ~/venvs/ltb/bin/activate
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6
+IN=stage1_multimodal_results/multimodal_v1/inputs/conditions.json
+SM=stage1_multimodal_results/multimodal_v1/smoke
+RUNS="$BASE/runs/smoke/flow_M0 $BASE/runs/smoke/flow_M1 $BASE/runs/smoke/flow_M2 $BASE/runs/smoke/flow_M3"
+EST=$BASE/runs/estimators
+T() { /usr/bin/time -v -o $OUT/logs/$1.time "${@:2}" > $OUT/logs/$1.log 2>&1; echo "$1 exit $?" | tee -a $OUT/logs/exit_codes.txt; }
+
+# ---- environment
+{ date -Is; hostname; uname -a; cat /etc/redhat-release; lscpu | head -20; nproc; free -g
+  python -c "import sys,torch,numpy,scipy,pymatgen.core as p,spglib;print(sys.version);print('torch',torch.__version__,'cuda',torch.version.cuda,'threads',torch.get_num_threads());print('numpy',numpy.__version__,'scipy',scipy.__version__,'pymatgen',p.__version__,'spglib',spglib.__version__)"
+  echo "PBS_JOBID=$PBS_JOBID"; cat $BASE/code/COMMIT $BASE/code_audit/COMMIT; } > $OUT/environment.txt 2>&1
+pip freeze > $OUT/pip_freeze.txt 2>&1
+
+cd $BASE/code_audit
+T tests python -m unittest discover -s tests -p "test_*.py" -v
+T data python -m models.stage1.multimodal_audit data --inputs $IN --runs $RUNS --out $OUT/data
+T estimator python -m models.stage1.multimodal_audit estimator --inputs $IN --estimators $EST --out $OUT/estimator --threads 6
+T overfit python -m models.stage1.multimodal_audit flow --inputs $IN --runs $RUNS --estimator $EST/fold_1/estimator.pt \
+  --conditions $SM/overfit_subset_fold_1.json --label overfit_training_subset_fold_1 --k 12 --threads 6 --out $OUT/overfit
+T outer python -m models.stage1.multimodal_audit flow --inputs $IN --runs $RUNS --estimator $EST/fold_1/estimator.pt \
+  --conditions $SM/outer_smoke_conditions_fold_1.json --label outer_smoke_fold_1 --k 12 --threads 6 \
+  --compare-infer $BASE/runs/smoke/infer_outer_smoke_fold_1.json --out $OUT/outer_smoke
+
+# ---- determinism: identical re-execution with the original code
+R=$OUT/repro
+cd $BASE/code
+for ARM in M0 M1 M2 M3; do
+  T repro_flow_$ARM python -m models.stage1.train_multimodal flow --inputs $IN --fold fold_1 --arm $ARM \
+    --estimator $EST/fold_1/estimator.pt --seed 42 --subset $SM/overfit_subset_fold_1.json --max-updates 400 --threads 6 \
+    --out $R/flow_$ARM
+done
+T repro_estimator_fold_2 python -m models.stage1.train_multimodal estimator --inputs $IN --fold fold_2 --out $R/estimator_fold_2 \
+  --threads 6 --hidden 128 --layers 4 --frequencies 16 --lr 0.001 --max-updates 10000 --eval-every 250
+cd $BASE/code_audit
+for ARM in M0 M1 M2 M3; do
+  python -m models.stage1.multimodal_audit compare --a $BASE/runs/smoke/flow_$ARM --b $R/flow_$ARM --out $OUT/determinism.json >> $OUT/logs/compare.log 2>&1
+done
+python -m models.stage1.multimodal_audit compare --a $EST/fold_2 --b $R/estimator_fold_2 --checkpoint estimator.pt --out $OUT/determinism.json >> $OUT/logs/compare.log 2>&1
+
+# ---- checksums of everything audited
+cd $BASE
+sha256sum code_8e109a60.tar.gz code_audit.tar.gz estimator.pbs smoke.pbs audit.pbs runs/estimators/*/* runs/smoke/flow_*/* runs/smoke/infer_outer_smoke_fold_1.json \
+  runs/estimators/logs/* runs/smoke/logs/* > $OUT/SHA256SUMS_inputs_and_runs.txt 2>&1
+(cd $OUT && find . -type f ! -name SHA256SUMS_outputs.txt -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS_outputs.txt)
+echo done

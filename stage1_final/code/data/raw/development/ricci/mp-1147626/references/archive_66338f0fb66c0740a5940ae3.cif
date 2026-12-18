@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_K6ZnSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.29606000
+_cell_length_b   10.29606042
+_cell_length_c   7.98311700
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.99999866
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K6ZnSe4
+_chemical_formula_sum   'K12 Zn2 Se8'
+_cell_volume   732.90094036
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.70504100  0.85252000  0.15161400  1
+  K  K1  1  0.14748000  0.85252000  0.15161400  1
+  K  K2  1  0.14748000  0.29495900  0.15161400  1
+  K  K3  1  0.29495900  0.14748000  0.65161400  1
+  K  K4  1  0.85252000  0.14748000  0.65161400  1
+  K  K5  1  0.85252000  0.70504100  0.65161400  1
+  K  K6  1  0.94605500  0.47302700  0.97085900  1
+  K  K7  1  0.52697300  0.47302700  0.97085900  1
+  K  K8  1  0.52697300  0.05394500  0.97085900  1
+  K  K9  1  0.05394500  0.52697300  0.47085900  1
+  K  K10  1  0.47302700  0.52697300  0.47085900  1
+  K  K11  1  0.47302700  0.94605500  0.47085900  1
+  Zn  Zn12  1  0.33333300  0.66666700  0.85566000  1
+  Zn  Zn13  1  0.66666700  0.33333300  0.35566000  1
+  Se  Se14  1  0.33333300  0.66666700  0.17637400  1
+  Se  Se15  1  0.66666700  0.33333300  0.67637400  1
+  Se  Se16  1  0.60681400  0.80340700  0.75604400  1
+  Se  Se17  1  0.19659300  0.80340700  0.75604400  1
+  Se  Se18  1  0.19659300  0.39318600  0.75604400  1
+  Se  Se19  1  0.39318600  0.19659300  0.25604400  1
+  Se  Se20  1  0.80340700  0.19659300  0.25604400  1
+  Se  Se21  1  0.80340700  0.60681400  0.25604400  1

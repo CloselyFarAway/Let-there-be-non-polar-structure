@@ -1,0 +1,105 @@
+{
+ "note": "Two-mode toy benchmark: analytical vector-field integration vs a learned velocity field.\n\nSource N(0, I_d); targets point masses at -2 n and +2 n (n unit), weights 0.5/0.5 and 0.7/0.3;\nindependent coupling, endpoint-linear path, V1 velocity regression for the learned field.\nAnalytical: posterior-weighted optimal velocity integrated (RK4) to t = 1 - eps.\nLearned: small MLP v(x, t) fitted by V1 regression, integrated with Euler to t = 1.\nMode proportions are compared with the mixture weights at 4 binomial standard errors\n(analytical) and reported with the same error for the learned field (a regression check,\nnot an exact test: finite capacity and training).\n",
+ "results": [
+  {
+   "dimension": 1,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "n_eval": 20000,
+   "binomial_se": 0.0035355339059327377,
+   "analytical": {
+    "proportion_mode0": 0.502,
+    "z": 0.5656854249492386,
+    "within_4se": true,
+    "max_endpoint_error": 0.0038846944075783263,
+    "eps": 0.001,
+    "rk4_steps": 400
+   },
+   "learned": {
+    "first_loss": 3.2271699142456054,
+    "last_loss": 2.0831383991241457,
+    "proportion_mode0": 0.5037,
+    "median_distance_to_nearest_mode": 0.025132417678833008,
+    "z": 1.0465180361561006,
+    "within_4se": true
+   }
+  },
+  {
+   "dimension": 1,
+   "weights": [
+    0.7,
+    0.3
+   ],
+   "n_eval": 20000,
+   "binomial_se": 0.0032403703492039303,
+   "analytical": {
+    "proportion_mode0": 0.6943,
+    "z": -1.7590581895678252,
+    "within_4se": true,
+    "max_endpoint_error": 0.0041915390301949795,
+    "eps": 0.001,
+    "rk4_steps": 400
+   },
+   "learned": {
+    "first_loss": 2.9186763441562653,
+    "last_loss": 1.820749989748001,
+    "proportion_mode0": 0.6681,
+    "median_distance_to_nearest_mode": 0.02637660503387451,
+    "z": -9.844553727581442,
+    "within_4se": false
+   }
+  },
+  {
+   "dimension": 3,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "n_eval": 20000,
+   "binomial_se": 0.0035355339059327377,
+   "analytical": {
+    "proportion_mode0": 0.50145,
+    "z": 0.4101219330881838,
+    "within_4se": true,
+    "max_endpoint_error": 0.005047365522218095,
+    "eps": 0.001,
+    "rk4_steps": 400
+   },
+   "learned": {
+    "first_loss": 4.162380871772766,
+    "last_loss": 2.111183750629425,
+    "proportion_mode0": 0.5056,
+    "median_distance_to_nearest_mode": 0.03800472672169854,
+    "z": 1.5839191898578804,
+    "within_4se": true
+   }
+  },
+  {
+   "dimension": 3,
+   "weights": [
+    0.7,
+    0.3
+   ],
+   "n_eval": 20000,
+   "binomial_se": 0.0032403703492039303,
+   "analytical": {
+    "proportion_mode0": 0.6977,
+    "z": -0.7097954098256131,
+    "within_4se": true,
+    "max_endpoint_error": 0.004955368519402349,
+    "eps": 0.001,
+    "rk4_steps": 400
+   },
+   "learned": {
+    "first_loss": 3.788264448642731,
+    "last_loss": 1.8296043360233307,
+    "proportion_mode0": 0.7391,
+    "median_distance_to_nearest_mode": 0.03262307533190355,
+    "z": 12.066521967035595,
+    "within_4se": false
+   }
+  }
+ ]
+}

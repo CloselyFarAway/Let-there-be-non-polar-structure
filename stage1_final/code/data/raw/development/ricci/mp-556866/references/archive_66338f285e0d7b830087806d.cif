@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ag2HgSI2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.01774791
+_cell_length_b   8.01774791
+_cell_length_c   7.30334400
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   122.89931833
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2HgSI2
+_chemical_formula_sum   'Ag4 Hg2 S2 I4'
+_cell_volume   394.19635003
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.81764200  0.49419800  0.67422400  1
+  Ag  Ag1  1  0.18235800  0.50580200  0.17422400  1
+  Ag  Ag2  1  0.50580200  0.18235800  0.17422400  1
+  Ag  Ag3  1  0.49419800  0.81764200  0.67422400  1
+  Hg  Hg4  1  0.97558100  0.97558100  0.03038800  1
+  Hg  Hg5  1  0.02441900  0.02441900  0.53038800  1
+  S  S6  1  0.79750300  0.79750300  0.75928800  1
+  S  S7  1  0.20249700  0.20249700  0.25928800  1
+  I  I8  1  0.86192100  0.54337500  0.27717000  1
+  I  I9  1  0.13807900  0.45662500  0.77717000  1
+  I  I10  1  0.45662500  0.13807900  0.77717000  1
+  I  I11  1  0.54337500  0.86192100  0.27717000  1

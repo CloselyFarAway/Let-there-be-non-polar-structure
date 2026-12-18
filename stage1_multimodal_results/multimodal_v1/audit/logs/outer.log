@@ -1,0 +1,159 @@
+{
+ "checks": {
+  "all_candidates_finite": true,
+  "rollout_mirror_identical": true,
+  "smoke_infer_reproduced": true,
+  "smoke_infer_mismatches": [],
+  "estimator_shared_all_arms": true,
+  "gauge_identity_max_coordinate": 4.870436470124554e-06,
+  "gauge_identity_max_strain": 4.4600019972500655e-07,
+  "reconstruction_max_gram_relative": 5.995903753141115e-16,
+  "max_abs_decomposition_residual_relative": 0.24581144729613366
+ },
+ "by_multi": {
+  "M0": {
+   "False": {
+    "conditions": 2,
+    "family_coverage_nearest": 1.0,
+    "top_family_share": 1.0,
+    "mean_candidate_to_reference": 0.41245513222242947,
+    "mean_reference_to_candidate": 0.36952417510826496,
+    "duplicate_rate": 0.0,
+    "generated": 24,
+    "finite": 24,
+    "cap_activated": 0,
+    "geometry_invalid": 0,
+    "polar_0p01": 24,
+    "nonpolar_0p01": 0,
+    "geometry_valid_nonpolar_0p01": 0,
+    "verified_embedding": 0,
+    "reference_distinct_verified": 0
+   },
+   "True": {
+    "conditions": 3,
+    "family_coverage_nearest": 0.611111111111111,
+    "top_family_share": 0.8611111111111112,
+    "mean_candidate_to_reference": 0.4602908339034373,
+    "mean_reference_to_candidate": 0.6068857923940157,
+    "duplicate_rate": 0.0,
+    "generated": 36,
+    "finite": 36,
+    "cap_activated": 0,
+    "geometry_invalid": 0,
+    "polar_0p01": 36,
+    "nonpolar_0p01": 0,
+    "geometry_valid_nonpolar_0p01": 0,
+    "verified_embedding": 0,
+    "reference_distinct_verified": 0
+   }
+  },
+  "M1": {
+   "False": {
+    "conditions": 2,
+    "family_coverage_nearest": 1.0,
+    "top_family_share": 1.0,
+    "mean_candidate_to_reference": 0.3417148682492652,
+    "mean_reference_to_candidate": 0.29410196674436706,
+    "duplicate_rate": 0.0,
+    "generated": 24,
+    "finite": 24,
+    "cap_activated": 0,
+    "geometry_invalid": 0,
+    "polar_0p01": 24,
+    "nonpolar_0p01": 0,
+    "geometry_valid_nonpolar_0p01": 0,
+    "verified_embedding": 0,
+    "reference_distinct_verified": 0
+   },
+   "True": {
+    "conditions": 3,
+    "family_coverage_nearest": 0.7777777777777778,
+    "top_family_share": 0.8333333333333334,
+    "mean_candidate_to_reference": 0.45053311578422656,
+    "mean_reference_to_candidate": 0.5699134792502606,
+    "duplicate_rate": 0.0,
+    "generated": 36,
+    "finite": 36,
+    "cap_activated": 0,
+    "geometry_invalid": 0,
+    "polar_0p01": 36,
+    "nonpolar_0p01": 0,
+    "geometry_valid_nonpolar_0p01": 0,
+    "verified_embedding": 0,
+    "reference_distinct_verified": 0
+   }
+  },
+  "M2": {
+   "False": {
+    "conditions": 2,
+    "family_coverage_nearest": 1.0,
+    "top_family_share": 1.0,
+    "mean_candidate_to_reference": 0.288032823400188,
+    "mean_reference_to_candidate": 0.2571628768485082,
+    "duplicate_rate": 0.0,
+    "generated": 24,
+    "finite": 24,
+    "cap_activated": 0,
+    "geometry_invalid": 0,
+    "polar_0p01": 24,
+    "nonpolar_0p01": 0,
+    "geometry_valid_nonpolar_0p01": 0,
+    "verified_embedding": 0,
+    "reference_distinct_verified": 0
+   },
+   "True": {
+    "conditions": 3,
+    "family_coverage_nearest": 0.7777777777777778,
+    "top_family_share": 0.8333333333333334,
+    "mean_candidate_to_reference": 0.4116043957918376,
+    "mean_reference_to_candidate": 0.5535830099409339,
+    "duplicate_rate": 0.0,
+    "generated": 36,
+    "finite": 36,
+    "cap_activated": 0,
+    "geometry_invalid": 0,
+    "polar_0p01": 36,
+    "nonpolar_0p01": 0,
+    "geometry_valid_nonpolar_0p01": 0,
+    "verified_embedding": 0,
+    "reference_distinct_verified": 0
+   }
+  },
+  "M3": {
+   "False": {
+    "conditions": 2,
+    "family_coverage_nearest": 1.0,
+    "top_family_share": 1.0,
+    "mean_candidate_to_reference": 0.34518346567294256,
+    "mean_reference_to_candidate": 0.2915761494152476,
+    "duplicate_rate": 0.0,
+    "generated": 24,
+    "finite": 24,
+    "cap_activated": 0,
+    "geometry_invalid": 0,
+    "polar_0p01": 24,
+    "nonpolar_0p01": 0,
+    "geometry_valid_nonpolar_0p01": 0,
+    "verified_embedding": 0,
+    "reference_distinct_verified": 0
+   },
+   "True": {
+    "conditions": 3,
+    "family_coverage_nearest": 0.7777777777777778,
+    "top_family_share": 0.8333333333333334,
+    "mean_candidate_to_reference": 0.44481562733809715,
+    "mean_reference_to_candidate": 0.5511950660516883,
+    "duplicate_rate": 0.0,
+    "generated": 36,
+    "finite": 36,
+    "cap_activated": 0,
+    "geometry_invalid": 0,
+    "polar_0p01": 36,
+    "nonpolar_0p01": 0,
+    "geometry_valid_nonpolar_0p01": 0,
+    "verified_embedding": 0,
+    "reference_distinct_verified": 0
+   }
+  }
+ }
+}

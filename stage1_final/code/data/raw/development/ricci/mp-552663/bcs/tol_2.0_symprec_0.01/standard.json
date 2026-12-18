@@ -1,0 +1,7 @@
+{
+  "SG_number": "5",
+  "SG_symbol": "C2",
+  "trmat": "a,b,c;0,0,0",
+  "BCS": "5\n6.89753400 8.68476800 4.92034217 90.00000000 103.95289422 90.00000000\n7\nLi\t1\t2a\t0.000000\t0.248667\t0.000000\nSc\t1\t2a\t0.000000\t0.629495\t0.000000\nAs\t2\t4c\t0.216788\t0.962915\t0.408882\nO\t3\t4c\t0.110887\t0.445302\t0.279058\nO\t4\t4c\t0.175803\t0.789566\t0.249001\nO\t5\t4c\t0.248131\t0.107113\t0.186491\nO\t6\t2b\t0.000000\t0.036406\t0.500000",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   6.89753400 \n_cell_length_b                   8.68476800 \n_cell_length_c                   4.92034217 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 103.95289422 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'C2' \n_symmetry_Int_Tables_number      5 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,y,-z'\n3    'x+1/2,y+1/2,z'\n4    '-x+1/2,y+1/2,-z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nLi1   Li 2 a    0.00000  0.24867  0.00000\nSc1   Sc 2 a    0.00000  0.62950  0.00000\nAs2   As 4 c    0.21679  0.96291  0.40888\nO3     O 4 c    0.11089  0.44530  0.27906\nO4     O 4 c    0.17580  0.78957  0.24900\nO5     O 4 c    0.24813  0.10711  0.18649\nO6     O 2 b    0.00000  0.03641  0.50000\n"
+}

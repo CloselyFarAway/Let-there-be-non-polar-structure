@@ -1,0 +1,7 @@
+{
+  "BCS": "186\n9.06585597 9.06585597 6.86361780 90.00000000 90.00000000 120.00000000\n5\nCa\t1\t2b\t0.333333\t0.666667\t0.427139\nCa\t1\t2b\t0.333333\t0.666667\t0.427139\nCl\t2\t6c\t0.072772\t0.536386\t0.708981\nCl\t3\t6c\t0.137248\t0.274496\t0.384352\nO\t4\t2b\t0.333333\t0.666667\t0.105577",
+  "SG_symbol": "P6_3mc",
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "186",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   9.06585597 \n_cell_length_b                   9.06585597 \n_cell_length_c                   6.86361780 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'P6_3mc' \n_symmetry_Int_Tables_number      186 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    '-x,-y,z+1/2'\n5    'y,-x+y,z+1/2'\n6    'x-y,x,z+1/2'\n7    '-y,-x,z'\n8    '-x+y,y,z'\n9    'x,x-y,z'\n10   'y,x,z+1/2'\n11   'x-y,-y,z+1/2'\n12   '-x,-x+y,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nCa1   Ca 2 b    0.33333  0.66667  0.42714\nCa1   Ca 2 b    0.33333  0.66667  0.42714\nCl2   Cl 6 c    0.07277  0.53639  0.70898\nCl3   Cl 6 c    0.13725  0.27450  0.38435\nO4     O 2 b    0.33333  0.66667  0.10558\n"
+}

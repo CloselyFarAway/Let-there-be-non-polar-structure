@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ba2Ge2Te5
+_symmetry_space_group_name_H-M   Pna2_1
+_cell_length_a   13.61773952
+_cell_length_b   9.33584056
+_cell_length_c   10.07829695
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   33
+_chemical_formula_structural   Ba2Ge2Te5
+_chemical_formula_sum   'Ba8 Ge8 Te20'
+_cell_volume   1281.28457913
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z+1/2'
+  3  '-x+1/2, y+1/2, z+1/2'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  4  0.16522896  0.10369305  0.41922053  1.0
+  Ba  Ba1  4  0.18164494  0.06092855  0.93709966  1.0
+  Ge  Ge2  4  0.02210728  0.32184266  0.72930391  1.0
+  Ge  Ge3  4  0.06368299  0.52593541  0.06352412  1.0
+  Te  Te4  4  0.00417880  0.95127701  0.18315102  1.0
+  Te  Te5  4  0.05266262  0.67466697  0.47086149  1.0
+  Te  Te6  4  0.08335697  0.70082921  0.86699738  1.0
+  Te  Te7  4  0.21035661  0.37894536  0.15646989  1.0
+  Te  Te8  4  0.21236798  0.34329033  0.70087101  1.0

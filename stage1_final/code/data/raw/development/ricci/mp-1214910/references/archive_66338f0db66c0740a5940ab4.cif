@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Al2CdBr8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.76528826
+_cell_length_b   8.09129100
+_cell_length_c   10.40311098
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   98.01403329
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al2CdBr8
+_chemical_formula_sum   'Al4 Cd2 Br16'
+_cell_volume   980.66671958
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.50000000  0.00000000  0.00000000  1
+  Al  Al1  1  0.50000000  0.00000000  0.50000000  1
+  Al  Al2  1  0.00000000  0.59941600  0.75000000  1
+  Al  Al3  1  0.00000000  0.40058400  0.25000000  1
+  Cd  Cd4  1  0.50000000  0.76027000  0.75000000  1
+  Cd  Cd5  1  0.50000000  0.23973000  0.25000000  1
+  Br  Br6  1  0.86339600  0.45661500  0.83436000  1
+  Br  Br7  1  0.86339600  0.54338500  0.33436000  1
+  Br  Br8  1  0.00000000  0.87545900  0.75000000  1
+  Br  Br9  1  0.00000000  0.12454100  0.25000000  1
+  Br  Br10  1  0.66450500  0.83415300  0.97558300  1
+  Br  Br11  1  0.66450500  0.16584700  0.47558300  1
+  Br  Br12  1  0.33549500  0.83415300  0.52441700  1
+  Br  Br13  1  0.33549500  0.16584700  0.02441700  1
+  Br  Br14  1  0.36865600  0.74965300  0.92814100  1
+  Br  Br15  1  0.36865600  0.25034700  0.42814100  1
+  Br  Br16  1  0.63134400  0.74965300  0.57185900  1
+  Br  Br17  1  0.63134400  0.25034700  0.07185900  1
+  Br  Br18  1  0.13660400  0.45661500  0.66564000  1
+  Br  Br19  1  0.13660400  0.54338500  0.16564000  1
+  Br  Br20  1  0.50000000  0.88677400  0.25000000  1
+  Br  Br21  1  0.50000000  0.11322600  0.75000000  1

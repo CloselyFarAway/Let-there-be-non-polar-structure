@@ -1,0 +1,41 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   7.03486274 
+_cell_length_b                   12.95010649 
+_cell_length_c                   13.24317349 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 120.43782321 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Pc' 
+_symmetry_Int_Tables_number      7 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    'x,-y,z+1/2'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Cs1   Cs 2 a    0.99869  0.02151  0.24940
+Cs1   Cs 2 a    0.99869  0.02151  0.24940
+P2     P 2 a    0.49818  0.34059  0.25005
+P3     P 2 a    0.49921  0.15159  0.74964
+Se4   Se 2 a    0.06394  0.32261  0.57661
+Se5   Se 2 a    0.14089  0.17166  0.02576
+Se6   Se 2 a    0.19487  0.42529  0.17983
+Se7   Se 2 a    0.25655  0.25300  0.76881
+Se8   Se 2 a    0.35159  0.06579  0.58869
+Se9   Se 2 a    0.49353  0.23630  0.38817
+Se10  Se 2 a    0.50467  0.23770  0.11129
+Se11  Se 2 a    0.64726  0.06519  0.91034
+Se12  Se 2 a    0.74113  0.25397  0.73123
+Se13  Se 2 a    0.79889  0.42749  0.32089
+Se14  Se 2 a    0.85841  0.17156  0.47392
+Se15  Se 2 a    0.93267  0.32241  0.92429

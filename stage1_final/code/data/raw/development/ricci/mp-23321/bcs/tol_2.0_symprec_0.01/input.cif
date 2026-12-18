@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Sr4Cl6O
+_symmetry_space_group_name_H-M   P6_3mc
+_cell_length_a   9.50174903
+_cell_length_b   9.50174903
+_cell_length_c   7.23811139
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   186
+_chemical_formula_structural   Sr4Cl6O
+_chemical_formula_sum   'Sr8 Cl12 O2'
+_cell_volume   565.93037577
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x-y, x, z+1/2'
+  3  '-y, x-y, z'
+  4  '-x, -y, z+1/2'
+  5  '-x+y, -x, z'
+  6  'y, -x+y, z+1/2'
+  7  'y, x, z+1/2'
+  8  'x, x-y, z'
+  9  'x-y, -y, z+1/2'
+  10  '-y, -x, z'
+  11  '-x, -x+y, z+1/2'
+  12  '-x+y, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  6  0.19668299  0.39336597  0.89514625  1.0
+  Sr  Sr1  2  0.33333333  0.66666667  0.32624248  1.0
+  Cl  Cl2  6  0.06736330  0.53368165  0.60746105  1.0
+  Cl  Cl3  6  0.14092659  0.85907341  0.28583742  1.0
+  O  O4  2  0.33333333  0.66666667  0.99983095  1.0

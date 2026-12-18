@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "P6_3mc",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   8.66745484 \n_cell_length_b                   8.66745484 \n_cell_length_c                   6.63122184 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'P6_3mc' \n_symmetry_Int_Tables_number      186 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    '-x,-y,z+1/2'\n5    'y,-x+y,z+1/2'\n6    'x-y,x,z+1/2'\n7    '-y,-x,z'\n8    '-x+y,y,z'\n9    'x,x-y,z'\n10   'y,x,z+1/2'\n11   'x-y,-y,z+1/2'\n12   '-x,-x+y,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nK1     K 6 c    0.14385  0.28770  0.97225\nK1     K 6 c    0.14385  0.28770  0.97225\nCd2   Cd 2 b    0.33333  0.66667  0.25075\nO3     O 6 c    0.19160  0.38320  0.36216\nO4     O 2 b    0.33333  0.66667  0.91701\n",
+  "BCS": "186\n8.66745484 8.66745484 6.63122184 90.00000000 90.00000000 120.00000000\n5\nK\t1\t6c\t0.143848\t0.287696\t0.972254\nK\t1\t6c\t0.143848\t0.287696\t0.972254\nCd\t2\t2b\t0.333333\t0.666667\t0.250752\nO\t3\t6c\t0.191599\t0.383199\t0.362163\nO\t4\t2b\t0.333333\t0.666667\t0.917011",
+  "SG_number": "186"
+}

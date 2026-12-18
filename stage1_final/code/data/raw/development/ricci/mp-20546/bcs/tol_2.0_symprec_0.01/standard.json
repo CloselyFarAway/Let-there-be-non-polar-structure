@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "Ima2",
+  "BCS": "46\n16.80666706 6.15014784 5.99998484 90.00000000 90.00000000 90.00000000\n6\nBa\t1\t8c\t0.109159\t0.514662\t0.020159\nIn\t1\t4a\t0.000000\t0.000000\t0.024930\nIn\t2\t4b\t0.250000\t0.063252\t0.994184\nO\t3\t8c\t0.007696\t0.245805\t0.771231\nO\t4\t8c\t0.137084\t0.551234\t0.546170\nO\t5\t4b\t0.250000\t0.133706\t0.652466",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   16.80666706 \n_cell_length_b                   6.15014784 \n_cell_length_c                   5.99998484 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Ima2' \n_symmetry_Int_Tables_number      46 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z'\n3    'x+1/2,-y,z'\n4    '-x+1/2,y,z'\n5    'x+1/2,y+1/2,z+1/2'\n6    '-x+1/2,-y+1/2,z+1/2'\n7    'x,-y+1/2,z+1/2'\n8    '-x,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nBa1   Ba 8 c    0.10916  0.51466  0.02016\nIn1   In 4 a    0.00000  0.00000  0.02493\nIn2   In 4 b    0.25000  0.06325  0.99418\nO3     O 8 c    0.00770  0.24580  0.77123\nO4     O 8 c    0.13708  0.55123  0.54617\nO5     O 4 b    0.25000  0.13371  0.65247\n",
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "46"
+}

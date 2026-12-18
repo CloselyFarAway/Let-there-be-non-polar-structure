@@ -1,0 +1,16 @@
+{
+ "frozen_counts_571_672_83": true,
+ "224_families_per_fold": true,
+ "family_ids_unique": true,
+ "condition_ids_unique": true,
+ "categories_known": true,
+ "zero_formula_mpid_alias_overlap": true,
+ "no_group_split_across_folds": true,
+ "historical_test_absent": true,
+ "historical_smidt_folds_preserved": true,
+ "zhang_zhu_not_in_population": true,
+ "representatives_reproduced": true,
+ "m0_reproduced": true,
+ "exposure_totals_equal_budget": true,
+ "no_ineligible_exposure": true
+}

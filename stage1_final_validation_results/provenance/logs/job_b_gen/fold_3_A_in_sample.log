@@ -1,0 +1,42 @@
+1/11 wfid_1562199296.16002539 in_sample 2s
+2/11 wfid_1562199296.32626762 in_sample 5s
+3/11 wfid_1562345063.29510504 in_sample 7s
+4/11 wfid_1562345064.01802743 in_sample 32s
+5/11 wfid_1562345068.11764927 in_sample 35s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+6/11 wfid_1562345069.03136189 in_sample 38s
+7/11 wfid_1562345073.70348192 in_sample 40s
+8/11 wfid_1562345080.19562594 in_sample 42s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+9/11 wfid_1562345080.99369532 in_sample 46s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+10/11 wfid_1562345086.70080946 in_sample 48s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+11/11 wfid_1562345089.13746210 in_sample 50s
+done {"paths": 11, "draws": 231, "wall_seconds": 49.61185884475708, "finite": 231, "geometry_valid": 231, "valid_nonpolar_primary": 0} reproduction null

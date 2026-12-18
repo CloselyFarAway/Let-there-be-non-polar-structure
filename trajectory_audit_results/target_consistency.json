@@ -1,0 +1,6430 @@
+{
+  "paths_sha256": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+  "split_sha256": "3e00ea5bfa951b6a375e1ab048a182dd52d80c28ca6f19018c76443db1e1168d",
+  "tolerance": 1e-09,
+  "seed": 42,
+  "dtype": "float64",
+  "sigma_min": 0.0,
+  "noise_scale_angstrom": 0.1,
+  "counts": {
+    "train": {
+      "low": 15,
+      "medium": 44,
+      "high": 97
+    },
+    "validation": {
+      "low": 2,
+      "medium": 8,
+      "high": 12
+    },
+    "test": {
+      "low": 2,
+      "medium": 5,
+      "high": 15
+    }
+  },
+  "n_paths": 200,
+  "passed": 200,
+  "paths": [
+    {
+      "path_id": "wfid_1562199295.62978167",
+      "mpid": "mp-625600",
+      "formula": "Mo(HO2)2",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 0.3942862549559223,
+      "endpoint_rms": 0.17667726625541771,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.61335729717791e-16,
+          "strain_frobenius": 8.479764149610548e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.8234339225658737e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.8234339225658737e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199295.69225680",
+      "mpid": "mp-626435",
+      "formula": "Al(HO)3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.3932539830400366,
+      "endpoint_rms": 0.16387044518162355,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.817304516509455e-16,
+          "strain_frobenius": 9.019519512742769e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.7850651064694992e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.6390431029656622e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199295.77439317",
+      "mpid": "mp-626586",
+      "formula": "Mo(HO2)2",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 1.2000135215576493,
+      "endpoint_rms": 0.41977575782518584,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.1415101915121821e-15,
+          "strain_frobenius": 2.105818725546248e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.789896225816165e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.789896225816165e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199295.82524035",
+      "mpid": "mp-626114",
+      "formula": "U3(HO5)2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.3464044752282134,
+      "endpoint_rms": 0.4240341829730916,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 8.434464252270176e-16,
+          "strain_frobenius": 6.919894354330614e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.393557300808817e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.3552501219910556e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199295.87807235",
+      "mpid": "mp-626114",
+      "formula": "U3(HO5)2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6433014994067204,
+      "endpoint_rms": 0.25585360142512337,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.886604805866995e-16,
+          "strain_frobenius": 6.374776866950492e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.8234879097920016e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.785515995548383e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199296.04072234",
+      "mpid": "mp-626000",
+      "formula": "NaHO",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.19224489926847824,
+      "endpoint_rms": 0.14505697808416715,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.9482997068497015e-16,
+          "strain_frobenius": 4.017111704706301e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.3290076131657743e-17,
+          "strain_frobenius": 3.0665868333667484e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.082499475424397e-17,
+          "strain_frobenius": 2.465265559306206e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199296.07296394",
+      "mpid": "mp-626582",
+      "formula": "Mo(HO2)2",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 1.0558681397511491,
+      "endpoint_rms": 0.3066711819946391,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.235865062954579e-16,
+          "strain_frobenius": 4.16423974613979e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.4556550166415775e-17,
+          "strain_frobenius": 6.133173666733497e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.4556550166415775e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199296.16002539",
+      "mpid": "mp-565192",
+      "formula": "CuBi(WO4)2",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.045263342124148745,
+      "endpoint_rms": 0.021789473128198587,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.9843021860130826e-16,
+          "strain_frobenius": 5.788309574851042e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.6095372426283947e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.6095372426283947e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199296.21214937",
+      "mpid": "mp-554570",
+      "formula": "H10C3NClO4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.2543350723674263,
+      "endpoint_rms": 0.15566004699291702,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.334847725578621e-16,
+          "strain_frobenius": 4.813662290128892e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.6145650541601527e-17,
+          "strain_frobenius": 3.0665868333667484e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.6145650541601527e-17,
+          "strain_frobenius": 4.930390061577162e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199296.32626762",
+      "mpid": "mp-567594",
+      "formula": "Cs2HgI4",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.05722576774980989,
+      "endpoint_rms": 0.04124018672891024,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.9249960805777854e-16,
+          "strain_frobenius": 1.1873375151746741e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.8211836239822357e-17,
+          "strain_frobenius": 2.168404344971009e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.551284256581648e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199296.55106864",
+      "mpid": "mp-23535",
+      "formula": "K2ZnBr4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.12155964229532028,
+      "endpoint_rms": 0.08935299682926881,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.222721251820299e-16,
+          "strain_frobenius": 2.280435705745242e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.4204086362874208e-17,
+          "strain_frobenius": 6.163022841633823e-33
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.3745091138992021e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199296.60378780",
+      "mpid": "mp-644852",
+      "formula": "BaCa(CO3)2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.49202005313619945,
+      "endpoint_rms": 0.32423580990028933,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 1.2331968706503608e-32
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.000033119896013e-16,
+          "strain_frobenius": 1.22614398128331e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.714200103043123e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.714200103043123e-17,
+          "strain_frobenius": 1.2331968706503608e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199296.66891517",
+      "mpid": "mp-673245",
+      "formula": "CuI",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.11543933434056886,
+      "endpoint_rms": 0.09937801429551082,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.6179542037506157e-16,
+          "strain_frobenius": 4.363829566254972e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.2448780024878615e-17,
+          "strain_frobenius": 6.162975851426514e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.2355677521574255e-17,
+          "strain_frobenius": 6.162975851426514e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199296.70345448",
+      "mpid": "mp-626721",
+      "formula": "RbHO",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.39035899821616815,
+      "endpoint_rms": 0.2916368526034602,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 8.284097761135019e-16,
+          "strain_frobenius": 6.437203310421897e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.008167587736927e-17,
+          "strain_frobenius": 1.7431527984210495e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.00121521678964e-17,
+          "strain_frobenius": 1.232595164407831e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562199296.73456920",
+      "mpid": "mp-762225",
+      "formula": "BaCO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.3076125788952646,
+      "endpoint_rms": 0.8172217233917839,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.195243182438786e-15,
+          "strain_frobenius": 1.24930579735027e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 7.248209117425254e-17,
+          "strain_frobenius": 1.504632769052528e-36
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.4123923432890274e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345060.20349732",
+      "mpid": "mp-861938",
+      "formula": "KLaSiS4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.279433993394792,
+      "endpoint_rms": 0.1453376627687838,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.537059469756623e-16,
+          "strain_frobenius": 3.5257122753330704e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.1312267954106825e-17,
+          "strain_frobenius": 7.666467083416871e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.9655948540246416e-17,
+          "strain_frobenius": 1.232595164407831e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345060.28720726",
+      "mpid": "mp-561022",
+      "formula": "SrMgF4",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 0.8304807812908345,
+      "endpoint_rms": 0.4533057717317733,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 2.7561665763534394e-32
+        },
+        "derivative": {
+          "internal_rms_angstrom": 9.874306885359428e-16,
+          "strain_frobenius": 9.432334580265692e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.467311872008947e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.2937555663819617e-17,
+          "strain_frobenius": 2.7561665763534394e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345060.94342955",
+      "mpid": "mp-768350",
+      "formula": "Ba2YF7",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.2335940975899,
+      "endpoint_rms": 0.6858602860861648,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.3577062736367336e-15,
+          "strain_frobenius": 2.592731614774423e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 7.715392815956713e-17,
+          "strain_frobenius": 3.142513397837818e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 7.715392815956713e-17,
+          "strain_frobenius": 2.465190328815662e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345061.28565377",
+      "mpid": "mp-600236",
+      "formula": "Cu2H10C6S3N4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.9576386115178938,
+      "endpoint_rms": 0.33816743225320933,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 8.715896983094888e-33
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.618093349413431e-16,
+          "strain_frobenius": 9.75781955236954e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.0117223502133204e-17,
+          "strain_frobenius": 5.421010862427522e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.0117223502133204e-17,
+          "strain_frobenius": 1.9489100237933924e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345061.85187620",
+      "mpid": "mp-560899",
+      "formula": "CaB3H5O8",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.9472294003113987,
+      "endpoint_rms": 0.23900564225805682,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.6438162955500925e-16,
+          "strain_frobenius": 1.871874344322042e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.98768084801569e-17,
+          "strain_frobenius": 5.421010862427522e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.98768084801569e-17,
+          "strain_frobenius": 1.3780832881767197e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345062.31879317",
+      "mpid": "mp-557082",
+      "formula": "H2O",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 0.8350144083971933,
+      "endpoint_rms": 0.42786586589998893,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 9.485141043568093e-16,
+          "strain_frobenius": 4.6850080807074475e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.5884682262120455e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.983613421409867e-17,
+          "strain_frobenius": 1.7431611104014993e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345062.67599870",
+      "mpid": "mp-557082",
+      "formula": "H2O",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 0.7651330178172536,
+      "endpoint_rms": 0.18824585676171815,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.515345418357182e-16,
+          "strain_frobenius": 3.686096051690007e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.5012816387807887e-17,
+          "strain_frobenius": 6.809190618832224e-34
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.295512467182594e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345063.09303946",
+      "mpid": "mp-972808",
+      "formula": "SiO2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.0231129662984189,
+      "endpoint_rms": 0.7481099671236352,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.939890114139349e-15,
+          "strain_frobenius": 2.654126918244515e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 6.518579284201451e-17,
+          "strain_frobenius": 1.7431527984210495e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 6.518579284201451e-17,
+          "strain_frobenius": 1.7431527984210495e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345063.29510504",
+      "mpid": "mp-610992",
+      "formula": "HgC2(SN)2",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.05379445639949419,
+      "endpoint_rms": 0.043774581254292046,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.8259980456512547e-16,
+          "strain_frobenius": 1.3576358650571025e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.7478976270478295e-17,
+          "strain_frobenius": 2.465190328815662e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.3212345038345995e-17,
+          "strain_frobenius": 2.465190328815662e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345063.38077530",
+      "mpid": "mp-555891",
+      "formula": "SiO2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.8016487277927521,
+      "endpoint_rms": 0.4650198350608905,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.0941302474457903e-15,
+          "strain_frobenius": 7.176075286730399e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.567494833718657e-17,
+          "strain_frobenius": 1.242187489345295e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.567494833718657e-17,
+          "strain_frobenius": 1.242187489345295e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345063.80485743",
+      "mpid": "mp-555966",
+      "formula": "BaTi2O5",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.139284040737884,
+      "endpoint_rms": 0.0507221293771886,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.95625447563268e-16,
+          "strain_frobenius": 2.2736213310874992e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.5062567692065602e-17,
+          "strain_frobenius": 7.52316384526264e-37
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.3658061319591803e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345064.01802743",
+      "mpid": "mp-600237",
+      "formula": "Ag(CO)2",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.0329566391536416,
+      "endpoint_rms": 0.016207499014549206,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.4157285872542873e-16,
+          "strain_frobenius": 2.0396837025456274e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.6486468172941846e-17,
+          "strain_frobenius": 1.2325957521548662e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.4696813327244736e-17,
+          "strain_frobenius": 8.715763992105247e-33
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345064.51602404",
+      "mpid": "mp-541950",
+      "formula": "GaN5O14",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.5665947999661091,
+      "endpoint_rms": 0.3161368382944823,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.906704608226962e-16,
+          "strain_frobenius": 9.528749364343402e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.569393205210163e-17,
+          "strain_frobenius": 8.673617379884035e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.569393205210163e-17,
+          "strain_frobenius": 1.089470499013156e-33
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345064.64947472",
+      "mpid": "mp-550320",
+      "formula": "Li4CO4",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 0.6392074279452848,
+      "endpoint_rms": 0.439925004688365,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.0492137085547024e-15,
+          "strain_frobenius": 3.122502256758253e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.83686083368921e-17,
+          "strain_frobenius": 2.178940998026312e-33
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.83686083368921e-17,
+          "strain_frobenius": 3.851859888774472e-34
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345064.72820430",
+      "mpid": "mp-551561",
+      "formula": "K4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.3337754058578882,
+      "endpoint_rms": 0.25750889202827804,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.383045763852683e-33,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.076037455562809e-16,
+          "strain_frobenius": 1.1039712600120294e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.0953228604938076e-17,
+          "strain_frobenius": 1.734723475976807e-18
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.0953228604938076e-17,
+          "strain_frobenius": 3.48631889601716e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345064.95566356",
+      "mpid": "mp-13274",
+      "formula": "Na4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.7050971336835566,
+      "endpoint_rms": 0.5042556591601026,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 1.7431527984210495e-32
+        },
+        "derivative": {
+          "internal_rms_angstrom": 9.090791144163105e-16,
+          "strain_frobenius": 3.7553457920377367e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.790010559926343e-17,
+          "strain_frobenius": 3.469446951953614e-18
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.790010559926343e-17,
+          "strain_frobenius": 3.4880074790995996e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345065.02973794",
+      "mpid": "mp-551176",
+      "formula": "Rb4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.34985052835707225,
+      "endpoint_rms": 0.2494273731428816,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.326979606447631e-16,
+          "strain_frobenius": 1.7677433495308947e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.714410282359524e-17,
+          "strain_frobenius": 1.232595164407831e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.4237139536398563e-17,
+          "strain_frobenius": 1.232595164407831e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345065.11062718",
+      "mpid": "mp-625452",
+      "formula": "Pr(HO)3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.2084143520054007,
+      "endpoint_rms": 0.10101417573302954,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.670848528559662e-16,
+          "strain_frobenius": 3.8638994100421025e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.552596412193137e-17,
+          "strain_frobenius": 1.74315446082031e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.1652098290431745e-17,
+          "strain_frobenius": 1.74315446082031e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345065.17991627",
+      "mpid": "mp-625452",
+      "formula": "Pr(HO)3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.13377845326095567,
+      "endpoint_rms": 0.04919637960538088,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.5950970439456607e-16,
+          "strain_frobenius": 2.3419770795071402e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.8165860612221083e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.3747540338095183e-17,
+          "strain_frobenius": 1.232595164407831e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345065.45762179",
+      "mpid": "mp-626448",
+      "formula": "H4SO5",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.18212695283593555,
+      "endpoint_rms": 0.10046943357550005,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 1.232595164407831e-32
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.778868039970835e-16,
+          "strain_frobenius": 3.998340051969456e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.004835086448025e-17,
+          "strain_frobenius": 1.232595164407831e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.8706800708705528e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345065.65066324",
+      "mpid": "mp-625256",
+      "formula": "H5IO6",
+      "partition": "validation",
+      "band": "medium",
+      "endpoint_dmax": 0.2628435175837909,
+      "endpoint_rms": 0.1160846178177565,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.249569525530112e-16,
+          "strain_frobenius": 3.2421814697504554e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.8594605317557403e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.8594605317557403e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345065.88747031",
+      "mpid": "mp-626450",
+      "formula": "PH3O4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.8201559731881081,
+      "endpoint_rms": 0.29081426799609683,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.718820832213561e-16,
+          "strain_frobenius": 1.4974994754576335e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.22058308745392e-17,
+          "strain_frobenius": 1.232595164407831e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.22058308745392e-17,
+          "strain_frobenius": 1.232595164407831e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345066.26534577",
+      "mpid": "mp-626450",
+      "formula": "PH3O4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.3918313458335817,
+      "endpoint_rms": 0.13449556939682333,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 1.7431793966189776e-32
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.3700765913851104e-16,
+          "strain_frobenius": 5.890401654755922e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.1692851881190006e-17,
+          "strain_frobenius": 3.469446951953614e-18
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.1692851881190006e-17,
+          "strain_frobenius": 3.469446951953614e-18
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345066.70855532",
+      "mpid": "mp-27181",
+      "formula": "KAuCl4",
+      "partition": "test",
+      "band": "low",
+      "endpoint_dmax": 0.05086915263927868,
+      "endpoint_rms": 0.03811168700384686,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 1.7431529023210497e-32
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.730808560506125e-16,
+          "strain_frobenius": 1.602420001103395e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.799734574136073e-17,
+          "strain_frobenius": 2.168404344971009e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.3977367271918918e-17,
+          "strain_frobenius": 2.168404344971009e-19
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345066.90756711",
+      "mpid": "mp-626587",
+      "formula": "Al(HO)3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6387504914866086,
+      "endpoint_rms": 0.33172901921132847,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.665953865072763e-16,
+          "strain_frobenius": 4.8121480145002537e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.840292231219512e-17,
+          "strain_frobenius": 2.465190328815662e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.840292231219512e-17,
+          "strain_frobenius": 2.465190328815662e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345067.21007940",
+      "mpid": "mp-723064",
+      "formula": "Ti3(BiO3)4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.5476744256939866,
+      "endpoint_rms": 0.3368537675519186,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.203124502644529e-16,
+          "strain_frobenius": 1.745531826501989e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.208329366870754e-17,
+          "strain_frobenius": 3.4863056228170994e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.208329366870754e-17,
+          "strain_frobenius": 3.4863056228170994e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345067.39360264",
+      "mpid": "mp-605843",
+      "formula": "K4CO4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.24906263819595126,
+      "endpoint_rms": 0.15395858891904243,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.5403618965973197e-16,
+          "strain_frobenius": 9.624198317931402e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.4493849084561637e-17,
+          "strain_frobenius": 4.930390061577162e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.441583686176267e-17,
+          "strain_frobenius": 4.930380657631324e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345067.50179482",
+      "mpid": "mp-557881",
+      "formula": "SiO2",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.12716280857829043,
+      "endpoint_rms": 0.06624089127637979,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.5730072973409326e-16,
+          "strain_frobenius": 4.444319803261321e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.6260969395465874e-17,
+          "strain_frobenius": 3.3881317890172014e-21
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.5226067441441846e-17,
+          "strain_frobenius": 2.7561665763534394e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345068.11764927",
+      "mpid": "mp-29246",
+      "formula": "Cd2P3Cl",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.04606274202389218,
+      "endpoint_rms": 0.02544453579619155,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 1.7431532140210133e-32
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.68080145991344e-16,
+          "strain_frobenius": 4.673401869974174e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.6038610369470538e-17,
+          "strain_frobenius": 2.168404344971009e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.3981363078934143e-17,
+          "strain_frobenius": 1.7431532140210133e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345068.26681921",
+      "mpid": "mp-566776",
+      "formula": "Cr(PO3)3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.2717112159999321,
+      "endpoint_rms": 0.14316194456878018,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.5820467696247903e-16,
+          "strain_frobenius": 8.04650413802737e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.767017326827357e-17,
+          "strain_frobenius": 1.2325952011420289e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.767017326827357e-17,
+          "strain_frobenius": 2.407412430484045e-35
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345068.66194719",
+      "mpid": "mp-695383",
+      "formula": "K2HS2NO6",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.5913245663820107,
+      "endpoint_rms": 0.18744881749466155,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.0807967791767525e-16,
+          "strain_frobenius": 3.580691550984091e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.4677842477516218e-17,
+          "strain_frobenius": 1.232595164407831e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.8270618506129052e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345068.84228879",
+      "mpid": "mp-625445",
+      "formula": "H2SO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.026260367913002,
+      "endpoint_rms": 0.4792953323530928,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.0088758769169926e-15,
+          "strain_frobenius": 3.8638994100421025e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.779663371160015e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.779663371160015e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345068.96362730",
+      "mpid": "mp-24942",
+      "formula": "FeBiO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.614390818083272,
+      "endpoint_rms": 0.333433627998807,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.775401112660194e-16,
+          "strain_frobenius": 1.3964254612017918e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.0842531761354545e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.0842531761354545e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345069.03136189",
+      "mpid": "mp-555313",
+      "formula": "ScBiO3",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.08499135273974487,
+      "endpoint_rms": 0.051736752412069244,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.7044962586652737e-16,
+          "strain_frobenius": 2.3511584071972103e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.0555609670272868e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.7400964142500685e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345069.20163833",
+      "mpid": "mp-559949",
+      "formula": "Zn3(BO3)2",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.030015039035484938,
+      "endpoint_rms": 0.015410371775675334,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.472381589055894e-16,
+          "strain_frobenius": 1.3799640750150366e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.6314820263038953e-17,
+          "strain_frobenius": 6.776263578034403e-21
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.3967574152791054e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345070.54182585",
+      "mpid": "mp-625184",
+      "formula": "Sr(HO)2",
+      "partition": "validation",
+      "band": "medium",
+      "endpoint_dmax": 0.18912131497464935,
+      "endpoint_rms": 0.08032231760272311,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.886633132492386e-16,
+          "strain_frobenius": 1.1039712600120293e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.781888032500351e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.5728660432130747e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345070.64579894",
+      "mpid": "mp-950995",
+      "formula": "Li6PS5I",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.7433097263478528,
+      "endpoint_rms": 0.3573983554244105,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 6.809190618832225e-35
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.513332140884196e-16,
+          "strain_frobenius": 3.2540517992507686e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.774820084338876e-17,
+          "strain_frobenius": 1.74315944800858e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.4126433305659516e-17,
+          "strain_frobenius": 1.74315944800858e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345070.86402364",
+      "mpid": "mp-625184",
+      "formula": "Sr(HO)2",
+      "partition": "validation",
+      "band": "medium",
+      "endpoint_dmax": 0.2599746520617199,
+      "endpoint_rms": 0.11881399302508738,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.177707212595735e-16,
+          "strain_frobenius": 1.7564075194265172e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.6354044643679706e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.4235518698721046e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345071.44504562",
+      "mpid": "mp-721896",
+      "formula": "H4CSN2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6562981886434883,
+      "endpoint_rms": 0.3194910161528411,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.976603329711644e-16,
+          "strain_frobenius": 1.766354016019247e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.729726800744021e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.729726800744021e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345071.55443872",
+      "mpid": "mp-550714",
+      "formula": "PbO",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 0.3444138965823602,
+      "endpoint_rms": 0.32799920753796147,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.661624964479949e-16,
+          "strain_frobenius": 2.5796102194734206e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.030859132954319e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.030859132954319e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345071.77195440",
+      "mpid": "mp-20940",
+      "formula": "TiCdO3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.11297593073404125,
+      "endpoint_rms": 0.06951368840107862,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.5239192888114486e-16,
+          "strain_frobenius": 1.1039712600120293e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.633022825142219e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.2736179659718267e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345071.87614530",
+      "mpid": "mp-569051",
+      "formula": "MgH2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6864134527869966,
+      "endpoint_rms": 0.49396874959029813,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.2138447193179798e-15,
+          "strain_frobenius": 1.423741994347138e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.7734813088547123e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.7734813088547123e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345071.93467738",
+      "mpid": "mp-558920",
+      "formula": "NaNbO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6561585626241154,
+      "endpoint_rms": 0.3180000578854866,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.668746399281677e-16,
+          "strain_frobenius": 3.311913780036088e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.807764796082389e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.558253361923897e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345072.21799631",
+      "mpid": "mp-556605",
+      "formula": "ZrO2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.791219043689849,
+      "endpoint_rms": 0.5077094116410588,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.1284771793989206e-15,
+          "strain_frobenius": 6.257189899763959e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 6.657605725072531e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 6.413839945957507e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345072.89491942",
+      "mpid": "mp-558920",
+      "formula": "NaNbO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.48980189566758514,
+      "endpoint_rms": 0.32960602322590693,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.869315171376684e-16,
+          "strain_frobenius": 4.415885040048117e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.908217979542258e-17,
+          "strain_frobenius": 2.168404344971009e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.810632322341562e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345073.07864623",
+      "mpid": "mp-685097",
+      "formula": "HfO2",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 0.8185525390773645,
+      "endpoint_rms": 0.5269650250323366,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.2919160191534308e-15,
+          "strain_frobenius": 6.437249533280633e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.9357770091839794e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.9357770091839794e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345073.13297542",
+      "mpid": "mp-504535",
+      "formula": "InHO2",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.22832829250736028,
+      "endpoint_rms": 0.1296892664857002,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.516670475050348e-16,
+          "strain_frobenius": 3.224512774341776e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.5185700040674962e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.01702646903678e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345073.51183116",
+      "mpid": "mp-669414",
+      "formula": "HfPbO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.5949368418880496,
+      "endpoint_rms": 0.3330490714758876,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 8.366488377891055e-16,
+          "strain_frobenius": 2.3499941404529304e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.501113771868286e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.501113771868286e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345073.70348192",
+      "mpid": "mp-558579",
+      "formula": "TlHCO2",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.059305310951114694,
+      "endpoint_rms": 0.046874139289414085,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.316405238803928e-16,
+          "strain_frobenius": 1.5650111914530572e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.6166122523943578e-17,
+          "strain_frobenius": 2.710505431213761e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.2695570129856059e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345073.88793953",
+      "mpid": "mp-647557",
+      "formula": "ZrPbO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.3644333771448781,
+      "endpoint_rms": 0.19874092504246213,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.233628627990713e-16,
+          "strain_frobenius": 1.7860071305544555e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.033744832080865e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.033744832080865e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345074.16515924",
+      "mpid": "mp-3491",
+      "formula": "NbSbO4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.20719968916685616,
+      "endpoint_rms": 0.13376266626955785,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.0326145425035145e-16,
+          "strain_frobenius": 8.102745331077248e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.365336123292362e-17,
+          "strain_frobenius": 2.710505431213761e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.365336123292362e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345074.29488196",
+      "mpid": "mp-6706",
+      "formula": "TiTlPO5",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6572209066075212,
+      "endpoint_rms": 0.22570091169081238,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.783380128520913e-16,
+          "strain_frobenius": 7.927290078895781e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.8334122839711935e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.3697600980271914e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345074.60128275",
+      "mpid": "mp-570828",
+      "formula": "AlHg2SbCl4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6910540592434207,
+      "endpoint_rms": 0.3125210258728345,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.738572487023182e-16,
+          "strain_frobenius": 1.5882729226630508e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.1194006107832265e-17,
+          "strain_frobenius": 2.2351400383409363e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.7678069329188832e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345074.87030107",
+      "mpid": "mp-568031",
+      "formula": "GaHg2SbCl4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.7465045379148713,
+      "endpoint_rms": 0.3374489969572383,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.936641554880534e-16,
+          "strain_frobenius": 1.5620438440842545e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.919978051198015e-17,
+          "strain_frobenius": 1.3552527156068805e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.919978051198015e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345075.60077746",
+      "mpid": "mp-618177",
+      "formula": "K2ZnCl4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.10777941305666666,
+      "endpoint_rms": 0.08500285924300473,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.342002990077298e-16,
+          "strain_frobenius": 8.943189343290706e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.756288060300881e-17,
+          "strain_frobenius": 1.0842021724855044e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.500608092282569e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345075.73274781",
+      "mpid": "mp-557803",
+      "formula": "MgSiO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.4714590191622423,
+      "endpoint_rms": 1.00168334143061,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.1642553241236625e-15,
+          "strain_frobenius": 4.683753385137379e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.5292700104300428e-16,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.4979237531963244e-16,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345076.06485889",
+      "mpid": "mp-765022",
+      "formula": "LiVPO4",
+      "partition": "test",
+      "band": "low",
+      "endpoint_dmax": 0.07321532038776934,
+      "endpoint_rms": 0.0458082477481809,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.77826482046777e-16,
+          "strain_frobenius": 1.007660241981805e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.699967183866113e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.4452821318608656e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345076.32521814",
+      "mpid": "mp-616185",
+      "formula": "Rb2ZnCl4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.11129817756848077,
+      "endpoint_rms": 0.05450078055966055,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.7295010727525087e-16,
+          "strain_frobenius": 7.927290078895781e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.3921001063615194e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.3213179440324332e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345076.84195890",
+      "mpid": "mp-625175",
+      "formula": "H3ClO5",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 1.1568762766165024,
+      "endpoint_rms": 0.6945400408780515,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.6356285656845386e-15,
+          "strain_frobenius": 1.3247655120144353e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 8.081093792242902e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 8.081093792242902e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345077.01048358",
+      "mpid": "mp-698084",
+      "formula": "H4NClO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.8271050603825606,
+      "endpoint_rms": 0.42741881615796706,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 9.178099895196326e-16,
+          "strain_frobenius": 7.648537249746665e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.647792399248004e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.577480292410594e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345077.14704718",
+      "mpid": "mp-24468",
+      "formula": "H8S(NO2)2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.093118414272397,
+      "endpoint_rms": 0.6648902575059498,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.3494850510173474e-15,
+          "strain_frobenius": 1.7937409827904155e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 8.231615711769739e-17,
+          "strain_frobenius": 1.734723475976807e-18
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 8.18202635622407e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345077.57898854",
+      "mpid": "mp-779941",
+      "formula": "CrO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.2967442598565044,
+      "endpoint_rms": 1.1424389010306644,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.3071467784486717e-15,
+          "strain_frobenius": 3.059414899898666e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.5380967794219392e-16,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.4845758294101357e-16,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345077.72055408",
+      "mpid": "mp-27925",
+      "formula": "KEr2F7",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.1819593684070243,
+      "endpoint_rms": 0.044621603211839764,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.6488738365917354e-16,
+          "strain_frobenius": 1.5418940704659567e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.7647722678899994e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.6123861822034124e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345077.98674939",
+      "mpid": "mp-619032",
+      "formula": "PbCN2",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.11172710260037771,
+      "endpoint_rms": 0.06943787834845104,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.0909429289266205e-16,
+          "strain_frobenius": 6.245004513516506e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.5325559586247396e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.276895326579379e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345078.17038961",
+      "mpid": "mp-5052",
+      "formula": "TiCdO3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.12039389092627241,
+      "endpoint_rms": 0.09207191505463537,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.6978515596494864e-16,
+          "strain_frobenius": 3.1285949498819794e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.7937133027187562e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.7933188584921844e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345078.25607094",
+      "mpid": "mp-556892",
+      "formula": "InBiO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.3743036640942086,
+      "endpoint_rms": 0.8685661313993341,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.041126526077888e-15,
+          "strain_frobenius": 6.623827560072177e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 8.865343949977018e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 8.865343949977018e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345078.33658421",
+      "mpid": "mp-556918",
+      "formula": "NbPO5",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.15416839897848494,
+      "endpoint_rms": 0.10116359238882566,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.073375578276057e-16,
+          "strain_frobenius": 4.37064273131898e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.8553290108696214e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.573416100854379e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345078.54041242",
+      "mpid": "mp-559752",
+      "formula": "CsZnPO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6512849285807444,
+      "endpoint_rms": 0.39494342376209784,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 8.700233743747256e-16,
+          "strain_frobenius": 7.648537249746665e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.7582477800144105e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.7582477800144105e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345078.78578590",
+      "mpid": "mp-620058",
+      "formula": "PbN6",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.150695185853255,
+      "endpoint_rms": 0.09670365736560224,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.564188918378387e-16,
+          "strain_frobenius": 3.440048942762026e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.5617142761210632e-17,
+          "strain_frobenius": 5.421010862427522e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.4994856015744715e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345079.80563577",
+      "mpid": "mp-24603",
+      "formula": "CaAl2Si2(H2O5)2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.7413431065594487,
+      "endpoint_rms": 0.2888029132638724,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.619062872390133e-16,
+          "strain_frobenius": 2.3418766925686896e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.412428599949582e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.412428599949582e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345080.19562594",
+      "mpid": "mp-571636",
+      "formula": "InCl",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.03545342219370914,
+      "endpoint_rms": 0.035434555967776254,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.8825873017421205e-16,
+          "strain_frobenius": 8.74128546263796e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.747368854759988e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.5856475908736214e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345080.72611869",
+      "mpid": "mp-637188",
+      "formula": "Ag2WO4",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 0.32981423618982136,
+      "endpoint_rms": 0.09934067173703211,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.0277801940861737e-33,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.5226801262537274e-16,
+          "strain_frobenius": 3.8983061664562125e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.965884513803695e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.9393564934909856e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345080.93250415",
+      "mpid": "mp-32669",
+      "formula": "Ag2S",
+      "partition": "validation",
+      "band": "medium",
+      "endpoint_dmax": 0.10122050198904026,
+      "endpoint_rms": 0.0684752888348888,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.9078588561664566e-16,
+          "strain_frobenius": 3.2421814697504554e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.953246241410923e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.3242255518932927e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345080.99369532",
+      "mpid": "mp-13664",
+      "formula": "Sr2Ta2O7",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.08408545904943124,
+      "endpoint_rms": 0.05142303503368145,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.529445890184534e-16,
+          "strain_frobenius": 1.1178986679113382e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.2152135384654945e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.8819717678615872e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345081.30847872",
+      "mpid": "mp-21521",
+      "formula": "Cs2PbO3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.28420659176333957,
+      "endpoint_rms": 0.14997164635625562,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 2.5823051910420496e-33,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.617707573040063e-16,
+          "strain_frobenius": 8.770652787438943e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.076641139612557e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.075782828021202e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345081.78625138",
+      "mpid": "mp-626885",
+      "formula": "U(HO2)2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.7453067537365001,
+      "endpoint_rms": 0.3987671172926034,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.325250129284641e-16,
+          "strain_frobenius": 8.163159687020606e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.660014451312931e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.660014451312931e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345081.92745142",
+      "mpid": "mp-568386",
+      "formula": "Ag10Te4Br3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.7071503616838322,
+      "endpoint_rms": 0.26347961225461086,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.572414221134471e-16,
+          "strain_frobenius": 7.86700562925904e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.2108290153767275e-17,
+          "strain_frobenius": 1.3552527156068805e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.2108290153767275e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345082.41349074",
+      "mpid": "mp-16964",
+      "formula": "SiO2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6139733706592325,
+      "endpoint_rms": 0.3490395481525213,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.205282084722536e-16,
+          "strain_frobenius": 6.440160904563896e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.0834110135411415e-17,
+          "strain_frobenius": 1.734723475976807e-18
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.0834110135411415e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345082.84911275",
+      "mpid": "mp-626885",
+      "formula": "U(HO2)2",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.13060022411529293,
+      "endpoint_rms": 0.09066445713212264,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.9324865527095955e-16,
+          "strain_frobenius": 6.245004513516506e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.2415940590379545e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.1136286934808482e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345083.13307328",
+      "mpid": "mp-557264",
+      "formula": "SiO2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6577550006200201,
+      "endpoint_rms": 0.4052704262691572,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.425681376190405e-16,
+          "strain_frobenius": 6.666847230723956e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.250864466096755e-17,
+          "strain_frobenius": 2.168404344971009e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.1287906067849955e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345083.35483635",
+      "mpid": "mp-556218",
+      "formula": "SiO2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.48560976239726555,
+      "endpoint_rms": 0.24427472431420924,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.412204960791047e-16,
+          "strain_frobenius": 4.7887873403735355e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.7319160761635975e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.7319160761635975e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345083.57628883",
+      "mpid": "mp-558134",
+      "formula": "TlF",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 0.6545809947424407,
+      "endpoint_rms": 0.4651733005968659,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.4275788746714882e-15,
+          "strain_frobenius": 1.8735013540549517e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.6543517979838527e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.6543517979838527e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345083.62247248",
+      "mpid": "mp-685150",
+      "formula": "PbF2",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.09058523835727536,
+      "endpoint_rms": 0.0771023794935551,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.8057236808067825e-16,
+          "strain_frobenius": 2.0116260345068427e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.9879293084403702e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.697867806553963e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345083.68955336",
+      "mpid": "mp-849760",
+      "formula": "Al11AgO17",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.116527222066986,
+      "endpoint_rms": 0.21046258375126037,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.518825733437127e-16,
+          "strain_frobenius": 4.363829566254972e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.281969598432973e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.281969598432973e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345084.34740380",
+      "mpid": "mp-638070",
+      "formula": "LiB13C2",
+      "partition": "validation",
+      "band": "low",
+      "endpoint_dmax": 0.03652569646745321,
+      "endpoint_rms": 0.010587353870070086,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.116115749433452e-16,
+          "strain_frobenius": 2.436441354035133e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.4293876824879493e-17,
+          "strain_frobenius": 5.421010862427522e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.1757684157362923e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345084.74762742",
+      "mpid": "mp-677103",
+      "formula": "RbHF2",
+      "partition": "validation",
+      "band": "low",
+      "endpoint_dmax": 0.0633322692695103,
+      "endpoint_rms": 0.04743970713614839,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.0491525972830994e-16,
+          "strain_frobenius": 2.413464233667986e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.0028743715786847e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.7373563056682614e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345084.84452891",
+      "mpid": "mp-19931",
+      "formula": "Na2MgAlF7",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.2056394926403214,
+      "endpoint_rms": 0.0658741094883337,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.580098794725765e-16,
+          "strain_frobenius": 2.029804842745262e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.7291697387436096e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.639271084323914e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345085.18772603",
+      "mpid": "mp-5986",
+      "formula": "BaTiO3",
+      "partition": "validation",
+      "band": "medium",
+      "endpoint_dmax": 0.1512300931853999,
+      "endpoint_rms": 0.10032997401368253,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.4784417210303197e-16,
+          "strain_frobenius": 1.249000902703301e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.0246539735767544e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.942196808000497e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345085.34572722",
+      "mpid": "mp-12992",
+      "formula": "BaTiO3",
+      "partition": "validation",
+      "band": "medium",
+      "endpoint_dmax": 0.15377913508360003,
+      "endpoint_rms": 0.10271916172774688,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.667492921154694e-16,
+          "strain_frobenius": 6.623827560072177e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.2553512968661377e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.6568550702846775e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345085.39184383",
+      "mpid": "mp-4342",
+      "formula": "KNbO3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.1474341610104001,
+      "endpoint_rms": 0.09595703927510468,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.526755793631022e-16,
+          "strain_frobenius": 6.364331397947003e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.5772130688165375e-17,
+          "strain_frobenius": 1.5332934166833742e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.4459815283185347e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345085.42724040",
+      "mpid": "mp-13108",
+      "formula": "SrHfO3",
+      "partition": "test",
+      "band": "medium",
+      "endpoint_dmax": 0.11436155156519993,
+      "endpoint_rms": 0.06430959342022848,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.324402621485476e-16,
+          "strain_frobenius": 6.071532165918825e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.797168532103727e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.561620579471752e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345085.47191419",
+      "mpid": "mp-20459",
+      "formula": "TiPbO3",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 0.48485927038360005,
+      "endpoint_rms": 0.3109822806992915,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 9.088469098517061e-16,
+          "strain_frobenius": 1.4563414267459548e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.715943416096172e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.715943416096172e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345085.70573284",
+      "mpid": "mp-559112",
+      "formula": "K2Zn6O7",
+      "partition": "test",
+      "band": "medium",
+      "endpoint_dmax": 0.20461165912000012,
+      "endpoint_rms": 0.07093922911720531,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.5489024291072476e-16,
+          "strain_frobenius": 3.122502256758253e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.6758727666226737e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.3712577754845558e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345085.94165367",
+      "mpid": "mp-22995",
+      "formula": "Ag3SI",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 1.1037010655324062,
+      "endpoint_rms": 0.8676883704652046,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.562056738517861e-15,
+          "strain_frobenius": 9.36750677027775e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.1337492783165458e-16,
+          "strain_frobenius": 6.617444900424222e-24
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.1337492783165458e-16,
+          "strain_frobenius": 6.617444900424222e-24
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345086.15212454",
+      "mpid": "mp-541732",
+      "formula": "Al3Pb5F19",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.7237576497079483,
+      "endpoint_rms": 0.522873885753295,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.1539458535926904e-15,
+          "strain_frobenius": 7.648537249746665e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.689688144993916e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.646097376112059e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345086.50809338",
+      "mpid": "mp-625733",
+      "formula": "La(HO)3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.1823612406082489,
+      "endpoint_rms": 0.15819363896874322,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.9018847773986802e-33,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.1543300709612016e-16,
+          "strain_frobenius": 1.7455318265121492e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.4392009401673226e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.4156921874012038e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345086.57526556",
+      "mpid": "mp-3731",
+      "formula": "LiNbO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.3041535092532084,
+      "endpoint_rms": 1.0390765493939762,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.3784045633957245e-15,
+          "strain_frobenius": 4.683753385137379e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.6238384898187586e-16,
+          "strain_frobenius": 9.35848032643661e-24
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.6238384898187586e-16,
+          "strain_frobenius": 9.35848032643661e-24
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345086.70080946",
+      "mpid": "mp-625677",
+      "formula": "Y(HO)3",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.08331785518494281,
+      "endpoint_rms": 0.07240275682451752,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 9.286061696658038e-34,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.1632982030723227e-16,
+          "strain_frobenius": 9.755410009766643e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.987634864232974e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.7034158370219813e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345086.82500871",
+      "mpid": "mp-554946",
+      "formula": "SiO2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.543113474719145,
+      "endpoint_rms": 0.2326667795329003,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.1484221449175439e-34,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.579304865661916e-16,
+          "strain_frobenius": 3.220080452281948e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.043409894064499e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.043409894064499e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345087.78522502",
+      "mpid": "mp-39460",
+      "formula": "Ca5P3ClO12",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.4458383272709523,
+      "endpoint_rms": 0.10694769999545974,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.330082664433441e-16,
+          "strain_frobenius": 4.75568205033111e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.210050855145995e-17,
+          "strain_frobenius": 7.953560893385743e-24
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.5229713653396878e-17,
+          "strain_frobenius": 6.617444900424222e-24
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345087.96868747",
+      "mpid": "mp-32662",
+      "formula": "WO3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.23982782405846437,
+      "endpoint_rms": 0.12449570377620972,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.180786724440866e-16,
+          "strain_frobenius": 1.2903372430829452e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.3908822353010336e-17,
+          "strain_frobenius": 9.35848032643661e-24
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.904067079264132e-17,
+          "strain_frobenius": 6.617444900424222e-24
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345088.07662185",
+      "mpid": "mp-18511",
+      "formula": "NdF3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.1393581712065,
+      "endpoint_rms": 0.4588407653845945,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.50197445651323e-16,
+          "strain_frobenius": 6.245004513678064e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.276481383077812e-17,
+          "strain_frobenius": 1.0732511557342405e-23
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.193466624493518e-17,
+          "strain_frobenius": 1.0732511557342405e-23
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345088.40370432",
+      "mpid": "mp-661",
+      "formula": "AlN",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.29732874054,
+      "endpoint_rms": 0.2973287405399999,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.181781114742966e-16,
+          "strain_frobenius": 2.537207291317873e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.4593606264356417e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.267826290219409e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345088.64692719",
+      "mpid": "mp-696998",
+      "formula": "K6BiH3(Cl2F)4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.14797086979404583,
+      "endpoint_rms": 0.0587004579842794,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.940650659753915e-16,
+          "strain_frobenius": 9.560671563099389e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.930883452999025e-17,
+          "strain_frobenius": 3.4872170411960076e-24
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.5830265085741416e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345089.13746210",
+      "mpid": "mp-19241",
+      "formula": "BaNiO3",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.044819434676800045,
+      "endpoint_rms": 0.02242884943033862,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.6582268287445453e-16,
+          "strain_frobenius": 4.4964989529792336e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.1963094378575622e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 8.88387430048319e-18,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345089.24703674",
+      "mpid": "mp-675879",
+      "formula": "Ag3SI",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 1.0092005427948303,
+      "endpoint_rms": 0.5659496961229434,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.156656594663073e-15,
+          "strain_frobenius": 5.419449386414209e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.351958037677629e-17,
+          "strain_frobenius": 2.168404344971009e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.044177675305949e-17,
+          "strain_frobenius": 4.444237230611032e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345090.19555210",
+      "mpid": "mp-32662",
+      "formula": "WO3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.12498311796511871,
+      "endpoint_rms": 0.06694710198300553,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.6688874783799478e-33,
+          "strain_frobenius": 3.2461129961374874e-24
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.0083217242400247e-16,
+          "strain_frobenius": 4.139892225383596e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.9564980888300472e-17,
+          "strain_frobenius": 1.5280715399004577e-23
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.8408503036030953e-17,
+          "strain_frobenius": 1.550329804964931e-23
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345090.28098999",
+      "mpid": "mp-32662",
+      "formula": "WO3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.12498311796511871,
+      "endpoint_rms": 0.06687364538110972,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.7412584668600385e-16,
+          "strain_frobenius": 3.933502817479496e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.8559123904579705e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.4169207744285742e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345090.37034900",
+      "mpid": "mp-562815",
+      "formula": "Cs4CO4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.24209149249665995,
+      "endpoint_rms": 0.15137532986466143,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.421704854076429e-16,
+          "strain_frobenius": 5.101974804391355e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.2652763359962816e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.136038486432714e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345090.67222161",
+      "mpid": "mp-622198",
+      "formula": "Ti3(BiO3)4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.42657131111310076,
+      "endpoint_rms": 0.1622013618182442,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 3.704389667798703e-34,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.653043078713028e-16,
+          "strain_frobenius": 3.240735428162166e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.4910251936955276e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.4910251936955276e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345091.11202201",
+      "mpid": "mp-545630",
+      "formula": "K4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.32123936293152544,
+      "endpoint_rms": 0.19412356408231898,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.585739164472371e-16,
+          "strain_frobenius": 2.5748813241687586e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.694317082895044e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.694317082895044e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345091.21940324",
+      "mpid": "mp-9781",
+      "formula": "K3SbS4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.63000015752322,
+      "endpoint_rms": 0.41107340286508764,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 8.333327434554206e-16,
+          "strain_frobenius": 1.2898051097367103e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.9798430369937334e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.9276430018988373e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345091.36271002",
+      "mpid": "mp-550314",
+      "formula": "Rb4CO4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.10699830314572154,
+      "endpoint_rms": 0.06702489475164707,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.8968962262082765e-16,
+          "strain_frobenius": 1.9121343125850677e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.583373872577184e-17,
+          "strain_frobenius": 1.3234889800848443e-23
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.7470694790500266e-17,
+          "strain_frobenius": 1.3234889800848443e-23
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345091.53870848",
+      "mpid": "mp-552623",
+      "formula": "Na4CO4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.11967908149001609,
+      "endpoint_rms": 0.07522461721446526,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.8189721971445435e-16,
+          "strain_frobenius": 4.9195546638167215e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.1232527134428187e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.0624715661654238e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345091.78627029",
+      "mpid": "mp-625789",
+      "formula": "Sn3(HO2)2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.4813147050030624,
+      "endpoint_rms": 0.2603966728680994,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 4.81482486096809e-35
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.356123879444871e-16,
+          "strain_frobenius": 1.5993360207877824e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.8430978033108616e-17,
+          "strain_frobenius": 1.2266347333466993e-18
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.8430978033108616e-17,
+          "strain_frobenius": 1.233957984453129e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345092.46694443",
+      "mpid": "mp-545387",
+      "formula": "K4CO4",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.11887787641364551,
+      "endpoint_rms": 0.0760176134839916,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.2100774233239435e-16,
+          "strain_frobenius": 4.628819572130245e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.5965787793776642e-17,
+          "strain_frobenius": 8.67361738013647e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.7786567937061418e-17,
+          "strain_frobenius": 9.35848032643661e-24
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345092.64050822",
+      "mpid": "mp-675524",
+      "formula": "CsPbCl3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.5609848179280001,
+      "endpoint_rms": 0.32427967742361447,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.39869013433159e-16,
+          "strain_frobenius": 2.2079425200240586e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.987165852008539e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.609969234146436e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345092.72215049",
+      "mpid": "mp-552941",
+      "formula": "Na4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.3474018142126685,
+      "endpoint_rms": 0.6768627994812844,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.3961656049003875e-15,
+          "strain_frobenius": 1.2514379799527918e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 7.81127294030044e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 7.506215185589448e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345092.91429073",
+      "mpid": "mp-23089",
+      "formula": "SrTa2Bi2O9",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.4929012481063621,
+      "endpoint_rms": 0.3386231125623816,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.586625957759439e-16,
+          "strain_frobenius": 2.314409786063609e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.01924469177476e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.9333354319457034e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345093.12462394",
+      "mpid": "mp-559951",
+      "formula": "SrTa2Bi2O9",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.4735296574119865,
+      "endpoint_rms": 0.26157072808395976,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.441713898819037e-16,
+          "strain_frobenius": 3.8242686248733327e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.9298927231470354e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.9298927231470354e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345093.29957585",
+      "mpid": "mp-626000",
+      "formula": "NaHO",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.18569003645187462,
+      "endpoint_rms": 0.1427722492505268,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.476262144172377e-16,
+          "strain_frobenius": 4.683753385137379e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.9645100929728506e-17,
+          "strain_frobenius": 2.168404344971009e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.9015898314586884e-17,
+          "strain_frobenius": 6.163005914621068e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345093.42856192",
+      "mpid": "mp-769007",
+      "formula": "YScO3",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 0.32101937075920023,
+      "endpoint_rms": 0.1879930266343795,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 3.308722450212111e-24
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.581685452226922e-16,
+          "strain_frobenius": 1.5616322502053687e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.6351017067397857e-17,
+          "strain_frobenius": 2.6157747720008353e-24
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.6351017067397857e-17,
+          "strain_frobenius": 3.308722450212111e-24
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345093.59972440",
+      "mpid": "mp-769079",
+      "formula": "ScGaO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.341065440711,
+      "endpoint_rms": 0.19660149422435788,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.149877578464616e-16,
+          "strain_frobenius": 6.341832063116625e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.1207586148897796e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.003516678065405e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345093.87340147",
+      "mpid": "mp-20282",
+      "formula": "CsPbF3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.39682564109508023,
+      "endpoint_rms": 0.3117124652948137,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 3.3898749349776215e-23,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.334100713889967e-16,
+          "strain_frobenius": 3.491063653003978e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.176765644009139e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.17676578682625e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345093.97216898",
+      "mpid": "mp-550593",
+      "formula": "Li4CO4",
+      "partition": "test",
+      "band": "medium",
+      "endpoint_dmax": 0.13821504924016834,
+      "endpoint_rms": 0.1009974178040086,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.782900457145752e-16,
+          "strain_frobenius": 7.64853724974667e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.0238666208781297e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.6861737637740984e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345094.09550293",
+      "mpid": "mp-768505",
+      "formula": "LuGaO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.3023469543370001,
+      "endpoint_rms": 0.18666718460546614,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.803473838432613e-16,
+          "strain_frobenius": 7.955414247433753e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.4360758247117195e-17,
+          "strain_frobenius": 5.421010862427522e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.4360758247117195e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345094.24965045",
+      "mpid": "mp-555837",
+      "formula": "Rb6Si10O23",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.5833932222275582,
+      "endpoint_rms": 0.3132129536052918,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.986584931692811e-16,
+          "strain_frobenius": 3.311913780036088e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.8140060369325297e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.8140060369325297e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345094.48631430",
+      "mpid": "mp-681439",
+      "formula": "LiZr2(PO4)3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.2165993787781326,
+      "endpoint_rms": 0.3196016058030383,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.7617243226078815e-34,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.837453449147291e-16,
+          "strain_frobenius": 4.4164240556180286e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.5060869210434285e-17,
+          "strain_frobenius": 1.7431528114085497e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.4084413355794726e-17,
+          "strain_frobenius": 1.7431528114085497e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345094.99343391",
+      "mpid": "mp-27376",
+      "formula": "Rb6Si10O23",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.66828381608293,
+      "endpoint_rms": 0.334167551702743,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.716056124497952e-16,
+          "strain_frobenius": 4.415885040048117e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.8034616473229954e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.8034616473229954e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345095.48459868",
+      "mpid": "mp-23667",
+      "formula": "RbP(HO2)2",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.22177327826229273,
+      "endpoint_rms": 0.11886965685780446,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.4901677153124897e-16,
+          "strain_frobenius": 7.154551474632565e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.087543450965405e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.940031212354111e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345095.70366936",
+      "mpid": "mvc-3494",
+      "formula": "AlBiO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.2301989671522666,
+      "endpoint_rms": 0.6295605963788213,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.4517627011909256e-15,
+          "strain_frobenius": 2.4983067186638183e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 7.21998000603571e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 6.934778716104976e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345095.95394592",
+      "mpid": "mp-550498",
+      "formula": "Li4CO4",
+      "partition": "test",
+      "band": "medium",
+      "endpoint_dmax": 0.1361982281029749,
+      "endpoint_rms": 0.07301266507784286,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.355794341532779e-16,
+          "strain_frobenius": 6.987007971202666e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.4705172657756662e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.4705172657756662e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345096.05165490",
+      "mpid": "mp-5020",
+      "formula": "BaTiO3",
+      "partition": "validation",
+      "band": "medium",
+      "endpoint_dmax": 0.1672837222279571,
+      "endpoint_rms": 0.10332249145647716,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.4014668753213278e-33,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.6316513485489114e-16,
+          "strain_frobenius": 4.0497527328524713e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.667835327993463e-17,
+          "strain_frobenius": 1.2101050902154375e-23
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.659916243288629e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345096.22998438",
+      "mpid": "mp-23959",
+      "formula": "KP(HO2)2",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.21199384484155134,
+      "endpoint_rms": 0.11653832144198188,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.1841208895426957e-16,
+          "strain_frobenius": 2.210097662089133e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.822166531927719e-17,
+          "strain_frobenius": 2.168404344971009e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.822166531927719e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345096.42937982",
+      "mpid": "mp-4681",
+      "formula": "NaNbO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.40020229596383033,
+      "endpoint_rms": 0.26603311105705857,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.017415387007039e-16,
+          "strain_frobenius": 8.968704913952078e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.6299848016971757e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.8660107501083604e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345096.53537136",
+      "mpid": "mp-7375",
+      "formula": "KNbO3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.1509762508892141,
+      "endpoint_rms": 0.09126834154310406,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.340865454737955e-16,
+          "strain_frobenius": 1.9121343137631162e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.9303937167002907e-17,
+          "strain_frobenius": 9.917816637789437e-24
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.253419866177467e-17,
+          "strain_frobenius": 9.917816637789437e-24
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345096.61294252",
+      "mpid": "mp-5246",
+      "formula": "KNbO3",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.154179018072,
+      "endpoint_rms": 0.0963495996711859,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.9850246607039e-16,
+          "strain_frobenius": 4.683753385137379e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.1686505033850507e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.7235923512513102e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345096.76465275",
+      "mpid": "mp-583454",
+      "formula": "Nb2Bi2PbO9",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.4950777902769135,
+      "endpoint_rms": 0.35991635691773144,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.965551573970462e-16,
+          "strain_frobenius": 3.8242686248733327e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.172773399086826e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.986594842838016e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345097.07894293",
+      "mpid": "mp-4202",
+      "formula": "BaAl2O4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.5434365637641753,
+      "endpoint_rms": 0.246197290058589,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.222741565167617e-16,
+          "strain_frobenius": 1.9121343124366663e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.462308131400004e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.462308131400004e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345097.33024928",
+      "mpid": "mp-5777",
+      "formula": "BaTiO3",
+      "partition": "validation",
+      "band": "medium",
+      "endpoint_dmax": 0.16702515920400013,
+      "endpoint_rms": 0.10586336666346566,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.625783377237256e-16,
+          "strain_frobenius": 4.415885040048117e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.5583874516202814e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.3944305249778892e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345097.63538177",
+      "mpid": "mp-675879",
+      "formula": "Ag3SI",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 0.7616263386339763,
+      "endpoint_rms": 0.5232523146604271,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 9.292112558513386e-16,
+          "strain_frobenius": 6.389695625633536e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 6.311634765502886e-17,
+          "strain_frobenius": 6.162975822039155e-33
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.949762117738769e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345097.68976538",
+      "mpid": "mp-4202",
+      "formula": "BaAl2O4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.5433875146513757,
+      "endpoint_rms": 0.24641209433109776,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.589926917204205e-16,
+          "strain_frobenius": 3.218601655210948e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.059423611159954e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.918331005710351e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345099.15877093",
+      "mpid": "mp-555235",
+      "formula": "SiO2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6793192804382033,
+      "endpoint_rms": 0.39628254149560854,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 9.791589627306431e-16,
+          "strain_frobenius": 5.4884194479314e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.699823997823348e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.985602354086444e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345100.02925969",
+      "mpid": "mp-560030",
+      "formula": "CaF2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.7161660701009083,
+      "endpoint_rms": 0.612985117696797,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.445695274848017e-15,
+          "strain_frobenius": 2.7972113480441474e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 7.070079595655877e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 7.070079595655877e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345100.87211791",
+      "mpid": "mvc-3460",
+      "formula": "YSbO3",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 0.4568045373205998,
+      "endpoint_rms": 0.230615143835929,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.870373864788882e-16,
+          "strain_frobenius": 3.134675801002979e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.109221481128019e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.0130384897239867e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345100.97005996",
+      "mpid": "mvc-3479",
+      "formula": "YBiO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6452056524783998,
+      "endpoint_rms": 0.31194545620685127,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.33068587968644e-16,
+          "strain_frobenius": 3.1709160315583126e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.833572436177984e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.796876630358021e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345101.21075848",
+      "mpid": "mp-557025",
+      "formula": "K2SeO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.38123463905187416,
+      "endpoint_rms": 0.18117066338051868,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.7663348548768247e-16,
+          "strain_frobenius": 9.391969766013115e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.289294049026662e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.283537738617463e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345101.99111429",
+      "mpid": "mp-765122",
+      "formula": "LiVF6",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.3884673288973766,
+      "endpoint_rms": 0.9748803383189231,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.2131542916867815e-15,
+          "strain_frobenius": 2.7928509224031823e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.232485214606935e-16,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.2034482784263137e-16,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345103.54083952",
+      "mpid": "mp-757909",
+      "formula": "KP(HO2)2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.3560502213237625,
+      "endpoint_rms": 0.17711766149906594,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 3.7948021101393004e-16,
+          "strain_frobenius": 1.5616322466878376e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.3998695860155666e-17,
+          "strain_frobenius": 2.710505431213761e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.352846482076682e-17,
+          "strain_frobenius": 1.5407439555097887e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345104.65432837",
+      "mpid": "mp-555313",
+      "formula": "ScBiO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6504837130751283,
+      "endpoint_rms": 0.4666502534654475,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 8.408341924785464e-16,
+          "strain_frobenius": 6.245766796645804e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.803770888023062e-17,
+          "strain_frobenius": 1.7431534737709403e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.713513545683419e-17,
+          "strain_frobenius": 1.7431534737709403e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345104.79543572",
+      "mpid": "mp-551918",
+      "formula": "AlBiO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.33663126728960024,
+      "endpoint_rms": 0.2745883966401716,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.5993211310791508e-23,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.064722978801842e-16,
+          "strain_frobenius": 5.408332555460332e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.482271174571389e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.435993317119216e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345104.93967568",
+      "mpid": "mp-556892",
+      "formula": "InBiO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.767651771104156,
+      "endpoint_rms": 0.6120248506139211,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.4972988613295384e-15,
+          "strain_frobenius": 9.367506770274758e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 6.442773648253032e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 6.442773648253032e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345105.02231844",
+      "mpid": "mvc-14734",
+      "formula": "TeO3",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 0.5023043214323334,
+      "endpoint_rms": 0.32686197023503166,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.032448761874478e-16,
+          "strain_frobenius": 6.474493721407874e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.07533418522733e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.07533418522733e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345105.66292123",
+      "mpid": "mp-555891",
+      "formula": "SiO2",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.2866519303091294,
+      "endpoint_rms": 0.20474664614991842,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 5.150939441151391e-16,
+          "strain_frobenius": 6.577703662513672e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.3960730306261358e-17,
+          "strain_frobenius": 3.48631889601716e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.9460358405914635e-17,
+          "strain_frobenius": 3.48631889601716e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345106.21088335",
+      "mpid": "mp-645295",
+      "formula": "Na4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.43591104356536187,
+      "endpoint_rms": 0.2505204048301375,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.196134293090957e-16,
+          "strain_frobenius": 1.9978713196155918e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.871039465485644e-17,
+          "strain_frobenius": 8.673617379884035e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.7593145283538226e-17,
+          "strain_frobenius": 3.486305596842099e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345106.35940545",
+      "mpid": "mp-551176",
+      "formula": "Rb4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6093412979161659,
+      "endpoint_rms": 0.33446419726998067,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.5732587736863545e-33,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.349701236658116e-16,
+          "strain_frobenius": 2.994998950915267e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.848050930085178e-17,
+          "strain_frobenius": 1.7432591887777916e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.738442045549347e-17,
+          "strain_frobenius": 1.7432591887777916e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345106.46698464",
+      "mpid": "mp-647575",
+      "formula": "K2ZnCl4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.676883248719698,
+      "endpoint_rms": 0.39374339493946464,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.924347353938375e-16,
+          "strain_frobenius": 1.573401125851808e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.080323766412363e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.962570142141718e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345106.82651466",
+      "mpid": "mp-568350",
+      "formula": "Rb2ZnCl4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.878324208389512,
+      "endpoint_rms": 0.48683203528331925,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.1348558832683052e-15,
+          "strain_frobenius": 6.269351602005958e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.5296782755808083e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.5296782755808083e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345107.17640773",
+      "mpid": "mp-23087",
+      "formula": "Mg3B7ClO13",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.4769412466030086,
+      "endpoint_rms": 0.18352866960942396,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.236913569327611e-16,
+          "strain_frobenius": 1.1039712600120293e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.06392123959148e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.0001390875663647e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345108.76820757",
+      "mpid": "mp-557711",
+      "formula": "K3Nb3(BO6)2",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.17313292627963267,
+      "endpoint_rms": 0.06982921212471005,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.7246053710657317e-16,
+          "strain_frobenius": 3.1524751290996645e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.6445481257438805e-17,
+          "strain_frobenius": 5.421010862427522e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.5913564675412437e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345109.75844212",
+      "mpid": "mp-550320",
+      "formula": "Li4CO4",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 1.096198338044132,
+      "endpoint_rms": 0.6079989934999922,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.0649680720119121e-33,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.1091093950484776e-15,
+          "strain_frobenius": 1.0085056289535023e-15
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.787440226992442e-17,
+          "strain_frobenius": 1.3877787807814457e-17
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.564521774220003e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345111.73469268",
+      "mpid": "mp-675395",
+      "formula": "H(CO)2",
+      "partition": "train",
+      "band": "medium",
+      "endpoint_dmax": 0.2737684590424264,
+      "endpoint_rms": 0.06289860314808855,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.640726392323391e-33,
+          "strain_frobenius": 1.232595164407831e-32
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.660433821452917e-16,
+          "strain_frobenius": 6.295117207311642e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.0199128866441262e-17,
+          "strain_frobenius": 2.168404344971009e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.8501482999708584e-17,
+          "strain_frobenius": 1.2326045683267646e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345111.91150344",
+      "mpid": "mp-551690",
+      "formula": "Rb4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.0335068002889785,
+      "endpoint_rms": 0.7160058061988097,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.1373112576186105e-15,
+          "strain_frobenius": 7.871287462096304e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.0534941598761771e-16,
+          "strain_frobenius": 7.067434251707117e-24
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.0534941598761771e-16,
+          "strain_frobenius": 6.617444900424222e-24
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345112.11438196",
+      "mpid": "mp-560025",
+      "formula": "Ag2S",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 0.5214421963695737,
+      "endpoint_rms": 0.428716265570978,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 8.260087496893759e-16,
+          "strain_frobenius": 2.861820589853026e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.3333619874605486e-17,
+          "strain_frobenius": 1.7431527984210495e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.868042990348824e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345112.28048731",
+      "mpid": "mp-560025",
+      "formula": "Ag2S",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 0.7884646534978865,
+      "endpoint_rms": 0.5260050644629587,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.173694826350927e-15,
+          "strain_frobenius": 2.472878585774741e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.872137472494642e-17,
+          "strain_frobenius": 1.734723475976807e-18
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 4.872137472494642e-17,
+          "strain_frobenius": 2.465190328815662e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345112.71860945",
+      "mpid": "mp-770427",
+      "formula": "BaLaCl5",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 1.2658982510775636,
+      "endpoint_rms": 0.7927076549722213,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.6464113527525603e-15,
+          "strain_frobenius": 2.5426572875763067e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 9.398771769412582e-17,
+          "strain_frobenius": 8.673617379884035e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 9.398771769412582e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345113.04187974",
+      "mpid": "mp-699136",
+      "formula": "NaAlH2CO5",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.05986717144756488,
+      "endpoint_rms": 0.036327976871420885,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.490229819742381e-16,
+          "strain_frobenius": 3.5772757373162823e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.752072471424656e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.5962256813483245e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345113.37855627",
+      "mpid": "mp-24614",
+      "formula": "BeH8(NF2)2",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 0.4757048708826645,
+      "endpoint_rms": 0.2961084324468111,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.922056414365956e-16,
+          "strain_frobenius": 4.74439735108958e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.3694863919737116e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.23200902385083e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345114.09410592",
+      "mpid": "mp-642739",
+      "formula": "CsGeBr3",
+      "partition": "test",
+      "band": "medium",
+      "endpoint_dmax": 0.290339096094564,
+      "endpoint_rms": 0.18595569927779698,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 4.960092712127307e-16,
+          "strain_frobenius": 1.0466005235381074e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.918742483598902e-17,
+          "strain_frobenius": 8.673617379884035e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.7504682735945556e-17,
+          "strain_frobenius": 1.2337982834491696e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345114.14736365",
+      "mpid": "mp-625475",
+      "formula": "H2SO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.8852141079904052,
+      "endpoint_rms": 0.42260276251835766,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 6.165984353251804e-33
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.1025333729560911e-15,
+          "strain_frobenius": 1.4152887951938211e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.680044022943358e-17,
+          "strain_frobenius": 3.7269449679189215e-20
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.332563366739469e-17,
+          "strain_frobenius": 6.175001152151042e-33
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345114.26291952",
+      "mpid": "mp-24614",
+      "formula": "BeH8(NF2)2",
+      "partition": "test",
+      "band": "high",
+      "endpoint_dmax": 0.4851550431723237,
+      "endpoint_rms": 0.30146717888274666,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.88823137514518e-16,
+          "strain_frobenius": 1.904249188897449e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 3.764923933150915e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.764923933150915e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345114.85602856",
+      "mpid": "mp-551561",
+      "formula": "K4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.0470399674387192,
+      "endpoint_rms": 0.6041180129180896,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.2701425065413363e-15,
+          "strain_frobenius": 5.5476445912935e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 7.020138141135852e-17,
+          "strain_frobenius": 4.9065389333867974e-18
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 7.020138141135852e-17,
+          "strain_frobenius": 1.7431527984210495e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345115.11396023",
+      "mpid": "mp-765140",
+      "formula": "VF5",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 1.3639909999727653,
+      "endpoint_rms": 1.1068522545852124,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.2389043488116116e-15,
+          "strain_frobenius": 3.7425427782605217e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 1.4687809145825852e-16,
+          "strain_frobenius": 1.2266347333466993e-18
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.4604258764074208e-16,
+          "strain_frobenius": 2.465190328815662e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345115.26181400",
+      "mpid": "mp-766786",
+      "formula": "VF5",
+      "partition": "validation",
+      "band": "high",
+      "endpoint_dmax": 1.0171471467951478,
+      "endpoint_rms": 0.7075072856836646,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.6405150259727499e-15,
+          "strain_frobenius": 1.532975992089274e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 8.260459109056507e-17,
+          "strain_frobenius": 2.465190328815662e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 7.541854454066171e-17,
+          "strain_frobenius": 2.465190328815662e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345115.59588544",
+      "mpid": "mp-551176",
+      "formula": "Rb4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.151545599222424,
+      "endpoint_rms": 0.6648776836583749,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.4672616830359967e-33,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.0994791914172143e-15,
+          "strain_frobenius": 7.923718583280447e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 6.735939264842737e-17,
+          "strain_frobenius": 1.2517063066272243e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 6.14293322298953e-17,
+          "strain_frobenius": 1.2517063066272243e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345115.68239992",
+      "mpid": "mp-23427",
+      "formula": "Ti3(BiO3)4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.533836348688784,
+      "endpoint_rms": 0.35728976275730373,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 8.186302351848307e-16,
+          "strain_frobenius": 3.311913780036088e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.136576387567433e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 3.921926970955382e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345116.34885480",
+      "mpid": "mp-684609",
+      "formula": "HCl",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.45547033333500014,
+      "endpoint_rms": 0.45547033333500003,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 6.09430056135859e-16,
+          "strain_frobenius": 1.0299525296675035e-15
+        },
+        "knot": {
+          "internal_rms_angstrom": 7.011037793039306e-17,
+          "strain_frobenius": 1.3877787807814457e-17
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 7.011037793039306e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345116.92380413",
+      "mpid": "mp-13274",
+      "formula": "Na4CO4",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.1323799052080725,
+      "endpoint_rms": 0.6574073276448731,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.3312639250057298e-15,
+          "strain_frobenius": 7.073929232049283e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 6.27479215788722e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 6.27479215788722e-17,
+          "strain_frobenius": 2.465190328815662e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345117.74137700",
+      "mpid": "mp-646007",
+      "formula": "Cs2Tb6Te7N2",
+      "partition": "train",
+      "band": "low",
+      "endpoint_dmax": 0.07101830009870894,
+      "endpoint_rms": 0.0293499774091501,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.679499542848984e-16,
+          "strain_frobenius": 8.94324132875475e-18
+        },
+        "knot": {
+          "internal_rms_angstrom": 2.0437761996199768e-17,
+          "strain_frobenius": 2.407412430484045e-35
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 1.5729397966631313e-17,
+          "strain_frobenius": 2.407412430484045e-35
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345117.90645376",
+      "mpid": "mp-634410",
+      "formula": "NaN3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.4191212448560002,
+      "endpoint_rms": 0.9447550882497725,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 2.6229902565829342e-15,
+          "strain_frobenius": 3.6771227768207087e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 9.413691389210744e-17,
+          "strain_frobenius": 4.336808689942018e-19
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 8.390520488727008e-17,
+          "strain_frobenius": 8.715763992105247e-33
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345118.41939438",
+      "mpid": "mp-632403",
+      "formula": "CdCl2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.9583981218640001,
+      "endpoint_rms": 0.7336979083156945,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 1.0145608424914995e-32,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.9437699239140845e-15,
+          "strain_frobenius": 1.0524268673010487e-15
+        },
+        "knot": {
+          "internal_rms_angstrom": 8.870643889220436e-17,
+          "strain_frobenius": 3.487156641794808e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 8.245591251436946e-17,
+          "strain_frobenius": 3.487156641794808e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345118.45837326",
+      "mpid": "mp-674508",
+      "formula": "RbPbF3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.7009338632761091,
+      "endpoint_rms": 0.5221747902280554,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.471551184324328e-15,
+          "strain_frobenius": 7.154551474632565e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 6.604525001146431e-17,
+          "strain_frobenius": 6.972611193684198e-32
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.949358104998671e-17,
+          "strain_frobenius": 6.972611193684198e-32
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345118.64838432",
+      "mpid": "mp-778973",
+      "formula": "Zn(NO3)2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.1430544804522167,
+      "endpoint_rms": 0.4840889199465708,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 9.947219513882104e-16,
+          "strain_frobenius": 6.484362939500911e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 7.967732661569954e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 7.734938059090778e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345118.94396078",
+      "mpid": "mp-715584",
+      "formula": "MoO3",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 0.6079927695638503,
+      "endpoint_rms": 0.38177710958112865,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 7.118230304071835e-16,
+          "strain_frobenius": 1.4344023424551701e-16
+        },
+        "knot": {
+          "internal_rms_angstrom": 4.203063862910297e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 2.3575731244783008e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "path_id": "wfid_1562345119.24225097",
+      "mpid": "mp-776410",
+      "formula": "Mg(NO3)2",
+      "partition": "train",
+      "band": "high",
+      "endpoint_dmax": 1.2005224028462786,
+      "endpoint_rms": 0.5130742321588821,
+      "errors": {
+        "initial": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "terminal": {
+          "internal_rms_angstrom": 0.0,
+          "strain_frobenius": 0.0
+        },
+        "derivative": {
+          "internal_rms_angstrom": 1.119106849622475e-15,
+          "strain_frobenius": 8.832309112113588e-17
+        },
+        "knot": {
+          "internal_rms_angstrom": 5.973386750794693e-17,
+          "strain_frobenius": 0.0
+        },
+        "integrated_endpoint": {
+          "internal_rms_angstrom": 5.670678958394697e-17,
+          "strain_frobenius": 0.0
+        }
+      },
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "fold": "fold_3",
+ "seed": 42,
+ "inputs_sha256": "ed1da94c2c82388e81f00ae6efef8960811b39048c297b5041920a0c12d77097",
+ "max_updates": 10000,
+ "eval_every": 250,
+ "lr": 0.001,
+ "fit_conditions": 324,
+ "internal_val_conditions": 57,
+ "internal_val_rule": "sha256(group) % 6 == 0 among training-fold groups",
+ "selected_update": 2500,
+ "selected_internal_val_loss": 0.11365707416348812,
+ "final_internal_val_loss": 0.1374476677983215,
+ "best_in_last_quarter": false,
+ "outer_fold_used": false,
+ "checkpoint_sha256": "d41e6580c3eae3768d6bfc151649e2ac7219b18b895f6148b0cae391b2a4b220",
+ "targets": "species RMS: sqrt(mean_f rms_f^2); species max: max_f max_f (one representative per family)"
+}

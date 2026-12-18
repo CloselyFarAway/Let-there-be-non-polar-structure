@@ -1,0 +1,7 @@
+{
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "100",
+  "BCS": "100\n8.56085271 8.56085271 5.23975282 90.00000000 90.00000000 90.00000000\n7\nBa\t1\t4c\t0.173014\t0.673014\t0.994942\nTi\t1\t2a\t0.000000\t0.000000\t0.534123\nSi\t2\t4c\t0.127992\t0.372008\t0.510537\nO\t3\t8d\t0.076935\t0.207346\t0.640842\nO\t4\t4c\t0.126111\t0.373889\t0.206545\nO\t5\t2a\t0.000000\t0.000000\t0.208863\nO\t6\t2b\t0.000000\t0.500000\t0.625600",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   8.56085271 \n_cell_length_b                   8.56085271 \n_cell_length_c                   5.23975282 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'P4bm' \n_symmetry_Int_Tables_number      100 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z'\n3    '-y,x,z'\n4    'y,-x,z'\n5    'x+1/2,-y+1/2,z'\n6    '-x+1/2,y+1/2,z'\n7    '-y+1/2,-x+1/2,z'\n8    'y+1/2,x+1/2,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nBa1   Ba 4 c    0.17301  0.67301  0.99494\nTi1   Ti 2 a    0.00000  0.00000  0.53412\nSi2   Si 4 c    0.12799  0.37201  0.51054\nO3     O 8 d    0.07694  0.20735  0.64084\nO4     O 4 c    0.12611  0.37389  0.20655\nO5     O 2 a    0.00000  0.00000  0.20886\nO6     O 2 b    0.00000  0.50000  0.62560\n",
+  "SG_symbol": "P4bm"
+}

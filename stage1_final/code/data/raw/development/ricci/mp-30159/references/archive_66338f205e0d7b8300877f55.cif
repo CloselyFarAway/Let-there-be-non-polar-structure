@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_AuBrF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.59926126
+_cell_length_b   5.77128100
+_cell_length_c   9.00238701
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   101.76057528
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AuBrF6
+_chemical_formula_sum   'Au2 Br2 F12'
+_cell_volume   284.80447858
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Au  Au0  1  0.73649900  0.24450900  0.90510700  1
+  Au  Au1  1  0.26350100  0.74450900  0.09489300  1
+  Br  Br2  1  0.54720600  0.25880400  0.32630700  1
+  Br  Br3  1  0.45279400  0.75880400  0.67369300  1
+  F  F4  1  0.19552900  0.59151900  0.58133400  1
+  F  F5  1  0.80447100  0.09151900  0.41866600  1
+  F  F6  1  0.28944600  0.02423000  0.62271300  1
+  F  F7  1  0.71055400  0.52423000  0.37728700  1
+  F  F8  1  0.17775000  0.55060700  0.91772700  1
+  F  F9  1  0.82225000  0.05060700  0.08227300  1
+  F  F10  1  0.28544400  0.00958300  0.96797500  1
+  F  F11  1  0.71455600  0.50958300  0.03202500  1
+  F  F12  1  0.34521600  0.93896400  0.28295900  1
+  F  F13  1  0.65478400  0.43896400  0.71704100  1
+  F  F14  1  0.23850100  0.47178100  0.22863500  1
+  F  F15  1  0.76149900  0.97178100  0.77136500  1

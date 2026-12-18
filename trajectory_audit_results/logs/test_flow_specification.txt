@@ -1,0 +1,15 @@
+test_audit_partition_selection (test_flow_specification.SpecificationTests.test_audit_partition_selection) ... ok
+test_audit_smoke_and_no_parameter_update (test_flow_specification.SpecificationTests.test_audit_smoke_and_no_parameter_update) ... ok
+test_covariance_and_conditional_derivative (test_flow_specification.SpecificationTests.test_covariance_and_conditional_derivative) ... ok
+test_instantaneous_euler_partition (test_flow_specification.SpecificationTests.test_instantaneous_euler_partition) ... ok
+test_legacy_euler_exact (test_flow_specification.SpecificationTests.test_legacy_euler_exact) ... ok
+test_metric_basis_and_lattice (test_flow_specification.SpecificationTests.test_metric_basis_and_lattice) ... ok
+test_nonlinear_attribution_initial_and_projection (test_flow_specification.SpecificationTests.test_nonlinear_attribution_initial_and_projection) ... ok
+test_oracle_contraction_and_solver_order (test_flow_specification.SpecificationTests.test_oracle_contraction_and_solver_order) ... ok
+test_representation_translation_permutation_rotation (test_flow_specification.SpecificationTests.test_representation_translation_permutation_rotation) ... ok
+test_velocity_decomposition (test_flow_specification.SpecificationTests.test_velocity_decomposition) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.207s
+
+OK

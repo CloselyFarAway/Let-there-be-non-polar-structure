@@ -1,0 +1,7 @@
+{
+  "SG_number": "186",
+  "BCS": "186\n7.50992397 7.50992397 5.80729433 90.00000000 90.00000000 120.00000000\n5\nNa\t1\t6c\t0.142316\t0.857684\t0.967157\nNa\t1\t6c\t0.142316\t0.857684\t0.967157\nZn\t2\t2b\t0.333333\t0.666667\t0.244138\nO\t3\t6c\t0.188323\t0.376646\t0.357068\nO\t4\t2b\t0.333333\t0.666667\t0.904979",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   7.50992397 \n_cell_length_b                   7.50992397 \n_cell_length_c                   5.80729433 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'P6_3mc' \n_symmetry_Int_Tables_number      186 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    '-x,-y,z+1/2'\n5    'y,-x+y,z+1/2'\n6    'x-y,x,z+1/2'\n7    '-y,-x,z'\n8    '-x+y,y,z'\n9    'x,x-y,z'\n10   'y,x,z+1/2'\n11   'x-y,-y,z+1/2'\n12   '-x,-x+y,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nNa1   Na 6 c    0.14232  0.85768  0.96716\nNa1   Na 6 c    0.14232  0.85768  0.96716\nZn2   Zn 2 b    0.33333  0.66667  0.24414\nO3     O 6 c    0.18832  0.37665  0.35707\nO4     O 2 b    0.33333  0.66667  0.90498\n",
+  "trmat": "a,b,c;0,0,0",
+  "SG_symbol": "P6_3mc"
+}

@@ -1,0 +1,87 @@
+test_duplicate_conflicts (test_audit_source_overlap.SourceOverlapTests.test_duplicate_conflicts) ... ok
+test_normalization (test_audit_source_overlap.SourceOverlapTests.test_normalization) ... ok
+test_overlap_policy (test_audit_source_overlap.SourceOverlapTests.test_overlap_policy) ... ok
+test_candidates (test_bcs.BCSTests.test_candidates) ... ok
+test_ideal (test_bcs.BCSTests.test_ideal) ... ok
+test_mysuper_payload (test_bcs.BCSTests.test_mysuper_payload) ... ok
+test_numeric_matrix_fields (test_bcs.BCSTests.test_numeric_matrix_fields) ... ok
+test_transform_free_origin (test_bcs.BCSTests.test_transform_free_origin) ... ok
+test_unknown_page (test_bcs.BCSTests.test_unknown_page) ... ok
+test_hexagonal_metric_and_orbit_counts (test_bcs_geometry.GeometryTests.test_hexagonal_metric_and_orbit_counts) ... ok
+test_overlap_is_not_repaired_by_deletion (test_bcs_geometry.GeometryTests.test_overlap_is_not_repaired_by_deletion) ... ok
+test_historical_alias_and_external_partition (test_data_index.IndexTests.test_historical_alias_and_external_partition) ... ok
+test_merged_parent_id_keeps_archive_match (test_data_index.IndexTests.test_merged_parent_id_keeps_archive_match) ... ok
+test_parent_aliases_and_row_specific_records (test_data_index.IndexTests.test_parent_aliases_and_row_specific_records) ... ok
+test_row_specific_alias_applies_to_that_row_only (test_data_index.IndexTests.test_row_specific_alias_applies_to_that_row_only) ... ok
+test_missing_structure_is_reported_not_written (test_data_index.StoreTests.test_missing_structure_is_reported_not_written) ... ok
+test_diagnostics (test_direction_flow.DirectionFlowTests.test_diagnostics) ... ok
+test_direction_loss (test_direction_flow.DirectionFlowTests.test_direction_loss) ... D:\workspace\Let-there-be-non-polar-structure\tests\test_direction_flow.py:24: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  self.assertAlmostEqual(float(loss),1.,places=6)
+ok
+test_rollout_matches_sample_and_backpropagates (test_direction_flow.DirectionFlowTests.test_rollout_matches_sample_and_backpropagates) ... ok
+test_zero_weights_preserve_baseline (test_direction_flow.DirectionFlowTests.test_zero_weights_preserve_baseline) ... ok
+test_audit_partition_selection (test_flow_specification.SpecificationTests.test_audit_partition_selection) ... ok
+test_audit_smoke_and_no_parameter_update (test_flow_specification.SpecificationTests.test_audit_smoke_and_no_parameter_update) ... ok
+test_covariance_and_conditional_derivative (test_flow_specification.SpecificationTests.test_covariance_and_conditional_derivative) ... ok
+test_instantaneous_euler_partition (test_flow_specification.SpecificationTests.test_instantaneous_euler_partition) ... ok
+test_legacy_euler_exact (test_flow_specification.SpecificationTests.test_legacy_euler_exact) ... ok
+test_metric_basis_and_lattice (test_flow_specification.SpecificationTests.test_metric_basis_and_lattice) ... ok
+test_nonlinear_attribution_initial_and_projection (test_flow_specification.SpecificationTests.test_nonlinear_attribution_initial_and_projection) ... ok
+test_oracle_contraction_and_solver_order (test_flow_specification.SpecificationTests.test_oracle_contraction_and_solver_order) ... ok
+test_representation_translation_permutation_rotation (test_flow_specification.SpecificationTests.test_representation_translation_permutation_rotation) ... ok
+test_velocity_decomposition (test_flow_specification.SpecificationTests.test_velocity_decomposition) ... ok
+test_diagnostics_do_not_change_baseline_loss (test_generation_selection.GenerationSelectionTests.test_diagnostics_do_not_change_baseline_loss) ... ok
+test_fixed_seeds_and_no_parameter_update (test_generation_selection.GenerationSelectionTests.test_fixed_seeds_and_no_parameter_update) ... ok
+test_guardrails_and_ties (test_generation_selection.GenerationSelectionTests.test_guardrails_and_ties) ... ok
+test_stationary_and_negligible_reference (test_generation_selection.GenerationSelectionTests.test_stationary_and_negligible_reference) ... ok
+test_original_order_and_dedup (test_prepare_trajectories.PrepareTrajectoriesTests.test_original_order_and_dedup) ... D:\venvs\data\Lib\site-packages\spglib\spg.py:438: DeprecationWarning: Set OLD_ERROR_HANDLING to false and catch the errors directly.
+  _set_no_error(_throw)
+wfid_test ready 
+ok
+test_exact_name_mapping_no_order_assumption (test_ricci_roles.RicciRoleTests.test_exact_name_mapping_no_order_assumption) ... ok
+test_metric_orientation (test_ricci_roles.RicciRoleTests.test_metric_orientation) ... ok
+test_verified_ricci_labels (test_ricci_roles.RicciRoleTests.test_verified_ricci_labels) ... ok
+test_expected_sg (test_smidt_audit.SmidtAuditTests.test_expected_sg) ... ok
+test_read_only_audit (test_smidt_audit.SmidtAuditTests.test_read_only_audit) ... test archive candidates: 1
+ok
+test_forward_backward (test_stage1.Stage1Tests.test_forward_backward) ... ok
+test_invariances (test_stage1.Stage1Tests.test_invariances) ... ok
+test_multihead_assignment (test_stage1.Stage1Tests.test_multihead_assignment) ... ok
+test_noise (test_stage1.Stage1Tests.test_noise) ... ok
+test_strain_cap (test_stage1.Stage1Tests.test_strain_cap) ... ok
+test_validation (test_stage1.Stage1Tests.test_validation) ... ok
+test_frame_and_derivative (test_stage1_flow.FlowTests.test_frame_and_derivative) ... ok
+test_noise_target_and_loss (test_stage1_flow.FlowTests.test_noise_target_and_loss) ... ok
+test_sample_constraints (test_stage1_flow.FlowTests.test_sample_constraints) ... ok
+test_distortion_matches_model_metric (test_stage1_pilot.PilotTests.test_distortion_matches_model_metric) ... ok
+test_eval_metrics_keep_failed_denominator (test_stage1_pilot.PilotTests.test_eval_metrics_keep_failed_denominator) ... ok
+test_source_join (test_stage1_pilot.PilotTests.test_source_join) ... ok
+test_split_no_formula_or_alias_leakage (test_stage1_pilot.PilotTests.test_split_no_formula_or_alias_leakage) ... ok
+test_average_gradient_one_update (test_trajectory_update.TrajectoryUpdateTests.test_average_gradient_one_update) ... ok
+test_sampling_and_legacy_rng (test_trajectory_update.TrajectoryUpdateTests.test_sampling_and_legacy_rng) ... ok
+test_split_and_distortion_boundaries (test_trajectory_update.TrajectoryUpdateTests.test_split_and_distortion_boundaries) ... ok
+test_target_consistency_at_all_knots (test_trajectory_update.TrajectoryUpdateTests.test_target_consistency_at_all_knots) ... ok
+
+----------------------------------------------------------------------
+Ran 57 tests in 3.245s
+
+OK
+{
+  "n_seed_rows": 1,
+  "n_polar_ids": 1,
+  "n_current_pairs": 1,
+  "n_rows_with_historical_alias": 1,
+  "n_rows_without_archive_candidates": 0,
+  "n_unique_structure_paths": 3,
+  "n_structure_load_errors": 0,
+  "row_level_symmetry_sweep": {
+    "0.01": {
+      "rows": 1,
+      "classifiable": 1,
+      "polarity_ok": 1,
+      "reported_sg_agreement": 1,
+      "reported_sg_evaluable": 1
+    }
+  }
+}

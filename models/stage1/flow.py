@@ -270,7 +270,9 @@ def rollout(model, z, polar, lattice, steps=64, noise_scale=0.25, floor=0.01,
     frames = []
     def record():
         if save_path:
-            frames.append(dict(frac=(polar+x).clone(), lattice=deform(lattice,e)))
+            # offset/strain are the exact (U, E) states; frac/lattice kept for existing readers.
+            frames.append(dict(frac=(polar+x).clone(), lattice=deform(lattice,e),
+                               offset=x.clone(), strain=e.clone()))
     record()
     def field(u,s,t):
         return model(z,polar,lattice,u,s,t,h)

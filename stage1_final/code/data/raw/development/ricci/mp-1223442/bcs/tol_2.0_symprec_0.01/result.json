@@ -1,0 +1,72 @@
+{
+  "config": {
+    "input_sha256": "0fa5cc6c1c9a402ab823795f2cf509ee711eca4218b64e85e7a5ff81ea0946d0",
+    "maxdelta": 2.0,
+    "symprec": 0.01,
+    "max_candidates": 30,
+    "search": "direct_minimal_supergroups",
+    "protocol_version": 3
+  },
+  "status": "completed",
+  "candidates": [
+    {
+      "case": "1",
+      "symbol": "P 4 m m",
+      "sg": 99,
+      "index": "2",
+      "ik": "2",
+      "transform": "a,b,2c ; 0,0,2t",
+      "lattice_valid": true,
+      "wyckoff_valid": true,
+      "checked": true,
+      "status": "over_tolerance",
+      "submitted_transform": "a b 2c ; 0 0 0",
+      "submitted_matrix_fields": {
+        "x1": "1",
+        "x2": "0",
+        "x3": "0",
+        "x4": "0",
+        "y1": "0",
+        "y2": "1",
+        "y3": "0",
+        "y4": "0",
+        "z1": "0",
+        "z2": "0",
+        "z3": "2",
+        "z4": "0"
+      }
+    },
+    {
+      "case": "9",
+      "symbol": "P 4 /m c c",
+      "sg": 124,
+      "index": "2",
+      "ik": "1",
+      "transform": "a,b,c ; 0,0,t",
+      "lattice_valid": true,
+      "wyckoff_valid": true,
+      "checked": true,
+      "status": "over_tolerance",
+      "submitted_transform": "a b c ; 0 0 0",
+      "submitted_matrix_fields": {
+        "x1": "1",
+        "x2": "0",
+        "x3": "0",
+        "x4": "0",
+        "y1": "0",
+        "y2": "1",
+        "y3": "0",
+        "y4": "0",
+        "z1": "0",
+        "z2": "0",
+        "z3": "1",
+        "z4": "0"
+      }
+    }
+  ],
+  "training_eligible": false,
+  "input_sg": 103,
+  "input_point_group": "4mm",
+  "low_symmetry_fixed_cell_only": false,
+  "truncated": false
+}

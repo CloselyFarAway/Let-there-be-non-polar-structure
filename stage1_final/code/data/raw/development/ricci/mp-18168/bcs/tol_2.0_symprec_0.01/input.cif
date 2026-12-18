@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_TlZnPO4
+_symmetry_space_group_name_H-M   P2_1
+_cell_length_a   8.71798923
+_cell_length_b   5.46880089
+_cell_length_c   8.81326175
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.71593146
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   4
+_chemical_formula_structural   TlZnPO4
+_chemical_formula_sum   'Tl4 Zn4 P4 O16'
+_cell_volume   420.15661337
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  2  0.00127111  0.99152002  0.18956383  1.0
+  Tl  Tl1  2  0.49480379  0.50840167  0.68386700  1.0
+  Zn  Zn2  2  0.17432255  0.00422597  0.59567030  1.0
+  Zn  Zn3  2  0.32782549  0.47568306  0.07371296  1.0
+  P  P4  2  0.19320453  0.50348377  0.40090967  1.0
+  P  P5  2  0.30532219  0.97807647  0.93078946  1.0
+  O  O6  2  0.03276901  0.48275248  0.32757797  1.0
+  O  O7  2  0.20557142  0.34839431  0.54630935  1.0
+  O  O8  2  0.21686944  0.76914084  0.00932723  1.0
+  O  O9  2  0.21802658  0.21908405  0.95855466  1.0
+  O  O10  2  0.22934026  0.77276545  0.43875367  1.0
+  O  O11  2  0.31316669  0.40990339  0.28786023  1.0
+  O  O12  2  0.31809017  0.92559726  0.76029269  1.0
+  O  O13  2  0.46553814  0.99897023  0.00399375  1.0

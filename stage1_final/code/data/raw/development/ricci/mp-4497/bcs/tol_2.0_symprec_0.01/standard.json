@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   8.88971450 \n_cell_length_b                   5.50411075 \n_cell_length_c                   4.85861452 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Cmc2_1' \n_symmetry_Int_Tables_number      36 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x,-y,z+1/2'\n4    '-x,y,z'\n5    'x+1/2,y+1/2,z'\n6    '-x+1/2,-y+1/2,z+1/2'\n7    'x+1/2,-y+1/2,z+1/2'\n8    '-x+1/2,y+1/2,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nSi1   Si 8 b    0.17713  0.15045  0.22930\nN1     N 8 b    0.21926  0.12362  0.88498\nO2     O 4 a    0.00000  0.20872  0.27871\n",
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "36",
+  "SG_symbol": "Cmc2_1",
+  "BCS": "36\n8.88971450 5.50411075 4.85861452 90.00000000 90.00000000 90.00000000\n3\nSi\t1\t8b\t0.177135\t0.150452\t0.229300\nN\t1\t8b\t0.219260\t0.123623\t0.884984\nO\t2\t4a\t0.000000\t0.208721\t0.278711"
+}

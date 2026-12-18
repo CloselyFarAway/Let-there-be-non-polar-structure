@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "paths_sha256_matches_split": true,
+    "manifest_sha256_matches_split": true,
+    "fixed_split_regenerates_split": true,
+    "endpoint_dmax_max_abs_diff_vs_audit": 2.220446049250313e-16,
+    "audit_partition_matches_split": true,
+    "mpid_equals_source_polar_id": true,
+    "groups_crossing_partitions": 0
+  },
+  "n_split_groups": 139
+}
+train total {'paths': 156, 'polar_ids': 140, 'compositions': 111, 'split_groups': 111}
+    low {'paths': 15, 'polar_ids': 15, 'compositions': 15, 'split_groups': 15}
+    medium {'paths': 44, 'polar_ids': 40, 'compositions': 35, 'split_groups': 35}
+    high {'paths': 97, 'polar_ids': 88, 'compositions': 70, 'split_groups': 70}
+validation total {'paths': 22, 'polar_ids': 19, 'compositions': 14, 'split_groups': 14}
+    low {'paths': 2, 'polar_ids': 2, 'compositions': 2, 'split_groups': 2}
+    medium {'paths': 8, 'polar_ids': 7, 'compositions': 4, 'split_groups': 4}
+    high {'paths': 12, 'polar_ids': 10, 'compositions': 9, 'split_groups': 9}
+test total {'paths': 22, 'polar_ids': 19, 'compositions': 14, 'split_groups': 14}
+    low {'paths': 2, 'polar_ids': 2, 'compositions': 2, 'split_groups': 2}
+    medium {'paths': 5, 'polar_ids': 5, 'compositions': 4, 'split_groups': 4}
+    high {'paths': 15, 'polar_ids': 12, 'compositions': 9, 'split_groups': 9}
+model_b_train(dmax_030) total {'paths': 59, 'polar_ids': 55, 'compositions': 50, 'split_groups': 50}
+    low {'paths': 15, 'polar_ids': 15, 'compositions': 15, 'split_groups': 15}
+    medium {'paths': 44, 'polar_ids': 40, 'compositions': 35, 'split_groups': 35}
+    high {'paths': 0, 'polar_ids': 0, 'compositions': 0, 'split_groups': 0}
+fixed_split strata (group min dmax): {"train": {"low": {"paths": 16, "groups": 15}, "medium": {"paths": 66, "groups": 35}, "high": {"paths": 74, "groups": 61}}, "validation": {"low": {"paths": 2, "groups": 2}, "medium": {"paths": 10, "groups": 4}, "high": {"paths": 10, "groups": 8}}, "test": {"low": {"paths": 2, "groups": 2}, "medium": {"paths": 7, "groups": 4}, "high": {"paths": 13, "groups": 8}}}

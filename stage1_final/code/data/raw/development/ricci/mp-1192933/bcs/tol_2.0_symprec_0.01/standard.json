@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "Pna2_1",
+  "SG_number": "33",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   9.12985200 \n_cell_length_b                   9.54457300 \n_cell_length_c                   5.49050900 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pna2_1' \n_symmetry_Int_Tables_number      33 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x+1/2,-y+1/2,z'\n4    '-x+1/2,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nCs1   Cs 4 a    0.00137  0.69607  0.99429\nAl1   Al 4 a    0.17758  0.90768  0.49909\nSi2   Si 4 a    0.19069  0.07891  0.99966\nO3     O 4 a    0.01322  0.09428  0.99896\nO4     O 4 a    0.23538  0.73354  0.52516\nO5     O 4 a    0.24718  0.98196  0.22878\nO6     O 4 a    0.24757  0.00447  0.74705\n",
+  "BCS": "33\n9.12985200 9.54457300 5.49050900 90.00000000 90.00000000 90.00000000\n7\nCs\t1\t4a\t0.001367\t0.696067\t0.994294\nAl\t1\t4a\t0.177581\t0.907676\t0.499089\nSi\t2\t4a\t0.190687\t0.078911\t0.999664\nO\t3\t4a\t0.013222\t0.094285\t0.998955\nO\t4\t4a\t0.235382\t0.733543\t0.525164\nO\t5\t4a\t0.247184\t0.981955\t0.228783\nO\t6\t4a\t0.247571\t0.004471\t0.747051"
+}

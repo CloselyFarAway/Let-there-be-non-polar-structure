@@ -1,0 +1,561 @@
+<!DOCTYPE html
+	PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+	 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US">
+<head>
+<title>Pseudosymmetry search in crystal structures</title>
+<link rev="made" href="mailto:cesar%40zylk.net" />
+<link rel="stylesheet" type="text/css" href="/html/css/bcs_style.css" />
+<script type="text/javascript">//<![CDATA[
+function selectall(){
+  t=document.forms[0].length;
+  for(i=1; i<t; i++) document.forms[0][i].checked=document.forms[0][0].checked;
+}
+    
+function checkAll(field){
+   for (i = 0; i < field.length; i++)
+      field[i].checked = true ;
+}
+
+function uncheckAll(field){
+    for (i = 0; i < field.length; i++)
+      field[i].checked = false ;
+}
+   
+function muestra() {
+   var elemento = document.getElementById("adicional");
+   elemento.style.display = "inline";
+
+   var enlace = document.getElementById("enlace");
+   enlace.style.display = "none";
+}
+
+function oculta() {
+   var elemento = document.getElementById("adicional");
+   elemento.style.display = "none";
+
+   var enlace = document.getElementById("enlace");
+   enlace.style.display = "inline";
+}
+
+
+//]]></script>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+</head>
+<body bgcolor="#ffffff">
+<table width="100%">
+  <tr>
+    <td bgcolor="#dddddd">
+      <small>
+        <a href="/">Bilbao Crystallographic Server</a> <img src="/html/gif/a.gif" alt="arrow"> Pseudosymmetry search
+      </small>
+    </td>
+    <td bgcolor="#dddddd">
+      <small> 
+        <a href="Help">Help</a> 
+      </small>
+   </td>
+  </tr>
+</table>
+<br>
+<div id="loading"><br><br><br><br><br><br><br><br><br><hr style="height:5px;color: #0080a3;background-color: #0080a3;"><h4><i>Calculations in progress... Please wait...</i></h4><img src="/html/gif/loading.gif"><br><br><hr style="height:5px;color: #0080a3;background-color: #0080a3;"></div><center><h3>Select minimal supergroups of space group <i>C</i><i>c</i> (9) </h3></center>
+The next step is to select the supergroups which the pseudosymmetry should be searched for. Each supergroup in the table can be selected by marking the corresponding checkbox.<br/><br/><center>
+</table></center><form name=form1 method="post" action="/cgi-bin/cryst/programs/pseudosym/nph-pseudosym" enctype="application/x-www-form-urlencoded"><small>Select/Unselect all:</small> <input type="checkbox" value="select_all" onclick="selectall();" /><br/><br/><input type=hidden name="SOURCE_TAG" value="1741518_S00E009_a_b_c_0_0_0_0dot0000">
+<input type=hidden name="FORK_TAG" value="1741518_S00E009_a_b_c_0_0_0_0dot0000">
+<table border=1 cellpadding=3 cellspacing=2>  <tr>
+    <th bgcolor=#dddddd>No. #</th>
+    <th bgcolor=#dddddd>Select</th>
+    <th bgcolor=#dddddd>HM Symb. </th>
+    <th bgcolor=#dddddd>IT Numb. </th>
+    <th bgcolor=#dddddd>Index</th>
+    <th bgcolor=#dddddd>Index i<sub>k</sub></th>
+    <th bgcolor=#dddddd>Transformation (P,p)</th>
+    <th bgcolor=#dddddd>Transformed Cell</th>
+    <th bgcolor=#dddddd>Wyckoff Positions Splitting Consideration</th>
+  </tr>
+<tr>
+   <td align=center> 1 </td>
+   <td align=center> <input type=checkbox name=cs value=1 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=007> <i>P</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=007&client=calcsup&way=up&what=gp> 007 </a></td>
+   <td align=center> 2 </td>
+   <td align=center> 2 </td>
+   <td><b>2a,2b,c</b> ; 2r,0,t</td>
+  <td align="center"><pre>6.4937 3.7400 15.1891 90.00 105.61 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA3fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwyLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwyLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=2 checked> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=008> <i>C</i><i>m</i> </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=008&client=calcsup&way=up&what=gp> 008 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8"><b>a,b,2c</b> ; r,0,2t</td>
+  <td bgcolor= "#a9a8a8" align="center"><pre>12.9874 7.4800 7.5946 90.00 105.61 90.00</pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDA4fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMi4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 3 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=3 checked> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=008> <i>C</i><i>m</i> </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=008&client=calcsup&way=up&what=gp> 008 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8"><b>a,b,a+2c</b> ; r+t,1/4,2t</td>
+  <td bgcolor= "#a9a8a8" align="center"><pre>12.9874 7.4800 11.2421 90.00 139.41 90.00</pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDA4fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwxLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjI1MDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMi4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 4 </td>
+   <td align=center> <input type=checkbox name=cs value=4 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 3 </td>
+   <td align=center> 3 </td>
+   <td><b>a,3b,c</b> ; r,0,t</td>
+  <td align="center"><pre>12.9874 2.4933 15.1891 90.00 105.61 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwzLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 5 </td>
+   <td align=center> <input type=checkbox name=cs value=5 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 3 </td>
+   <td align=center> 3 </td>
+   <td><b>a,b,3c</b> ; r,0,3t</td>
+  <td align="center"><pre>12.9874 7.4800 5.0630 90.00 105.61 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMy4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 6 </td>
+   <td align=center> <input type=checkbox name=cs value=6 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 3 </td>
+   <td align=center> 3 </td>
+   <td><b>3a,b,c</b> ; 3r,0,t</td>
+  <td align="center"><pre>4.3291 7.4800 15.1891 90.00 105.61 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwzLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 7 </td>
+   <td align=center> <input type=checkbox name=cs value=7 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 3 </td>
+   <td align=center> 3 </td>
+   <td><b>3a-2c,b,c</b> ; 3r,0,-2r+t</td>
+  <td align="center"><pre>9.8837 7.4800 15.1891 90.00 24.95 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwzLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8LTIuMDAwMDAwLDAuMDAw
+MDAwLDEuMDAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 8 </td>
+   <td align=center> <input type=checkbox name=cs value=8 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 3 </td>
+   <td align=center> 3 </td>
+   <td><b>a,b,2a+3c</b> ; r+2t,0,3t</td>
+  <td align="center"><pre>12.9874 7.4800 11.1441 90.00 154.05 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwyLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMy4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 9 </td>
+   <td align=center> <input type=checkbox name=cs value=9 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 5 </td>
+   <td align=center> 5 </td>
+   <td><b>a,5b,c</b> ; r,0,t</td>
+  <td align="center"><font color="#000097"><pre>12.9874 1.4960 15.1891 90.00 105.61 90.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCw1LjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 10 </td>
+   <td align=center> <input type=checkbox name=cs value=10 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 5 </td>
+   <td align=center> 5 </td>
+   <td><b>a,b,5c</b> ; r,0,5t</td>
+  <td align="center"><pre>12.9874 7.4800 3.0378 90.00 105.61 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsNS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 11 </td>
+   <td align=center> <input type=checkbox name=cs value=11 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 5 </td>
+   <td align=center> 5 </td>
+   <td><b>5a,b,c</b> ; 5r,0,t</td>
+  <td align="center"><pre>2.5975 7.4800 15.1891 90.00 105.61 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHw1LjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 12 </td>
+   <td align=center> <input type=checkbox name=cs value=12 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 5 </td>
+   <td align=center> 5 </td>
+   <td><b>a,b,2a+5c</b> ; r+2t,0,5t</td>
+  <td align="center"><pre>12.9874 7.4800 6.6865 90.00 154.05 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwyLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsNS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 13 </td>
+   <td align=center> <input type=checkbox name=cs value=13 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 5 </td>
+   <td align=center> 5 </td>
+   <td><b>5a-4c,b,c</b> ; 5r,0,-4r+t</td>
+  <td align="center"><pre>11.7224 7.4800 15.1891 90.00 12.32 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHw1LjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8LTQuMDAwMDAwLDAuMDAw
+MDAwLDEuMDAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 14 </td>
+   <td align=center> <input type=checkbox name=cs value=14 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 7 </td>
+   <td align=center> 7 </td>
+   <td><b>a,7b,c</b> ; r,0,t</td>
+  <td align="center"><font color="#000097"><pre>12.9874 1.0686 15.1891 90.00 105.61 90.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCw3LjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 15 </td>
+   <td align=center> <input type=checkbox name=cs value=15 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 7 </td>
+   <td align=center> 7 </td>
+   <td><b>a,b,7c</b> ; r,0,7t</td>
+  <td align="center"><pre>12.9874 7.4800 2.1699 90.00 105.61 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsNy4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 16 </td>
+   <td align=center> <input type=checkbox name=cs value=16 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 7 </td>
+   <td align=center> 7 </td>
+   <td><b>7a,b,c</b> ; 7r,0,t</td>
+  <td align="center"><font color="#000097"><pre>1.8553 7.4800 15.1891 90.00 105.61 90.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHw3LjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 17 </td>
+   <td align=center> <input type=checkbox name=cs value=17 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 7 </td>
+   <td align=center> 7 </td>
+   <td><b>7a-4c,b,c</b> ; 7r,0,-4r+t</td>
+  <td align="center"><pre>8.3732 7.4800 15.1891 90.00 12.32 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHw3LjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8LTQuMDAwMDAwLDAuMDAw
+MDAwLDEuMDAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 18 </td>
+   <td align=center> <input type=checkbox name=cs value=18 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 7 </td>
+   <td align=center> 7 </td>
+   <td><b>a,b,2a+7c</b> ; r+2t,0,7t</td>
+  <td align="center"><pre>12.9874 7.4800 4.7760 90.00 154.05 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwyLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsNy4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 19 </td>
+   <td align=center> <input type=checkbox name=cs value=19 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 7 </td>
+   <td align=center> 7 </td>
+   <td><b>7a-2c,b,c</b> ; 7r,0,-2r+t</td>
+  <td align="center"><pre>4.2359 7.4800 15.1891 90.00 24.95 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHw3LjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8LTIuMDAwMDAwLDAuMDAw
+MDAwLDEuMDAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 20 </td>
+   <td align=center> <input type=checkbox name=cs value=20 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 7 </td>
+   <td align=center> 7 </td>
+   <td><b>7a-6c,b,c</b> ; 7r,0,-6r+t</td>
+  <td align="center"><pre>12.6469 7.4800 15.1891 90.00 8.12 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHw3LjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8LTYuMDAwMDAwLDAuMDAw
+MDAwLDEuMDAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td align=center> 21 </td>
+   <td align=center> <input type=checkbox name=cs value=21 ""> </td>
+   <td align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=009> <i>C</i><i>c</i> </a></td>
+   <td align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=009&client=calcsup&way=up&what=gp> 009 </a></td>
+   <td align=center> 7 </td>
+   <td align=center> 7 </td>
+   <td><b>a,b,6a+7c</b> ; r+6t,0,7t</td>
+  <td align="center"><pre>12.9874 7.4800 11.9009 90.00 169.89 90.00</pre></td>
+  <td align=center>This transformation is <font color="red"><b>invalid</b></font> under Wyckoff Splitting criteria.<br><a href="../test_wyck_split.pl?data=MDA5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCw2LjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsNy4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 22 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=22 checked> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=015> <i>C</i>2<i>/c</i> </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=015&client=calcsup&way=up&what=gp> 015 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>a,b,c</b> ; r,0,t</td>
+  <td bgcolor= "#a9a8a8" align="center"><pre>12.9874 7.4800 15.1891 90.00 105.61 90.00</pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDE1fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 23 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=23 ""> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=036> <i>C</i><i>m</i><i>c</i>2<sub>1</sub> </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=036&client=calcsup&way=up&what=gp> 036 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>a,b,c</b> ; r,0,t</td>
+  <td bgcolor= "#a9a8a8" align="center"><font color="#000097"><pre>12.9874 7.4800 15.1891 90.00 105.61 90.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDM2fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 24 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=24 ""> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=037> <i>C</i><i>c</i><i>c</i>2 </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=037&client=calcsup&way=up&what=gp> 037 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>a,b,c</b> ; r,0,t</td>
+  <td bgcolor= "#a9a8a8" align="center"><font color="#000097"><pre>12.9874 7.4800 15.1891 90.00 105.61 90.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDM3fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8MC4wMDAwMDAsMC4wMDAw
+MDAsMS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 25 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=25 ""> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=040> <i>A</i><i>m</i><i>a</i>2 </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=040&client=calcsup&way=up&what=gp> 040 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>c,b,-a</b> ; -t,0,r</td>
+  <td bgcolor= "#a9a8a8" align="center"><font color="#000097"><pre>15.1891 7.4800 12.9874 90.00 74.39 90.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDQwfHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwwLjAwMDAwMCwwLjAwMDAwMCwtMS4wMDAw
+MDAsMHx8MC4wMDAwMDAsMS4wMDAwMDAsMC4wMDAwMDAsMC4wMDAwMDB8fDEuMDAwMDAwLDAuMDAw
+MDAwLDAuMDAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 26 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=26 ""> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=041> <i>A</i><i>e</i><i>a</i>2 </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=041&client=calcsup&way=up&what=gp> 041 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>c,b,-a</b> ; -t,1/4,r</td>
+  <td bgcolor= "#a9a8a8" align="center"><font color="#000097"><pre>15.1891 7.4800 12.9874 90.00 74.39 90.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDQxfHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwwLjAwMDAwMCwwLjAwMDAwMCwtMS4wMDAw
+MDAsMHx8MC4wMDAwMDAsMS4wMDAwMDAsMC4wMDAwMDAsMC4yNTAwMDB8fDEuMDAwMDAwLDAuMDAw
+MDAwLDAuMDAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 27 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=27 checked> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=043> <i>F</i><i>d</i><i>d</i>2 </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=043&client=calcsup&way=up&what=gp> 043 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>-c,b,1/2a+1/2c</b> ; 1/2t,1/8,-r+1/2t</td>
+  <td bgcolor= "#a9a8a8" align="center"><pre>29.6512 7.4800 12.9874 90.00 99.34 90.00</pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDQzfHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwwLjAwMDAwMCwwLjAwMDAwMCwwLjUwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjEyNTAwMHx8LTEuMDAwMDAwLDAuMDAw
+MDAwLDAuNTAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 28 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=28 checked> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=043> <i>F</i><i>d</i><i>d</i>2 </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=043&client=calcsup&way=up&what=gp> 043 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>-b,a,1/2b+1/2c</b> ; 1/8,-r+1/2t,1/2t</td>
+  <td bgcolor= "#a9a8a8" align="center"><pre>7.4800 12.9874 29.6512 99.34 90.00 90.00</pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDQzfHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAw
+MCwwLjEyNTAwMHx8LTEuMDAwMDAwLDAuMDAwMDAwLDAuNTAwMDAwLDB8fDAuMDAwMDAwLDAuMDAw
+MDAwLDAuNTAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 29 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=29 ""> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=045> <i>I</i><i>b</i><i>a</i>2 </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=045&client=calcsup&way=up&what=gp> 045 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>a-c,b,c</b> ; r,0,-r+t</td>
+  <td bgcolor= "#a9a8a8" align="center"><font color="#000097"><pre>17.1238 7.4800 15.1891 90.00 46.93 90.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDQ1fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAw
+MCwwfHwwLjAwMDAwMCwxLjAwMDAwMCwwLjAwMDAwMCwwLjAwMDAwMHx8LTEuMDAwMDAwLDAuMDAw
+MDAwLDEuMDAwMDAwLDA=
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 30 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=30 ""> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=046> <i>I</i><i>m</i><i>a</i>2 </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=046&client=calcsup&way=up&what=gp> 046 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 2 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>-a-c,b,a</b> ; -r+t,0,-r</td>
+  <td bgcolor= "#a9a8a8" align="center"><font color="#000097"><pre>15.1891 7.4800 17.1238 90.00 133.07 90.00<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MDQ2fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwtMS4wMDAwMDAsMC4wMDAwMDAsMS4wMDAw
+MDAsMHx8MC4wMDAwMDAsMS4wMDAwMDAsMC4wMDAwMDAsMC4wMDAwMDB8fC0xLjAwMDAwMCwwLjAw
+MDAwMCwwLjAwMDAwMCww
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 31 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=31 ""> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=158> <i>P</i>3<i>c</i>1 </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=158&client=calcsup&way=up&what=gp> 158 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 3 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>-a+b,-a-b,c</b> ; -r,r,t</td>
+  <td bgcolor= "#a9a8a8" align="center"><font color="#000097"><pre>7.4937 7.4937 15.1891 103.48 76.52 120.12<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MTU4fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwtMS4wMDAwMDAsLTEuMDAwMDAwLDAuMDAw
+MDAwLDB8fDEuMDAwMDAwLC0xLjAwMDAwMCwwLjAwMDAwMCwwfHwwLjAwMDAwMCwwLjAwMDAwMCwx
+LjAwMDAwMCww
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 32 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=32 ""> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=159> <i>P</i>31<i>c</i> </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=159&client=calcsup&way=up&what=gp> 159 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 3 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>-a-b,a-b,c</b> ; -r,-r,t</td>
+  <td bgcolor= "#a9a8a8" align="center"><font color="#000097"><pre>7.4937 7.4937 15.1891 76.52 76.52 59.88<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MTU5fHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwtMS4wMDAwMDAsMS4wMDAwMDAsMC4wMDAw
+MDAsMHx8LTEuMDAwMDAwLC0xLjAwMDAwMCwwLjAwMDAwMCwwfHwwLjAwMDAwMCwwLjAwMDAwMCwx
+LjAwMDAwMCww
+">Details..</a></td>
+</tr><tr>
+   <td bgcolor= "#a9a8a8" align=center> 33 </td>
+   <td bgcolor= "#a9a8a8" align=center> <input type=checkbox name=cs value=33 ""> </td>
+   <td bgcolor= "#a9a8a8" align=left><a href=/cgi-bin/cryst/programs/nph-getgen?gnum=161> <i>R</i>3<i>c</i> </a></td>
+   <td bgcolor= "#a9a8a8" align=center><a href=/cgi-bin/cryst/programs/nph-minsup?gnum=161&client=calcsup&way=up&what=gp> 161 </a></td>
+   <td bgcolor= "#a9a8a8" align=center> 3 </td>
+   <td bgcolor= "#a9a8a8" align=center> 1 </td>
+   <td bgcolor= "#a9a8a8"><b>-1/3a+1/3b-2/3c,-a-b,c</b> ; -1/3r,1/3r,-2/3r+t</td>
+  <td bgcolor= "#a9a8a8" align="center"><font color="#000097"><pre>21.5632 21.5632 15.1891 62.53 117.47 160.02<br></font><font color="#000097" style="font-size:small;font-family:Arial,Verdana,Sans-serif;">Lattice parameters don't comply<br>[Threshold: 0.5&Aring; for a,b,c ; 10&deg; for &alpha;,&beta;,&gamma; &amp; lengths must be &gt;2.0&Aring;]</font></pre></td>
+  <td bgcolor= "#a9a8a8" align=center>This transformation is <b><u>valid</u></b> under Wyckoff Splitting conditions.<br><a href="../test_wyck_split.pl?data=MTYxfHw5fHxUaTphO1NpOmE7Q3M6YTtTaTphO086YSxhO1NpOmE7TzphLGE7U2k6YTtPOmE7U2k6
+YTtPOmEsYTtTaTphO086YSxhLGEsYSxhLGEsYSxhfHwtMC4zMzMzMzMsLTEuMDAwMDAwLDAuMDAw
+MDAwLDB8fDAuMzMzMzMzLC0xLjAwMDAwMCwwLjAwMDAwMCwwfHwtMC42NjY2NjcsMC4wMDAwMDAs
+MS4wMDAwMDAsMA==
+">Details..</a></td>
+</tr></table>
+<br/>
+HINT: The initial structure is polar, which means that, in general, an origin shift will be necessary to minimize the displacements between the initial polar structure and the hypothetical idealized parent one. Please, insert a minimum grid for the optimization (in Angstroms)<br/><br/><b>Grid:</b> <input type=text name=polares value="0.4" size="3" maxlength="3"/><br/><br/><input type=hidden name=maxdelta value=2.0><input type=hidden name=formulae value=><input type=hidden name=id value=1741518><input type=hidden name=what value=pseudo><input type=hidden name=showtran value=1><input type=hidden name=minimal value=1><input type=submit value=Show><input type=hidden name=tr_history value=""><input type=hidden name=automate value=""></form></center>
+<br>
+<br>
+<table bgcolor="#dddddd" width="100%">
+  <tr>
+    <td align="left">
+      <small>
+       <a href="https://cryst.ehu.es">Bilbao Crystallographic Server</a><br>
+           https://cryst.ehu.es
+      </small>
+    </td>
+    <td align="right" rowspan="2"> 
+      <small>
+        For comments, please mail to<br>
+        <a href="mailto:administrador.bcs@ehu.eus">administrador.bcs@ehu.eus</a>
+      </small>
+    </td>
+  </tr>
+</table>
+<body onload='document.getElementById("loading").style.display="none";'>
+</body>
+</html>
