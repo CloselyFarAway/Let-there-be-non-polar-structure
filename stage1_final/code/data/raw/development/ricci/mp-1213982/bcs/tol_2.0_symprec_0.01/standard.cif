@@ -1,0 +1,36 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   7.12465837 
+_cell_length_b                   6.71082672 
+_cell_length_c                   13.00437895 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 92.39612796 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Pc' 
+_symmetry_Int_Tables_number      7 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    'x,-y,z+1/2'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Cd1   Cd 2 a    0.07649  0.24397  0.68280
+Ga1   Ga 2 a    0.22792  0.06537  0.92231
+Ga2   Ga 2 a    0.63524  0.42996  0.72398
+Cl3   Cl 2 a    0.12717  0.36826  0.87983
+Cl4   Cl 2 a    0.23622  0.07253  0.26638
+Cl5   Cl 2 a    0.37612  0.43506  0.62269
+Cl6   Cl 2 a    0.48608  0.06072  0.00906
+Cl7   Cl 2 a    0.60614  0.41606  0.36490
+Cl8   Cl 2 a    0.73470  0.11903  0.74231
+Cl9   Cl 2 a    0.86443  0.44204  0.13297
+Cl10  Cl 2 a    0.99690  0.08617  0.50057

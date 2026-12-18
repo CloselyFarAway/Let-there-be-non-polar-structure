@@ -1,0 +1,7 @@
+{
+  "BCS": "33\n8.79702194 9.29490004 5.38619167 90.00000000 90.00000000 90.00000000\n7\nRb\t1\t4a\t0.003899\t0.715318\t0.728635\nMg\t1\t4a\t0.182114\t0.084076\t0.747373\nP\t2\t4a\t0.206923\t0.919688\t0.246548\nO\t3\t4a\t0.033707\t0.916558\t0.238194\nO\t4\t4a\t0.231126\t0.448916\t0.484249\nO\t5\t4a\t0.234935\t0.275502\t0.845282\nO\t6\t4a\t0.239428\t0.539954\t0.921920",
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "33",
+  "SG_symbol": "Pna2_1",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   8.79702194 \n_cell_length_b                   9.29490004 \n_cell_length_c                   5.38619167 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pna2_1' \n_symmetry_Int_Tables_number      33 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x+1/2,-y+1/2,z'\n4    '-x+1/2,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nRb1   Rb 4 a    0.00390  0.71532  0.72864\nMg1   Mg 4 a    0.18211  0.08408  0.74737\nP2     P 4 a    0.20692  0.91969  0.24655\nO3     O 4 a    0.03371  0.91656  0.23819\nO4     O 4 a    0.23113  0.44892  0.48425\nO5     O 4 a    0.23494  0.27550  0.84528\nO6     O 4 a    0.23943  0.53995  0.92192\n"
+}

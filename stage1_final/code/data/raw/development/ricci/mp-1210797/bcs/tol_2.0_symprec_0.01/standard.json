@@ -1,0 +1,7 @@
+{
+  "BCS": "31\n6.28581039 5.46515962 4.97910294 90.00000000 90.00000000 90.00000000\n6\nLi\t1\t4b\t0.249080\t0.167510\t0.000637\nMg\t1\t2a\t0.000000\t0.333765\t0.500064\nGe\t2\t2a\t0.000000\t0.675330\t0.006821\nO\t3\t4b\t0.231721\t0.824955\t0.893711\nO\t4\t2a\t0.000000\t0.367071\t0.895552\nO\t5\t2a\t0.000000\t0.670643\t0.361367",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   6.28581039 \n_cell_length_b                   5.46515962 \n_cell_length_c                   4.97910294 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pmn2_1' \n_symmetry_Int_Tables_number      31 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x+1/2,-y,z+1/2'\n3    'x+1/2,-y,z+1/2'\n4    '-x,y,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nLi1   Li 4 b    0.24908  0.16751  0.00064\nMg1   Mg 2 a    0.00000  0.33376  0.50006\nGe2   Ge 2 a    0.00000  0.67533  0.00682\nO3     O 4 b    0.23172  0.82495  0.89371\nO4     O 2 a    0.00000  0.36707  0.89555\nO5     O 2 a    0.00000  0.67064  0.36137\n",
+  "SG_number": "31",
+  "SG_symbol": "Pmn2_1"
+}

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_RbMoIO6
+_symmetry_space_group_name_H-M   Pna2_1
+_cell_length_a   7.84686300
+_cell_length_b   10.46506200
+_cell_length_c   7.49920700
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   33
+_chemical_formula_structural   RbMoIO6
+_chemical_formula_sum   'Rb4 Mo4 I4 O24'
+_cell_volume   615.81918900
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z+1/2'
+  3  '-x+1/2, y+1/2, z+1/2'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  4  0.01847900  0.61844200  0.86298500  1.0
+  Mo  Mo1  4  0.00784800  0.97129400  0.09454500  1.0
+  I  I2  4  0.22144500  0.24091200  0.93088700  1.0
+  O  O3  4  0.06225400  0.01936500  0.83853900  1.0
+  O  O4  4  0.07187400  0.65712500  0.42227200  1.0
+  O  O5  4  0.13163300  0.15133400  0.53190900  1.0
+  O  O6  4  0.13708100  0.15949000  0.13363900  1.0
+  O  O7  4  0.20151900  0.89094000  0.13020300  1.0
+  O  O8  4  0.22117600  0.88980800  0.54761100  1.0

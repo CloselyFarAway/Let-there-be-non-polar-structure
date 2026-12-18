@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Al2CdCl8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.18181500
+_cell_length_b   7.10142300
+_cell_length_c   13.21430297
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   92.33310420
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al2CdCl8
+_chemical_formula_sum   'Al4 Cd2 Cl16'
+_cell_volume   673.38539802
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.02502400  0.92448800  0.24665100  1
+  Al  Al1  1  0.02502400  0.07551200  0.74665100  1
+  Al  Al2  1  0.44194900  0.43520700  0.54636400  1
+  Al  Al3  1  0.44194900  0.56479300  0.04636400  1
+  Cd  Cd4  1  0.58502900  0.74310200  0.28390400  1
+  Cd  Cd5  1  0.58502900  0.25689800  0.78390400  1
+  Cl  Cl6  1  0.05249800  0.92618900  0.61109200  1
+  Cl  Cl7  1  0.05249800  0.07381100  0.11109200  1
+  Cl  Cl8  1  0.93312300  0.63285700  0.22923700  1
+  Cl  Cl9  1  0.93312300  0.36714300  0.72923700  1
+  Cl  Cl10  1  0.28394900  0.92888300  0.34154900  1
+  Cl  Cl11  1  0.28394900  0.07111700  0.84154900  1
+  Cl  Cl12  1  0.43634800  0.43752600  0.19833800  1
+  Cl  Cl13  1  0.43634800  0.56247400  0.69833800  1
+  Cl  Cl14  1  0.79888200  0.04128500  0.33497300  1
+  Cl  Cl15  1  0.79888200  0.95871500  0.83497300  1
+  Cl  Cl16  1  0.53840900  0.15103600  0.58500100  1
+  Cl  Cl17  1  0.53840900  0.84896400  0.08500100  1
+  Cl  Cl18  1  0.18514800  0.43818200  0.46512500  1
+  Cl  Cl19  1  0.18514800  0.56181800  0.96512500  1
+  Cl  Cl20  1  0.65882700  0.58313700  0.46543500  1
+  Cl  Cl21  1  0.65882700  0.41686300  0.96543500  1

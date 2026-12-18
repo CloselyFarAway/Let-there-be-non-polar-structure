@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_CdHg4(AsI2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.29033007
+_cell_length_b   13.49183700
+_cell_length_c   8.40813007
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   118.85623615
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdHg4(AsI2)2
+_chemical_formula_sum   'Cd2 Hg8 As4 I8'
+_cell_volume   823.69008634
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.01454500  0.25000000  0.00671800  1
+  Cd  Cd1  1  0.98545500  0.75000000  0.99328200  1
+  Hg  Hg2  1  0.67370800  0.25000000  0.33424300  1
+  Hg  Hg3  1  0.32629200  0.75000000  0.66575700  1
+  Hg  Hg4  1  0.00000000  0.00000000  0.50000000  1
+  Hg  Hg5  1  0.00000000  0.50000000  0.50000000  1
+  Hg  Hg6  1  0.50000000  0.00000000  0.00000000  1
+  Hg  Hg7  1  0.50000000  0.50000000  0.00000000  1
+  Hg  Hg8  1  0.50000000  0.50000000  0.50000000  1
+  Hg  Hg9  1  0.50000000  0.00000000  0.50000000  1
+  As  As10  1  0.33228900  0.93976500  0.67024200  1
+  As  As11  1  0.66771100  0.43976500  0.32975800  1
+  As  As12  1  0.66771100  0.06023500  0.32975800  1
+  As  As13  1  0.33228900  0.56023500  0.67024200  1
+  I  I14  1  0.34597000  0.75000000  0.28030400  1
+  I  I15  1  0.65403000  0.25000000  0.71969600  1
+  I  I16  1  0.69774000  0.75000000  0.07844200  1
+  I  I17  1  0.30226000  0.25000000  0.92155800  1
+  I  I18  1  0.00000000  0.50000000  0.00000000  1
+  I  I19  1  0.00000000  0.00000000  0.00000000  1
+  I  I20  1  0.10182800  0.25000000  0.37311300  1
+  I  I21  1  0.89817200  0.75000000  0.62688700  1

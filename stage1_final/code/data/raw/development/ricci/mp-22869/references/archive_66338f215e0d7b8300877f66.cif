@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_ClO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.40410367
+_cell_length_b   5.40410367
+_cell_length_c   11.98922447
+_cell_angle_alpha   84.75918396
+_cell_angle_beta   95.24081604
+_cell_angle_gamma   62.48121060
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ClO3
+_chemical_formula_sum   'Cl4 O12'
+_cell_volume   305.66867515
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.71521500  0.15522500  0.59774800  1
+  Cl  Cl1  1  0.84477500  0.28478500  0.09774800  1
+  Cl  Cl2  1  0.28478500  0.84477500  0.40225200  1
+  Cl  Cl3  1  0.15522500  0.71521500  0.90225200  1
+  O  O4  1  0.98002500  0.88855500  0.63033500  1
+  O  O5  1  0.11144500  0.01997500  0.13033500  1
+  O  O6  1  0.73649500  0.40521400  0.62459300  1
+  O  O7  1  0.59478600  0.26350500  0.12459300  1
+  O  O8  1  0.14262500  0.46525500  0.87017000  1
+  O  O9  1  0.53474500  0.85737500  0.37017000  1
+  O  O10  1  0.40521400  0.73649500  0.87540700  1
+  O  O11  1  0.26350500  0.59478600  0.37540700  1
+  O  O12  1  0.01997500  0.11144500  0.36966500  1
+  O  O13  1  0.88855500  0.98002500  0.86966500  1
+  O  O14  1  0.85737500  0.53474500  0.12983000  1
+  O  O15  1  0.46525500  0.14262500  0.62983000  1

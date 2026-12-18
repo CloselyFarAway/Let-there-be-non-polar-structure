@@ -1,0 +1,7 @@
+{
+  "BCS": "4\n5.39747983 4.71663094 7.97540373 90.00000000 104.17648174 90.00000000\n7\nTe\t1\t2a\t0.256727\t0.507042\t0.011235\nTe\t1\t2a\t0.256727\t0.507042\t0.011235\nO\t2\t2a\t0.034673\t0.768758\t0.097869\nO\t3\t2a\t0.125393\t0.460800\t0.492377\nO\t4\t2a\t0.165058\t0.702699\t0.793515\nO\t5\t2a\t0.335373\t0.327136\t0.225683\nO\t6\t2a\t0.467902\t0.267101\t0.907418",
+  "SG_number": "4",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   5.39747983 \n_cell_length_b                   4.71663094 \n_cell_length_c                   7.97540373 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 104.17648174 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'P2_1' \n_symmetry_Int_Tables_number      4 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,y+1/2,-z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nTe1   Te 2 a    0.25673  0.50704  0.01124\nTe1   Te 2 a    0.25673  0.50704  0.01124\nO2     O 2 a    0.03467  0.76876  0.09787\nO3     O 2 a    0.12539  0.46080  0.49238\nO4     O 2 a    0.16506  0.70270  0.79351\nO5     O 2 a    0.33537  0.32714  0.22568\nO6     O 2 a    0.46790  0.26710  0.90742\n",
+  "SG_symbol": "P2_1"
+}

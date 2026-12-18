@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ca4YB3O10
+_symmetry_space_group_name_H-M   Cm
+_cell_length_a   8.13859000
+_cell_length_b   16.11514600
+_cell_length_c   3.56470286
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   101.21989638
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   8
+_chemical_formula_structural   Ca4YB3O10
+_chemical_formula_sum   'Ca8 Y2 B6 O20'
+_cell_volume   458.59151460
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  4  0.06084400  0.38733700  0.27747200  1.0
+  Ca  Ca1  4  0.43902750  0.68194350  0.94887200  1.0
+  Y  Y2  2  0.20110900  0.00000000  0.60543900  1.0
+  B  B3  4  0.25258750  0.19421550  0.52343600  1.0
+  B  B4  2  0.32852400  0.50000000  0.90471000  1.0
+  O  O5  4  0.11589750  0.14213650  0.52604400  1.0
+  O  O6  4  0.23429450  0.26896950  0.32900000  1.0
+  O  O7  4  0.24179650  0.42547250  0.85687900  1.0
+  O  O8  4  0.41022000  0.17176000  0.72074800  1.0
+  O  O9  2  0.00256900  0.00000000  0.99962000  1.0
+  O  O10  2  0.37196300  0.00000000  0.18442900  1.0

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_KNaGeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.30357800
+_cell_length_b   11.09083800
+_cell_length_c   4.34607200
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNaGeO3
+_chemical_formula_sum   'K4 Na4 Ge4 O12'
+_cell_volume   352.04400282
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.88578600  0.73988600  0.75000000  1
+  K  K1  1  0.11421400  0.26011400  0.25000000  1
+  K  K2  1  0.38578600  0.76011400  0.75000000  1
+  K  K3  1  0.61421400  0.23988600  0.25000000  1
+  Na  Na4  1  0.88006000  0.41638000  0.75000000  1
+  Na  Na5  1  0.11994000  0.58362000  0.25000000  1
+  Na  Na6  1  0.38006000  0.08362000  0.75000000  1
+  Na  Na7  1  0.61994000  0.91638000  0.25000000  1
+  Ge  Ge8  1  0.37070400  0.44881000  0.75000000  1
+  Ge  Ge9  1  0.62929600  0.55119000  0.25000000  1
+  Ge  Ge10  1  0.87070400  0.05119000  0.75000000  1
+  Ge  Ge11  1  0.12929600  0.94881000  0.25000000  1
+  O  O12  1  0.91255000  0.03064200  0.25000000  1
+  O  O13  1  0.08745000  0.96935800  0.75000000  1
+  O  O14  1  0.41255000  0.46935800  0.25000000  1
+  O  O15  1  0.58745000  0.53064200  0.75000000  1
+  O  O16  1  0.16804700  0.53305700  0.75000000  1
+  O  O17  1  0.83195300  0.46694300  0.25000000  1
+  O  O18  1  0.66804700  0.96694300  0.75000000  1
+  O  O19  1  0.33195300  0.03305700  0.25000000  1
+  O  O20  1  0.86267300  0.20736100  0.75000000  1
+  O  O21  1  0.13732700  0.79263900  0.25000000  1
+  O  O22  1  0.36267300  0.29263900  0.75000000  1
+  O  O23  1  0.63732700  0.70736100  0.25000000  1

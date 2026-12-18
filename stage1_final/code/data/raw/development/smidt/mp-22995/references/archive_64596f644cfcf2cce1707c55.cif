@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Ag3SI
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.13161600
+_cell_length_b   7.13161632
+_cell_length_c   8.50492900
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.99999850
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag3SI
+_chemical_formula_sum   'Ag9 S3 I3'
+_cell_volume   374.60817593
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.00000000  0.42196600  0.99280000  1
+  Ag  Ag1  1  0.66666700  0.75529900  0.32613300  1
+  Ag  Ag2  1  0.57803400  0.57803400  0.99280000  1
+  Ag  Ag3  1  0.33333300  0.08863300  0.65946700  1
+  Ag  Ag4  1  0.24470100  0.91136700  0.32613300  1
+  Ag  Ag5  1  0.42196600  0.00000000  0.99280000  1
+  Ag  Ag6  1  0.91136700  0.24470100  0.65946700  1
+  Ag  Ag7  1  0.08863300  0.33333300  0.32613300  1
+  Ag  Ag8  1  0.75529900  0.66666700  0.65946700  1
+  S  S9  1  0.00000000  0.00000000  0.49280000  1
+  S  S10  1  0.66666700  0.33333300  0.82613300  1
+  S  S11  1  0.33333300  0.66666700  0.15946700  1
+  I  I12  1  0.00000000  0.00000000  0.99280000  1
+  I  I13  1  0.66666700  0.33333300  0.32613300  1
+  I  I14  1  0.33333300  0.66666700  0.65946700  1

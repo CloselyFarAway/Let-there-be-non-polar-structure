@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "Pna2_1",
+  "BCS": "33\n5.43008986 6.59235818 5.02186339 90.00000000 90.00000000 90.00000000\n4\nLi\t1\t4a\t0.083549\t0.621739\t0.992205\nV\t1\t4a\t0.074821\t0.125458\t0.003936\nN\t2\t4a\t0.054843\t0.100731\t0.359551\nN\t3\t4a\t0.103925\t0.653175\t0.414306",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   5.43008986 \n_cell_length_b                   6.59235818 \n_cell_length_c                   5.02186339 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pna2_1' \n_symmetry_Int_Tables_number      33 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x+1/2,-y+1/2,z'\n4    '-x+1/2,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nLi1   Li 4 a    0.08355  0.62174  0.99221\nV1     V 4 a    0.07482  0.12546  0.00394\nN2     N 4 a    0.05484  0.10073  0.35955\nN3     N 4 a    0.10393  0.65317  0.41431\n",
+  "SG_number": "33"
+}

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba3WO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.10911882
+_cell_length_b   6.66076152
+_cell_length_c   8.95548458
+_cell_angle_alpha   87.02951728
+_cell_angle_beta   89.87405166
+_cell_angle_gamma   89.64766854
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3WO6
+_chemical_formula_sum   'Ba6 W2 O12'
+_cell_volume   363.91389718
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.74826000  0.67988000  0.96736400  1
+  Ba  Ba1  1  0.25410800  0.28036700  0.49238900  1
+  Ba  Ba2  1  0.25174000  0.32012000  0.03263600  1
+  Ba  Ba3  1  0.74589200  0.71963300  0.50761100  1
+  Ba  Ba4  1  0.25159500  0.79384600  0.24511400  1
+  Ba  Ba5  1  0.74840500  0.20615400  0.75488600  1
+  W  W6  1  0.75407000  0.27893200  0.25981400  1
+  W  W7  1  0.24593000  0.72106800  0.74018600  1
+  O  O8  1  0.71037800  0.27014000  0.04206800  1
+  O  O9  1  0.97516200  0.87519000  0.74381500  1
+  O  O10  1  0.57492900  0.04656200  0.30284900  1
+  O  O11  1  0.50677700  0.54079900  0.73673900  1
+  O  O12  1  0.28962200  0.72986000  0.95793200  1
+  O  O13  1  0.20628900  0.67979900  0.52714800  1
+  O  O14  1  0.06262400  0.47564000  0.78497100  1
+  O  O15  1  0.79371100  0.32020100  0.47285200  1
+  O  O16  1  0.93737600  0.52436000  0.21502900  1
+  O  O17  1  0.42507100  0.95343800  0.69715100  1
+  O  O18  1  0.49322300  0.45920100  0.26326100  1
+  O  O19  1  0.02483800  0.12481000  0.25618500  1

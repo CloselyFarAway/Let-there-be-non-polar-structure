@@ -1,0 +1,38 @@
+#!/bin/bash
+#PBS -N s1f_jobB_gen
+#PBS -l select=1:ncpus=6:mem=16gb
+#PBS -j oe
+# Job B generation after ALL 12 fits are frozen: each fold/model last.pt on its
+# own training paths (in_sample, GAN training source) and on its outer fold
+# (held_out, evaluation). N0, N1, N2; 64-step (U, E) history saved.
+#   index = 2*(fit-1) + 1 (in_sample) / + 2 (held_out); fit order as job_b_train.pbs
+# Submit only after job_b_train finished:  qsub -J 1-24 job_b_gen.pbs
+#   (or chained: qsub -W depend=afterok:<train array id> -J 1-24 job_b_gen.pbs)
+set -euo pipefail
+BASE=~/AI_TOMS/gnn_try/stage1_final
+cd $BASE/code
+source ~/venvs/ltb/bin/activate
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6
+I=${IDX:-$PBS_ARRAY_INDEX}
+[ "$I" -ge 1 ] && [ "$I" -le 24 ] || { echo "bad index $I"; exit 2; }
+FIT=$(( (I-1)/2 + 1 ))
+ROLES=(in_sample held_out); ROLE=${ROLES[$(( (I-1)%2 ))]}
+FOLD=fold_$(( (FIT-1)/4 + 1 ))
+MODELS=(A B C D); MODEL=${MODELS[$(( (FIT-1)%4 ))]}
+NAME=${FOLD}_${MODEL}
+CK=$BASE/runs/job_b/train/$NAME/last.pt
+# every fit must be complete before any held-out evaluation
+for f in $BASE/runs/job_b/train/fold_{1,2,3}_{A,B,C,D}; do
+  [ -s "$f/last.pt" ] && [ -s "$f/training_summary.json" ] || { echo "refusing: $f not finished"; exit 4; }
+done
+OUT=$BASE/runs/job_b/gen/${NAME}_${ROLE}
+LOG=$BASE/runs/job_b/gen/logs; mkdir -p $LOG
+[ -e "$OUT" ] && { echo "refusing: $OUT exists"; exit 3; }
+/usr/bin/time -v -o $LOG/${NAME}_${ROLE}.time python -m models.stage1.generation_audit --population fold \
+  --paths data/generated/stage1/smidt_full/trajectories.json \
+  --path-table trajectory_audit_results/path_table.csv \
+  --fold-manifest trajectory_audit_results/grouped_3fold/grouped_3fold_splits.json \
+  --fold $FOLD --fold-model $MODEL --role $ROLE \
+  --checkpoint $CK --label ${NAME}_${ROLE} --conditions N0,N1,N2 \
+  --candidates 10 --steps 64 --seed 42 --cap-factor 5.0 --strain-limit 0.3 --save-history \
+  --threads 6 --out $OUT > $LOG/${NAME}_${ROLE}.log 2>&1

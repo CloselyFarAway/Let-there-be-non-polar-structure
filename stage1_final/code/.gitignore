@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+checkpoints/
+outputs/
+lightning_logs/
+wandb/
+*.ckpt
+.ipynb_checkpoints/
+
+# Credentials (never commit)
+/.BCSconfig.json
+**/.BCSconfig.json
+*.key
+
+# Keep literature-source structures and curated source index versioned.
+# New generated datasets belong under data/generated/ (ignored by default).
+/data/*
+!/data/raw/
+!/data/seed_index/
+!/data/bcs_reconstructed/
+
+# Preserve raw BCS candidate responses; ignore reproducible bulk derivatives.
+/data/raw/**/isodistort/
+/data/raw/**/aligned/
+/data/raw/**/modes/
+/data/raw/**/trajectories/
+/data/raw/**/augmentation/
+/data/raw/**/augmented/
+/data/raw/**/processed/
+/data/raw/**/generated/
+/data/raw/**/predictions/
+/data/raw/**/splits/
+
+# Immutable upstream source cache (download locally)
+data/source_archives/
+*.zip

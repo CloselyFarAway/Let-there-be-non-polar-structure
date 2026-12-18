@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Zn2MoSeO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.23752116
+_cell_length_b   8.48015100
+_cell_length_c   7.25468844
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   98.50451282
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn2MoSeO7
+_chemical_formula_sum   'Zn4 Mo2 Se2 O14'
+_cell_volume   318.67374659
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.93686200  0.50441000  0.49102900  1
+  Zn  Zn1  1  0.06313800  0.00441000  0.50897100  1
+  Zn  Zn2  1  0.53472600  0.68397900  0.77371700  1
+  Zn  Zn3  1  0.46527400  0.18397900  0.22628300  1
+  Mo  Mo4  1  0.07465200  0.51624000  0.01491400  1
+  Mo  Mo5  1  0.92534800  0.01624000  0.98508600  1
+  Se  Se6  1  0.54201600  0.80669900  0.38167700  1
+  Se  Se7  1  0.45798400  0.30669900  0.61832300  1
+  O  O8  1  0.70506700  0.98654900  0.37639500  1
+  O  O9  1  0.29493300  0.48654900  0.62360500  1
+  O  O10  1  0.76392200  0.70889600  0.54601000  1
+  O  O11  1  0.23607800  0.20889600  0.45399000  1
+  O  O12  1  0.80330700  0.49828700  0.83155400  1
+  O  O13  1  0.19669300  0.99828700  0.16844600  1
+  O  O14  1  0.33694900  0.83992800  0.54848200  1
+  O  O15  1  0.66305100  0.33992800  0.45151800  1
+  O  O16  1  0.28106200  0.66814500  0.95507100  1
+  O  O17  1  0.71893800  0.16814500  0.04492900  1
+  O  O18  1  0.24871500  0.33771900  0.04586500  1
+  O  O19  1  0.75128500  0.83771900  0.95413500  1
+  O  O20  1  0.97426300  0.56569600  0.23049600  1
+  O  O21  1  0.02573700  0.06569600  0.76950400  1

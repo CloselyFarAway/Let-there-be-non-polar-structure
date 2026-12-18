@@ -1,0 +1,134 @@
+{
+ "passed": true,
+ "runs": 8,
+ "problems": 0,
+ "crn": {
+  "path_candidates": 90,
+  "all_identical_across_runs_and_conditions": true
+ },
+ "comparisons": [
+  {
+   "initial_noise": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "offset": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "strain": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "frac": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "lattice": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "history_offset": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "history_strain": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "csv:finite": 0.0,
+   "csv:initial_centered_rms": 0.0,
+   "csv:rmsd": 0.0,
+   "csv:strain_error": 0.0,
+   "csv:cosine": 0.0,
+   "csv:projection": 0.0,
+   "csv:transverse": 0.0,
+   "csv:predicted_rms": 0.0,
+   "csv:geometry_valid": 0.0,
+   "csv:valid_nonpolar_0p01": 0.0,
+   "csv:same_sg_as_reference_0p01": 0.0
+  },
+  {
+   "initial_noise": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "offset": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "strain": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "frac": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "lattice": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "history_offset": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "history_strain": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "csv:finite": 0.0,
+   "csv:initial_centered_rms": 0.0,
+   "csv:rmsd": 0.0,
+   "csv:strain_error": 0.0,
+   "csv:cosine": 0.0,
+   "csv:projection": 0.0,
+   "csv:transverse": 0.0,
+   "csv:predicted_rms": 0.0,
+   "csv:geometry_valid": 0.0,
+   "csv:valid_nonpolar_0p01": 0.0,
+   "csv:same_sg_as_reference_0p01": 0.0
+  },
+  {
+   "initial_noise": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "offset": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "strain": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "frac": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "lattice": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "history_offset": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "history_strain": {
+    "paths": 3,
+    "max_abs_diff": 0.0
+   },
+   "csv:finite": 0.0,
+   "csv:initial_centered_rms": 0.0,
+   "csv:rmsd": 0.0,
+   "csv:strain_error": 0.0,
+   "csv:cosine": 0.0,
+   "csv:projection": 0.0,
+   "csv:transverse": 0.0,
+   "csv:predicted_rms": 0.0,
+   "csv:geometry_valid": 0.0,
+   "csv:valid_nonpolar_0p01": 0.0,
+   "csv:same_sg_as_reference_0p01": 0.0
+  }
+ ]
+}

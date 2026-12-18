@@ -1,0 +1,105 @@
+{
+  "@module": "pymatgen.core.structure",
+  "@class": "Structure",
+  "charge": 0.0,
+  "lattice": {
+    "matrix": [
+      [
+        3.749573,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.749573,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.022894
+      ]
+    ],
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "a": 3.749573,
+    "b": 3.749573,
+    "c": 3.022894,
+    "alpha": 90.0,
+    "beta": 90.0,
+    "gamma": 90.0,
+    "volume": 42.49976660812624
+  },
+  "properties": {},
+  "sites": [
+    {
+      "species": [
+        {
+          "element": "Ca",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "properties": {
+        "magmom": -0.0
+      },
+      "label": "Ca",
+      "xyz": [
+        0.0,
+        0.0,
+        1.511447
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "F",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "properties": {
+        "magmom": 0.0
+      },
+      "label": "F",
+      "xyz": [
+        0.0,
+        1.8747865,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "F",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "magmom": 0.0
+      },
+      "label": "F",
+      "xyz": [
+        1.8747865,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

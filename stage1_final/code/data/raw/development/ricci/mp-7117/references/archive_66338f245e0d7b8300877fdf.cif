@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiAlSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.91610000
+_cell_length_b   8.36040000
+_cell_length_c   6.61600000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiAlSe2
+_chemical_formula_sum   'Li4 Al4 Se8'
+_cell_volume   382.54613390
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.58790000  0.87840000  0.25000000  1
+  Li  Li1  1  0.41210000  0.12160000  0.75000000  1
+  Li  Li2  1  0.08790000  0.62160000  0.25000000  1
+  Li  Li3  1  0.91210000  0.37840000  0.75000000  1
+  Al  Al4  1  0.57310000  0.37400000  0.25000000  1
+  Al  Al5  1  0.42690000  0.62600000  0.75000000  1
+  Al  Al6  1  0.07310000  0.12600000  0.25000000  1
+  Al  Al7  1  0.92690000  0.87400000  0.75000000  1
+  Se  Se8  1  0.90590000  0.36350000  0.25000000  1
+  Se  Se9  1  0.09410000  0.63650000  0.75000000  1
+  Se  Se10  1  0.40590000  0.13650000  0.25000000  1
+  Se  Se11  1  0.59410000  0.86350000  0.75000000  1
+  Se  Se12  1  0.56340000  0.38340000  0.75000000  1
+  Se  Se13  1  0.43660000  0.61660000  0.25000000  1
+  Se  Se14  1  0.06340000  0.11660000  0.75000000  1
+  Se  Se15  1  0.93660000  0.88340000  0.25000000  1

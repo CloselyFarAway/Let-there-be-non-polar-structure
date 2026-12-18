@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_K2GeF6
+_symmetry_space_group_name_H-M   P6_3mc
+_cell_length_a   5.68504609
+_cell_length_b   5.68504609
+_cell_length_c   9.22683612
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   186
+_chemical_formula_structural   K2GeF6
+_chemical_formula_sum   'K4 Ge2 F12'
+_cell_volume   258.25659379
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x-y, x, z+1/2'
+  3  '-y, x-y, z'
+  4  '-x, -y, z+1/2'
+  5  '-x+y, -x, z'
+  6  'y, -x+y, z+1/2'
+  7  'y, x, z+1/2'
+  8  'x, x-y, z'
+  9  'x-y, -y, z+1/2'
+  10  '-y, -x, z'
+  11  '-x, -x+y, z+1/2'
+  12  '-x+y, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  2  0.00000000  0.00000000  0.09728676  1.0
+  K  K1  2  0.33333333  0.66666667  0.87340089  1.0
+  Ge  Ge2  2  0.33333333  0.66666667  0.25737260  1.0
+  F  F3  6  0.03538266  0.51769133  0.14187744  1.0
+  F  F4  6  0.18022346  0.36044692  0.36543681  1.0

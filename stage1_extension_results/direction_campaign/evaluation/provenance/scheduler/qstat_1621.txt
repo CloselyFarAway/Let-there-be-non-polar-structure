@@ -1,0 +1,3074 @@
+Job Id: 1621[].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    job_state = F
+    queue = workq
+    server = delta
+    Checkpoint = u
+    ctime = Sun Dec 13 12:08:24 2026
+    depend = beforeok:1622.delta@delta
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.^array_index^
+    Hold_Types = n
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.^array_index^
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:23:57 2026
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job Array Began at Sun Dec 13 at 12:09 and finished
+    etime = Sun Dec 13 12:09:03 2026
+    Stageout_status = 1
+    Exit_status = 0
+    Submit_arguments = -W depend=afterok:1620.delta -J 1-54 gen.pbs
+    array = True
+    array_state_count = Queued:0 Running:0 Exiting:0 Expired:0
+    array_indices_submitted = 1-54
+    array_indices_remaining = -
+    history_timestamp = 1797132237
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[1].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 348
+    resources_used.cput = 00:01:54
+    resources_used.mem = 488936kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2345760kb
+    resources_used.walltime = 00:00:25
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.1
+    exec_host = node01/1*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.1
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:30 2026
+    session_id = 88939
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 1
+    history_timestamp = 1797131370
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[2].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 347
+    resources_used.cput = 00:01:48
+    resources_used.mem = 467084kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2332060kb
+    resources_used.walltime = 00:00:24
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.2
+    exec_host = node01/2*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.2
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:28 2026
+    session_id = 88940
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 2
+    history_timestamp = 1797131368
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[3].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 345
+    resources_used.cput = 00:01:28
+    resources_used.mem = 423532kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2282428kb
+    resources_used.walltime = 00:00:20
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.3
+    exec_host = node01/3*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.3
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:24 2026
+    session_id = 88941
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 3
+    history_timestamp = 1797131364
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[4].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 367
+    resources_used.cput = 00:03:28
+    resources_used.mem = 653920kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2523832kb
+    resources_used.walltime = 00:00:41
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.4
+    exec_host = node01/4*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.4
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:45 2026
+    session_id = 88990
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 4
+    history_timestamp = 1797131385
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[5].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 354
+    resources_used.cput = 00:03:01
+    resources_used.mem = 673608kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2522356kb
+    resources_used.walltime = 00:00:37
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.5
+    exec_host = node01/5*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.5
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:40 2026
+    session_id = 88991
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 5
+    history_timestamp = 1797131380
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[6].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 365
+    resources_used.cput = 00:03:01
+    resources_used.mem = 656872kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2508716kb
+    resources_used.walltime = 00:00:37
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.6
+    exec_host = node01/0*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.6
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:41 2026
+    session_id = 88992
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 6
+    history_timestamp = 1797131381
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[7].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 345
+    resources_used.cput = 00:01:24
+    resources_used.mem = 413828kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2269868kb
+    resources_used.walltime = 00:00:20
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.7
+    exec_host = node01/6*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.7
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:24 2026
+    session_id = 88993
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 7
+    history_timestamp = 1797131364
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[8].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 344
+    resources_used.cput = 00:01:15
+    resources_used.mem = 373480kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2234304kb
+    resources_used.walltime = 00:00:18
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.8
+    exec_host = node01/7*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.8
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:23 2026
+    session_id = 88994
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 8
+    history_timestamp = 1797131363
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[9].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 355
+    resources_used.cput = 00:01:26
+    resources_used.mem = 466012kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2324312kb
+    resources_used.walltime = 00:00:20
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.9
+    exec_host = node01/8*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.9
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:24 2026
+    session_id = 88995
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 9
+    history_timestamp = 1797131364
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[10].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 347
+    resources_used.cput = 00:01:48
+    resources_used.mem = 428296kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2285228kb
+    resources_used.walltime = 00:00:24
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.10
+    exec_host = node01/9*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.10
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:28 2026
+    session_id = 88996
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 10
+    history_timestamp = 1797131368
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[11].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 345
+    resources_used.cput = 00:01:39
+    resources_used.mem = 467940kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2324860kb
+    resources_used.walltime = 00:00:23
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.11
+    exec_host = node01/10*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.11
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:26 2026
+    session_id = 88998
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 11
+    history_timestamp = 1797131367
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[12].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 345
+    resources_used.cput = 00:01:38
+    resources_used.mem = 441712kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2299944kb
+    resources_used.walltime = 00:00:22
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.12
+    exec_host = node01/11*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.12
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:26 2026
+    session_id = 89004
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 12
+    history_timestamp = 1797131366
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[13].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 364
+    resources_used.cput = 00:03:15
+    resources_used.mem = 657476kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2513604kb
+    resources_used.walltime = 00:00:39
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.13
+    exec_host = node01/12*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.13
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:43 2026
+    session_id = 89008
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 13
+    history_timestamp = 1797131383
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[14].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 365
+    resources_used.cput = 00:03:15
+    resources_used.mem = 668236kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2522732kb
+    resources_used.walltime = 00:00:39
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.14
+    exec_host = node01/13*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.14
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:43 2026
+    session_id = 89012
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 14
+    history_timestamp = 1797131383
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[15].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 357
+    resources_used.cput = 00:03:19
+    resources_used.mem = 651800kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2508488kb
+    resources_used.walltime = 00:00:40
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.15
+    exec_host = node01/14*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.15
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:44 2026
+    session_id = 89029
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 15
+    history_timestamp = 1797131384
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[16].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 345
+    resources_used.cput = 00:01:29
+    resources_used.mem = 389880kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2253296kb
+    resources_used.walltime = 00:00:20
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.16
+    exec_host = node01/15*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.16
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:03 2026
+    obittime = Sun Dec 13 12:09:24 2026
+    session_id = 89037
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 16
+    history_timestamp = 1797131364
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[17].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 116
+    resources_used.cput = 00:01:23
+    resources_used.mem = 376696kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2238296kb
+    resources_used.walltime = 00:00:20
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.17
+    exec_host = node01/7*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.17
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:23 2026
+    obittime = Sun Dec 13 12:09:43 2026
+    session_id = 89920
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 17
+    history_timestamp = 1797131383
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[18].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 212
+    resources_used.cput = 00:01:30
+    resources_used.mem = 448744kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2311064kb
+    resources_used.walltime = 00:00:20
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.18
+    exec_host = node01/6*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.18
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:24 2026
+    obittime = Sun Dec 13 12:09:44 2026
+    session_id = 89971
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 18
+    history_timestamp = 1797131384
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[19].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 440
+    resources_used.cput = 00:31:57
+    resources_used.mem = 1179516kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 3034476kb
+    resources_used.walltime = 00:05:41
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.19
+    exec_host = node01/8*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.19
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:24 2026
+    obittime = Sun Dec 13 12:15:05 2026
+    session_id = 89999
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 19
+    history_timestamp = 1797131705
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[20].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 427
+    resources_used.cput = 00:29:51
+    resources_used.mem = 867100kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2722780kb
+    resources_used.walltime = 00:05:19
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.20
+    exec_host = node01/3*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.20
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:24 2026
+    obittime = Sun Dec 13 12:14:45 2026
+    session_id = 90059
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 20
+    history_timestamp = 1797131685
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[21].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 402
+    resources_used.cput = 00:32:34
+    resources_used.mem = 743808kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2600716kb
+    resources_used.walltime = 00:05:50
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.21
+    exec_host = node01/15*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.21
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:24 2026
+    obittime = Sun Dec 13 12:15:14 2026
+    session_id = 90087
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 21
+    history_timestamp = 1797131714
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[22].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 511
+    resources_used.cput = 01:00:29
+    resources_used.mem = 1035420kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2925472kb
+    resources_used.walltime = 00:10:33
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.22
+    exec_host = node01/11*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.22
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:27 2026
+    obittime = Sun Dec 13 12:20:01 2026
+    session_id = 90214
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 22
+    history_timestamp = 1797132001
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[23].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 486
+    resources_used.cput = 00:54:47
+    resources_used.mem = 698096kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2551172kb
+    resources_used.walltime = 00:09:42
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.23
+    exec_host = node01/10*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.23
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:27 2026
+    obittime = Sun Dec 13 12:19:10 2026
+    session_id = 90218
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 23
+    history_timestamp = 1797131950
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[24].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 484
+    resources_used.cput = 00:50:59
+    resources_used.mem = 837200kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2692508kb
+    resources_used.walltime = 00:08:56
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.24
+    exec_host = node01/2*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.24
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:28 2026
+    obittime = Sun Dec 13 12:18:25 2026
+    session_id = 90346
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 24
+    history_timestamp = 1797131905
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[25].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 368
+    resources_used.cput = 00:23:54
+    resources_used.mem = 724064kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2579292kb
+    resources_used.walltime = 00:04:18
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.25
+    exec_host = node01/9*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.25
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:28 2026
+    obittime = Sun Dec 13 12:13:48 2026
+    session_id = 90374
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 25
+    history_timestamp = 1797131628
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[26].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 480
+    resources_used.cput = 00:23:29
+    resources_used.mem = 743856kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2604584kb
+    resources_used.walltime = 00:04:15
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.26
+    exec_host = node01/1*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.26
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:30 2026
+    obittime = Sun Dec 13 12:13:46 2026
+    session_id = 90452
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 26
+    history_timestamp = 1797131626
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[27].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 339
+    resources_used.cput = 00:23:02
+    resources_used.mem = 800016kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2657640kb
+    resources_used.walltime = 00:04:12
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.27
+    exec_host = node01/5*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.27
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:40 2026
+    obittime = Sun Dec 13 12:13:53 2026
+    session_id = 90575
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 27
+    history_timestamp = 1797131633
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[28].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 379
+    resources_used.cput = 00:29:38
+    resources_used.mem = 707192kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2567448kb
+    resources_used.walltime = 00:05:23
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.28
+    exec_host = node01/0*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.28
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:41 2026
+    obittime = Sun Dec 13 12:15:04 2026
+    session_id = 90603
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 28
+    history_timestamp = 1797131704
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[29].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 385
+    resources_used.cput = 00:26:28
+    resources_used.mem = 744656kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2600320kb
+    resources_used.walltime = 00:04:44
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.29
+    exec_host = node01/13*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.29
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:43 2026
+    obittime = Sun Dec 13 12:14:28 2026
+    session_id = 90677
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 29
+    history_timestamp = 1797131668
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[30].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 397
+    resources_used.cput = 00:29:33
+    resources_used.mem = 1186976kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 3044384kb
+    resources_used.walltime = 00:05:21
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.30
+    exec_host = node01/12*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.30
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:43 2026
+    obittime = Sun Dec 13 12:15:04 2026
+    session_id = 90688
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 30
+    history_timestamp = 1797131704
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[31].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 504
+    resources_used.cput = 01:00:50
+    resources_used.mem = 726684kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2579908kb
+    resources_used.walltime = 00:10:36
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.31
+    exec_host = node01/7*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.31
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:43 2026
+    obittime = Sun Dec 13 12:20:19 2026
+    session_id = 90745
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 31
+    history_timestamp = 1797132019
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[32].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 505
+    resources_used.cput = 01:01:33
+    resources_used.mem = 805116kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2656900kb
+    resources_used.walltime = 00:10:45
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.32
+    exec_host = node01/14*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.32
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:44 2026
+    obittime = Sun Dec 13 12:20:30 2026
+    session_id = 90820
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 32
+    history_timestamp = 1797132030
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[33].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 502
+    resources_used.cput = 01:00:38
+    resources_used.mem = 989460kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2842188kb
+    resources_used.walltime = 00:10:32
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.33
+    exec_host = node01/6*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.33
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:44 2026
+    obittime = Sun Dec 13 12:20:17 2026
+    session_id = 90862
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 33
+    history_timestamp = 1797132017
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[34].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 468
+    resources_used.cput = 00:21:32
+    resources_used.mem = 453276kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2308024kb
+    resources_used.walltime = 00:03:56
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.34
+    exec_host = node01/4*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.34
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:09:45 2026
+    obittime = Sun Dec 13 12:13:42 2026
+    session_id = 90973
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:09 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 34
+    history_timestamp = 1797131622
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[35].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 366
+    resources_used.cput = 00:27:58
+    resources_used.mem = 476996kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2338264kb
+    resources_used.walltime = 00:05:04
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.35
+    exec_host = node01/4*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.35
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:13:42 2026
+    obittime = Sun Dec 13 12:18:48 2026
+    session_id = 91123
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:13 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 35
+    history_timestamp = 1797131928
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[36].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 370
+    resources_used.cput = 00:25:13
+    resources_used.mem = 496972kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2348224kb
+    resources_used.walltime = 00:04:32
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.36
+    exec_host = node01/1*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.36
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:13:46 2026
+    obittime = Sun Dec 13 12:18:19 2026
+    session_id = 91174
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:13 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 36
+    history_timestamp = 1797131899
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[37].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 128
+    resources_used.cput = 00:02:00
+    resources_used.mem = 436912kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2287664kb
+    resources_used.walltime = 00:00:27
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.37
+    exec_host = node01/9*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.37
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:13:48 2026
+    obittime = Sun Dec 13 12:14:16 2026
+    session_id = 91223
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:13 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 37
+    history_timestamp = 1797131656
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[38].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 304
+    resources_used.cput = 00:02:11
+    resources_used.mem = 463324kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2316220kb
+    resources_used.walltime = 00:00:30
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.38
+    exec_host = node01/5*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.38
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:13:53 2026
+    obittime = Sun Dec 13 12:14:25 2026
+    session_id = 91321
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:13 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 38
+    history_timestamp = 1797131665
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[39].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 235
+    resources_used.cput = 00:02:28
+    resources_used.mem = 425936kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2272860kb
+    resources_used.walltime = 00:00:32
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.39
+    exec_host = node01/9*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.39
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:14:16 2026
+    obittime = Sun Dec 13 12:14:50 2026
+    session_id = 91386
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:14 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 39
+    history_timestamp = 1797131690
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[40].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 96
+    resources_used.cput = 00:03:55
+    resources_used.mem = 656440kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2511148kb
+    resources_used.walltime = 00:00:47
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.40
+    exec_host = node01/5*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.40
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:14:25 2026
+    obittime = Sun Dec 13 12:15:13 2026
+    session_id = 91452
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:14 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 40
+    history_timestamp = 1797131713
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[41].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 360
+    resources_used.cput = 00:04:14
+    resources_used.mem = 659136kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2511436kb
+    resources_used.walltime = 00:00:51
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.41
+    exec_host = node01/13*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.41
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:14:28 2026
+    obittime = Sun Dec 13 12:15:21 2026
+    session_id = 91506
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:14 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 41
+    history_timestamp = 1797131721
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[42].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 98
+    resources_used.cput = 00:04:17
+    resources_used.mem = 665192kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2514556kb
+    resources_used.walltime = 00:00:52
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.42
+    exec_host = node01/3*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.42
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:14:45 2026
+    obittime = Sun Dec 13 12:15:39 2026
+    session_id = 91584
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:14 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 42
+    history_timestamp = 1797131739
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[43].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 345
+    resources_used.cput = 00:01:41
+    resources_used.mem = 383188kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2236600kb
+    resources_used.walltime = 00:00:24
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.43
+    exec_host = node01/9*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.43
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:14:50 2026
+    obittime = Sun Dec 13 12:15:14 2026
+    session_id = 91633
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:14 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 43
+    history_timestamp = 1797131714
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[44].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 247
+    resources_used.cput = 00:01:28
+    resources_used.mem = 409724kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2269844kb
+    resources_used.walltime = 00:00:21
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.44
+    exec_host = node01/0*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.44
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:15:04 2026
+    obittime = Sun Dec 13 12:15:26 2026
+    session_id = 91714
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:15 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 44
+    history_timestamp = 1797131726
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[45].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 245
+    resources_used.cput = 00:01:29
+    resources_used.mem = 461412kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2326004kb
+    resources_used.walltime = 00:00:21
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.45
+    exec_host = node01/12*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.45
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:15:04 2026
+    obittime = Sun Dec 13 12:15:26 2026
+    session_id = 91751
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:15 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 45
+    history_timestamp = 1797131726
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[46].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 441
+    resources_used.cput = 00:29:11
+    resources_used.mem = 798336kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2653456kb
+    resources_used.walltime = 00:05:22
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.46
+    exec_host = node01/8*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.46
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:15:05 2026
+    obittime = Sun Dec 13 12:20:28 2026
+    session_id = 91795
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:15 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 46
+    history_timestamp = 1797132028
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[47].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 392
+    resources_used.cput = 00:29:59
+    resources_used.mem = 1106888kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2966852kb
+    resources_used.walltime = 00:05:25
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.47
+    exec_host = node01/5*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.47
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:15:13 2026
+    obittime = Sun Dec 13 12:20:38 2026
+    session_id = 91909
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:15 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 47
+    history_timestamp = 1797132038
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[48].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 453
+    resources_used.cput = 00:28:54
+    resources_used.mem = 666624kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2519872kb
+    resources_used.walltime = 00:05:09
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.48
+    exec_host = node01/9*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.48
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:15:14 2026
+    obittime = Sun Dec 13 12:20:25 2026
+    session_id = 91960
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:15 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 48
+    history_timestamp = 1797132025
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[49].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 513
+    resources_used.cput = 00:49:46
+    resources_used.mem = 710128kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2564124kb
+    resources_used.walltime = 00:08:41
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.49
+    exec_host = node01/15*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.49
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:15:14 2026
+    obittime = Sun Dec 13 12:23:57 2026
+    session_id = 91988
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:15 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 49
+    history_timestamp = 1797132237
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[50].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 466
+    resources_used.cput = 00:44:40
+    resources_used.mem = 825792kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2676024kb
+    resources_used.walltime = 00:07:51
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.50
+    exec_host = node01/13*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.50
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:15:21 2026
+    obittime = Sun Dec 13 12:23:13 2026
+    session_id = 92104
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:15 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 50
+    history_timestamp = 1797132193
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[51].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 522
+    resources_used.cput = 00:46:56
+    resources_used.mem = 984048kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2836940kb
+    resources_used.walltime = 00:08:22
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.51
+    exec_host = node01/0*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.51
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:15:26 2026
+    obittime = Sun Dec 13 12:23:49 2026
+    session_id = 92171
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:15 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 51
+    history_timestamp = 1797132229
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[52].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 474
+    resources_used.cput = 00:23:49
+    resources_used.mem = 808304kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2657124kb
+    resources_used.walltime = 00:04:18
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.52
+    exec_host = node01/12*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.52
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:15:26 2026
+    obittime = Sun Dec 13 12:19:45 2026
+    session_id = 92192
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:15 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 52
+    history_timestamp = 1797131985
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[53].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 456
+    resources_used.cput = 00:25:50
+    resources_used.mem = 744784kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 2597252kb
+    resources_used.walltime = 00:04:39
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.53
+    exec_host = node01/3*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.53
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:15:39 2026
+    obittime = Sun Dec 13 12:20:19 2026
+    session_id = 92300
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:15 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 53
+    history_timestamp = 1797132019
+    project = _pbs_project_default
+    Submit_Host = delta
+
+Job Id: 1621[54].delta
+    Job_Name = s1x_gen
+    Job_Owner = jinhyeon@delta
+    resources_used.cpupercent = 310
+    resources_used.cput = 00:21:41
+    resources_used.mem = 1215212kb
+    resources_used.ncpus = 6
+    resources_used.vmem = 3068448kb
+    resources_used.walltime = 00:03:58
+    job_state = F
+    queue = workq
+    server = delta
+    ctime = Sun Dec 13 12:08:24 2026
+    Error_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1x
+	_gen.e1621.54
+    exec_host = node01/1*6
+    exec_vnode = (node01:ncpus=6:mem=8388608kb)
+    Join_Path = oe
+    Keep_Files = n
+    Mail_Points = a
+    mtime = Sun Dec 13 12:23:57 2026
+    Output_Path = delta:/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension/s1
+	x_gen.o1621.54
+    Priority = 0
+    qtime = Sun Dec 13 12:08:24 2026
+    Rerunable = True
+    Resource_List.mem = 8gb
+    Resource_List.ncpus = 6
+    Resource_List.nodect = 1
+    Resource_List.place = free
+    Resource_List.select = 1:ncpus=6:mem=8gb
+    stime = Sun Dec 13 12:18:19 2026
+    obittime = Sun Dec 13 12:22:18 2026
+    session_id = 92381
+    jobdir = /home/CMCL/jinhyeon
+    substate = 92
+    Variable_List = PBS_O_HOME=/home/CMCL/jinhyeon,PBS_O_LANG=en_US.UTF-8,
+	PBS_O_LOGNAME=jinhyeon,
+	PBS_O_PATH=/home/CMCL/jinhyeon/.local/bin:/home/CMCL/jinhyeon/bin:/hom
+	e/apps/vaspkit.1.5.1/bin:/usr/share/Modules/bin:/home/apps/anaconda/con
+	dabin:/home/apps/bader:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbi
+	n:/usr/pbs/bin,PBS_O_SHELL=/bin/bash,
+	PBS_O_WORKDIR=/home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_extension,
+	PBS_O_SYSTEM=Linux,PBS_O_QUEUE=workq,PBS_O_HOST=delta
+    comment = Job run at Sun Dec 13 at 12:18 on (node01:ncpus=6:mem=8388608kb) 
+	and finished
+    etime = Sun Dec 13 12:09:03 2026
+    run_count = 1
+    Stageout_status = 1
+    Exit_status = 0
+    array_id = 1621[].delta
+    array_index = 54
+    history_timestamp = 1797132138
+    project = _pbs_project_default
+    Submit_Host = delta
+

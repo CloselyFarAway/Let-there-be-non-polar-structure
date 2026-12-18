@@ -1,0 +1,7 @@
+{
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "102",
+  "SG_symbol": "P4_2nm",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   14.16469878 \n_cell_length_b                   14.16469878 \n_cell_length_c                   4.22042213 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'P4_2nm' \n_symmetry_Int_Tables_number      102 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z'\n3    '-y+1/2,x+1/2,z+1/2'\n4    'y+1/2,-x+1/2,z+1/2'\n5    'x+1/2,-y+1/2,z+1/2'\n6    '-x+1/2,y+1/2,z+1/2'\n7    '-y,-x,z'\n8    'y,x,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nCs1   Cs 4 c    0.17041  0.82959  0.71627\nHg1   Hg 8 d    0.07247  0.34678  0.72389\nHg2   Hg 4 c    0.09785  0.09785  0.31943\nS3     S 8 d    0.02275  0.69161  0.22305\nS4     S 4 c    0.18256  0.18256  0.71180\nS5     S 2 a    0.00000  0.00000  0.99842\n",
+  "BCS": "102\n14.16469878 14.16469878 4.22042213 90.00000000 90.00000000 90.00000000\n6\nCs\t1\t4c\t0.170410\t0.829590\t0.716267\nHg\t1\t8d\t0.072472\t0.346777\t0.723890\nHg\t2\t4c\t0.097850\t0.097850\t0.319429\nS\t3\t8d\t0.022745\t0.691605\t0.223047\nS\t4\t4c\t0.182563\t0.182563\t0.711800\nS\t5\t2a\t0.000000\t0.000000\t0.998419"
+}

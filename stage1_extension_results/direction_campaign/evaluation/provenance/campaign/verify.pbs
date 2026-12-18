@@ -1,0 +1,24 @@
+#!/bin/bash
+#PBS -N s1x_verify
+#PBS -l select=1:ncpus=6:mem=16gb
+#PBS -j oe
+# Draw verification (common random numbers, initial-noise reproduction) + C-2 seed 42 vs final Model D.
+# MODE=smoke -> runs/gen_smoke, MODE=full -> runs/gen.  Exit 1 if verification fails (blocks afterok jobs).
+set -euo pipefail
+BASE=~/AI_TOMS/gnn_try/stage1_extension
+OLD=~/AI_TOMS/gnn_try/stage1_final/runs/job_b/gen
+MODE=${MODE:?MODE=smoke|full}
+ROOT=$BASE/runs/gen; [ "$MODE" = smoke ] && ROOT=$BASE/runs/gen_smoke
+OUT=$BASE/runs/verify_$MODE
+[ -e "$OUT" ] && { echo "refusing: $OUT exists"; exit 3; }
+cd $BASE/code
+source ~/venvs/ltb/bin/activate
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6 PYTHONPATH=$BASE/code
+RUNS=( $(ls -d $ROOT/*_held_out) )
+[ "$MODE" = full ] && [ "${#RUNS[@]}" -ne 54 ] && { echo "expected 54 runs, found ${#RUNS[@]}"; exit 5; }
+CMP=()
+for f in 1 2 3; do
+  [ -d "$ROOT/C2_fold_${f}_s42_held_out" ] && CMP+=(--compare $ROOT/C2_fold_${f}_s42_held_out $OLD/fold_${f}_D_held_out)
+done
+python $BASE/tools/verify_generation_draws.py --paths data/generated/stage1/smidt_full/trajectories.json \
+  --runs "${RUNS[@]}" "${CMP[@]}" --threads 6 --out $OUT > $BASE/runs/verify_$MODE.log 2>&1

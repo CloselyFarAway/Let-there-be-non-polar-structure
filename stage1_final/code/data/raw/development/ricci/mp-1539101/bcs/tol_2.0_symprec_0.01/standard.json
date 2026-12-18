@@ -1,0 +1,7 @@
+{
+  "SG_number": "46",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   6.74241489 \n_cell_length_b                   12.51789096 \n_cell_length_c                   4.41763855 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Ima2' \n_symmetry_Int_Tables_number      46 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z'\n3    'x+1/2,-y,z'\n4    '-x+1/2,y,z'\n5    'x+1/2,y+1/2,z+1/2'\n6    '-x+1/2,-y+1/2,z+1/2'\n7    'x,-y+1/2,z+1/2'\n8    '-x,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nTe1   Te 4 b    0.25000  0.13857  0.00112\nSe1   Se 4 b    0.25000  0.62875  0.76141\nO2     O 8 c    0.06284  0.64188  0.49600\nO3     O 4 b    0.25000  0.00427  0.33138\nO4     O 4 b    0.25000  0.20260  0.39130\n",
+  "SG_symbol": "Ima2",
+  "BCS": "46\n6.74241489 12.51789096 4.41763855 90.00000000 90.00000000 90.00000000\n5\nTe\t1\t4b\t0.250000\t0.138571\t0.001121\nSe\t1\t4b\t0.250000\t0.628749\t0.761410\nO\t2\t8c\t0.062838\t0.641878\t0.495997\nO\t3\t4b\t0.250000\t0.004274\t0.331377\nO\t4\t4b\t0.250000\t0.202596\t0.391297"
+}

@@ -1,0 +1,16 @@
+#!/bin/bash
+#PBS -N s1f_analysis
+#PBS -l select=1:ncpus=6:mem=32gb
+#PBS -j oe
+# Read-only compact analysis of the frozen Stage 1 final campaign (code 40177fcc).
+# --manifest: the original Windows CRLF manifest whose sha256 (1eb79f4c) is recorded in the
+# frozen fold manifest; the git LF blob differs only in line endings (runs/integrity/manifest_eol_check.txt).
+B=~/AI_TOMS/gnn_try/stage1_final
+cd $B/analysis_40177fcc/code
+source ~/venvs/ltb/bin/activate
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6
+echo "host $(hostname) start $(date -Is)" > $B/analysis_logs/analysis_run.log
+CMD="python -m models.stage1.final_campaign_analysis --root $B/runs --out $B/stage1_final_validation_results --manifest $B/inputs/manifest_windows_crlf.json"
+echo "$CMD" >> $B/analysis_logs/analysis_run.log
+/usr/bin/time -v $CMD >> $B/analysis_logs/analysis_run.log 2> $B/analysis_logs/analysis_run.time
+echo "exit $? end $(date -Is)" >> $B/analysis_logs/analysis_run.log

@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_FeBiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.57621000
+_cell_length_b   5.57621000
+_cell_length_c   6.82943500
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000800
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   FeBiO3
+_chemical_formula_sum   'Fe3 Bi3 O9'
+_cell_volume   183.90503281
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.00000000  0.00000000  0.49420000  1
+  Fe  Fe1  1  0.66666667  0.33333333  0.82753333  1
+  Fe  Fe2  1  0.33333333  0.66666667  0.16086667  1
+  Bi  Bi3  1  0.00000000  0.00000000  0.99420000  1
+  Bi  Bi4  1  0.66666667  0.33333333  0.32753333  1
+  Bi  Bi5  1  0.33333333  0.66666667  0.66086667  1
+  O  O6  1  0.16666600  0.33333300  0.32753300  1
+  O  O7  1  0.83333267  0.66666633  0.66086633  1
+  O  O8  1  0.66666700  0.83333300  0.32753300  1
+  O  O9  1  0.49999933  0.99999967  0.99419967  1
+  O  O10  1  0.33333367  0.16666633  0.66086633  1
+  O  O11  1  0.16666700  0.83333400  0.32753300  1
+  O  O12  1  0.00000033  0.49999967  0.99419967  1
+  O  O13  1  0.83333367  0.16666733  0.66086633  1
+  O  O14  1  0.49999933  0.49999967  0.99419967  1

@@ -1,0 +1,24 @@
+data_bcs_reconstructed
+_cell_length_a 6.6089000000
+_cell_length_b 2.7505000000
+_cell_length_c 5.1744000000
+_cell_angle_alpha 90.0000000000
+_cell_angle_beta 90.0000000000
+_cell_angle_gamma 90.0000000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Mg1 Mg 0.0000000000 0.8293960000 0.9996840000 1
+Mg2 Mg 0.5000000000 0.1706040000 0.4996840000 1
+Ge3 Ge 0.5000000000 0.8530400000 0.0075810000 1
+Ge4 Ge 0.0000000000 0.1469600000 0.5075810000 1
+N5 N 0.2314380000 0.8395920000 0.3863680000 1
+N6 N 0.2685620000 0.1604080000 0.8863680000 1
+N7 N 0.7685620000 0.8395920000 0.3863680000 1
+N8 N 0.7314380000 0.1604080000 0.8863680000 1

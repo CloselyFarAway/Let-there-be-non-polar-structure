@@ -1,0 +1,37 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   8.04838318 
+_cell_length_b                   5.62965244 
+_cell_length_c                   7.36769889 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 90.00000000 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Pca2_1' 
+_symmetry_Int_Tables_number      29 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-x,-y,z+1/2'
+3    'x+1/2,-y,z'
+4    '-x+1/2,y,z+1/2'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+H1     H 4 a    0.06357  0.40814  0.38692
+H1     H 4 a    0.06357  0.40814  0.38692
+H2     H 4 a    0.12979  0.56723  0.56180
+H3     H 4 a    0.13095  0.95560  0.95671
+H4     H 4 a    0.22531  0.21150  0.02829
+H5     H 4 a    0.23588  0.56849  0.37164
+H6     H 4 a    0.24558  0.95402  0.14943
+N7     N 4 a    0.16367  0.05339  0.07107
+N8     N 4 a    0.16661  0.46352  0.45554
+F9     F 4 a    0.10589  0.80305  0.76259

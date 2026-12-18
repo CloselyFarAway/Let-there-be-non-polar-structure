@@ -1,0 +1,2 @@
+# Keep exact bytes: membership.json records the SHA256 of the path files and the trainer re-checks them.
+* -text

@@ -1,0 +1,7 @@
+{
+  "trmat": "a,b,c;0,0,0",
+  "BCS": "186\n9.09124072 9.09124072 6.93286497 90.00000000 90.00000000 120.00000000\n5\nRb\t1\t6c\t0.143335\t0.286670\t0.282994\nRb\t1\t6c\t0.143335\t0.286670\t0.282994\nCd\t2\t2b\t0.333333\t0.666667\t0.006286\nO\t3\t6c\t0.196450\t0.392899\t0.899522\nO\t4\t2b\t0.333333\t0.666667\t0.327367",
+  "SG_number": "186",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   9.09124072 \n_cell_length_b                   9.09124072 \n_cell_length_c                   6.93286497 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'P6_3mc' \n_symmetry_Int_Tables_number      186 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    '-x,-y,z+1/2'\n5    'y,-x+y,z+1/2'\n6    'x-y,x,z+1/2'\n7    '-y,-x,z'\n8    '-x+y,y,z'\n9    'x,x-y,z'\n10   'y,x,z+1/2'\n11   'x-y,-y,z+1/2'\n12   '-x,-x+y,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nRb1   Rb 6 c    0.14333  0.28667  0.28299\nRb1   Rb 6 c    0.14333  0.28667  0.28299\nCd2   Cd 2 b    0.33333  0.66667  0.00629\nO3     O 6 c    0.19645  0.39290  0.89952\nO4     O 2 b    0.33333  0.66667  0.32737\n",
+  "SG_symbol": "P6_3mc"
+}

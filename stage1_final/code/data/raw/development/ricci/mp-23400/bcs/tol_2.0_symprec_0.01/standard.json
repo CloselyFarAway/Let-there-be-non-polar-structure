@@ -1,0 +1,7 @@
+{
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "173",
+  "SG_symbol": "P6_3",
+  "BCS": "173\n9.60402888 9.60402888 5.23200055 90.00000000 90.00000000 120.00000000\n5\nIn\t1\t2b\t0.333333\t0.666667\t0.195775\nI\t1\t6c\t0.020191\t0.336182\t0.827150\nO\t2\t6c\t0.061139\t0.231599\t0.069403\nO\t3\t6c\t0.119427\t0.539831\t0.967328\nO\t4\t6c\t0.180856\t0.714368\t0.437197",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   9.60402888 \n_cell_length_b                   9.60402888 \n_cell_length_c                   5.23200055 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'P6_3' \n_symmetry_Int_Tables_number      173 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    '-x,-y,z+1/2'\n5    'y,-x+y,z+1/2'\n6    'x-y,x,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nIn1   In 2 b    0.33333  0.66667  0.19578\nI1     I 6 c    0.02019  0.33618  0.82715\nO2     O 6 c    0.06114  0.23160  0.06940\nO3     O 6 c    0.11943  0.53983  0.96733\nO4     O 6 c    0.18086  0.71437  0.43720\n"
+}

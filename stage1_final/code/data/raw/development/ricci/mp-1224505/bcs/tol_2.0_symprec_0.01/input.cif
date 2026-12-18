@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_K6InP3
+_symmetry_space_group_name_H-M   P1
+_cell_length_a   8.92324606
+_cell_length_b   8.93681191
+_cell_length_c   9.91291819
+_cell_angle_alpha   81.73589017
+_cell_angle_beta   72.70643065
+_cell_angle_gamma   60.32679840
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K6InP3
+_chemical_formula_sum   'K12 In2 P6'
+_cell_volume   655.78947623
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.02299082  0.80005381  0.60650599  1.0
+  K  K1  1  0.11669224  0.49415278  0.14943647  1.0
+  K  K2  1  0.23074194  0.12770625  0.99600402  1.0
+  K  K3  1  0.24500293  0.79636770  0.88637996  1.0
+  K  K4  1  0.25505856  0.14674553  0.60674055  1.0
+  K  K5  1  0.40032730  0.43594188  0.40673479  1.0
+  K  K6  1  0.56671372  0.37827467  0.05619825  1.0
+  K  K7  1  0.62641574  0.55126916  0.60169085  1.0
+  K  K8  1  0.73404853  0.87226598  0.38296792  1.0
+  K  K9  1  0.75793926  0.90469236  0.01294599  1.0
+  K  K10  1  0.86636683  0.51439928  0.86634193  1.0
+  K  K11  1  0.96913625  0.18323878  0.37453363  1.0
+  In  In12  1  0.42036066  0.82392942  0.24832902  1.0
+  In  In13  1  0.58544391  0.17173459  0.74501201  1.0
+  P  P14  1  0.15608740  0.79806954  0.23743489  1.0
+  P  P15  1  0.28907611  0.44699123  0.76943558  1.0
+  P  P16  1  0.38947014  0.12373431  0.25778135  1.0
+  P  P17  1  0.59588106  0.88351349  0.74050129  1.0
+  P  P18  1  0.71639933  0.55626208  0.23728946  1.0
+  P  P19  1  0.86522626  0.17391815  0.75635306  1.0

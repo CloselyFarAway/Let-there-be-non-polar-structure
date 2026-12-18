@@ -1,0 +1,35 @@
+#!/bin/bash
+#PBS -N s1f_jobA
+#PBS -l select=1:ncpus=6:mem=16gb
+#PBS -j oe
+# Job A: crystallographic audit of the six noise-campaign checkpoints on the
+# 178 development paths, N0-N4, same Gaussian seeds; endpoint states saved.
+# Submit from ~/AI_TOMS/gnn_try/stage1_final:  qsub -J 1-6 job_a.pbs
+set -euo pipefail
+BASE=~/AI_TOMS/gnn_try/stage1_final
+REPO=~/AI_TOMS/gnn_try/Let-there-be-non-polar-structure
+cd $BASE/code
+source ~/venvs/ltb/bin/activate
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6
+I=${IDX:-$PBS_ARRAY_INDEX}
+S=$REPO/outputs/stage1
+case $I in
+  1) NAME=v1gs_best;    CK=$S/before_audit/dmax_030_v1_gs/best.pt ;;
+  2) NAME=v1gs_bestgen; CK=$S/before_audit/dmax_030_v1_gs/best_generation.pt ;;
+  3) NAME=u9_best;      CK=$S/trajectory_update/dmax_030_v1_gs_u9/best.pt ;;
+  4) NAME=u9_bestgen;   CK=$S/trajectory_update/dmax_030_v1_gs_u9/best_generation.pt ;;
+  5) NAME=s9_best;      CK=$S/trajectory_update/dmax_030_v1_gs_s9/best.pt ;;
+  6) NAME=s9_bestgen;   CK=$S/trajectory_update/dmax_030_v1_gs_s9/best_generation.pt ;;
+  *) echo "bad index $I"; exit 2 ;;
+esac
+OUT=$BASE/runs/job_a/$NAME
+LOG=$BASE/runs/job_a/logs; mkdir -p $LOG
+[ -e "$OUT" ] && { echo "refusing: $OUT exists"; exit 3; }
+/usr/bin/time -v -o $LOG/$NAME.time python -m models.stage1.generation_audit --population development \
+  --paths data/generated/stage1/smidt_full/trajectories.json \
+  --split data/generated/stage1/cohorts/splits.json --cohort dmax_030 \
+  --path-table trajectory_audit_results/path_table.csv \
+  --checkpoint $CK --label $NAME --conditions N0,N1,N2,N3,N4 \
+  --candidates 10 --steps 64 --seed 42 --cap-factor 5.0 --strain-limit 0.3 \
+  --previous-draws $S/noise_study/$NAME/draws.jsonl \
+  --threads 6 --out $OUT > $LOG/$NAME.log 2>&1

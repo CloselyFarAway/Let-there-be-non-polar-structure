@@ -1,0 +1,7 @@
+{
+  "BCS": "146\n5.82999249 5.82999249 14.80259204 90.00000000 90.00000000 120.00000000\n6\nCd\t1\t3a\t0.000000\t0.000000\t0.633042\nCd\t1\t3a\t0.000000\t0.000000\t0.633042\nBi\t2\t3a\t0.000000\t0.000000\t0.138559\nBi\t3\t3a\t0.000000\t0.000000\t0.850394\nO\t4\t9b\t0.050121\t0.347787\t0.916184\nO\t5\t9b\t0.065309\t0.687215\t0.422651",
+  "SG_number": "146",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   5.82999249 \n_cell_length_b                   5.82999249 \n_cell_length_c                   14.80259204 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'R3' \n_symmetry_Int_Tables_number      146 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    'x+2/3,y+1/3,z+1/3'\n5    '-y+2/3,x-y+1/3,z+1/3'\n6    '-x+y+2/3,-x+1/3,z+1/3'\n7    'x+1/3,y+2/3,z+2/3'\n8    '-y+1/3,x-y+2/3,z+2/3'\n9    '-x+y+1/3,-x+2/3,z+2/3'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nCd1   Cd 3 a    0.00000  0.00000  0.63304\nCd1   Cd 3 a    0.00000  0.00000  0.63304\nBi2   Bi 3 a    0.00000  0.00000  0.13856\nBi3   Bi 3 a    0.00000  0.00000  0.85039\nO4     O 9 b    0.05012  0.34779  0.91618\nO5     O 9 b    0.06531  0.68722  0.42265\n",
+  "SG_symbol": "R3"
+}

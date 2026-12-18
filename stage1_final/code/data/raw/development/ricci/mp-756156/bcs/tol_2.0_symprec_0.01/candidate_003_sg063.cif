@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Rb2ZrO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.79720000
+_cell_length_b   7.37390000
+_cell_length_c   5.90030000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2ZrO3
+_chemical_formula_sum   'Rb8 Zr4 O12'
+_cell_volume   469.76697641
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.66282200  0.14233500  0.25000000  1
+  Rb  Rb1  1  0.33717800  0.85766500  0.75000000  1
+  Rb  Rb2  1  0.33717800  0.14233500  0.25000000  1
+  Rb  Rb3  1  0.83717800  0.35766500  0.75000000  1
+  Rb  Rb4  1  0.83717800  0.64233500  0.25000000  1
+  Rb  Rb5  1  0.16282200  0.64233500  0.25000000  1
+  Rb  Rb6  1  0.16282200  0.35766500  0.75000000  1
+  Rb  Rb7  1  0.66282200  0.85766500  0.75000000  1
+  Zr  Zr8  1  0.50000000  0.41222400  0.75000000  1
+  Zr  Zr9  1  0.50000000  0.58777600  0.25000000  1
+  Zr  Zr10  1  0.00000000  0.08777600  0.25000000  1
+  Zr  Zr11  1  0.00000000  0.91222400  0.75000000  1
+  O  O12  1  0.62414300  0.50000000  0.50000000  1
+  O  O13  1  0.37585700  0.50000000  0.00000000  1
+  O  O14  1  0.37585700  0.50000000  0.50000000  1
+  O  O15  1  0.87585700  0.00000000  0.00000000  1
+  O  O16  1  0.87585700  0.00000000  0.50000000  1
+  O  O17  1  0.12414300  0.00000000  0.50000000  1
+  O  O18  1  0.12414300  0.00000000  0.00000000  1
+  O  O19  1  0.62414300  0.50000000  0.00000000  1
+  O  O20  1  0.50000000  0.15379400  0.75000000  1
+  O  O21  1  0.50000000  0.84620600  0.25000000  1
+  O  O22  1  0.00000000  0.34620600  0.25000000  1
+  O  O23  1  0.00000000  0.65379400  0.75000000  1

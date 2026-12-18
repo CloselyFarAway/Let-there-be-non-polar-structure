@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "Pmn2_1",
+  "BCS": "31\n14.87053230 6.26526937 5.97088255 90.00000000 90.00000000 90.00000000\n7\nBa\t1\t2a\t0.000000\t0.340381\t0.952387\nGa\t1\t4b\t0.120121\t0.829531\t0.339605\nGa\t2\t4b\t0.248169\t0.313764\t0.356162\nS\t3\t4b\t0.114515\t0.175038\t0.445795\nS\t4\t4b\t0.116842\t0.806499\t0.959686\nS\t5\t4b\t0.247692\t0.329418\t0.964704\nS\t6\t2a\t0.000000\t0.639736\t0.456117",
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "31",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   14.87053230 \n_cell_length_b                   6.26526937 \n_cell_length_c                   5.97088255 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pmn2_1' \n_symmetry_Int_Tables_number      31 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x+1/2,-y,z+1/2'\n3    'x+1/2,-y,z+1/2'\n4    '-x,y,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nBa1   Ba 2 a    0.00000  0.34038  0.95239\nGa1   Ga 4 b    0.12012  0.82953  0.33960\nGa2   Ga 4 b    0.24817  0.31376  0.35616\nS3     S 4 b    0.11452  0.17504  0.44579\nS4     S 4 b    0.11684  0.80650  0.95969\nS5     S 4 b    0.24769  0.32942  0.96470\nS6     S 2 a    0.00000  0.63974  0.45612\n"
+}

@@ -1,0 +1,458 @@
+# Let there be non-polar structure
+
+**Research project | current status: 2026-12-12 — Stage 1 final validation protocol frozen; Stage 2 and dataset expansion next**
+
+Discover plausible nonpolar reference structures from known polar crystals
+using scientifically informed stochastic generation and low-cost
+crystallographic evaluation, then screen the Materials Project polar
+population and validate promising candidates with first-principles
+polarization and switching-barrier calculations.
+
+> **Where we came from, where we are, how we get there, and where we are going.**
+> The research question stays fixed. The model, mathematical assumptions and
+> evaluation protocol evolve only when evidence warrants a change.
+
+## 1. Where we are going — scientific direction (paper)
+
+The central problem is accurate and diverse nonpolar parent discovery,
+not unrestricted crystal generation or nonlinear switching-path prediction.
+Species-dependent displacement magnitude provides a proposed physical
+prior for noise-based exploration; crystallographic rules provide an
+inexpensive external evaluator. The hypothesis is that combining these
+insights can improve data efficiency and candidate precision.
+
+A known reference is useful supervision, not necessarily the unique parent
+or actual switching intermediate. A new nonpolar structure may be valuable
+even if it differs from the reference. Nonpolar is not synonymous with
+centrosymmetric; crystallographic screening is not proof of a valid
+parent embedding, energetic stability or ferroelectric switching.
+
+Stage 1 learns a conditional flow in aligned crystal deformation space.
+Stage 2 will study evaluator-informed adversarial refinement. Neither
+nonpolar discovery performance nor the added value of GAN has yet been
+established. Retain one-to-many generation; do not force every candidate
+onto one known endpoint. Do not fix Stage 2 reconstruction loss or
+adversarial weighting in advance. The evaluator is not automatically
+a differentiable objective or a discriminator.
+
+[Scientific motivation, hypotheses, paper plan and references](docs/RESEARCH.md)
+
+## 2. Where we came from — research evolution
+
+| Step | Question and evidence | Decision |
+| --- | --- | --- |
+| Source preparation | Can polar and nonpolar endpoints be identified and aligned without losing historical source roles? Smidt original static paths and Ricci source labels reviewed. | Preserve source IDs, provenance, held reasons and mapping checks. |
+| Stage 1 pilot | Can a CrystalFlow/DiffCSP-inspired deformation CFM generate useful parents? Old cumulative cohorts 15/59/156; Ricci 15-input development benchmark. | Old Model B (59 paths, dmax < 0.3 Å) became the reconstruction baseline; no validated nonpolar successes. |
+| Stage 1.5 objectives | V1 original CFM; V2 endpoint reconstruction/strain; V3 also direction. Loss-selected and generation-selected epochs differ. | Diagnose generation separately from objective loss; preserve all baselines. |
+| Mathematical specification | Adapted architecture is not a proof of the adapted flow. Separate deformation geometry, prior, path, conditional risk and numerical integration. | Verify standalone CFM before integrated CFM–GAN design. |
+| Fixed-checkpoint audits | Does solver, cap, or learned-field error explain poor endpoints? A/C/D/E plus latent-bank controls and CPU benchmarks completed; fine case-panel B deferred. | Numerical integration not the main observed bottleneck; investigate fitting and data coverage. |
+| Target and time-sampling checks | Does the implemented path tangent integrate to the endpoint? Does stratified time sampling improve learning? | Target consistency passes; stratification remains optional, not a demonstrated generation improvement. |
+| Noise and evaluation diagnostics | Is species-scale noise calibrated across distortion ranges? Does a single global metric hide failure modes? | Separate scale calibration, reconstruction, longitudinal/transverse error, diversity and crystallographic success. |
+| Grouped 3-fold | Can specialists and a unified model be compared on the same outer evaluation population? | Freeze disjoint A/B/C plus D; historical test excluded; fixed-budget final fitting. |
+
+For exact historical pilot tables, generation guardrails, error-transport
+derivations and the original A–E plan, see the
+[2026-12-09 README snapshot](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/blob/7e39d788a62e9d079879de7942393935bd10a240/README.md) and
+[append-only experiment log](docs/EXPERIMENT_LOG.md).
+The names of the old cumulative training cohorts, new disjoint cohorts
+and A–E diagnostic arms are distinct; do not mix their counts.
+
+## 3. Where we are — evidence and remaining uncertainty
+
+### 3.1 Pilot and fixed-checkpoint population audit
+
+The old Smidt split contains 200 verified smooth static paths (2,000
+correlated frames), 156/22/22 train/validation/test paths. The original
+Ricci development benchmark uses 15 of 172 aligned ready endpoint pairs
+from 179 role-resolved records. The 447 curated Ricci rows are not 447
+verified training paths.
+
+On Ricci's 15 inputs with 20 candidates per input, generation-aware
+V1/V2/V3 checkpoints selected at epochs 70/65/100 produced mean
+direction cosines 0.21454/0.33346/0.32104 and mean RMSD
+0.34092/0.32438/0.32668 Å. All three had zero reported nonpolar successes
+at symprec 0.01 Å (300 candidates each). Mutual candidate consistency
+does not establish correct deformation, branching or parent diversity.
+
+[Independent audit report (2026-12-11)](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/blob/5092f801a093b3e80d97d9266e80180a7a03dc05/audit_stage1_verified/RESEARCH_AUDIT_VERIFIED.md) records 99 runs:
+90 campaign runs with 22,020 draws plus 9 benchmark runs with 58 draws.
+The raw data and server/local hashes were independently checked by the
+audit author; this README summarizes that report, rather than rerunning
+the raw audit. The A–E labels here refer to diagnostic arms, not model cohorts.
+
+- Euler64 versus the converged Heun256 comparison gave a median numerical
+  RMSD / structural RMSD of 0.195%; the maximum was 5.8% in the tested draws.
+- The base projected rollouts in A/D/E/seed43 had no cap hits. Projection
+  still matters for the interpretation of restarted error attribution.
+- Generation-selected V1/V2/V3 validation RMSD was
+  0.25908/0.25954/0.26036 Å; training RMSD was
+  0.05875/0.05049/0.04665 Å. On a common reference-RMS support,
+  mean relative RMSD remained worse on validation than on train.
+- Teacher-forced conditional velocity cosine is not generated endpoint
+  direction cosine. Neither low objective loss, contraction nor a high
+  direction score alone establishes successful endpoint reconstruction.
+- The fine chemistry/structure panel B, general off-path causal controls
+  and terminal sensitivity studies are deferred, not proven unnecessary.
+
+These findings support learned-field and statistical/generalization
+limitations as candidates, not a unique causal decomposition. Even
+in-sample generation is not perfect. They do not establish that
+increasing network capacity, adding a loss or using GAN will fix the errors.
+
+### 3.2 Trajectory specification and time sampling
+
+The prescribed paths are static geometric interpolations, not dynamical
+trajectories or MEPs. In a fixed chart, write the conditional state as
+
+~~~math
+Z_t=(q_U(t)+(1-t)\xi,\ q_E(t)),\qquad
+u_t=(\dot q_U(t)-\xi,\ \dot q_E(t)).
+~~~
+
+For a fixed noise draw, piecewise-affine archive paths have constant
+tangent on each interval. Midpoint integration reconstructs every knot
+and endpoint in exact arithmetic. The float64 audit passed 200/200 paths
+at tolerance 1e-9, with maximum coordinate derivative residual
+2.6e-15 Å per unit flow-time and integrated endpoint residual 1.6e-16 Å.
+The trajectory-update report records 57 passing unit tests, including
+a short default-mode regression against the previous implementation.
+This verifies target implementation, not neural field fidelity.
+
+Uniform-1 is the unchanged default. Uniform-9 and Stratified-9 estimate
+the same time integral at fixed parameters/prior, average nine local
+gradients before one optimizer update, and have equal evaluation budgets.
+Stratification can reduce estimator variance; better trained generation
+is a separate empirical question.
+
+All 15 sampling fits completed. The following are 64-step validation
+generation results from each run's selected checkpoint, not test generation:
+
+| Sampling | Training seeds | Direction cosine | Mean RMSD (Å) | Best-of-10 RMSD (Å) |
+| --- | ---: | ---: | ---: | ---: |
+| Uniform-1 | 1 | 0.27619 | 0.26106 | 0.25208 |
+| Uniform-9 | 7 | 0.29963 | 0.26023 | 0.25032 |
+| Stratified-9 | 7 | 0.29918 | 0.25923 | 0.25015 |
+
+Paired Stratified-9 minus Uniform-9 mean RMSD was about -0.00100 Å
+(95% paired t interval [-0.00289, 0.00090] Å across seven training seeds).
+Direction difference was -0.00045 (interval [-0.01366, 0.01277]).
+These are conditional on the same small validation set; no equivalence
+claim or material-population uncertainty estimate follows.
+The Uniform-1 rerun selected epoch 90 rather than historical V1-GS epoch
+70; short regression equivalence does not imply full-run reproduction.
+Use Uniform-1 for the next controlled dataset comparison. Do not adopt
+biased time sampling or new loss terms merely because they are available.
+
+Sources: [trajectory specification](docs/STAGE1_TRAJECTORY_SPECIFICATION.md),
+[200-path audit](trajectory_audit_results/README.md),
+[15-run histories and checkpoint records](trajectory_update_results/README.md).
+
+### 3.3 Noise specification — exploration is a hypothesis, not a guarantee
+
+CSPNet consumes atomic number embeddings, periodic geometry and lattice
+metric; it does not explicitly consume ionic radii. The magnitude head
+predicts species-conditioned displacement RMS from the polar structure.
+Cartesian component noise is
+
+~~~math
+\sigma_i=\alpha(\widehat r_i+\epsilon),\qquad
+\mathbb E[r_{\mathrm{noise}}^2]=
+\frac{3}{N}\left(1-\frac1N\right)\sum_i\sigma_i^2.
+~~~
+
+The second equation holds after removing mean translation from independent
+Cartesian Gaussian draws before any cap projection. Distinguish component
+standard deviation, square root of expected squared RMS, realized RMS,
+and the post-projection initial state. Reference displacement and its
+ratio to noise are research diagnostics, not inference inputs.
+
+A completed noise study was supplied as the researcher archive
+`noise_study_2026-12-12.zip`: six frozen V1-GS/U9/S9 checkpoints,
+178 development paths, 43,788 rollouts (one N0 and ten draws in each of
+N1–N4 per path/checkpoint). The [implementation](models/stage1/noise_study.py)
+and [tests](tests/test_noise_study.py) are now in the research branch.
+The source archive, analysis tables and execution provenance have not
+yet been published together in the repository. The following are prior
+conversation-analysis results, provisional until reproducible publication;
+the archive was not reopened for this documentation revision.
+
+| Population | Head RMS / reference | Expected noise RMS / reference |
+| --- | ---: | ---: |
+| Seen low (15) | 1.68 | 0.84 |
+| Seen medium (44) | 1.04 | 0.48 |
+| Excluded high (97) | 0.26 | 0.12 |
+| Validation low (2) | 3.72 | 1.83 |
+| Validation medium (8) | 1.05 | 0.47 |
+| Validation high (12) | 0.33 | 0.15 |
+
+Reported endpoint diagnostics: transverse squared error dominates
+the low-distortion population; longitudinal squared error dominates
+the excluded high-distortion population. The latter remains large even
+at zero noise. Reducing inference noise improves mean reconstruction
+on the tested fixed checkpoints, but N2 (0.25) had better validation
+best-of-10 RMSD than N0 (one deterministic candidate). These do not
+prove the optimal training prior, nor that greater candidate distance
+means more valid nonpolar parents. The low validation sample has only
+two paths.
+
+N0/N1/N2/N3: alpha 0/0.125/0.25/0.5, floor 0.01 Å; N4: alpha 0.25,
+floor 0. Coordinate cap floor remains fixed at the checkpoint's
+training floor in the implementation. Final noise selection depends on
+crystallographic validation. Keep training alpha 0.25 and floor 0.01 Å
+for the next data comparison; evaluate N0/N1/N2 at frozen endpoints.
+
+### 3.4 Evaluation specification — recovery versus discovery
+
+For reference displacement d and predicted displacement d_hat in the
+same aligned polar-cell Cartesian chart, define a = ||d_hat||/||d||,
+p = <d_hat,d>/||d||², q = ||d_hat-pd||/||d|| and
+R = ||d_hat-d||/||d||, when reference norm is nonzero.
+
+~~~math
+R^2=(p-1)^2+q^2=1+a^2-2p.
+~~~
+
+This exact endpoint identity is a diagnostic, distinct from the
+instantaneous velocity-error decomposition below. The previous noise
+archive analysis reports scalar identity residuals at rounding level;
+independent vector-level verification requires the generated states.
+
+Adopt the following candidate evaluation statistic for the final audit,
+not as a new loss or automatic nonpolar criterion:
+
+~~~math
+S_b=1-\frac{\sum_{m\in b}\mathbb E_k[e_{mk}^2]}
+{\sum_{m\in b}r_m^2}.
+~~~
+
+Here e is coordinate RMSD and r is reference displacement RMS.
+Ratio-of-sums skill is 1 for exact reconstruction and 0 for identity;
+negative values are worse than identity. Its denominator must be
+positive. It gives larger reference-displacement paths greater effective
+weight within a band; it does not equal the average of per-draw skills.
+Report band-level skill alongside absolute RMSD, direction, projection,
+transverse/longitudinal error, strain, path/group macro summaries and
+candidate coverage. Distortion-balanced aggregation defines a different
+evaluation population; no universal equal-weight score is established.
+
+The decisive external metrics are geometry-valid nonpolar success,
+space-group recovery, structure matching, and distinct valid candidates.
+A high reconstruction skill can remain polar; a low skill can correspond
+to a reference-distinct nonpolar candidate. Verify the relationship
+empirically and preserve failures in attempted-candidate denominators.
+Symmetry tolerance and structural matching settings must be explicit.
+
+## 4. How we get there — final Stage 1 campaign
+
+**Status: split frozen and protocol agreed; Job A/B results not yet
+published or verified.** No new architecture, loss, noise schedule,
+time weighting or Ricci fitting is authorized by this documentation.
+
+### Job A: crystallographic audit of the noise study
+
+Use the same six checkpoints, 178 paths, N0–N4, seeds and Euler64
+rollouts; reuse saved structures or reproduce the same endpoints.
+Primary symprec 0.01 Å; sensitivity at 0.001/0.05/0.1 Å. Report point
+group/nonpolar classification separately from centrosymmetry,
+space-group recovery and full structure recovery. Apply minimum
+periodic distance 0.5 Å as a geometry safeguard, not chemical stability.
+Record all StructureMatcher settings, including scale=False sensitivity.
+Compare ratio-of-sums skill and draw-level reconstruction against
+crystallographic outcomes and unique valid candidates. Do not claim
+correlation if there is no success-class variation.
+
+### Job B: grouped 3-fold fitting
+
+The old test set is heavily skewed towards high distortion (15/22 paths;
+old validation 12/22). It remains a historical stress set, not a pristine
+independent test, and is excluded from this campaign. The old training
+and validation sets form 178 development paths in 125 composition/known
+alias groups. Their frozen split is balanced by group path-count vectors
+rather than the minimum displacement of a group.
+
+| Held-out fold | Low | Medium | High | Paths | Groups | A train | B train | C train | D train |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 6 | 18 | 36 | 60 | 42 | 11 | 34 | 73 | 118 |
+| 2 | 5 | 17 | 37 | 59 | 41 | 12 | 35 | 72 | 119 |
+| 3 | 6 | 17 | 36 | 59 | 42 | 11 | 35 | 73 | 119 |
+
+New cohorts A (dmax < 0.1 Å), B (0.1 <= dmax < 0.3 Å), C
+(dmax >= 0.3 Å) are disjoint; D is their union. These reference-defined
+cohorts are experimental comparisons, not an inference routing rule.
+Exact path membership, deterministic reproduction script and verification
+are frozen in [grouped_3fold](trajectory_audit_results/grouped_3fold/README.md)
+(commit 7e39d788). No group, composition or polar-ID overlap was found
+between the folds or the historical test under the audited grouping.
+This does not prove independence of all structural prototypes.
+
+Run 12 fits, V1, Uniform-1, seed 42, 100 epochs, existing architecture,
+AdamW and learning rate 0.001. Use last.pt only, with opt-in fixed-budget
+training that never evaluates the outer fold during training, selects
+checkpoints on it or automatically evaluates the historical test.
+The membership manifest is not a legacy --split file; the trainer needs
+the minimal cohort-bound and fixed-budget changes plus regression tests.
+Compare all four models on the same outer fold and all three distortion
+bands at N0/N1/N2. Report update counts: equal epochs are not equal
+optimizer updates when cohort sizes differ. The comparison tests practical
+specialization versus unified learning, not a fully controlled causal
+effect of data volume. Single-seed folds share training data; pooled
+OOF paths and group-cluster summaries do not quantify training-seed
+uncertainty.
+
+### Stage 2 handoff: save leakage-controlled generation
+
+For each outer fold k, preserve CFM_k training-path generation and
+held-out generation separately, with checkpoint and source membership
+provenance, initial noise, U/E endpoint, final structure and time history.
+Keep large records and weights on the server; publish compact summaries
+and hashes. GAN_k may train only on CFM_k outputs for actual training
+paths and their references. It must not use other-fold OOF outputs from
+CFMs trained on fold k or fold k labels for tuning.
+
+This prevents the stated cross-fold leakage but leaves in-sample versus
+out-of-sample CFM input shift. Nested cross-fitting is a later option,
+not part of this campaign. Reference states are targets/diagnostics,
+never inference features.
+
+## 5. Where next — GAN and Ricci, without endless Stage 1 changes
+
+After the final campaign, review the evidence and stop automatic CFM
+hyperparameter sweeps. Two connected research tracks:
+
+**Stage 2:** design the conditional residual generator and structural
+discriminator; compare polar-only, CFM endpoint, and (if useful) CFM
+history conditioning. Distinguish supervised residual correction from
+adversarial benefit. A candidate interface is (U,E) -> (U+delta U,
+E+delta E), not an adopted architecture or proof of symmetry. Do not
+assume that every transverse correction restores symmetry or every
+longitudinal correction improves parent validity. Final loss and
+evaluation-feedback mechanism remain open.
+
+**Data expansion:** Ricci's verified source roles are polar structure,
+relaxed nonpolar structure and unrelaxed nonpolar structure; the third
+component is not an opposite-polar domain. Extend aligned polar-to-relaxed
+nonpolar pairs after source-role, mapping, overlap, symmetry and strain
+review. Retrieve original interpolation records if available; otherwise
+build explicit geometric paths from aligned endpoints. ISODISTORT mode
+decomposition can support symmetry-aware alignment and domain analysis;
+uniform scaling of fixed mode amplitudes is an endpoint-linear path,
+not a newly established physical trajectory. Do not silently merge
+unrelaxed and relaxed parents or count interpolated frames as independent
+materials. A symmetry-generated opposite-domain test is a separate
+optional consistency benchmark, not independent material generalization.
+
+Compare Smidt-only CFM, expanded-data CFM, CFM + GAN and expanded-data
+CFM + GAN on matched held-out populations and candidate budgets. Preserve
+conventional BCS/PSEUDO baselines. After independent external evaluation
+and prospective screening, use DFT relaxation, Berry-phase polarization
+and appropriate barrier calculations for promising candidates. Zhang &
+Zhu remains intended external evaluation; verify overlap and avoid tuning
+on it. No claim of a working nonpolar discovery system is made yet.
+
+## 6. Adopted mathematical foundation
+
+For X=(U,E), centered unwrapped fractional displacement and symmetric
+relative log-strain in the polar reference cell, adopt
+
+~~~math
+\|\delta X\|_g^2=\frac{\|\delta U L_p\|_F^2}{N\ell^2}+\gamma\|\delta E\|_F^2,
+\qquad \mathcal A_g[X]=\int_0^1\|\dot X_t\|_g^2dt.
+~~~
+
+Keep species-dependent noise covariance separate from the metric cost.
+Adopt instantaneous velocity decomposition for nonzero u_t:
+
+~~~math
+n_t=u_t/\|u_t\|_g,\quad a_t=\langle v_\theta,n_t\rangle_g,\quad
+b_t=v_\theta-a_tn_t,\quad
+\|v_\theta-u_t\|_g^2=(a_t-\|u_t\|_g)^2+\|b_t\|_g^2.
+~~~
+
+Measure longitudinal error (including sign reversal), transverse error,
+signed cosine, speed and coverage over flow time, separately for
+teacher-forced and generated trajectories. This is an exact diagnostic,
+not a new loss. The metric/action definitions are adopted; ell and gamma
+are not calibrated, and no action regularizer is adopted yet. The deeper
+velocity error taxonomy and quantitative attribution remain open.
+See the specification for prior covariance, exact CFM risk decomposition,
+lattice gauge, path error propagation, and verification protocol.
+
+### Error transport and attribution — literature-grounded extension
+
+Adopt the one-sided Lipschitz/logarithmic norm bound rather than relying
+only on a nonnegative Lipschitz constant. Single-target coordinate
+oracle: mu=dot_sigma/sigma, pair distance scales by sigma(t)/sigma(s).
+This explains ideal zero-terminal-noise collapse, not learned-field or
+multi-parent contraction. Linear remains baseline; positive terminal
+noise is a proposed controlled V1 refit, with explicit accuracy/spread
+trade-off. Do not change existing checkpoints.
+
+Use classical variational sensitivity / Alekseev–Gröbner and Lady
+Windermere's fan as mathematical foundations. For deterministic step
+maps F_j, suffix H_j and noisy archive reference q_j,
+
+~~~math
+C_j=H_j(q_j)-H_{j+1}(q_{j+1}),\quad
+\widehat X_S-q_S=A_{\rm init}+\sum_j C_j.
+~~~
+
+A_init accounts for any mismatch at the actual starting state. Exact
+vector telescoping, not additive squared error or a unique causal
+partition. Analyze 8 windows first, fixed checkpoints/noise/grid,
+record contraction, projection corrections and signed contributions.
+Known reference states are for diagnostic evaluation only, never
+deployment inputs. Compare same-field numerical reference with
+archived material path to distinguish different error sources.
+
+Literature: [Hairer et al. (1993)](https://doi.org/10.1007/978-3-540-78862-1),
+[EPFL numerical analysis notes](https://www.epfl.ch/labs/anchp/wp-content/uploads/2018/05/AdvancedNA2015.pdf)
+(Fig. 2.1, logarithmic norm), [Yin (2026) preprint](https://arxiv.org/abs/2607.16361)
+on signed spatial integration-error transport in generative ODEs.
+The generic mathematical identities have precedents; our proposed
+application is aligned crystal deformation and error-informed
+refinement, not a claim of a novel general theorem. See
+[specification sections 5–7 and literature notes](docs/STAGE1_SPECIFICATION.md).
+Target-consistency tests and population numerical controls are now recorded below. Learned-field behavior, scientific added value and GAN benefit remain empirical questions.
+
+
+
+## 7. Seed database and provenance
+
+| Source | Curated rows | Role |
+| --- | ---: | --- |
+| Smidt (2020) | 203 | Curated index; full original source and 200 verified smooth paths for current fitting |
+| Ricci (2024) | 447 | Curated index; reviewed endpoint development benchmark; future expansion |
+| Zhang & Zhu (2025) | 164 | Intended independent external evaluation, not fitting/tolerance tuning |
+| Total | 814 | Curated workbook rows, not independent training samples |
+
+Use `ferroelectric_814_scatter_O.xlsx` as the curated index. Preserve
+original IDs, source roles, mapping decisions and exact calculation
+provenance. Formula and space group alone do not validate historical
+ID replacements. See [DATA_POLICY.md](docs/DATA_POLICY.md).
+
+## 8. Research record and technical documentation
+
+| Document | Purpose |
+| --- | --- |
+| [RESEARCH.md](docs/RESEARCH.md) | Scientific rationale, hypotheses, paper plan and references |
+| [EXPERIMENT_LOG.md](docs/EXPERIMENT_LOG.md) | Append-only chronological experiment and decision ledger |
+| [DATA_POLICY.md](docs/DATA_POLICY.md) / [SOURCE_OVERLAP.md](docs/SOURCE_OVERLAP.md) | Data provenance, roles and leakage |
+| [SMIDT_TRAJECTORIES.md](docs/SMIDT_TRAJECTORIES.md) / [STAGE1_PILOT.md](docs/STAGE1_PILOT.md) | Original-path preparation and pilot |
+| [STAGE1_FLOW.md](docs/STAGE1_FLOW.md) / [STAGE1_DIRECTION.md](docs/STAGE1_DIRECTION.md) | CFM model and historical objectives/selection |
+| [STAGE1_SPECIFICATION.md](docs/STAGE1_SPECIFICATION.md) | Mathematical baseline and assumptions |
+| [STAGE1_FAILURE_ANALYSIS.md](docs/STAGE1_FAILURE_ANALYSIS.md) / [STAGE1_AUDIT.md](docs/STAGE1_AUDIT.md) / [STAGE1_SERVER_CAMPAIGN.md](docs/STAGE1_SERVER_CAMPAIGN.md) | Historical A–E audit designs and execution |
+| [Independent audit report](https://github.com/CloselyFarAway/Let-there-be-non-polar-structure/blob/5092f801a093b3e80d97d9266e80180a7a03dc05/audit_stage1_verified/RESEARCH_AUDIT_VERIFIED.md) | Verified audit results on separate audit branch |
+| [STAGE1_TRAJECTORY_SPECIFICATION.md](docs/STAGE1_TRAJECTORY_SPECIFICATION.md) | Target consistency and optional time sampling |
+| [trajectory_audit_results](trajectory_audit_results/README.md) / [trajectory_update_results](trajectory_update_results/README.md) | Completed target audit and sampling fits |
+| [grouped_3fold](trajectory_audit_results/grouped_3fold/README.md) | Frozen current comparison membership |
+| [noise_study.py](models/stage1/noise_study.py) | Noise calibration and frozen-checkpoint intervention |
+| [BCS.md](docs/BCS.md) | Conventional pseudosymmetry baseline |
+| [STAGE1_TRAINING.md](docs/STAGE1_TRAINING.md) / [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Legacy endpoint baseline and shared backbone |
+| [PROVENANCE.md](docs/PROVENANCE.md) / [DATASET.md](docs/DATASET.md) | Literature/code attribution and source acquisition |
+
+Raw inputs: `data/raw/`; local source archive cache: `data/source_archives/`;
+derived paths and audits: `data/generated/`; checkpoints and metrics:
+`outputs/`. Never commit keys or large raw archives. Pin code/data hashes.
+Historical documents describe their date's decisions, not automatically
+the current execution plan. README sections 3–5 supersede the old active
+roadmap; preserve earlier results and negative findings in the ledger.

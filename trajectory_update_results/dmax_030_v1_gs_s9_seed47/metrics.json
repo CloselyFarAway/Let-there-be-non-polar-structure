@@ -1,0 +1,32 @@
+{
+  "best_epoch": 49,
+  "train": {
+    "loss": 0.01067395722572455,
+    "coordinate": 0.00522940622009258,
+    "strain": 0.0008280274784537743,
+    "magnitude": 0.0046165235127496014,
+    "reconstruction": 0.005123500756981538,
+    "endpoint_strain": 0.0008561176118900668,
+    "direction": 0.35700427539551916
+  },
+  "validation": {
+    "loss": 0.32126599620096385,
+    "coordinate": 0.13415474019976417,
+    "strain": 0.007738609646118924,
+    "magnitude": 0.17937263507337775,
+    "reconstruction": 0.14244453475376675,
+    "endpoint_strain": 0.007875440822813702,
+    "direction": 0.748625372663479
+  },
+  "test": {
+    "loss": 0.45324173188683664,
+    "coordinate": 0.17847349009984595,
+    "strain": 0.012798755741228391,
+    "magnitude": 0.2619694866721561,
+    "reconstruction": 0.1914692151893343,
+    "endpoint_strain": 0.011155377924627497,
+    "direction": 0.8790794354440137
+  },
+  "note": "vector-field loss, not generation success; train/validation/test objective metrics refer to best.pt (total), not best_generation.pt",
+  "generation_selected_epoch": 35
+}

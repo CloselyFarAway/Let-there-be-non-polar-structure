@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Na4CO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.17531952
+_cell_length_b   5.31228200
+_cell_length_c   5.46060600
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   116.76195849
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na4CO4
+_chemical_formula_sum   'Na8 C2 O8'
+_cell_volume   237.65047044
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.13254300  0.64408000  0.88690400  1
+  Na  Na1  1  0.63254300  0.14408000  0.88690400  1
+  Na  Na2  1  0.86745700  0.64408000  0.11309600  1
+  Na  Na3  1  0.36745700  0.14408000  0.11309600  1
+  Na  Na4  1  0.15905500  0.09407600  0.53303000  1
+  Na  Na5  1  0.65905500  0.59407600  0.53303000  1
+  Na  Na6  1  0.84094500  0.09407600  0.46697000  1
+  Na  Na7  1  0.34094500  0.59407600  0.46697000  1
+  C  C8  1  0.00000000  0.22484200  0.00000000  1
+  C  C9  1  0.50000000  0.72484200  0.00000000  1
+  O  O10  1  0.08311800  0.07355100  0.88855400  1
+  O  O11  1  0.58311800  0.57355100  0.88855400  1
+  O  O12  1  0.91688200  0.07355100  0.11144600  1
+  O  O13  1  0.41688200  0.57355100  0.11144600  1
+  O  O14  1  0.11443400  0.38464200  0.21286800  1
+  O  O15  1  0.61443400  0.88464200  0.21286800  1
+  O  O16  1  0.88556600  0.38464200  0.78713200  1
+  O  O17  1  0.38556600  0.88464200  0.78713200  1

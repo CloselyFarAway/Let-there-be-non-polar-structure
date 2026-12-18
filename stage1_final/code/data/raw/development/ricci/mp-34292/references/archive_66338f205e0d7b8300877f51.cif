@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Tl9SbTe6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.27568889
+_cell_length_b   9.27568889
+_cell_length_c   9.27568889
+_cell_angle_alpha   122.36343001
+_cell_angle_beta   122.36343001
+_cell_angle_gamma   85.95295392
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl9SbTe6
+_chemical_formula_sum   'Tl9 Sb1 Te6'
+_cell_volume   542.68307120
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.79921800  0.00552600  0.50494000  1
+  Tl  Tl1  1  0.50058500  0.29427800  0.49506000  1
+  Tl  Tl2  1  0.00552600  0.50058500  0.20630800  1
+  Tl  Tl3  1  0.29427800  0.79921800  0.79369300  1
+  Tl  Tl4  1  0.98609000  0.47949200  0.79321900  1
+  Tl  Tl5  1  0.68627300  0.19287100  0.20678100  1
+  Tl  Tl6  1  0.47949200  0.68627300  0.49340200  1
+  Tl  Tl7  1  0.19287100  0.98609000  0.50659800  1
+  Tl  Tl8  1  0.99647100  0.99647100  0.00000000  1
+  Sb  Sb9  1  0.50097300  0.50097300  0.00000000  1
+  Te  Te10  1  0.72074100  0.72074100  0.00000000  1
+  Te  Te11  1  0.81350400  0.64205300  0.47072900  1
+  Te  Te12  1  0.17132400  0.34277500  0.52927100  1
+  Te  Te13  1  0.64205300  0.17132400  0.82854800  1
+  Te  Te14  1  0.34277500  0.81350400  0.17145200  1
+  Te  Te15  1  0.24918000  0.24918000  0.00000000  1

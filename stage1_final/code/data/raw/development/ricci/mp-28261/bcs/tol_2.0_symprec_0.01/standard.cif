@@ -1,0 +1,35 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   5.78080872 
+_cell_length_b                   16.56003785 
+_cell_length_c                   5.84671795 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 110.03750531 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Cc' 
+_symmetry_Int_Tables_number      9 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    'x,-y,z+1/2'
+3    'x+1/2,y+1/2,z'
+4    'x+1/2,-y+1/2,z+1/2'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Na1   Na 4 a    0.04200  0.64151  0.19352
+Na1   Na 4 a    0.04200  0.64151  0.19352
+Na2   Na 4 a    0.49188  0.24624  0.74951
+Na3   Na 4 a    0.49309  0.45647  0.71872
+Sn4   Sn 4 a    0.48969  0.35685  0.24873
+O5     O 4 a    0.23434  0.06225  0.96154
+O6     O 4 a    0.25561  0.43423  0.01151
+O7     O 4 a    0.28916  0.33931  0.47172

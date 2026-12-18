@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ca5NbN5
+_symmetry_space_group_name_H-M   Cm
+_cell_length_a   12.00786104
+_cell_length_b   6.95990712
+_cell_length_c   8.83043225
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   100.46177998
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   8
+_chemical_formula_structural   Ca5NbN5
+_chemical_formula_sum   'Ca20 Nb4 N20'
+_cell_volume   725.72281523
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  4  0.00324480  0.25480942  0.49242467  1.0
+  Ca  Ca1  4  0.11689214  0.24131434  0.16111941  1.0
+  Ca  Ca2  4  0.38010293  0.23859329  0.85109550  1.0
+  Ca  Ca3  2  0.14529472  0.00000000  0.83591518  1.0
+  Ca  Ca4  2  0.23443096  0.50000000  0.46610849  1.0
+  Ca  Ca5  2  0.24104631  0.00000000  0.50953906  1.0
+  Ca  Ca6  2  0.37302290  0.50000000  0.17431690  1.0
+  Nb  Nb7  2  0.13304587  0.50000000  0.77954078  1.0
+  Nb  Nb8  2  0.36969942  0.00000000  0.22988965  1.0
+  N  N9  4  0.19294686  0.27514774  0.67653847  1.0
+  N  N10  4  0.31241581  0.22719540  0.32784276  1.0
+  N  N11  2  0.03778792  0.50000000  0.30817366  1.0
+  N  N12  2  0.05693288  0.00000000  0.35370918  1.0
+  N  N13  2  0.18182968  0.50000000  0.00066326  1.0
+  N  N14  2  0.31756332  0.00000000  0.00932004  1.0
+  N  N15  2  0.46595983  0.00000000  0.70042199  1.0
+  N  N16  2  0.49446710  0.50000000  0.96855619  1.0

@@ -1,0 +1,7 @@
+{
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   7.13727701 \n_cell_length_b                   7.28396884 \n_cell_length_c                   4.81809048 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Ama2' \n_symmetry_Int_Tables_number      40 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z'\n3    'x+1/2,-y,z'\n4    '-x+1/2,y,z'\n5    'x,y+1/2,z+1/2'\n6    '-x,-y+1/2,z+1/2'\n7    'x+1/2,-y+1/2,z+1/2'\n8    '-x+1/2,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nSb1   Sb 4 b    0.25000  0.29402  0.50048\nF1     F 8 c    0.06868  0.20442  0.22302\nF2     F 4 b    0.25000  0.03969  0.64248\n",
+  "SG_number": "40",
+  "BCS": "40\n7.13727701 7.28396884 4.81809048 90.00000000 90.00000000 90.00000000\n3\nSb\t1\t4b\t0.250000\t0.294018\t0.500481\nF\t1\t8c\t0.068681\t0.204424\t0.223020\nF\t2\t4b\t0.250000\t0.039691\t0.642478",
+  "SG_symbol": "Ama2"
+}

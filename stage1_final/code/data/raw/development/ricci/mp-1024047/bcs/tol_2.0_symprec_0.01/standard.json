@@ -1,0 +1,7 @@
+{
+  "SG_symbol": "P6_3mc",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   9.26939905 \n_cell_length_b                   9.26939905 \n_cell_length_c                   7.15508706 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'P6_3mc' \n_symmetry_Int_Tables_number      186 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    '-x,-y,z+1/2'\n5    'y,-x+y,z+1/2'\n6    'x-y,x,z+1/2'\n7    '-y,-x,z'\n8    '-x+y,y,z'\n9    'x,x-y,z'\n10   'y,x,z+1/2'\n11   'x-y,-y,z+1/2'\n12   '-x,-x+y,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nNa1   Na 6 c    0.14910  0.29820  0.53852\nNa1   Na 6 c    0.14910  0.29820  0.53852\nZn2   Zn 2 b    0.33333  0.66667  0.24840\nSe3   Se 6 c    0.18689  0.37377  0.14069\nSe4   Se 2 b    0.33333  0.66667  0.59602\n",
+  "SG_number": "186",
+  "BCS": "186\n9.26939905 9.26939905 7.15508706 90.00000000 90.00000000 120.00000000\n5\nNa\t1\t6c\t0.149100\t0.298200\t0.538519\nNa\t1\t6c\t0.149100\t0.298200\t0.538519\nZn\t2\t2b\t0.333333\t0.666667\t0.248397\nSe\t3\t6c\t0.186886\t0.373771\t0.140693\nSe\t4\t2b\t0.333333\t0.666667\t0.596023",
+  "trmat": "a,b,c;0,0,0"
+}

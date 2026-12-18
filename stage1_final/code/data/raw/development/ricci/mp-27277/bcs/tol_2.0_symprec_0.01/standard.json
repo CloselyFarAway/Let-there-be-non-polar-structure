@@ -1,0 +1,7 @@
+{
+  "BCS": "33\n9.90284300 6.07125300 9.81334400 90.00000000 90.00000000 90.00000000\n5\nP\t1\t4a\t0.181064\t0.126713\t0.257628\nCl\t1\t4a\t0.023816\t0.918244\t0.253619\nCl\t2\t4a\t0.143730\t0.323533\t0.417654\nCl\t3\t4a\t0.153391\t0.320551\t0.094190\nO\t4\t4a\t0.186180\t0.517783\t0.762109",
+  "SG_symbol": "Pna2_1",
+  "SG_number": "33",
+  "trmat": "a,b,c;0,0,0",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   9.90284300 \n_cell_length_b                   6.07125300 \n_cell_length_c                   9.81334400 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Pna2_1' \n_symmetry_Int_Tables_number      33 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x+1/2,-y+1/2,z'\n4    '-x+1/2,y+1/2,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nP1     P 4 a    0.18106  0.12671  0.25763\nCl1   Cl 4 a    0.02382  0.91824  0.25362\nCl2   Cl 4 a    0.14373  0.32353  0.41765\nCl3   Cl 4 a    0.15339  0.32055  0.09419\nO4     O 4 a    0.18618  0.51778  0.76211\n"
+}

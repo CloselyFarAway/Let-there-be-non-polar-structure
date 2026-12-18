@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Sb6S2O15
+_symmetry_space_group_name_H-M   Ccc2
+_cell_length_a   12.13290140
+_cell_length_b   18.82414724
+_cell_length_c   5.88556429
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   37
+_chemical_formula_structural   Sb6S2O15
+_chemical_formula_sum   'Sb24 S8 O60'
+_cell_volume   1344.21298839
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z'
+  3  '-x, y, z+1/2'
+  4  'x, -y, z+1/2'
+  5  'x+1/2, y+1/2, z'
+  6  '-x+1/2, -y+1/2, z'
+  7  '-x+1/2, y+1/2, z+1/2'
+  8  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  8  0.09134979  0.20871905  0.62583312  1.0
+  Sb  Sb1  8  0.10800912  0.06672701  0.99394925  1.0
+  Sb  Sb2  8  0.18858940  0.43448387  0.60802280  1.0
+  S  S3  8  0.13199856  0.34529443  0.15983715  1.0
+  O  O4  8  0.00788944  0.16506952  0.89337750  1.0
+  O  O5  8  0.05606687  0.28527858  0.21241140  1.0
+  O  O6  8  0.07512366  0.41327999  0.16173858  1.0
+  O  O7  8  0.15367060  0.10242235  0.67178741  1.0
+  O  O8  8  0.18985961  0.33175198  0.94579126  1.0
+  O  O9  8  0.21649989  0.34596046  0.35031542  1.0
+  O  O10  8  0.24138859  0.00138238  0.88236479  1.0
+  O  O11  4  0.00000000  0.00000000  0.34948466  1.0

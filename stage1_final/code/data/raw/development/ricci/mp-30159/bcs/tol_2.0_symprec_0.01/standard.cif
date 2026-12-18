@@ -1,0 +1,33 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   5.23176217 
+_cell_length_b                   5.70198743 
+_cell_length_c                   8.57640430 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 99.82236615 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'P2_1' 
+_symmetry_Int_Tables_number      4 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-x,y+1/2,-z'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Au1   Au 2 a    0.25081  0.25609  0.09430
+Br1   Br 2 a    0.46780  0.24202  0.66987
+F2     F 2 a    0.17418  0.44644  0.90801
+F3     F 2 a    0.19717  0.40438  0.57560
+F4     F 2 a    0.20736  0.53230  0.22758
+F5     F 2 a    0.29038  0.98518  0.96776
+F6     F 2 a    0.29923  0.97412  0.62593
+F7     F 2 a    0.32733  0.06946  0.29210

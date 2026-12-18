@@ -1,0 +1,24 @@
+data_bcs_reconstructed
+_cell_length_a 6.9746000000
+_cell_length_b 2.6951000000
+_cell_length_c 5.1984000000
+_cell_angle_alpha 90.0000000000
+_cell_angle_beta 90.0000000000
+_cell_angle_gamma 90.0000000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Na1 Na 0.0000000000 0.8617020000 0.9846700000 1
+Na2 Na 0.5000000000 0.1382980000 0.4846700000 1
+Al3 Al 0.5000000000 0.8752840000 0.0002570000 1
+Al4 Al 0.0000000000 0.1247160000 0.5002570000 1
+O5 O 0.2033940000 0.8433240000 0.3797360000 1
+O6 O 0.2966060000 0.1566760000 0.8797360000 1
+O7 O 0.7966060000 0.8433240000 0.3797360000 1
+O8 O 0.7033940000 0.1566760000 0.8797360000 1

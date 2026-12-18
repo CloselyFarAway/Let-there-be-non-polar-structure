@@ -1,0 +1,7 @@
+{
+  "trmat": "a,b,c;0,0,0",
+  "SG_number": "5",
+  "SG_symbol": "C2",
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   13.93070800 \n_cell_length_b                   4.08295000 \n_cell_length_c                   7.84046268 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 106.99689417 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'C2' \n_symmetry_Int_Tables_number      5 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,y,-z'\n3    'x+1/2,y+1/2,z'\n4    '-x+1/2,y+1/2,-z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nNb1   Nb 2 b    0.00000  0.55681  0.50000\nTl1   Tl 2 a    0.00000  0.00031  0.00000\nBr2   Br 4 c    0.13400  0.48655  0.33544\nBr3   Br 4 c    0.13848  0.48694  0.79990\nO4     O 2 b    0.00000  0.99521  0.50000\n",
+  "BCS": "5\n13.93070800 4.08295000 7.84046268 90.00000000 106.99689417 90.00000000\n5\nNb\t1\t2b\t0.000000\t0.556809\t0.500000\nTl\t1\t2a\t0.000000\t0.000313\t0.000000\nBr\t2\t4c\t0.134001\t0.486545\t0.335441\nBr\t3\t4c\t0.138480\t0.486940\t0.799896\nO\t4\t2b\t0.000000\t0.995208\t0.500000"
+}

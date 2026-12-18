@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   9.11238656 \n_cell_length_b                   9.11238656 \n_cell_length_c                   5.26513502 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                120.00000000        \n_symmetry_space_group_name_H-M   'P6_3' \n_symmetry_Int_Tables_number      173 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-y,x-y,z'\n3    '-x+y,-x,z'\n4    '-x,-y,z+1/2'\n5    'y,-x+y,z+1/2'\n6    'x-y,x,z+1/2'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nGa1   Ga 2 b    0.33333  0.66667  0.89615\nI1     I 6 c    0.02220  0.68652  0.25630\nO2     O 6 c    0.04903  0.82837  0.00327\nO3     O 6 c    0.12604  0.57700  0.10750\nO4     O 6 c    0.19144  0.47780  0.66600\n",
+  "SG_number": "173",
+  "BCS": "173\n9.11238656 9.11238656 5.26513502 90.00000000 90.00000000 120.00000000\n5\nGa\t1\t2b\t0.333333\t0.666667\t0.896148\nI\t1\t6c\t0.022196\t0.686521\t0.256302\nO\t2\t6c\t0.049028\t0.828369\t0.003274\nO\t3\t6c\t0.126042\t0.577004\t0.107502\nO\t4\t6c\t0.191437\t0.477795\t0.666001",
+  "SG_symbol": "P6_3",
+  "trmat": "a,b,c;0,0,0"
+}

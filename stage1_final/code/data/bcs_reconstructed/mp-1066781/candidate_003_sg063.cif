@@ -1,0 +1,24 @@
+data_bcs_reconstructed
+_cell_length_a 8.0511000000
+_cell_length_b 5.0301000000
+_cell_length_c 7.8211000000
+_cell_angle_alpha 90.0000000000
+_cell_angle_beta 90.0000000000
+_cell_angle_gamma 90.0000000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Br1 Br 0.0000000000 0.0000000000 0.0000000000 1
+Br2 Br 0.0000000000 0.0000000000 0.5000000000 1
+Br3 Br 0.5000000000 0.5000000000 0.0000000000 1
+Br4 Br 0.5000000000 0.5000000000 0.5000000000 1
+Cl5 Cl 0.0000000000 0.2825060000 0.7500000000 1
+Cl6 Cl 0.0000000000 0.7174940000 0.2500000000 1
+Cl7 Cl 0.5000000000 0.7825060000 0.7500000000 1
+Cl8 Cl 0.5000000000 0.2174940000 0.2500000000 1

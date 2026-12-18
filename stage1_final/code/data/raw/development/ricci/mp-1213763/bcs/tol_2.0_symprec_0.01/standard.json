@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   6.16787558 \n_cell_length_b                   7.10698378 \n_cell_length_c                   7.54747769 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 90.00000000 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Cmc2_1' \n_symmetry_Int_Tables_number      36 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    '-x,-y,z+1/2'\n3    'x,-y,z+1/2'\n4    '-x,y,z'\n5    'x+1/2,y+1/2,z'\n6    '-x+1/2,-y+1/2,z+1/2'\n7    'x+1/2,-y+1/2,z+1/2'\n8    '-x+1/2,y+1/2,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nCl1   Cl 4 a    0.00000  0.17788  0.69005\nF1     F 8 b    0.22658  0.31037  0.18133\nF2     F 4 a    0.00000  0.02893  0.51112\nF3     F 4 a    0.00000  0.34500  0.54644\nF4     F 4 a    0.00000  0.34650  0.84573\n",
+  "trmat": "a,b,c;0,0,0",
+  "BCS": "36\n6.16787558 7.10698378 7.54747769 90.00000000 90.00000000 90.00000000\n5\nCl\t1\t4a\t0.000000\t0.177877\t0.690049\nF\t1\t8b\t0.226584\t0.310374\t0.181328\nF\t2\t4a\t0.000000\t0.028926\t0.511124\nF\t3\t4a\t0.000000\t0.344998\t0.546441\nF\t4\t4a\t0.000000\t0.346496\t0.845732",
+  "SG_number": "36",
+  "SG_symbol": "Cmc2_1"
+}

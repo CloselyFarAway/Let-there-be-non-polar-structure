@@ -1,0 +1,190 @@
+{
+  "passed": true,
+  "hashes": {
+    "paths": "e8bb8e5dbe67bf2539828fe426242aefd3b508ce009c2935d2bfaee3858654e1",
+    "split": "3e00ea5bfa951b6a375e1ab048a182dd52d80c28ca6f19018c76443db1e1168d",
+    "manifest": "1eb79f4c01877da1b0d78e20274bcf369fa86b50786708249669dde28d4a1e02",
+    "folds": "6ca45db6328b312b316520ea63cfd751566b12c0b89cb0cda0b4dfdf0697747b"
+  },
+  "checks": {
+    "paths_sha256_matches": true,
+    "split_sha256_matches": true,
+    "manifest_sha256_matches": true,
+    "historical_test_equals_original_test": true,
+    "outer_folds_disjoint": true,
+    "outer_folds_cover_development_exactly": true,
+    "no_historical_test_in_outer": true,
+    "group_crossing_partitions": 0,
+    "polar_id_crossing_partitions": 0,
+    "composition_crossing_partitions": 0
+  },
+  "folds": {
+    "fold_1": {
+      "outer_counts": {
+        "low": 6,
+        "medium": 18,
+        "high": 36,
+        "paths": 60,
+        "groups": 42,
+        "polar_ids": 55
+      },
+      "outer_counts_match_manifest": true,
+      "abc_disjoint": true,
+      "abc_union_equals_d": true,
+      "models": {
+        "A": {
+          "train": 11,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": 0.009414761642724645,
+          "optimizer_updates_at_100_epochs": 1100
+        },
+        "B": {
+          "train": 34,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": 0.0012205019890402513,
+          "optimizer_updates_at_100_epochs": 3400
+        },
+        "C": {
+          "train": 73,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": 0.02101937075920024,
+          "optimizer_updates_at_100_epochs": 7300
+        },
+        "D": {
+          "train": 118,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": null,
+          "optimizer_updates_at_100_epochs": 11800
+        }
+      }
+    },
+    "fold_2": {
+      "outer_counts": {
+        "low": 5,
+        "medium": 17,
+        "high": 37,
+        "paths": 59,
+        "groups": 41,
+        "polar_ids": 53
+      },
+      "outer_counts_match_manifest": true,
+      "abc_disjoint": true,
+      "abc_union_equals_d": true,
+      "models": {
+        "A": {
+          "train": 12,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": 0.009414761642724645,
+          "optimizer_updates_at_100_epochs": 1200
+        },
+        "B": {
+          "train": 35,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": 0.0012205019890402513,
+          "optimizer_updates_at_100_epochs": 3500
+        },
+        "C": {
+          "train": 72,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": 0.0023469543370001067,
+          "optimizer_updates_at_100_epochs": 7200
+        },
+        "D": {
+          "train": 119,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": null,
+          "optimizer_updates_at_100_epochs": 11900
+        }
+      }
+    },
+    "fold_3": {
+      "outer_counts": {
+        "low": 6,
+        "medium": 17,
+        "high": 36,
+        "paths": 59,
+        "groups": 42,
+        "polar_ids": 51
+      },
+      "outer_counts_match_manifest": true,
+      "abc_disjoint": true,
+      "abc_union_equals_d": true,
+      "models": {
+        "A": {
+          "train": 11,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": 0.015008647260255137,
+          "optimizer_updates_at_100_epochs": 1100
+        },
+        "B": {
+          "train": 35,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": 0.002671259459999964,
+          "optimizer_updates_at_100_epochs": 3500
+        },
+        "C": {
+          "train": 73,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": 0.0023469543370001067,
+          "optimizer_updates_at_100_epochs": 7300
+        },
+        "D": {
+          "train": 119,
+          "bounds_match": true,
+          "equals_recomputed_cohort": true,
+          "disjoint_from_outer": true,
+          "no_historical_test": true,
+          "train_groups_disjoint_from_outer": true,
+          "min_distance_to_bound_angstrom": null,
+          "optimizer_updates_at_100_epochs": 11900
+        }
+      }
+    }
+  },
+  "development_groups": 125,
+  "note": "groups recomputed from raw manifest (composition + known alias); dmax recomputed in float64 from raw trajectories"
+}

@@ -1,0 +1,24 @@
+data_bcs_reconstructed
+_cell_length_a 7.1893000000
+_cell_length_b 2.7605000000
+_cell_length_c 5.2850000000
+_cell_angle_alpha 90.0000000000
+_cell_angle_beta 90.0000000000
+_cell_angle_gamma 90.0000000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Na1 Na 0.0000000000 0.8641780000 0.0150710000 1
+Na2 Na 0.5000000000 0.1358220000 0.5150710000 1
+Ga3 Ga 0.5000000000 0.8711180000 0.9999610000 1
+Ga4 Ga 0.0000000000 0.1288820000 0.4999610000 1
+O5 O 0.2137340000 0.8487220000 0.6172540000 1
+O6 O 0.2862660000 0.1512780000 0.1172540000 1
+O7 O 0.7862660000 0.8487220000 0.6172540000 1
+O8 O 0.7137340000 0.1512780000 0.1172540000 1

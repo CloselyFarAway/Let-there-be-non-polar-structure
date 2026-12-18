@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_CdH6(NCl)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.00477632
+_cell_length_b   6.00477632
+_cell_length_c   4.05008808
+_cell_angle_alpha   88.55379719
+_cell_angle_beta   91.44620281
+_cell_angle_gamma   91.90716858
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdH6(NCl)2
+_chemical_formula_sum   'Cd1 H6 N2 Cl2'
+_cell_volume   145.86450021
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.00215600  0.00215600  0.00000000  1
+  H  H1  1  0.39784900  0.80293600  0.20534900  1
+  H  H2  1  0.80293600  0.39784900  0.79465100  1
+  H  H3  1  0.36140200  0.73600500  0.81806700  1
+  H  H4  1  0.73600500  0.36140200  0.18193300  1
+  H  H5  1  0.59463700  0.22533400  0.89156700  1
+  H  H6  1  0.22533400  0.59463700  0.10843300  1
+  N  N7  1  0.75115200  0.27916800  0.96603400  1
+  N  N8  1  0.27916800  0.75115200  0.03396600  1
+  Cl  Cl9  1  0.77402500  0.77402500  0.50000000  1
+  Cl  Cl10  1  0.22733500  0.22733500  0.50000000  1

@@ -1,0 +1,134 @@
+[
+  {
+    "case": "1",
+    "symbol": "P 4 2",
+    "sg": 77,
+    "index": "2",
+    "ik": "2",
+    "transform": "a-b,a+b,2c ; 0,1/2,2t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "2",
+    "symbol": "I 4 1",
+    "sg": 80,
+    "index": "3",
+    "ik": "3",
+    "transform": "a,b,3c ; 1/2,0,3t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "3",
+    "symbol": "I 4 1",
+    "sg": 80,
+    "index": "5",
+    "ik": "5",
+    "transform": "a,b,5c ; 0,0,5t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "4",
+    "symbol": "I 4 1",
+    "sg": 80,
+    "index": "5",
+    "ik": "5",
+    "transform": "a-2b,2a+b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "5",
+    "symbol": "I 4 1",
+    "sg": 80,
+    "index": "5",
+    "ik": "5",
+    "transform": "2a+b,a-2b,-c ; 0,0,-t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "6",
+    "symbol": "I 4 1",
+    "sg": 80,
+    "index": "7",
+    "ik": "7",
+    "transform": "a,b,7c ; 1/2,0,7t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "7",
+    "symbol": "I 4 1",
+    "sg": 80,
+    "index": "9",
+    "ik": "9",
+    "transform": "3a,3b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "8",
+    "symbol": "I 4 1",
+    "sg": 80,
+    "index": "9",
+    "ik": "9",
+    "transform": "a,b,9c ; 1,0,9t",
+    "lattice_valid": false,
+    "wyckoff_valid": false,
+    "checked": false
+  },
+  {
+    "case": "9",
+    "symbol": "I 4 1 /a",
+    "sg": 88,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 1/2,1/4,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "10",
+    "symbol": "I 4 1 22",
+    "sg": 98,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "11",
+    "symbol": "I 4 1 m d",
+    "sg": 109,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": true,
+    "checked": true
+  },
+  {
+    "case": "12",
+    "symbol": "I 4 1 c d",
+    "sg": 110,
+    "index": "2",
+    "ik": "1",
+    "transform": "a,b,c ; 0,0,t",
+    "lattice_valid": true,
+    "wyckoff_valid": false,
+    "checked": false
+  }
+]

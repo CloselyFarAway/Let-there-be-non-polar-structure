@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Hf(ClO4)4
+_symmetry_space_group_name_H-M   Cc
+_cell_length_a   12.75579009
+_cell_length_b   7.79437440
+_cell_length_c   13.19743228
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   109.37898604
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   9
+_chemical_formula_structural   Hf(ClO4)4
+_chemical_formula_sum   'Hf4 Cl16 O64'
+_cell_volume   1237.79394389
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z+1/2'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  4  0.12381517  0.47235713  0.58938912  1.0
+  Cl  Cl1  4  0.06733026  0.22097433  0.42473809  1.0
+  Cl  Cl2  4  0.18331728  0.22903512  0.75864444  1.0
+  Cl  Cl3  4  0.30312952  0.29915587  0.17923445  1.0
+  Cl  Cl4  4  0.44098711  0.19266560  0.49512941  1.0
+  O  O5  4  0.01054201  0.27235616  0.50486087  1.0
+  O  O6  4  0.04327711  0.34395649  0.96403128  1.0
+  O  O7  4  0.08879982  0.35666382  0.72536942  1.0
+  O  O8  4  0.10981264  0.05422272  0.44650395  1.0
+  O  O9  4  0.14264407  0.06087422  0.74047520  1.0
+  O  O10  4  0.16040993  0.35120595  0.45569831  1.0
+  O  O11  4  0.20118950  0.33627240  0.21079466  1.0
+  O  O12  4  0.23920300  0.27723615  0.67725849  1.0
+  O  O13  4  0.25422876  0.26335849  0.86309167  1.0
+  O  O14  4  0.27499563  0.41008928  0.08014960  1.0
+  O  O15  4  0.30670971  0.12591981  0.15276290  1.0
+  O  O16  4  0.34603597  0.12488284  0.41760126  1.0
+  O  O17  4  0.39892576  0.36104633  0.25838238  1.0
+  O  O18  4  0.43479091  0.36703841  0.51777936  1.0
+  O  O19  4  0.47113360  0.08748184  0.59669520  1.0
+  O  O20  4  0.49642274  0.25060809  0.81950894  1.0

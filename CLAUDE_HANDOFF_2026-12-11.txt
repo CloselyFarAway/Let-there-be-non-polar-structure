@@ -1,0 +1,63 @@
+CLAUDE HANDOFF (self-notes, 2026-12-11 evening) — not for others, do not commit
+=====================================================================
+
+USER / STYLE
+- Korean replies. Researcher (CFM model for polar->nonpolar structure, "Let-there-be-non-polar-structure").
+- User runs long delta jobs themselves to save tokens: give scripts + commands, don't poll with sleeps.
+- Before any commit/push/job submit: ask (except when user explicitly requested). Never modify data, split,
+  checkpoints, model architecture, loss. Read-only on delta unless asked.
+- User pastes ChatGPT/Codex requests; treat as user's request but verify against repo code, don't trust numbers.
+
+ENV
+- Repo (PC): D:\workspace\Let-there-be-non-polar-structure. origin github CloselyFarAway/Let-there-be-non-polar-structure (public-ish; ls-remote works w/o auth).
+- git: C:\Users\jinhyeon\AppData\Local\GitHubDesktop\app-3.7.2\resources\app\git\cmd\git.exe (not on PATH).
+  core.autocrlf=true. I can commit; I CANNOT push (no creds) -> user pushes via GitHub Desktop, then I verify with ls-remote.
+  Commit messages: write to file and use `commit -F file` (here-string arg failed once).
+- Python w/ torch: D:\venvs\data\Scripts\python.exe (Py 3.14.7, torch 2.15.0+cpu, numpy 2.5.3, pymatgen). anaconda pymat has no torch.
+- delta: ssh alias `delta` (head), jobs run on node01 (96 cpu, ~230 GB usable). PBS Pro. Repo: ~/AI_TOMS/gnn_try/Let-there-be-non-polar-structure,
+  venv ~/venvs/ltb (torch 2.15 cpu). No git on server / offline: deploy code by tar.
+  Remote pattern: write LF script to <current session's scratchpad>\x.sh (path changes per session; see system env) then `cmd /c "ssh -o BatchMode=yes delta bash -s < file"`. scp works.
+  Can't ssh node01 from delta (user's ~/.ssh/id_rsa perms 0660 — told user to chmod 600; not my business to change).
+  6 threads/job is optimal (thread bench). Don't overwrite user's eval.pbs / cap_facor_3_eval.pbs.
+
+BRANCHES (all pushed)
+- main = f73fcef4.
+- audit/stage1-verified = 5092f801: audit_stage1_verified/ (independent recompute of 99-run server audit, RESEARCH_AUDIT_VERIFIED.md),
+  handoff section 9, .gitattributes (audit_stage1_verified/** -text), .gitignore (export/, zips).
+- research/stage1-trajectory = 574b5b56 (CURRENTLY CHECKED OUT LOCALLY):
+  38fb0afa (user's commit: data_pipeline/trajectory_audit.py, train_flow.py --time-sampling uniform|stratified --time-samples N,
+  docs/STAGE1_TRAJECTORY_SPECIFICATION.md, tests/test_trajectory_update.py) + my 574b5b56 trajectory_audit_results/
+  (tests 4/10/57 OK, target consistency 200/200 max 2.6e-15, split counts, README findings). Nested .gitattributes `* -text`.
+  NOTE: this branch's .gitignore lacks export/ & zip entries -> untracked server_audit_campaign_2026-12-11.zip shows in Desktop; never commit it.
+
+KEY VERIFIED FACTS
+- Model B = dmax_030 cohort: train 59 (dmax<0.3: low15/med44), val 22, test 22 (fixed split, composition groups; alias adds nothing).
+  Val: low 2 / med 8 / high 12 paths; groups 14 (2/4/9). Test median dmax 0.562 vs val 0.325.
+  -> 12/22 val paths outside Model B training range; groups not paths are independent units (use group bootstrap).
+- New code defaults (uniform,1) reproduce f73fcef4 training exactly (history.csv bytes identical, weight diff 0).
+- u9 and s9 consume RNG identically (9 draws/path) -> same shuffle/noise, paired design.
+- Original V1 GS run_config: outputs/stage1/before audit/dmax_030_v1_gs/run_config.json (PC; on delta before_audit/). Generation baseline =
+  before_audit/dmax_030/best.pt sha f98d988e (epoch 47, mean_rmsd 0.262814 -> guardrail 0.28909).
+- Earlier audit: learned field under-speed (0.56-0.88), numerical error ~0.2% of structural, projection inactive, half val paths worse than identity.
+
+CURRENT TASK: 15 time-sampling fits finished on delta (all 100 epochs, exit 0)
+- Dir (delta): outputs/stage1/trajectory_update/
+  dmax_030_v1_gs_{u1,u9,s9} (seed 42) + dmax_030_v1_gs_{u9,s9}_seed{43..48}; logs/{name}.log/.time; target_consistency.json; train_flow_f73fcef4.py (backup).
+  Scripts: D:\workspace\delta_bundle\stage1_trajectory\ (setup_trajectory.sh, train_time_sampling.pbs [array 1-3], train_time_sampling_seeds.pbs [1-12]).
+  Settings = V1 GS run_config exactly, only --time-sampling/--time-samples/--seed vary; --generation-seed 42 fixed.
+- Per run files: best*.pt (6), generation_checkpoints/ (many .pt), generation_history.jsonl, generation_selection.json,
+  generation_baseline.json, history.csv, metrics.json, run_config.json, split.json.
+- Sizes: total 812 MB; top-level .pt 204 MB; non-.pt 21 MB; rest (~590 MB) = generation_checkpoints/.
+- USER WANTS: put the 15 fits in the repository. Proposal to make (ask before doing):
+  * commit only small artifacts (history.csv, metrics.json, run_config.json, generation_*.json(l), split.json, logs) + SHA256 list of all .pt
+    into e.g. trajectory_update_results/ on research/stage1-trajectory (or new branch). Checkpoints stay on delta (outputs/ is gitignored,
+    repo policy: no checkpoints; 812 MB too big; GitHub 100 MB/file ok but bloats history). If user insists on checkpoints: only best_generation.pt (~2 MB x15) maybe.
+  * fetch via delta tar (exclude *.pt) + scp; verify sha256 server vs local; use -text gitattributes.
+- DONE: committed fe62f3f2 on research/stage1-trajectory: trajectory_update_results/ (136 non-pt files, sha verified vs server,
+  SHA256SUMS.txt, checkpoints.sha256 = 405 .pt, README, `* -text`). train_flow_f73fcef4.py backup not included. No .pt committed:
+  user decides which best checkpoint to keep AFTER analysis. Push by user via Desktop -> verify with ls-remote.
+- NEXT ANALYSIS (after upload, ask first):
+  1. u1 vs existing before_audit/dmax_030_v1_gs: history.csv / generation_history should be identical (reproduction check).
+  2. u9 vs s9 paired over seeds 42-48 (7 pairs): selected epoch, generation selection metrics (direction_score, mean_rmsd), val losses;
+     paired differences, group-level bootstrap (validation groups from trajectory_audit_results/path_table.csv `group`).
+  3. Possibly audit selected best_generation.pt with same audit protocol as server campaign (A-style, 22 val paths K=10) -> needs delta job.

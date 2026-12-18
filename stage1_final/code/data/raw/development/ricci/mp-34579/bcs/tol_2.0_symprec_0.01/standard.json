@@ -1,0 +1,7 @@
+{
+  "CIF": "data_generated_by_bilbao_crystallographic_server\n\n_cell_length_a                   7.55287184 \n_cell_length_b                   7.60512209 \n_cell_length_c                   6.18220861 \n_cell_angle_alpha                90.00000000 \n_cell_angle_beta                 124.26565715 \n_cell_angle_gamma                90.00000000        \n_symmetry_space_group_name_H-M   'Cm' \n_symmetry_Int_Tables_number      8 \n\nloop_\n_symmetry_equiv_pos_site_id\n_symmetry_equiv_pos_as_xyz\n1    'x,y,z'\n2    'x,-y,z'\n3    'x+1/2,y+1/2,z'\n4    'x+1/2,-y+1/2,z'\n\nloop_\n_atom_site_label \n_atom_site_type_symbol \n_atom_site_symmetry_multiplicity \n_atom_site_Wyckoff_symbol \n_atom_site_fract_x \n_atom_site_fract_y \n_atom_site_fract_z \nNa1   Na 2 a    0.01399  0.50000  0.04505\nNa1   Na 2 a    0.01399  0.50000  0.04505\nHf2   Hf 2 a    0.04745  0.00000  0.02783\nF3     F 4 b    0.12589  0.23053  0.23281\nF4     F 4 b    0.34683  0.32226  0.75109\nF5     F 2 a    0.15459  0.00000  0.78631\nF6     F 2 a    0.34877  0.50000  0.15346\nF7     F 2 a    0.37726  0.00000  0.28757\n",
+  "trmat": "a,b,c;0,0,0",
+  "BCS": "8\n7.55287184 7.60512209 6.18220861 90.00000000 124.26565715 90.00000000\n8\nNa\t1\t2a\t0.013989\t0.500000\t0.045051\nNa\t1\t2a\t0.013989\t0.500000\t0.045051\nHf\t2\t2a\t0.047445\t0.000000\t0.027833\nF\t3\t4b\t0.125892\t0.230533\t0.232807\nF\t4\t4b\t0.346830\t0.322261\t0.751087\nF\t5\t2a\t0.154588\t0.000000\t0.786310\nF\t6\t2a\t0.348769\t0.500000\t0.153459\nF\t7\t2a\t0.377261\t0.000000\t0.287571",
+  "SG_symbol": "Cm",
+  "SG_number": "8"
+}

@@ -1,0 +1,14 @@
+{
+  "epochs": 100,
+  "train_paths": 72,
+  "optimizer_updates": 7200,
+  "wall_seconds": 261.15181159973145,
+  "threads": 6,
+  "checkpoint": "last.pt",
+  "evaluated": {
+    "outer_fold": false,
+    "validation": false,
+    "historical_test": false
+  },
+  "note": "fixed budget; training objective only; no checkpoint selection"
+}

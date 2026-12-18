@@ -1,0 +1,130 @@
+........................./home/CMCL/jinhyeon/AI_TOMS/gnn_try/stage1_final/code/tests/test_direction_flow.py:24: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  self.assertAlmostEqual(float(loss),1.,places=6)
+.................usage: python -m unittest [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                          [--time-sampling {uniform,stratified}]
+                          [--time-samples TIME_SAMPLES] [--split SPLIT]
+                          [--cohort {dmax_010,dmax_030,smooth_all}]
+                          [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                          [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                          [--layers LAYERS] [--frequencies FREQUENCIES]
+                          [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                          [--sigma-min SIGMA_MIN]
+                          [--path-kind {archive,linear}]
+                          [--prior-kind {species,uniform}]
+                          [--lattice-weight LATTICE_WEIGHT]
+                          [--magnitude-weight MAGNITUDE_WEIGHT]
+                          [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                          [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                          [--direction-weight DIRECTION_WEIGHT]
+                          [--rollout-steps ROLLOUT_STEPS]
+                          [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                          [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                          [--generation-every GENERATION_EVERY]
+                          [--generation-baseline GENERATION_BASELINE]
+                          [--generation-candidates GENERATION_CANDIDATES]
+                          [--generation-steps GENERATION_STEPS]
+                          [--generation-seed GENERATION_SEED]
+                          [--generation-cap-factor GENERATION_CAP_FACTOR]
+                          [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                          [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                          [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                          [--fold-manifest FOLD_MANIFEST]
+                          [--fold {fold_1,fold_2,fold_3}]
+                          [--fold-model {A,B,C,D}]
+python -m unittest: error: --fold-manifest, --fold and --fold-model must be supplied together
+usage: python -m unittest [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                          [--time-sampling {uniform,stratified}]
+                          [--time-samples TIME_SAMPLES] [--split SPLIT]
+                          [--cohort {dmax_010,dmax_030,smooth_all}]
+                          [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                          [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                          [--layers LAYERS] [--frequencies FREQUENCIES]
+                          [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                          [--sigma-min SIGMA_MIN]
+                          [--path-kind {archive,linear}]
+                          [--prior-kind {species,uniform}]
+                          [--lattice-weight LATTICE_WEIGHT]
+                          [--magnitude-weight MAGNITUDE_WEIGHT]
+                          [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                          [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                          [--direction-weight DIRECTION_WEIGHT]
+                          [--rollout-steps ROLLOUT_STEPS]
+                          [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                          [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                          [--generation-every GENERATION_EVERY]
+                          [--generation-baseline GENERATION_BASELINE]
+                          [--generation-candidates GENERATION_CANDIDATES]
+                          [--generation-steps GENERATION_STEPS]
+                          [--generation-seed GENERATION_SEED]
+                          [--generation-cap-factor GENERATION_CAP_FACTOR]
+                          [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                          [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                          [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                          [--fold-manifest FOLD_MANIFEST]
+                          [--fold {fold_1,fold_2,fold_3}]
+                          [--fold-model {A,B,C,D}]
+python -m unittest: error: fixed-budget mode excludes --split/--cohort/--overfit and generation selection
+usage: python -m unittest [-h] --paths PATHS --out OUT [--epochs EPOCHS]
+                          [--time-sampling {uniform,stratified}]
+                          [--time-samples TIME_SAMPLES] [--split SPLIT]
+                          [--cohort {dmax_010,dmax_030,smooth_all}]
+                          [--overfit OVERFIT] [--seed SEED] [--device DEVICE]
+                          [--threads THREADS] [--lr LR] [--hidden HIDDEN]
+                          [--layers LAYERS] [--frequencies FREQUENCIES]
+                          [--noise-scale NOISE_SCALE] [--floor FLOOR]
+                          [--sigma-min SIGMA_MIN]
+                          [--path-kind {archive,linear}]
+                          [--prior-kind {species,uniform}]
+                          [--lattice-weight LATTICE_WEIGHT]
+                          [--magnitude-weight MAGNITUDE_WEIGHT]
+                          [--reconstruction-weight RECONSTRUCTION_WEIGHT]
+                          [--endpoint-strain-weight ENDPOINT_STRAIN_WEIGHT]
+                          [--direction-weight DIRECTION_WEIGHT]
+                          [--rollout-steps ROLLOUT_STEPS]
+                          [--rollout-cap-factor ROLLOUT_CAP_FACTOR]
+                          [--rollout-strain-limit ROLLOUT_STRAIN_LIMIT]
+                          [--generation-every GENERATION_EVERY]
+                          [--generation-baseline GENERATION_BASELINE]
+                          [--generation-candidates GENERATION_CANDIDATES]
+                          [--generation-steps GENERATION_STEPS]
+                          [--generation-seed GENERATION_SEED]
+                          [--generation-cap-factor GENERATION_CAP_FACTOR]
+                          [--generation-strain-limit GENERATION_STRAIN_LIMIT]
+                          [--generation-rmsd-factor GENERATION_RMSD_FACTOR]
+                          [--generation-strain-factor GENERATION_STRAIN_FACTOR]
+                          [--fold-manifest FOLD_MANIFEST]
+                          [--fold {fold_1,fold_2,fold_3}]
+                          [--fold-model {A,B,C,D}]
+python -m unittest: error: fixed-budget mode is restricted to the V1 Uniform-1 objective
+...{'epoch': 1, 'train_loss': 4.251197338104248, 'train_coordinate': 4.222681919733684, 'train_strain': 0.0, 'train_magnitude': 0.028515468273932736, 'optimizer_updates': 6, 'wall_seconds': 0.015}
+{'epoch': 2, 'train_loss': 2.6983550786972046, 'train_coordinate': 2.6699631015459695, 'train_strain': 0.0, 'train_magnitude': 0.028391932408946257, 'optimizer_updates': 12, 'wall_seconds': 0.028}
+{'epoch': 3, 'train_loss': 1.6807302832603455, 'train_coordinate': 1.6524407068888347, 'train_strain': 0.0, 'train_magnitude': 0.028289548664664228, 'optimizer_updates': 18, 'wall_seconds': 0.04}
+.{'epoch': 1, 'train_loss': 11.931917985280355, 'train_coordinate': 11.859463214874268, 'train_strain': 0.0, 'train_magnitude': 0.07245467548879485, 'optimizer_updates': 6, 'wall_seconds': 0.012}
+{'epoch': 2, 'train_loss': 10.004638830820719, 'train_coordinate': 9.93317715326945, 'train_strain': 0.0, 'train_magnitude': 0.07146180684988697, 'optimizer_updates': 12, 'wall_seconds': 0.025}
+{'epoch': 3, 'train_loss': 8.213769674301147, 'train_coordinate': 8.143237670262655, 'train_strain': 0.0, 'train_magnitude': 0.07053198122108977, 'optimizer_updates': 18, 'wall_seconds': 0.037}
+.......wfid_test ready 
+.....test archive candidates: 1
+..................
+----------------------------------------------------------------------
+Ran 76 tests in 1.712s
+
+OK
+{
+  "n_seed_rows": 1,
+  "n_polar_ids": 1,
+  "n_current_pairs": 1,
+  "n_rows_with_historical_alias": 1,
+  "n_rows_without_archive_candidates": 0,
+  "n_unique_structure_paths": 3,
+  "n_structure_load_errors": 0,
+  "row_level_symmetry_sweep": {
+    "0.01": {
+      "rows": 1,
+      "classifiable": 1,
+      "polarity_ok": 1,
+      "reported_sg_agreement": 1,
+      "reported_sg_evaluable": 1
+    }
+  }
+}

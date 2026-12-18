@@ -1,0 +1,41 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   7.66785900 
+_cell_length_b                   7.66057200 
+_cell_length_c                   12.85392438 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 90.09420834 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'P2_1' 
+_symmetry_Int_Tables_number      4 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    '-x,y+1/2,-z'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Y1     Y 2 a    0.24596  0.02711  0.49536
+Y1     Y 2 a    0.24596  0.02711  0.49536
+Y2     Y 2 a    0.25259  0.52888  0.99668
+Y3     Y 2 a    0.49735  0.77447  0.25345
+Ag4   Ag 2 a    0.00345  0.78016  0.29486
+Ag5   Ag 2 a    0.24489  0.02922  0.96466
+Ag6   Ag 2 a    0.25449  0.52993  0.46210
+Ag7   Ag 2 a    0.49565  0.78068  0.80600
+S8     S 2 a    0.02107  0.79967  0.96930
+S9     S 2 a    0.02594  0.30421  0.46187
+S10    S 2 a    0.22632  0.05470  0.71025
+S11    S 2 a    0.22746  0.00849  0.27945
+S12    S 2 a    0.27270  0.50416  0.21134
+S13    S 2 a    0.27442  0.55066  0.78129
+S14    S 2 a    0.47522  0.25335  0.96197
+S15    S 2 a    0.48047  0.75807  0.46902

@@ -1,0 +1,42 @@
+data_generated_by_bilbao_crystallographic_server
+
+_cell_length_a                   14.35239460 
+_cell_length_b                   5.60342516 
+_cell_length_c                   9.68072662 
+_cell_angle_alpha                90.00000000 
+_cell_angle_beta                 112.01576373 
+_cell_angle_gamma                90.00000000        
+_symmetry_space_group_name_H-M   'Cc' 
+_symmetry_Int_Tables_number      9 
+
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1    'x,y,z'
+2    'x,-y,z+1/2'
+3    'x+1/2,y+1/2,z'
+4    'x+1/2,-y+1/2,z+1/2'
+
+loop_
+_atom_site_label 
+_atom_site_type_symbol 
+_atom_site_symmetry_multiplicity 
+_atom_site_Wyckoff_symbol 
+_atom_site_fract_x 
+_atom_site_fract_y 
+_atom_site_fract_z 
+Ca1   Ca 4 a    0.11030  0.24625  0.69871
+Ca1   Ca 4 a    0.11030  0.24625  0.69871
+Si2   Si 4 a    0.05764  0.19367  0.35312
+Si3   Si 4 a    0.25447  0.00349  0.06307
+Si4   Si 4 a    0.25576  0.28998  0.31809
+Si5   Si 4 a    0.35522  0.49754  0.12608
+Si6   Si 4 a    0.36239  0.20818  0.86804
+N7     N 4 a    0.12907  0.00940  0.49608
+N8     N 4 a    0.13123  0.34260  0.27323
+N9     N 4 a    0.29535  0.25802  0.16979
+N10    N 4 a    0.29596  0.01706  0.41627
+N11    N 4 a    0.30321  0.24758  0.67568
+N12    N 4 a    0.33333  0.48569  0.93487
+N13    N 4 a    0.48055  0.49717  0.71784
+N14    N 4 a    0.48662  0.14031  0.92943

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_RbBePO4
+_symmetry_space_group_name_H-M   Pna2_1
+_cell_length_a   8.64997200
+_cell_length_b   8.73907200
+_cell_length_c   5.06247000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   33
+_chemical_formula_structural   RbBePO4
+_chemical_formula_sum   'Rb4 Be4 P4 O16'
+_cell_volume   382.68591825
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z+1/2'
+  3  '-x+1/2, y+1/2, z+1/2'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  4  0.00050400  0.70787300  0.00524100  1.0
+  Be  Be1  4  0.17768100  0.90710900  0.50083100  1.0
+  P  P2  4  0.18632300  0.08025200  0.99984700  1.0
+  O  O3  4  0.01011000  0.09773000  0.99607700  1.0
+  O  O4  4  0.23907800  0.95883600  0.79390400  1.0
+  O  O5  4  0.23909300  0.73528100  0.42874400  1.0
+  O  O6  4  0.24292500  0.02825100  0.27685600  1.0

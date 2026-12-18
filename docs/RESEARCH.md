@@ -75,11 +75,47 @@ variance, representation, approximation, statistical and optimization
 errors separately. The deeper quantitative decomposition is open.
 See [STAGE1_SPECIFICATION.md](STAGE1_SPECIFICATION.md) for definitions,
 conditional proofs and staged numerical/data-driven tests.
-Only after standalone verification, investigate candidate convergence
-and branching, then compare supervised residual correction with GAN.
-The integrated model receives a separate later mathematical specification.
+The population numerical audit and trajectory-target checks are complete for
+the tested setting; they do not prove learned-field fidelity. The final
+Stage 1 noise/validity audit and grouped 3-fold comparison precede integrated
+fitting. Candidate branching and finer sensitivity studies are deferred, not
+mandatory gates. Compare supervised residual correction with GAN; the
+integrated model receives a separate mathematical specification.
 A proof of invariance does not establish nonpolar parent validity,
 physical stability or switching.
+
+## Research direction at the Stage 1–Stage 2 boundary (2026-12-12)
+
+The current research question remains accurate and diverse parent discovery.
+Do not let lower reconstruction loss substitute for successful nonpolar
+generation. The numerical controls, 200-path target-consistency audit and
+15-run time-sampling comparison are completed development studies. The old
+59-path baseline covers only low and medium distortion; noise scale and
+endpoint error diagnostics expose different failure regimes, but no causal
+or architecture-wide conclusion follows from one fixed-checkpoint study.
+
+The final planned comparison uses frozen grouped 3-fold memberships,
+disjoint A/B/C specialists and unified D, fixed 100-epoch training,
+and separate reconstruction, strain, crystallographic validity and
+candidate-diversity metrics. Ratio-of-sums squared-error skill is an
+identity-relative reconstruction statistic, not a symmetry test. Evaluate
+its relation to valid parents before adopting any selection policy.
+The historical test and Ricci development pilot are not untouched final
+tests. Keep outer-fold labels out of training, tuning and GAN refinement.
+
+The next two tracks are (i) conditional residual GAN design and
+supervised-residual controls, with fold-specific leakage-controlled data,
+and (ii) expansion using verified Ricci polar/relaxed-nonpolar endpoints.
+ISODISTORT mode analysis or aligned geometric interpolation may provide
+additional path supervision; neither is a physical switching-path solver.
+Ricci's three source roles are polar, relaxed nonpolar and unrelaxed
+nonpolar, not two opposite polar domains. Domain transformation is a
+separate optional symmetry-consistency experiment.
+
+Stop adding automatic Stage 1 sweeps after the agreed final campaign.
+Compare the contributions of dataset expansion and refinement separately.
+See the [current README](../README.md) for evidence, remaining questions,
+protocol and links to the underlying records.
 
 ## Final application and paper structure
 

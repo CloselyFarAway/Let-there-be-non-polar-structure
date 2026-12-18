@@ -1,0 +1,139 @@
+{
+  "@module": "mpcontribs.client",
+  "@class": "Structure",
+  "charge": 0.0,
+  "lattice": {
+    "matrix": [
+      [
+        5.345554,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.345554,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.345554
+      ]
+    ],
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "a": 5.345554,
+    "b": 5.345554,
+    "c": 5.345554,
+    "alpha": 90.0,
+    "beta": 90.0,
+    "gamma": 90.0,
+    "volume": 152.74892526611808
+  },
+  "properties": {},
+  "sites": [
+    {
+      "species": [
+        {
+          "element": "Cs",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {},
+      "label": "Cs",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ge",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "properties": {},
+      "label": "Ge",
+      "xyz": [
+        2.672777,
+        2.672777,
+        2.672777
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Cl",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "properties": {},
+      "label": "Cl",
+      "xyz": [
+        2.672777,
+        0.0,
+        2.672777
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Cl",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "properties": {},
+      "label": "Cl",
+      "xyz": [
+        0.0,
+        2.672777,
+        2.672777
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Cl",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "properties": {},
+      "label": "Cl",
+      "xyz": [
+        2.672777,
+        2.672777,
+        0.0
+      ]
+    }
+  ]
+}

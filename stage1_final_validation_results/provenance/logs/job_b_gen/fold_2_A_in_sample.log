@@ -1,0 +1,17 @@
+1/12 wfid_1562199296.32626762 in_sample 3s
+2/12 wfid_1562345063.29510504 in_sample 6s
+3/12 wfid_1562345064.01802743 in_sample 27s
+4/12 wfid_1562345068.11764927 in_sample 32s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+5/12 wfid_1562345069.20163833 in_sample 55s
+6/12 wfid_1562345073.70348192 in_sample 59s
+7/12 wfid_1562345083.62247248 in_sample 61s
+8/12 wfid_1562345084.34740380 in_sample 68s
+9/12 wfid_1562345084.74762742 in_sample 71s
+10/12 wfid_1562345089.13746210 in_sample 73s
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+11/12 wfid_1562345113.04187974 in_sample 77s
+12/12 wfid_1562345117.74137700 in_sample 82s
+done {"paths": 12, "draws": 252, "wall_seconds": 81.80654668807983, "finite": 252, "geometry_valid": 252, "valid_nonpolar_primary": 0} reproduction null

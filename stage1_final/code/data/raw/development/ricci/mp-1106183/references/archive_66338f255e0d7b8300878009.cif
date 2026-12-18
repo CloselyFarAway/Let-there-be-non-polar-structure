@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiAlS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.54070400
+_cell_length_b   7.92177800
+_cell_length_c   6.24579200
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiAlS2
+_chemical_formula_sum   'Li4 Al4 S8'
+_cell_volume   323.61949824
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.91599000  0.37653500  0.31812100  1
+  Li  Li1  1  0.08401000  0.62346500  0.81812100  1
+  Li  Li2  1  0.41599000  0.12346500  0.31812100  1
+  Li  Li3  1  0.58401000  0.87653500  0.81812100  1
+  Al  Al4  1  0.57333400  0.37393400  0.82108300  1
+  Al  Al5  1  0.42666600  0.62606600  0.32108300  1
+  Al  Al6  1  0.07333400  0.12606600  0.82108300  1
+  Al  Al7  1  0.92666600  0.87393400  0.32108300  1
+  S  S8  1  0.56461600  0.38684200  0.18497600  1
+  S  S9  1  0.43538400  0.61315800  0.68497600  1
+  S  S10  1  0.06461600  0.11315800  0.18497600  1
+  S  S11  1  0.93538400  0.88684200  0.68497600  1
+  S  S12  1  0.59549800  0.86137500  0.21082000  1
+  S  S13  1  0.40450200  0.13862500  0.71082000  1
+  S  S14  1  0.09549800  0.63862500  0.21082000  1
+  S  S15  1  0.90450200  0.36137500  0.71082000  1
