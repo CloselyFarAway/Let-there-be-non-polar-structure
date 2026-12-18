@@ -1,0 +1,8 @@
+﻿code delta vs local: {'match': 32, 'mismatch': 0, 'missing_local': 0}
+code equals git HEAD f73fcef4 : True
+data delta vs local: {'match': 2, 'mismatch': 0, 'missing_local': 0}
+archive delta vs local: {'match': 17, 'mismatch': 0, 'missing_local': 1}
+server_audit delta vs local: {'match': 602, 'mismatch': 0, 'missing_local': 0}
+extra local files not on delta: 0
+protocols checked 99, hash mismatches 0
+wrote D:\workspace\Let-there-be-non-polar-structure\audit_stage1_verified\INTEGRITY_REPORT.json

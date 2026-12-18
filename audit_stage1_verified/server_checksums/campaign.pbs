@@ -1,0 +1,45 @@
+#!/bin/bash
+# Server campaign job array (docs/STAGE1_SERVER_CAMPAIGN.md). Subjob i runs line i of
+# campaign_manifest.txt. At most 4 subjobs run at once (%4):
+#   qsub -J 1-90%4 campaign.pbs
+# Rerun single lines (e.g. after a failure):  qsub -v LINE=5 campaign.pbs
+# Threads: 6 (thread benchmark 2026-12-09: one validation path 16.0 s at 6 threads,
+# 17.0 s at 4, 19.0 s at 24). Change ncpus/ompthreads together with make_manifest.sh's argument.
+# An existing output folder is never removed or overwritten: the subjob stops with an error,
+# so an interrupted folder stays as a failed attempt.
+
+#PBS -N campaign
+#PBS -q workq
+#PBS -l select=1:ncpus=6:ompthreads=6:mem=8gb
+#PBS -j oe
+
+PROJ="$HOME/AI_TOMS/gnn_try/Let-there-be-non-polar-structure"
+MANIFEST=campaign_manifest.txt
+cd "$PROJ"
+source "$HOME/venvs/ltb/bin/activate"
+
+I="${LINE:-${PBS_ARRAY_INDEX:?submit as an array (qsub -J 1-N%4 campaign.pbs) or with -v LINE=i}}"
+CMD=$(sed -n "${I}p" "$MANIFEST")
+[ -n "$CMD" ] || { echo "no line $I in $MANIFEST" >&2; exit 1; }
+OUT=$(printf '%s\n' "$CMD" | sed -n 's/.*--out \([^ ]*\).*/\1/p')
+CKPT=$(printf '%s\n' "$CMD" | sed -n 's/.*--checkpoint \([^ ]*\).*/\1/p')
+NAME=$(basename "$OUT")
+LOGDIR=outputs/stage1/server_audit/logs
+mkdir -p "$LOGDIR"
+
+# Wait up to 60 s for the checkpoint: on 2026-12-11 four subjobs of the first wave saw existing
+# checkpoints as missing for a moment at start.
+for k in $(seq 12); do [ -e "$CKPT" ] && break; sleep 5; done
+[ -e "$CKPT" ] || { echo "missing checkpoint: $CKPT" >&2; exit 1; }
+if [ -e "$OUT" ]; then
+    echo "$OUT already exists (finished or failed attempt); not overwriting" >&2
+    exit 1
+fi
+
+export OMP_NUM_THREADS=6 MKL_NUM_THREADS=6
+echo "line $I  start $(date)  host $(hostname)  job $PBS_JOBID"
+echo "$CMD"
+/usr/bin/time -v -o "$LOGDIR/$NAME.time" $CMD > "$LOGDIR/$NAME.log" 2>&1
+STATUS=$?
+echo "end $(date)  exit=$STATUS"
+exit $STATUS
